@@ -1,0 +1,356 @@
+first,cc_num,trans_date_trans_time,merchant,category,amt,street,city,state,zip,trans_num,merch_lat,merch_long,fraud_history,merchant_risk_category
+Allen,3559160581764413,2019-04-01 06:39:14,"Baumbach, Feeney and Morar",shopping_net,87.84,70147 Amanda Fields,Saint Bonaventure,NY,14778,e1148eaf3c63bc14c7857bd0ceff6eaa,41.804312,-78.51615600000001,0,Low Risk
+Allen,3559160581764413,2019-04-01 15:40:06,"Swaniawski, Nitzsche and Welch",health_fitness,74.01,70147 Amanda Fields,Saint Bonaventure,NY,14778,2597d7962eb5c7a2ec0cb8bdb36e3889,43.078583,-78.905164,0,Low Risk
+Allen,3559160581764413,2019-04-01 17:33:28,Prosacco LLC,personal_care,71.58,70147 Amanda Fields,Saint Bonaventure,NY,14778,3191469c690c30856a9f9878a718c897,41.655249,-78.405141,0,Low Risk
+Allen,3559160581764413,2019-04-01 20:43:13,Botsford PLC,home,79.61,70147 Amanda Fields,Saint Bonaventure,NY,14778,354d9ce0d1c8cc90d32c9bd00708ac25,42.095149,-78.26560500000001,0,Low Risk
+Allen,3559160581764413,2019-04-01 23:16:34,Graham and Sons,health_fitness,74.18,70147 Amanda Fields,Saint Bonaventure,NY,14778,cbd4c0974a072eaaf0868b811add900f,41.788683,-78.454577,0,Low Risk
+Allen,3559160581764413,2019-04-02 15:49:42,Shanahan-Lehner,personal_care,76.62,70147 Amanda Fields,Saint Bonaventure,NY,14778,2756a4203be0b0f9272cf15d76fb28cd,43.014911,-78.342388,0,Low Risk
+Allen,3559160581764413,2019-04-02 19:46:45,"Hermiston, Russel and Price",food_dining,59.1,70147 Amanda Fields,Saint Bonaventure,NY,14778,b49e822a5bf9f460506fdb59d52e4d77,42.925025,-78.88371500000001,0,Low Risk
+Allen,3559160581764413,2019-04-03 16:42:38,Spencer PLC,entertainment,75.84,70147 Amanda Fields,Saint Bonaventure,NY,14778,1339a45fb499f75cf8b6873bd223d729,41.286022,-78.325227,0,Low Risk
+Allen,3559160581764413,2019-04-04 03:23:52,"Monahan, Bogisich and Ledner",misc_pos,37.04,70147 Amanda Fields,Saint Bonaventure,NY,14778,faaeed2f137b74403ae21e55f26052cf,43.095333,-77.95738399999999,0,High Risk
+Allen,3559160581764413,2019-04-04 09:38:55,Dicki Ltd,grocery_net,47.89,70147 Amanda Fields,Saint Bonaventure,NY,14778,2329293dcc0a4b24f64565bb354179bd,41.80512,-77.813151,0,Low Risk
+Allen,3559160581764413,2019-04-04 18:35:42,Romaguera and Sons,travel,464.15,70147 Amanda Fields,Saint Bonaventure,NY,14778,218f960fecc73ad377bb725ca72aec43,42.82803,-78.507438,0,Low Risk
+Allen,3559160581764413,2019-04-05 09:51:19,Mohr Inc,shopping_pos,129.07,70147 Amanda Fields,Saint Bonaventure,NY,14778,ce089cada548c1e7b406d009bd06b0cb,42.71059,-78.65990500000001,0,Low Risk
+Allen,3559160581764413,2019-04-05 18:53:46,Baumbach Ltd,personal_care,76.36,70147 Amanda Fields,Saint Bonaventure,NY,14778,1f9e6c44231dffdd971157f754d53af2,42.246135,-79.37666,0,Low Risk
+Allen,3559160581764413,2019-04-06 22:42:02,"Berge, Kautzer and Harris",personal_care,75.46,70147 Amanda Fields,Saint Bonaventure,NY,14778,e875d06059e2c9f6da48565bdbf6822c,43.159957,-78.03584000000001,0,Low Risk
+Allen,3559160581764413,2019-04-07 01:15:43,"Bernier, Volkman and Hoeger",misc_net,116.09,70147 Amanda Fields,Saint Bonaventure,NY,14778,6eec46e937313dc550da48b0b3c4d34e,42.514965,-78.877832,0,Low Risk
+Allen,3559160581764413,2019-04-07 01:51:51,Doyle Ltd,grocery_pos,105.87,70147 Amanda Fields,Saint Bonaventure,NY,14778,8225d2a65b007c6c2599a879ec86c53f,42.465313,-78.330549,0,Low Risk
+Allen,3559160581764413,2019-04-07 02:50:52,"Johnson, Runolfsdottir and Mayer",misc_net,86.82,70147 Amanda Fields,Saint Bonaventure,NY,14778,c112bf98de3e86138f0785956ab54d3a,41.360275,-79.479191,0,Low Risk
+Allen,3559160581764413,2019-04-07 03:28:58,Williamson LLC,misc_pos,33.81,70147 Amanda Fields,Saint Bonaventure,NY,14778,91973128d5489a442865a6a0804ad2ea,42.332275,-78.118573,0,High Risk
+Allen,3559160581764413,2019-04-07 05:09:53,"Goldner, Kovacek and Abbott",grocery_pos,92.15,70147 Amanda Fields,Saint Bonaventure,NY,14778,8d03b0f388824e64e461b766ad1cb44e,43.168418,-78.805815,0,Low Risk
+Allen,3559160581764413,2019-04-07 06:11:50,"Tillman, Fritsch and Schmitt",misc_net,65.67,70147 Amanda Fields,Saint Bonaventure,NY,14778,c3983692e638ba59520b3f7dbffb7b0c,42.37644,-78.258803,0,Low Risk
+Allen,3559160581764413,2019-04-07 07:41:13,Rau and Sons,grocery_pos,97.75,70147 Amanda Fields,Saint Bonaventure,NY,14778,c9491aed1ec00cc9f4a95c0f97e4324e,41.85491,-79.124939,0,Low Risk
+Allen,3559160581764413,2019-04-07 09:00:38,Hudson-Ratke,grocery_pos,84.44,70147 Amanda Fields,Saint Bonaventure,NY,14778,65eefdc7737a5d3cf81582874cfb8091,42.676537,-78.37060600000001,0,Low Risk
+Allen,3559160581764413,2019-04-07 13:16:02,Gottlieb Group,kids_pets,50.67,70147 Amanda Fields,Saint Bonaventure,NY,14778,3e3a96e295303366368bd6ae8e411e07,42.158929,-78.412151,0,Low Risk
+Allen,3559160581764413,2019-04-07 18:02:12,Connelly-Carter,home,70.19,70147 Amanda Fields,Saint Bonaventure,NY,14778,268641ba51e2e44b711f1b17a31fb9b8,41.955181,-78.438978,0,Low Risk
+Allen,3559160581764413,2019-04-07 23:56:04,Waelchi-Wolf,kids_pets,49.74,70147 Amanda Fields,Saint Bonaventure,NY,14778,4dc2028d4a0411ee8ba39fa9fb26de24,42.414187,-78.425428,0,Low Risk
+Allen,3559160581764413,2019-04-08 01:24:05,"Schaefer, McGlynn and Bosco",gas_transport,75.42,70147 Amanda Fields,Saint Bonaventure,NY,14778,483606fba32a23f2bb6db832403ece09,42.320156,-78.22065500000001,0,High Risk
+Allen,3559160581764413,2019-04-08 10:03:24,Flatley Group,misc_pos,37.55,70147 Amanda Fields,Saint Bonaventure,NY,14778,805d40044bd87b6ee75b128b7eb6db37,41.642636,-78.839539,0,High Risk
+Allen,3559160581764413,2019-04-08 14:17:48,Jakubowski Inc,home,87.46,70147 Amanda Fields,Saint Bonaventure,NY,14778,007a0b665ccffd4270b567984600a8c4,42.142235,-78.474612,0,Low Risk
+Allen,3559160581764413,2019-04-08 17:18:06,Reichel LLC,personal_care,78.83,70147 Amanda Fields,Saint Bonaventure,NY,14778,b6ea7a20e6ae6ed60b35cf71631f8bd0,41.357515,-79.275818,0,Low Risk
+Allen,3559160581764413,2019-04-09 19:21:14,Abbott-Steuber,personal_care,72.59,70147 Amanda Fields,Saint Bonaventure,NY,14778,758f021179974d05f09441a17a291c61,42.065934000000006,-77.97478100000001,0,Low Risk
+Allen,3559160581764413,2019-04-09 20:22:44,"Lakin, Ferry and Beatty",food_dining,57.08,70147 Amanda Fields,Saint Bonaventure,NY,14778,546c9c694d05420310f799e7d1e305a8,41.383505,-78.18745799999999,0,Low Risk
+Allen,3559160581764413,2019-04-09 21:59:42,"Hagenes, Hermann and Stroman",travel,545.48,70147 Amanda Fields,Saint Bonaventure,NY,14778,89a831f3c8f1a92f27c374da2e25877d,41.791019,-79.010301,0,Low Risk
+Allen,3559160581764413,2019-04-10 08:28:54,Metz-Boehm,shopping_pos,157.75,70147 Amanda Fields,Saint Bonaventure,NY,14778,376c97ebb8e320f187c0df0ede04d6ec,42.640394,-77.993717,0,Low Risk
+Allen,3559160581764413,2019-04-10 18:03:01,Thiel Ltd,travel,417.71,70147 Amanda Fields,Saint Bonaventure,NY,14778,4669fa10d2bf69f6ce1da11ce5fbed33,42.877091,-78.56582,0,Low Risk
+Allen,3559160581764413,2019-04-10 20:42:13,Lynch-Wisozk,home,75.59,70147 Amanda Fields,Saint Bonaventure,NY,14778,8d246478846ec94681df8d753fdbf852,42.794468,-79.566299,0,Low Risk
+Allen,3559160581764413,2019-04-10 21:45:55,O'Hara-Wilderman,food_dining,52.7,70147 Amanda Fields,Saint Bonaventure,NY,14778,d2c8e58b27f45e43b443028668d03064,42.01223,-78.43117600000001,0,Low Risk
+Allen,3559160581764413,2019-04-11 05:53:05,Mraz-Herzog,gas_transport,68.8,70147 Amanda Fields,Saint Bonaventure,NY,14778,122d044d8d711c7ffe6a652ccfa59ec9,41.797346000000005,-79.180938,0,High Risk
+Allen,3559160581764413,2019-04-11 06:24:21,Thiel PLC,misc_pos,35.23,70147 Amanda Fields,Saint Bonaventure,NY,14778,ef08d48aceee9622097e0c5a2264bf1a,41.437189,-77.909459,0,High Risk
+Allen,3559160581764413,2019-04-11 13:41:13,Waelchi-Wolf,kids_pets,43.07,70147 Amanda Fields,Saint Bonaventure,NY,14778,cebc3533bc6d59a12dee459392315f8b,42.343256,-77.978778,0,Low Risk
+Allen,3559160581764413,2019-04-11 16:07:48,Lynch-Mohr,travel,556.77,70147 Amanda Fields,Saint Bonaventure,NY,14778,8bd0982c4ca624dc7d05c392095f3d23,42.716284,-79.532761,0,Low Risk
+Allen,3559160581764413,2019-04-11 16:42:34,"Schaefer, Fay and Hilll",entertainment,75.9,70147 Amanda Fields,Saint Bonaventure,NY,14778,283ce4b425cfc8786d9f2e9765dfb9f3,41.442514,-79.66759499999999,0,Low Risk
+Allen,3559160581764413,2019-04-11 20:30:21,Will Ltd,food_dining,55.02,70147 Amanda Fields,Saint Bonaventure,NY,14778,030a94864144f0107777e7c870be7425,42.215314,-78.414061,0,Low Risk
+Allen,3559160581764413,2019-04-12 04:07:00,Marks Inc,gas_transport,78.45,70147 Amanda Fields,Saint Bonaventure,NY,14778,07395fa5ee9c422b07685d4dbfa9d77f,41.671289,-78.77103699999999,0,High Risk
+Allen,3559160581764413,2019-04-12 16:10:07,"Lubowitz, Terry and Stracke",personal_care,82.21,70147 Amanda Fields,Saint Bonaventure,NY,14778,8b4d5f832a6e1f9996009de31b7a0bd7,41.30557,-79.161563,0,Low Risk
+Allen,3559160581764413,2019-04-13 03:37:27,Keeling-Crist,misc_pos,31.21,70147 Amanda Fields,Saint Bonaventure,NY,14778,a154a9f24dba9fcb2951fe2424aad286,41.903004,-79.353364,0,High Risk
+Allen,3559160581764413,2019-04-13 04:03:50,"Goldner, Kovacek and Abbott",grocery_pos,93.34,70147 Amanda Fields,Saint Bonaventure,NY,14778,902839852002c0d6839528ec4605b713,43.118817,-78.230725,0,Low Risk
+Allen,3559160581764413,2019-04-13 14:15:10,"Dare, Casper and Bartoletti",kids_pets,50.87,70147 Amanda Fields,Saint Bonaventure,NY,14778,8fb07e999ada8239e7ac4b412de97586,42.385798,-79.42410600000001,0,Low Risk
+Allen,3559160581764413,2019-04-13 21:12:28,Prosacco LLC,personal_care,76.28,70147 Amanda Fields,Saint Bonaventure,NY,14778,de072946afe18a61ff483d76ebbed6e3,42.567032,-78.109377,0,Low Risk
+Allen,3559160581764413,2019-04-14 01:19:49,"Wiza, Schaden and Stark",misc_pos,37.07,70147 Amanda Fields,Saint Bonaventure,NY,14778,5ffa8d52cef88d0fda4140fa15456e5d,41.785651,-78.17606500000001,0,High Risk
+Allen,3559160581764413,2019-04-14 10:05:49,"Christiansen, Goyette and Schamberger",gas_transport,72.54,70147 Amanda Fields,Saint Bonaventure,NY,14778,9b7ec1828db0756607c5413132b1ceab,42.857166,-79.667547,0,High Risk
+Allen,3559160581764413,2019-04-14 14:18:52,Hilpert-Conroy,kids_pets,44.01,70147 Amanda Fields,Saint Bonaventure,NY,14778,d682f1258d6c95bdff353e2504a55aa0,42.953742,-78.342279,0,Low Risk
+Allen,3559160581764413,2019-04-14 15:35:30,Kozey-Kuhlman,personal_care,80.12,70147 Amanda Fields,Saint Bonaventure,NY,14778,245bbfc614e753c9a3dd5bfd44ad94c1,42.32207,-78.298859,0,Low Risk
+Allen,3559160581764413,2019-04-14 19:23:22,Cormier LLC,health_fitness,73.51,70147 Amanda Fields,Saint Bonaventure,NY,14778,9602cb15b14487a367e3e2fe1c4362bf,42.288577,-79.671853,0,Low Risk
+Allen,3559160581764413,2019-04-14 22:56:25,O'Hara-Wilderman,food_dining,53.18,70147 Amanda Fields,Saint Bonaventure,NY,14778,5630ae3f9ecd9a9fae21eb525b30bdbe,42.397612,-79.258472,0,Low Risk
+Allen,3559160581764413,2019-04-15 12:26:22,"Moore, Williamson and Emmerich",home,76.3,70147 Amanda Fields,Saint Bonaventure,NY,14778,b31ee720ca194cfbab9781113760ab06,43.259306,-77.90447900000001,0,Low Risk
+Allen,3559160581764413,2019-04-15 12:30:50,"Metz, Russel and Metz",kids_pets,41.22,70147 Amanda Fields,Saint Bonaventure,NY,14778,3cd4bd6540578425d31e2f6311ac17d2,41.989261,-79.67149,0,Low Risk
+Allen,3559160581764413,2019-04-15 14:14:27,Altenwerth-Kilback,home,92.42,70147 Amanda Fields,Saint Bonaventure,NY,14778,7720ab8dd0696c031f0ea8eeedf95a5a,41.924093,-78.20619,0,Low Risk
+Allen,3559160581764413,2019-04-15 16:32:44,Pouros-Conroy,shopping_pos,147.57,70147 Amanda Fields,Saint Bonaventure,NY,14778,445ac795be821787bad61dd38c745f39,41.479334,-79.077715,0,Low Risk
+Allen,3559160581764413,2019-04-15 17:34:54,Yost-Rogahn,personal_care,81.0,70147 Amanda Fields,Saint Bonaventure,NY,14778,10f0066ae10c7fce7ab83cbe193d5c5c,41.776452,-79.447209,0,Low Risk
+Allen,3559160581764413,2019-04-15 19:13:47,Connelly PLC,food_dining,52.54,70147 Amanda Fields,Saint Bonaventure,NY,14778,f99fa9738cb4efc865ef10feda45788a,42.095497,-79.6617,0,Low Risk
+Allen,3559160581764413,2019-04-16 20:25:31,"Runolfsdottir, Mueller and Hand",entertainment,72.22,70147 Amanda Fields,Saint Bonaventure,NY,14778,eeaf23ced89afc855326746c47af38b6,41.602039000000005,-78.593383,0,Low Risk
+Allen,3559160581764413,2019-04-17 07:46:32,"Daugherty, Pouros and Beahan",shopping_pos,130.92,70147 Amanda Fields,Saint Bonaventure,NY,14778,7c240af4431079bd8c01821bf80faa1e,42.180856,-78.127741,0,Low Risk
+Allen,3559160581764413,2019-04-17 08:00:05,Boyer PLC,shopping_net,91.09,70147 Amanda Fields,Saint Bonaventure,NY,14778,357def9e595563ce51e94d660fa9e787,41.819308,-79.374955,0,Low Risk
+Allen,3559160581764413,2019-04-17 15:51:40,Grimes LLC,entertainment,77.27,70147 Amanda Fields,Saint Bonaventure,NY,14778,36a0c626a279320733af3c202c615305,41.684938,-79.265621,0,Low Risk
+Allen,3559160581764413,2019-04-17 22:33:53,Sporer-Keebler,personal_care,85.51,70147 Amanda Fields,Saint Bonaventure,NY,14778,5adcc84a9a6e6729cf6d1a9c5d83ecc9,41.81728,-78.7403,0,Low Risk
+Allen,3559160581764413,2019-04-17 23:15:37,Rolfson-Kunde,personal_care,72.41,70147 Amanda Fields,Saint Bonaventure,NY,14778,657d13733dc810d8c03beb93fe127585,42.838119,-78.773096,0,Low Risk
+Allen,3559160581764413,2019-04-17 23:55:05,Pollich LLC,home,76.71,70147 Amanda Fields,Saint Bonaventure,NY,14778,aafd8d7bb81c5dd0f27467a4d15be89b,41.94675,-78.96234399999999,0,Low Risk
+Allen,3559160581764413,2019-04-18 10:09:47,"Heller, Gutmann and Zieme",grocery_pos,95.23,70147 Amanda Fields,Saint Bonaventure,NY,14778,240057eea25641b68f99c400ab6bc2f7,41.971035,-77.89530400000001,0,Low Risk
+Allen,3559160581764413,2019-04-18 11:11:46,Marks Inc,gas_transport,70.67,70147 Amanda Fields,Saint Bonaventure,NY,14778,4a65af24ce18a93a2e2b73fcbf8be163,42.062093,-78.913177,0,High Risk
+Allen,3559160581764413,2019-04-18 13:59:40,Schiller Ltd,personal_care,77.77,70147 Amanda Fields,Saint Bonaventure,NY,14778,0076c79846262fd67e20a83a94d1cbf0,43.068219,-78.836169,0,Low Risk
+Allen,3559160581764413,2019-04-18 19:01:22,Cruickshank-Mills,entertainment,67.4,70147 Amanda Fields,Saint Bonaventure,NY,14778,9fe17a1a3b2d02285abd5ab2ad77622c,42.504462,-78.714609,0,Low Risk
+Allen,3559160581764413,2019-04-19 00:33:43,Auer-West,shopping_net,98.35,70147 Amanda Fields,Saint Bonaventure,NY,14778,865e206d16355a0ee17942f6ce1a638b,43.128515,-77.952182,0,Low Risk
+Allen,3559160581764413,2019-04-19 01:00:12,Doyle Ltd,grocery_pos,105.43,70147 Amanda Fields,Saint Bonaventure,NY,14778,92daddee0d29fe9e6b4bf58eeb5906b8,42.562588,-78.755199,0,Low Risk
+Allen,3559160581764413,2019-04-19 06:43:51,"Jones, Sawayn and Romaguera",misc_net,135.5,70147 Amanda Fields,Saint Bonaventure,NY,14778,e7c88a943723ac16d651da04eeb803b8,42.845677,-78.70366800000001,0,Low Risk
+Allen,3559160581764413,2019-04-19 18:16:49,Adams-Barrows,health_fitness,75.56,70147 Amanda Fields,Saint Bonaventure,NY,14778,a3f8805954216f92bf897c87b5d99e8d,42.948882,-77.83964300000001,0,Low Risk
+Allen,3559160581764413,2019-04-20 13:43:10,Hilpert-Conroy,kids_pets,49.53,70147 Amanda Fields,Saint Bonaventure,NY,14778,d68051f1627bdf407dd5e927de454e7f,42.082371,-77.7083,0,Low Risk
+Allen,3559160581764413,2019-04-20 15:13:54,Lynch-Wisozk,home,81.66,70147 Amanda Fields,Saint Bonaventure,NY,14778,9b013ebb440cd17a7bd855cb24253b47,42.649311,-78.10377199999999,0,Low Risk
+Allen,3559160581764413,2019-04-20 16:03:04,Boyer-Haley,travel,389.39,70147 Amanda Fields,Saint Bonaventure,NY,14778,91e6914284a49151f52d5c8e470c1293,41.452731,-78.686304,0,Low Risk
+Allen,3559160581764413,2019-04-20 16:16:16,Feil-Morar,health_fitness,74.06,70147 Amanda Fields,Saint Bonaventure,NY,14778,93b1644cc0fb3e3bbcf658454b388feb,41.432811,-78.422225,0,Low Risk
+Allen,3559160581764413,2019-04-20 18:47:01,Gleason and Sons,kids_pets,58.39,70147 Amanda Fields,Saint Bonaventure,NY,14778,6fdd5dadef78972b37983be0c38e0d50,42.529243,-77.971814,0,Low Risk
+Allen,3559160581764413,2019-04-20 19:01:40,Monahan-Morar,personal_care,70.11,70147 Amanda Fields,Saint Bonaventure,NY,14778,4a1addea3c4a336de46dd46ad7873b77,42.34692,-78.280633,0,Low Risk
+Allen,3559160581764413,2019-04-20 19:54:00,"Larkin, Stracke and Greenfelder",entertainment,79.53,70147 Amanda Fields,Saint Bonaventure,NY,14778,d46d1792602687b2125431285315391d,42.355166,-78.229568,0,Low Risk
+Allen,3559160581764413,2019-04-21 03:29:53,Ortiz Group,grocery_net,52.51,70147 Amanda Fields,Saint Bonaventure,NY,14778,d86f7d755274397de9d39118b771236d,41.446455,-78.33093000000001,0,Low Risk
+Allen,3559160581764413,2019-04-21 09:15:23,Mayert Group,shopping_pos,146.13,70147 Amanda Fields,Saint Bonaventure,NY,14778,9558c04805d61ffe3f9c2dad8d258c58,41.324917,-77.818721,0,Low Risk
+Allen,3559160581764413,2019-04-21 12:46:45,Hammes-Beatty,kids_pets,53.84,70147 Amanda Fields,Saint Bonaventure,NY,14778,371ac8b252da6b98c286ce9de8da35be,41.464032,-78.32678299999999,0,Low Risk
+Allen,3559160581764413,2019-04-21 19:02:44,Fadel-Hilpert,health_fitness,74.72,70147 Amanda Fields,Saint Bonaventure,NY,14778,6da73f93b589efb14a24adc9ed0ed4ed,42.986778,-78.28732099999999,0,Low Risk
+Allen,3559160581764413,2019-04-22 01:10:00,"Greenholt, O'Hara and Balistreri",shopping_net,102.76,70147 Amanda Fields,Saint Bonaventure,NY,14778,febd72761f38d4884b8872bde326e9c0,41.840734000000005,-79.516429,0,Low Risk
+Allen,3559160581764413,2019-04-22 14:12:50,Stark-Koss,home,87.26,70147 Amanda Fields,Saint Bonaventure,NY,14778,794562592a184460fa66bd0906c5ab56,41.895227,-78.87246400000001,0,Low Risk
+Allen,3559160581764413,2019-04-23 01:32:45,"Zboncak, Rowe and Murazik",shopping_net,96.38,70147 Amanda Fields,Saint Bonaventure,NY,14778,968fa6fee977341a8fe7498a81ca15bf,42.099388,-78.05677299999999,0,Low Risk
+Allen,3559160581764413,2019-04-23 02:32:10,"Schmeler, Bashirian and Price",shopping_net,88.01,70147 Amanda Fields,Saint Bonaventure,NY,14778,72630f77ae2cd4063c4d37a9b323f3c8,41.506077000000005,-79.224834,0,Low Risk
+Allen,3559160581764413,2019-04-23 05:42:50,"Ferry, Reichel and DuBuque",grocery_net,50.24,70147 Amanda Fields,Saint Bonaventure,NY,14778,d580e74d8380901e17cb584234a11d81,43.110094,-79.54408000000001,0,Low Risk
+Allen,3559160581764413,2019-04-23 11:10:43,Pacocha-O'Reilly,grocery_pos,91.88,70147 Amanda Fields,Saint Bonaventure,NY,14778,580613fa3ac9eb41a650ac93f184e1b4,42.12697,-79.534305,0,Low Risk
+Allen,3559160581764413,2019-04-23 19:27:35,Gaylord-Powlowski,home,90.91,70147 Amanda Fields,Saint Bonaventure,NY,14778,a13ec64aea272c43fee5324746262670,41.746522,-78.464446,0,Low Risk
+Allen,3559160581764413,2019-04-23 21:23:59,Osinski Inc,personal_care,67.98,70147 Amanda Fields,Saint Bonaventure,NY,14778,0ed02c43ea4fdabb4c870b9314ff675e,43.175283,-78.78571,0,Low Risk
+Allen,3559160581764413,2019-04-24 05:08:03,McDermott-Weimann,grocery_pos,121.82,70147 Amanda Fields,Saint Bonaventure,NY,14778,bd37b71fbf1aef85b5c73526a531cd9c,42.42947,-79.37270500000001,0,Low Risk
+Allen,3559160581764413,2019-04-24 22:28:04,"Bahringer, Bergnaum and Quitzon",home,87.79,70147 Amanda Fields,Saint Bonaventure,NY,14778,6e5d2054d4ea974267f87a6f62d422d3,42.848321,-79.018151,0,Low Risk
+Allen,3559160581764413,2019-04-25 08:33:28,"Watsica, Haag and Considine",shopping_pos,128.77,70147 Amanda Fields,Saint Bonaventure,NY,14778,9da15055f514255e4b2e53f71b2004a3,42.935414,-78.692662,0,Low Risk
+Allen,3559160581764413,2019-04-25 12:34:52,Deckow-Dare,food_dining,52.75,70147 Amanda Fields,Saint Bonaventure,NY,14778,9d81ec556e7a9de870a4ce8bf00c534e,41.594217,-78.111558,0,Low Risk
+Allen,3559160581764413,2019-04-25 14:36:36,"Brown, Homenick and Lesch",health_fitness,73.82,70147 Amanda Fields,Saint Bonaventure,NY,14778,ae2057f6f9909f92b3763c2ff0796aca,41.898167,-78.586727,0,Low Risk
+Allen,3559160581764413,2019-04-25 15:23:25,White and Sons,home,90.0,70147 Amanda Fields,Saint Bonaventure,NY,14778,9da99f4592870a7d2672d049b5d422ff,42.701824,-78.752899,0,Low Risk
+Allen,3559160581764413,2019-04-26 01:02:03,Turcotte-Halvorson,misc_pos,35.8,70147 Amanda Fields,Saint Bonaventure,NY,14778,4662214fea29fb770a8a4bcabdb24d75,41.638766,-78.79927099999999,0,High Risk
+Allen,3559160581764413,2019-04-26 11:54:21,Mohr Inc,shopping_pos,136.16,70147 Amanda Fields,Saint Bonaventure,NY,14778,61dd517810b7ff1b4d405b77fc08a371,42.742787,-78.133489,0,Low Risk
+Allen,3559160581764413,2019-04-26 18:48:50,"Metz, Russel and Metz",kids_pets,48.92,70147 Amanda Fields,Saint Bonaventure,NY,14778,1946f28f1df57ecb816a0633af0ee1d3,41.650915000000005,-78.288947,0,Low Risk
+Allen,3559160581764413,2019-04-26 20:57:20,Bogisich-Weimann,kids_pets,42.38,70147 Amanda Fields,Saint Bonaventure,NY,14778,0e08a8d1ee75d830e8d38bfa6431f9cc,42.759069,-79.308784,0,Low Risk
+Allen,3559160581764413,2019-04-26 22:10:01,Torphy-Kertzmann,health_fitness,75.3,70147 Amanda Fields,Saint Bonaventure,NY,14778,77828dd5c2f0d1b58a9988926663d3d7,43.178443,-78.385661,0,Low Risk
+Allen,3559160581764413,2019-04-26 22:33:14,"Schneider, Hayes and Nikolaus",food_dining,57.32,70147 Amanda Fields,Saint Bonaventure,NY,14778,a5483723c09d77dd85fdf27d20f7f024,42.033074,-78.560903,0,Low Risk
+Allen,3559160581764413,2019-04-27 01:09:42,"Zieme, Bode and Dooley",gas_transport,66.85,70147 Amanda Fields,Saint Bonaventure,NY,14778,57c8f5bf3d4706b5d17677c7f45f5e7e,41.981239,-78.899488,0,High Risk
+Allen,3559160581764413,2019-04-27 12:32:41,"Hills, Hegmann and Schaefer",health_fitness,75.35,70147 Amanda Fields,Saint Bonaventure,NY,14778,b5419f815b129d3ed81a5f64a0ca966e,42.536389,-79.44410500000001,0,Low Risk
+Allen,3559160581764413,2019-04-27 12:53:35,Padberg-Rogahn,entertainment,81.43,70147 Amanda Fields,Saint Bonaventure,NY,14778,9f670a92c0ca34bbdc00f2d70cfc07d2,41.611103,-79.40935,0,Low Risk
+Allen,3559160581764413,2019-04-27 14:54:31,Abernathy and Sons,food_dining,66.03,70147 Amanda Fields,Saint Bonaventure,NY,14778,ce23c20d83acbfd41fe92539675afb72,41.987671,-79.54975300000001,0,Low Risk
+Allen,3559160581764413,2019-04-28 03:47:01,Schamberger-O'Keefe,grocery_pos,111.32,70147 Amanda Fields,Saint Bonaventure,NY,14778,68ff4ffe596e6e93cea0b943ffa783b7,41.714552000000005,-78.711466,0,Low Risk
+Allen,3559160581764413,2019-04-28 08:13:50,Terry-Huel,shopping_net,90.52,70147 Amanda Fields,Saint Bonaventure,NY,14778,f42eab39022473e09af0856bffeb6b92,42.975692,-79.330258,0,Low Risk
+Allen,3559160581764413,2019-04-28 11:41:58,Thiel PLC,misc_pos,32.88,70147 Amanda Fields,Saint Bonaventure,NY,14778,9ab53fc84fb544d914e6f7e4e9f3084d,43.036195,-78.108165,0,High Risk
+Allen,3559160581764413,2019-04-28 14:52:50,Kutch-Wilderman,home,85.82,70147 Amanda Fields,Saint Bonaventure,NY,14778,6b4982d05363d3d56c03afdb1d90ec7f,42.41376,-77.94330699999999,0,Low Risk
+Allen,3559160581764413,2019-04-28 18:48:15,"Cole, Hills and Jewess",home,85.13,70147 Amanda Fields,Saint Bonaventure,NY,14778,8f7dfb26c40fccae7e1a460fbf4c9305,42.264764,-79.672253,0,Low Risk
+Allen,3559160581764413,2019-04-28 20:25:47,"Runolfsdottir, Mueller and Hand",entertainment,87.38,70147 Amanda Fields,Saint Bonaventure,NY,14778,6fb9fd4f40616ee0c37f9fb28806e2e8,42.282246,-79.003715,0,Low Risk
+Allen,3559160581764413,2019-04-29 13:45:29,"Prosacco, Kreiger and Kovacek",home,84.21,70147 Amanda Fields,Saint Bonaventure,NY,14778,f00ea552cdcce44fee28594736eb0c64,42.538889000000005,-78.338071,0,Low Risk
+Allen,3559160581764413,2019-04-29 17:33:25,Wuckert-Goldner,home,61.33,70147 Amanda Fields,Saint Bonaventure,NY,14778,4227eff94f60677985de5a3a8ffb1f0d,43.026924,-77.894797,0,Low Risk
+Allen,3559160581764413,2019-04-30 09:28:38,"Heller, Gutmann and Zieme",grocery_pos,84.24,70147 Amanda Fields,Saint Bonaventure,NY,14778,52f3a2a6bc5703edec197b6b0f782db5,42.819083,-78.83453399999999,0,Low Risk
+Allen,3559160581764413,2019-04-30 13:08:35,"Romaguera, Wehner and Tromp",kids_pets,58.68,70147 Amanda Fields,Saint Bonaventure,NY,14778,81c6dbb805da7795f885df3bff8f4483,41.295524,-78.533939,0,Low Risk
+Allen,3559160581764413,2019-04-30 16:20:46,Connelly PLC,food_dining,54.93,70147 Amanda Fields,Saint Bonaventure,NY,14778,1446f4d9a0e45cc5aacabdc8f07ce059,43.225298,-79.188313,0,Low Risk
+Allen,3559160581764413,2019-04-30 19:22:57,Gottlieb Group,kids_pets,55.19,70147 Amanda Fields,Saint Bonaventure,NY,14778,e84a96d4903c5dc6837909e11007e05c,42.828864,-79.49224699999999,0,Low Risk
+Allen,3559160581764413,2019-04-30 20:54:05,"Feil, Hilpert and Koss",food_dining,53.96,70147 Amanda Fields,Saint Bonaventure,NY,14778,0f54845d1f7900653730ca4a247fb441,42.245653,-77.86548499999999,0,Low Risk
+Allen,3559160581764413,2019-05-01 09:42:46,"Swift, Bradtke and Marquardt",grocery_net,47.96,70147 Amanda Fields,Saint Bonaventure,NY,14778,9e66d095031342e93725e578efd097e5,43.126672,-79.527395,0,Low Risk
+Allen,3559160581764413,2019-05-01 20:32:11,Kihn-Fritsch,food_dining,63.04,70147 Amanda Fields,Saint Bonaventure,NY,14778,6913454440c868e28fda5186b6479860,42.920751,-77.859402,0,Low Risk
+Allen,3559160581764413,2019-05-02 05:36:21,Conroy Ltd,shopping_pos,131.2,70147 Amanda Fields,Saint Bonaventure,NY,14778,7c3e5c92416c5adee7d90741cdf17a87,41.516879,-78.685176,0,Low Risk
+Allen,3559160581764413,2019-05-02 08:10:25,"Osinski, Ledner and Leuschke",grocery_pos,93.73,70147 Amanda Fields,Saint Bonaventure,NY,14778,0e21de2e0a926feba4de61dc514cfe2a,43.191468,-78.351263,0,Low Risk
+Allen,3559160581764413,2019-05-02 14:22:40,Connelly PLC,food_dining,60.45,70147 Amanda Fields,Saint Bonaventure,NY,14778,a8c8e797e6bf01ffe9cbda5d56f66891,41.841724,-78.521121,0,Low Risk
+Allen,3559160581764413,2019-05-03 00:07:36,"Reichert, Huels and Hoppe",shopping_net,82.25,70147 Amanda Fields,Saint Bonaventure,NY,14778,a801d5815c6e7754967706e57fdc6025,42.238625,-78.147248,0,Low Risk
+Allen,3559160581764413,2019-05-03 01:48:39,McCullough LLC,misc_pos,42.95,70147 Amanda Fields,Saint Bonaventure,NY,14778,3049f1d1548ba142aaefa63207bec6f1,42.299266,-78.53769799999999,0,High Risk
+Allen,3559160581764413,2019-05-03 04:17:45,Williamson LLC,misc_pos,36.22,70147 Amanda Fields,Saint Bonaventure,NY,14778,6ce3b6640e8bc28544a46e07f61c6460,42.851938,-78.88606800000001,0,High Risk
+Allen,3559160581764413,2019-05-03 06:23:25,Morar Inc,grocery_net,49.67,70147 Amanda Fields,Saint Bonaventure,NY,14778,4263a90e626f75f29d62be0ef02b9cd9,42.432586,-78.292211,0,Low Risk
+Allen,3559160581764413,2019-05-03 07:21:56,"Rohan, White and Aufderhar",misc_net,112.44,70147 Amanda Fields,Saint Bonaventure,NY,14778,92f34fa2988ccdaebe0fcf75093aaacb,42.066921,-78.39036999999999,0,Low Risk
+Allen,3559160581764413,2019-05-03 17:29:18,Dietrich-Fadel,health_fitness,76.49,70147 Amanda Fields,Saint Bonaventure,NY,14778,b85fdf017a7234c15bf48a43601d9c50,42.707375,-79.604596,0,Low Risk
+Allen,3559160581764413,2019-05-03 17:47:16,"Romaguera, Wehner and Tromp",kids_pets,45.8,70147 Amanda Fields,Saint Bonaventure,NY,14778,40877a25fe4df47d69f1a81e4ad8e4ba,43.088675,-79.592458,0,Low Risk
+Allen,3559160581764413,2019-05-04 03:05:01,Lemke-Gutmann,shopping_net,96.74,70147 Amanda Fields,Saint Bonaventure,NY,14778,b0577b6dfc26c2adac43b100e03214c9,42.240405,-78.344443,0,Low Risk
+Allen,3559160581764413,2019-05-04 05:15:25,Goodwin-Nitzsche,grocery_pos,116.06,70147 Amanda Fields,Saint Bonaventure,NY,14778,0f82567c5d048a06eaae118aa05dfdbe,41.879734,-79.642149,0,Low Risk
+Allen,3559160581764413,2019-05-04 06:02:48,Sporer Inc,gas_transport,61.5,70147 Amanda Fields,Saint Bonaventure,NY,14778,8fce6b9512764949b1ecf0763b0f4764,41.910305,-78.241715,0,High Risk
+Allen,3559160581764413,2019-05-04 07:05:40,Koepp-Witting,grocery_pos,107.82,70147 Amanda Fields,Saint Bonaventure,NY,14778,700ce4165cba1a679ca9878a07bc794e,41.853640000000006,-78.08444200000001,0,Low Risk
+Allen,3559160581764413,2019-05-04 11:37:22,Herzog Ltd,misc_pos,29.11,70147 Amanda Fields,Saint Bonaventure,NY,14778,0ee1577277d626dbc71609159f8744b5,41.48845,-78.367778,0,High Risk
+Allen,3559160581764413,2019-05-04 19:46:02,"Wuckert, Wintheiser and Friesen",home,79.94,70147 Amanda Fields,Saint Bonaventure,NY,14778,8d239bd08a440e55bf91ce311158eeca,42.046209000000005,-78.53121,0,Low Risk
+Allen,3559160581764413,2019-05-05 05:02:36,"Romaguera, Cruickshank and Greenholt",shopping_net,112.2,70147 Amanda Fields,Saint Bonaventure,NY,14778,35ec9b7a04c6983b81f2831aee5bbc04,41.36676,-78.66806899999999,0,Low Risk
+Allen,3559160581764413,2019-05-05 13:17:23,Greenholt Ltd,health_fitness,74.68,70147 Amanda Fields,Saint Bonaventure,NY,14778,83aafad9622f9406aa72d3bd3e0c3835,41.340272,-78.613452,0,Low Risk
+Allen,3559160581764413,2019-05-05 14:30:39,Thiel-Thiel,entertainment,65.95,70147 Amanda Fields,Saint Bonaventure,NY,14778,1ee59378e2103a420bf07ac81612d154,43.234984,-79.503085,0,Low Risk
+Allen,3559160581764413,2019-05-06 00:36:57,Mohr Inc,shopping_pos,157.72,70147 Amanda Fields,Saint Bonaventure,NY,14778,f7690494a2df7f6e251982cfc566eee9,41.854182,-78.136433,0,Low Risk
+Allen,3559160581764413,2019-05-06 06:15:58,Boyer PLC,misc_pos,31.07,70147 Amanda Fields,Saint Bonaventure,NY,14778,0796f41c5772ef9dd751637947eaaffa,41.452051,-79.598375,0,High Risk
+Allen,3559160581764413,2019-05-06 08:55:02,Padberg-Welch,grocery_pos,92.13,70147 Amanda Fields,Saint Bonaventure,NY,14778,81c7c20d1bbba0e209bd54a2647f3c0c,42.483021,-79.272275,0,Low Risk
+Allen,3559160581764413,2019-05-06 12:12:42,"Langosh, Wintheiser and Hyatt",food_dining,59.68,70147 Amanda Fields,Saint Bonaventure,NY,14778,8a7710efb05354c45bc1fb629fa27457,41.560019,-79.027247,0,Low Risk
+Allen,3559160581764413,2019-05-06 13:10:11,Ruecker-Mayert,kids_pets,46.05,70147 Amanda Fields,Saint Bonaventure,NY,14778,282b8d28bca3f8b95dfb3cee573b0af6,41.815295,-78.48276700000001,0,Low Risk
+Allen,3559160581764413,2019-05-06 23:08:00,Bernier and Sons,kids_pets,43.12,70147 Amanda Fields,Saint Bonaventure,NY,14778,c1790dc3f2c25723aac2afd55a781834,42.637304,-79.40160300000001,0,Low Risk
+Allen,3559160581764413,2019-05-07 07:10:38,"Swaniawski, Lowe and Robel",shopping_pos,144.23,70147 Amanda Fields,Saint Bonaventure,NY,14778,3e84a65f11544a1d177b27c2a8fab404,41.87358,-77.898354,0,Low Risk
+Allen,3559160581764413,2019-05-07 16:47:01,Upton PLC,entertainment,81.13,70147 Amanda Fields,Saint Bonaventure,NY,14778,71f303e579cad3d8485527a498912931,42.188036,-77.916471,0,Low Risk
+Allen,3559160581764413,2019-05-07 22:47:13,Daugherty LLC,kids_pets,51.64,70147 Amanda Fields,Saint Bonaventure,NY,14778,ab326e5f3acee079fd84a353186fb99a,42.190388,-78.07135799999999,0,Low Risk
+Allen,3559160581764413,2019-05-08 00:49:05,Klocko LLC,misc_net,82.44,70147 Amanda Fields,Saint Bonaventure,NY,14778,6fe3b868d7a393a18ccc6a851b409ccb,41.630025,-77.905625,0,Low Risk
+Allen,3559160581764413,2019-05-08 04:36:30,Fisher-Schowalter,shopping_net,100.79,70147 Amanda Fields,Saint Bonaventure,NY,14778,93a6b23fde4ad5b8d36d31fc41c7e6c3,41.736877,-77.963111,0,Low Risk
+Allen,3559160581764413,2019-05-09 13:32:01,Kassulke Inc,entertainment,67.52,70147 Amanda Fields,Saint Bonaventure,NY,14778,1e9478b27b76ca429eede13561a89fb2,41.640482,-78.341185,0,Low Risk
+Allen,3559160581764413,2019-05-09 18:32:35,Brown Inc,kids_pets,55.6,70147 Amanda Fields,Saint Bonaventure,NY,14778,7fcfa241d8aa4b98cca81eb090e9fc3b,42.044043,-78.962698,0,Low Risk
+Allen,3559160581764413,2019-05-09 19:23:51,Barton LLC,kids_pets,43.93,70147 Amanda Fields,Saint Bonaventure,NY,14778,c328ad0727c26777a63bfa2c485ce480,43.261255,-79.58702199999999,0,Low Risk
+Allen,3559160581764413,2019-05-10 03:09:45,Hickle Group,shopping_pos,141.07,70147 Amanda Fields,Saint Bonaventure,NY,14778,ce4908d53668beaf6af0b914a411e73e,43.185665,-79.098771,0,Low Risk
+Allen,3559160581764413,2019-05-10 11:21:52,Kling Inc,gas_transport,68.37,70147 Amanda Fields,Saint Bonaventure,NY,14778,051ad5c2ed24f3aa10280a6dbe8a3895,41.588285,-78.624635,0,High Risk
+Allen,3559160581764413,2019-05-10 15:24:54,"Crist, Jakubowski and Littel",home,59.84,70147 Amanda Fields,Saint Bonaventure,NY,14778,29b4bfcec9a428c09c65d7b6d9a8cffe,42.907495,-77.864052,0,Low Risk
+Allen,3559160581764413,2019-05-10 16:07:08,Abshire PLC,entertainment,79.6,70147 Amanda Fields,Saint Bonaventure,NY,14778,19c214224280e4d5e4a7e58924032edf,41.756224,-78.617114,0,Low Risk
+Allen,3559160581764413,2019-05-10 16:40:33,Ernser-Feest,home,83.96,70147 Amanda Fields,Saint Bonaventure,NY,14778,015716f7511b59ba2c42a5ba8d6046d5,42.574047,-79.546736,0,Low Risk
+Allen,3559160581764413,2019-05-11 14:50:40,Johnston-Casper,travel,474.08,70147 Amanda Fields,Saint Bonaventure,NY,14778,7c1131f74aee70576eee4a4d8590ce1e,42.014723,-78.423652,0,Low Risk
+Allen,3559160581764413,2019-05-12 00:42:30,"Weimann, Kuhic and Beahan",shopping_pos,116.58,70147 Amanda Fields,Saint Bonaventure,NY,14778,09e22f1297b39442f7cfd79f02f4d73f,42.348311,-77.958362,0,Low Risk
+Allen,3559160581764413,2019-05-12 01:30:05,"Osinski, Ledner and Leuschke",grocery_pos,100.47,70147 Amanda Fields,Saint Bonaventure,NY,14778,76484874d61410f653c43c95086866a5,42.650703,-78.392014,0,Low Risk
+Allen,3559160581764413,2019-05-12 15:28:42,"Langosh, Wintheiser and Hyatt",food_dining,65.53,70147 Amanda Fields,Saint Bonaventure,NY,14778,0c2b191978a4386a0d455dfb2667677f,41.67875,-78.198252,0,Low Risk
+Allen,3559160581764413,2019-05-12 16:35:35,Metz-Boehm,shopping_pos,126.63,70147 Amanda Fields,Saint Bonaventure,NY,14778,2ffe35e7ac17dc1d683f260532ca40ee,42.763916,-78.444857,0,Low Risk
+Allen,3559160581764413,2019-05-12 18:10:06,Beier LLC,entertainment,69.48,70147 Amanda Fields,Saint Bonaventure,NY,14778,1e37f11d4b9e38d2aaaf0a10de39194d,42.929675,-78.226546,0,Low Risk
+Allen,3559160581764413,2019-05-13 05:45:58,"Little, Gutmann and Lynch",shopping_net,92.98,70147 Amanda Fields,Saint Bonaventure,NY,14778,d3a58dd19c51e5ad3d6ea8717b9b4e40,41.616824,-78.601908,0,Low Risk
+Allen,3559160581764413,2019-05-13 06:57:50,Cummings LLC,gas_transport,81.88,70147 Amanda Fields,Saint Bonaventure,NY,14778,5eaab9009dc6255b5cbc1e59b3d828b4,43.07638,-79.045202,0,High Risk
+Allen,3559160581764413,2019-05-13 18:56:15,Mohr Inc,shopping_pos,129.88,70147 Amanda Fields,Saint Bonaventure,NY,14778,0cd7496a2f21003a1876c431cf438ba0,43.180794,-79.13521,0,Low Risk
+Allen,3559160581764413,2019-05-13 21:29:22,Schaefer Ltd,kids_pets,51.68,70147 Amanda Fields,Saint Bonaventure,NY,14778,0fe084c989e3d324b867e167cc785b67,41.890981,-77.705696,0,Low Risk
+Allen,3559160581764413,2019-05-13 21:41:52,Stark-Koss,home,80.74,70147 Amanda Fields,Saint Bonaventure,NY,14778,a7a5d505029347138d29b410ebf82dab,43.243854,-78.940855,0,Low Risk
+Allen,3559160581764413,2019-05-14 08:48:11,Marks Inc,gas_transport,73.01,70147 Amanda Fields,Saint Bonaventure,NY,14778,a49afa9d738e6033ad6c5ad89b68636b,42.911962,-79.25500699999999,0,High Risk
+Allen,3559160581764413,2019-05-14 16:23:01,Satterfield-Lowe,travel,500.51,70147 Amanda Fields,Saint Bonaventure,NY,14778,25acbabae5083c3b6a4e1fd1e16478e8,41.508369,-79.60512,0,Low Risk
+Allen,3559160581764413,2019-05-14 17:02:14,Wilkinson Ltd,entertainment,75.58,70147 Amanda Fields,Saint Bonaventure,NY,14778,1df164cef46cbed48d7525730822ebd3,41.433975,-77.94238,0,Low Risk
+Allen,3559160581764413,2019-05-14 21:57:44,Bernier and Sons,kids_pets,40.6,70147 Amanda Fields,Saint Bonaventure,NY,14778,19050a58d6a8ff4fe49806ce46487949,41.767789,-78.464019,0,Low Risk
+Allen,3559160581764413,2019-05-15 07:51:14,Morissette PLC,shopping_pos,149.02,70147 Amanda Fields,Saint Bonaventure,NY,14778,0ab123e6398131fbb1f18dd663bad553,42.659562,-78.94104399999999,0,Low Risk
+Allen,3559160581764413,2019-05-15 21:43:05,McKenzie-Huels,food_dining,64.09,70147 Amanda Fields,Saint Bonaventure,NY,14778,89a429c485f7f9ef15123ab6140ef27c,42.43978,-77.79180799999999,0,Low Risk
+Allen,3559160581764413,2019-05-15 22:21:19,Schuppe LLC,entertainment,70.12,70147 Amanda Fields,Saint Bonaventure,NY,14778,1f84e18e81a73bbf73af82abb0ae72b6,41.341012,-79.603162,0,Low Risk
+Allen,3559160581764413,2019-05-17 16:45:41,"McDermott, Osinski and Morar",home,73.57,70147 Amanda Fields,Saint Bonaventure,NY,14778,67fccf3aad8488f703e5a78b08bbf1ec,42.832836,-78.638983,0,Low Risk
+Allen,3559160581764413,2019-05-17 20:04:29,Dibbert and Sons,entertainment,78.08,70147 Amanda Fields,Saint Bonaventure,NY,14778,bb4fe60291128cb260aa360f678a3a7b,43.190685,-78.265201,0,Low Risk
+Allen,3559160581764413,2019-05-18 11:33:53,"Rowe, Batz and Goodwin",grocery_pos,93.29,70147 Amanda Fields,Saint Bonaventure,NY,14778,a4eecc2833c264cbea793973ee87bcaf,43.024716,-79.198871,0,Low Risk
+Allen,3559160581764413,2019-05-18 13:30:34,Morissette-Schaefer,personal_care,74.39,70147 Amanda Fields,Saint Bonaventure,NY,14778,10bad05878cc859f2ecb426a4519063f,42.243834,-78.669288,0,Low Risk
+Allen,3559160581764413,2019-05-18 18:46:04,Hamill-D'Amore,health_fitness,75.87,70147 Amanda Fields,Saint Bonaventure,NY,14778,63d3b4ef0b6d380b138710604debd4c7,41.382062,-78.670929,0,Low Risk
+Allen,3559160581764413,2019-05-19 00:41:53,Bogisich Inc,grocery_pos,98.34,70147 Amanda Fields,Saint Bonaventure,NY,14778,845bd5ed36a5b2fc92ccf306c8802605,42.246105,-77.98572,0,Low Risk
+Allen,3559160581764413,2019-05-19 01:54:27,Kuphal-Bartoletti,misc_net,123.22,70147 Amanda Fields,Saint Bonaventure,NY,14778,ae9a743f21618636e747d6188504405e,41.306635,-79.230898,0,Low Risk
+Allen,3559160581764413,2019-05-19 07:31:07,Hudson-Ratke,grocery_pos,112.89,70147 Amanda Fields,Saint Bonaventure,NY,14778,00a7ce20732594f7cb383c81522e26f0,41.714307,-79.51872,0,Low Risk
+Allen,3559160581764413,2019-05-19 07:40:55,"Kovacek, Dibbert and Ondricka",grocery_pos,119.51,70147 Amanda Fields,Saint Bonaventure,NY,14778,6e7b76822a53ed6638a4219b6d608a45,41.672737,-79.16119499999999,0,Low Risk
+Allen,3559160581764413,2019-05-19 08:34:50,Fisher-Schowalter,shopping_net,81.28,70147 Amanda Fields,Saint Bonaventure,NY,14778,8b7b59aface197427184f24bc36546fd,41.356424,-78.72101500000001,0,Low Risk
+Allen,3559160581764413,2019-05-19 14:54:53,Jacobi Inc,health_fitness,79.22,70147 Amanda Fields,Saint Bonaventure,NY,14778,6d980a5c377a63d6b12ee87c9a218b5e,43.259308,-77.883711,0,Low Risk
+Allen,3559160581764413,2019-05-19 15:43:36,Streich Ltd,home,82.54,70147 Amanda Fields,Saint Bonaventure,NY,14778,3b04ca748e4c6d93c9f40d4eaada0aef,42.622078,-79.237178,0,Low Risk
+Allen,3559160581764413,2019-05-19 16:08:54,Bednar PLC,kids_pets,46.53,70147 Amanda Fields,Saint Bonaventure,NY,14778,71a1ebfe7262aa7c5eaf496223a2921e,41.452648,-78.876878,0,Low Risk
+Allen,3559160581764413,2019-05-19 18:19:53,Adams-Barrows,health_fitness,74.38,70147 Amanda Fields,Saint Bonaventure,NY,14778,21a25df63fa5dad5fba425dce1edaf79,41.424293,-79.162139,0,Low Risk
+Allen,3559160581764413,2019-05-19 23:22:57,Kutch-Ferry,home,105.41,70147 Amanda Fields,Saint Bonaventure,NY,14778,f5ecaa5b533308bd0bb037fdff4b0459,42.245628,-79.60695,0,Low Risk
+Allen,3559160581764413,2019-05-20 02:26:06,Barton Inc,grocery_pos,105.95,70147 Amanda Fields,Saint Bonaventure,NY,14778,511a028d2d2f21f84069129e48c84e00,41.920179,-79.469273,0,Low Risk
+Allen,3559160581764413,2019-05-20 03:32:13,Mohr-Bayer,shopping_net,97.57,70147 Amanda Fields,Saint Bonaventure,NY,14778,71312b8091d6f0a330836995e975bf3a,43.035346,-79.428304,0,Low Risk
+Allen,3559160581764413,2019-05-20 03:52:39,Kuhic Inc,grocery_pos,101.27,70147 Amanda Fields,Saint Bonaventure,NY,14778,d3eb15f465cb8678db59522e11f948a7,42.220461,-79.28094499999999,0,Low Risk
+Allen,3559160581764413,2019-05-20 06:10:36,Dicki Ltd,grocery_net,48.61,70147 Amanda Fields,Saint Bonaventure,NY,14778,2314fd38d0851bd4e95cd0ac3dc99390,41.471543,-78.56394499999999,0,Low Risk
+Allen,3559160581764413,2019-05-20 14:52:34,McKenzie-Huels,food_dining,57.18,70147 Amanda Fields,Saint Bonaventure,NY,14778,45e9e1359ddfff18770649c91b195a82,42.714911,-79.28156899999999,0,Low Risk
+Allen,3559160581764413,2019-05-20 17:20:40,Kilback Group,food_dining,60.29,70147 Amanda Fields,Saint Bonaventure,NY,14778,33d4d5c315922f4d97f3e901b7c6c71f,41.280085,-78.616038,0,Low Risk
+Allen,3559160581764413,2019-05-21 04:20:49,Metz-Boehm,shopping_pos,128.07,70147 Amanda Fields,Saint Bonaventure,NY,14778,f360c7eb2a72d4b1f02e26ce0ebf369b,42.997048,-79.30599000000001,0,Low Risk
+Allen,3559160581764413,2019-05-21 19:06:28,Kutch-Ferry,home,77.26,70147 Amanda Fields,Saint Bonaventure,NY,14778,1440731002de853b326bd4812db9ca55,42.056389,-77.87644,0,Low Risk
+Allen,3559160581764413,2019-05-22 16:51:04,"Lakin, Ferry and Beatty",food_dining,54.26,70147 Amanda Fields,Saint Bonaventure,NY,14778,40e9b9bab0791f7cba0857a27d2b7396,41.4098,-78.143743,0,Low Risk
+Allen,3559160581764413,2019-05-22 20:12:04,Botsford and Sons,home,77.95,70147 Amanda Fields,Saint Bonaventure,NY,14778,15673394cd2c80a4ca06d6f0e9a4081e,41.329545,-79.203797,0,Low Risk
+Allen,3559160581764413,2019-05-23 00:25:13,Paucek-Wiza,grocery_net,41.11,70147 Amanda Fields,Saint Bonaventure,NY,14778,37bd88478d825983b68d68899ab3df24,43.184441,-79.23022900000001,0,Low Risk
+Allen,3559160581764413,2019-05-23 06:03:38,Beier-Hyatt,shopping_pos,139.65,70147 Amanda Fields,Saint Bonaventure,NY,14778,3af16077ba9cecc8d1cf1a299961119d,43.252645,-77.794832,0,Low Risk
+Allen,3559160581764413,2019-05-23 07:00:46,"Lehner, Reichert and Mills",misc_pos,30.01,70147 Amanda Fields,Saint Bonaventure,NY,14778,a9b5a5e8946fd642a1cab4f0c54b59a0,41.536471,-79.62910699999999,0,High Risk
+Allen,3559160581764413,2019-05-23 14:23:05,Ruecker-Mayert,kids_pets,41.91,70147 Amanda Fields,Saint Bonaventure,NY,14778,7caeb5b4bbb8cbdb6acd29f2bd204723,41.525512,-78.626745,0,Low Risk
+Allen,3559160581764413,2019-05-23 18:36:58,Champlin and Sons,home,70.33,70147 Amanda Fields,Saint Bonaventure,NY,14778,c54a0d7e9e5db6c4d14785eba98bc0ba,42.002019,-78.84953900000001,0,Low Risk
+Allen,3559160581764413,2019-05-23 21:18:27,"Runte, Green and Emard",health_fitness,72.25,70147 Amanda Fields,Saint Bonaventure,NY,14778,4cfc29e695932908b74cbc37b538b0b0,42.802438,-79.383036,0,Low Risk
+Allen,3559160581764413,2019-05-23 22:10:22,Connelly-Carter,home,77.02,70147 Amanda Fields,Saint Bonaventure,NY,14778,2f13d9f51fc9feb718f831de11761b6b,42.329961,-79.011169,0,Low Risk
+Allen,3559160581764413,2019-05-24 02:10:36,Stracke-Lemke,grocery_pos,113.52,70147 Amanda Fields,Saint Bonaventure,NY,14778,783f0b544da98b027456225bbf1814f9,42.724755,-78.98804200000001,0,Low Risk
+Allen,3559160581764413,2019-05-24 03:48:30,"Heller, Gutmann and Zieme",grocery_pos,88.13,70147 Amanda Fields,Saint Bonaventure,NY,14778,30723d1722037f5f9f92aec5410f7e41,41.769478,-79.161526,0,Low Risk
+Allen,3559160581764413,2019-05-25 11:56:47,Roberts-Beahan,misc_pos,47.08,70147 Amanda Fields,Saint Bonaventure,NY,14778,c728a46e43119e5a558ea6c0c615cddc,42.090007,-79.434205,0,High Risk
+Allen,3559160581764413,2019-05-25 14:52:12,Hirthe-Beier,health_fitness,73.48,70147 Amanda Fields,Saint Bonaventure,NY,14778,f9dfa18cb1bd6ee5c4971840fa93ed85,42.034234000000005,-77.769778,0,Low Risk
+Allen,3559160581764413,2019-05-26 01:22:25,Gislason Group,misc_pos,40.04,70147 Amanda Fields,Saint Bonaventure,NY,14778,516b8cbca676cb03441b50a58deaba54,42.093312,-79.304626,0,High Risk
+Allen,3559160581764413,2019-05-26 04:15:41,"Tillman, Fritsch and Schmitt",misc_net,88.66,70147 Amanda Fields,Saint Bonaventure,NY,14778,b69ec150f87b575a23dcf20b3b72cb58,43.247768,-79.03190500000001,0,Low Risk
+Allen,3559160581764413,2019-05-26 15:45:11,Schoen-Quigley,kids_pets,50.45,70147 Amanda Fields,Saint Bonaventure,NY,14778,2fbbc3ec3746894dd224ec767b4c3e1c,42.921002,-79.522095,0,Low Risk
+Allen,3559160581764413,2019-05-26 16:43:22,Beier and Sons,home,72.39,70147 Amanda Fields,Saint Bonaventure,NY,14778,97d3f74419fddebc9ecf753826f1d679,41.711717,-78.407487,0,Low Risk
+Allen,3559160581764413,2019-05-26 17:22:23,Ziemann-Waters,health_fitness,75.42,70147 Amanda Fields,Saint Bonaventure,NY,14778,730bd099a338b855a5a78d64c6b71cac,43.189017,-78.336549,0,Low Risk
+Allen,3559160581764413,2019-05-26 19:01:46,Terry Ltd,home,85.73,70147 Amanda Fields,Saint Bonaventure,NY,14778,4676d70607d22a11cddcf7ee7de2068a,42.258417,-78.432237,0,Low Risk
+Allen,3559160581764413,2019-05-26 20:23:09,Daugherty-Thompson,food_dining,61.11,70147 Amanda Fields,Saint Bonaventure,NY,14778,2acf2f44e02338049a39638c9147488f,42.077098,-79.308949,0,Low Risk
+Allen,3559160581764413,2019-05-27 10:37:59,"Moen, Reinger and Murphy",grocery_pos,86.36,70147 Amanda Fields,Saint Bonaventure,NY,14778,b8f561a9f72d013983660bc8c1ce0da6,42.747198,-78.933083,0,Low Risk
+Allen,3559160581764413,2019-05-28 00:28:59,"Altenwerth, Cartwright and Koss",shopping_net,126.95,70147 Amanda Fields,Saint Bonaventure,NY,14778,ea97243f2c1af17c4aecc37fa94d32dd,43.101692,-77.73140699999999,0,Low Risk
+Allen,3559160581764413,2019-05-28 09:40:12,Kerluke-Abshire,shopping_net,80.91,70147 Amanda Fields,Saint Bonaventure,NY,14778,fa3d4bdd7a1803343cd1d8adb6488d7d,41.798343,-78.498689,0,Low Risk
+Allen,3559160581764413,2019-05-28 10:37:53,Stamm-Rodriguez,misc_pos,33.48,70147 Amanda Fields,Saint Bonaventure,NY,14778,bac67e1193bfe1f64d41ac758c439729,42.826107,-79.179701,0,High Risk
+Allen,3559160581764413,2019-05-28 16:05:06,Pollich LLC,home,76.33,70147 Amanda Fields,Saint Bonaventure,NY,14778,325e8e8945b4c74f01516357ffd2f68d,42.924254,-78.279623,0,Low Risk
+Allen,3559160581764413,2019-05-28 19:29:34,Kessler Inc,travel,609.57,70147 Amanda Fields,Saint Bonaventure,NY,14778,051e962ce59f6beae859881e8ddecf7d,42.682514000000005,-79.160167,0,Low Risk
+Allen,3559160581764413,2019-05-28 20:20:35,Stark-Koss,home,82.08,70147 Amanda Fields,Saint Bonaventure,NY,14778,41ffc4320dce891227b232c95d590327,42.542529,-77.760841,0,Low Risk
+Allen,3559160581764413,2019-05-28 23:00:46,Bode-Schuster,kids_pets,44.73,70147 Amanda Fields,Saint Bonaventure,NY,14778,21b1f071b12664a87cf18353f80c9794,42.659379,-79.092461,0,Low Risk
+Allen,3559160581764413,2019-05-29 03:17:01,Murray-Smitham,grocery_pos,93.74,70147 Amanda Fields,Saint Bonaventure,NY,14778,9843d3cab5810c8ea350cc94fe1e9b9a,42.496082,-78.774904,0,Low Risk
+Allen,3559160581764413,2019-05-29 09:52:42,Hermann and Sons,shopping_pos,135.71,70147 Amanda Fields,Saint Bonaventure,NY,14778,6d353241265143a21435c06f5fbed357,41.78273,-78.449558,0,Low Risk
+Allen,3559160581764413,2019-05-29 21:21:27,Gerhold LLC,home,73.86,70147 Amanda Fields,Saint Bonaventure,NY,14778,dff6e5b1cbded9e0c4592c9566a5d723,42.542619,-79.164397,0,Low Risk
+Allen,3559160581764413,2019-05-30 02:11:19,Cormier LLC,shopping_net,97.49,70147 Amanda Fields,Saint Bonaventure,NY,14778,6e2640d1d4f89bac1d3ca87b33154317,42.590913,-78.96259599999999,0,Low Risk
+Allen,3559160581764413,2019-05-30 10:10:42,Bednar Group,misc_net,77.85,70147 Amanda Fields,Saint Bonaventure,NY,14778,4e08fae54dca58eb22e27520d3383701,43.131281,-79.435875,0,Low Risk
+Allen,3559160581764413,2019-05-30 11:12:46,Jewess LLC,shopping_pos,121.33,70147 Amanda Fields,Saint Bonaventure,NY,14778,cb03232c26634d73f04d0d9ab24df7d0,41.938073,-79.234993,0,Low Risk
+Allen,3559160581764413,2019-05-30 19:02:55,"Becker, Harris and Harvey",personal_care,79.8,70147 Amanda Fields,Saint Bonaventure,NY,14778,5886e0b9886826a21fa2e680c195c5d1,42.29694,-78.545928,0,Low Risk
+Allen,3559160581764413,2019-05-31 02:07:16,Bogisich Inc,grocery_pos,127.62,70147 Amanda Fields,Saint Bonaventure,NY,14778,6ba43015fd6af8d31853b8e1426a4a53,42.964738,-78.33224,0,Low Risk
+Allen,3559160581764413,2019-05-31 05:07:27,Kuhic Inc,grocery_pos,94.79,70147 Amanda Fields,Saint Bonaventure,NY,14778,54a19a336e4d61733f8020c391c8829e,42.951392,-78.952539,0,Low Risk
+Allen,3559160581764413,2019-05-31 20:01:49,Heaney-Marquardt,entertainment,69.46,70147 Amanda Fields,Saint Bonaventure,NY,14778,7a09a04caa6b9718b0008f76cf81634d,42.227452,-77.924392,0,Low Risk
+Allen,3559160581764413,2019-06-01 06:43:21,Pacocha-O'Reilly,grocery_pos,103.59,70147 Amanda Fields,Saint Bonaventure,NY,14778,5425637b699ee460fc8b06398a0c279a,41.285871,-78.232674,0,Low Risk
+Allen,3559160581764413,2019-06-01 09:17:10,Dicki Ltd,grocery_net,57.74,70147 Amanda Fields,Saint Bonaventure,NY,14778,006fa18dd48305618074a899a338eaea,42.752818,-79.48689300000001,0,Low Risk
+Allen,3559160581764413,2019-06-01 14:05:18,Dare-Marvin,entertainment,82.18,70147 Amanda Fields,Saint Bonaventure,NY,14778,2acc7f91e4115b69c22ec736572e7796,43.108375,-79.498104,0,Low Risk
+Allen,3559160581764413,2019-06-01 14:35:22,"Becker, Harris and Harvey",personal_care,69.94,70147 Amanda Fields,Saint Bonaventure,NY,14778,e3972d0f4b0ac536bc6f37eeffd20143,41.468885,-78.039374,0,Low Risk
+Allen,3559160581764413,2019-06-01 20:30:28,"Gutmann, McLaughlin and Wiza",home,87.94,70147 Amanda Fields,Saint Bonaventure,NY,14778,9bae0b6ea3a037cb5ab72469922b6446,41.473488,-77.81825400000001,0,Low Risk
+Allen,3559160581764413,2019-06-01 21:02:32,Howe PLC,entertainment,66.92,70147 Amanda Fields,Saint Bonaventure,NY,14778,e2974cca350388e34326bb933bd031c1,43.228861,-78.875394,0,Low Risk
+Allen,3559160581764413,2019-06-02 10:59:59,"Ruecker, Beer and Collier",shopping_net,116.61,70147 Amanda Fields,Saint Bonaventure,NY,14778,b4799dda8a127ea53abc475217a52d94,42.005169,-78.083747,0,Low Risk
+Allen,3559160581764413,2019-06-02 11:16:13,Torphy-Goyette,shopping_pos,129.05,70147 Amanda Fields,Saint Bonaventure,NY,14778,433c8036378c8ca960cb869dbb019feb,42.864868,-77.981473,0,Low Risk
+Allen,3559160581764413,2019-06-02 16:34:20,"Kihn, Brakus and Goyette",personal_care,78.35,70147 Amanda Fields,Saint Bonaventure,NY,14778,78d8596ef0dff209fe13e88e073b91d0,42.958863,-78.942116,0,Low Risk
+Allen,3559160581764413,2019-06-03 05:19:39,McCullough LLC,misc_pos,31.77,70147 Amanda Fields,Saint Bonaventure,NY,14778,90b2a24edf917e7c2366748bc84eb9e5,41.410399,-79.293417,0,High Risk
+Allen,3559160581764413,2019-06-03 18:40:24,Rippin-VonRueden,health_fitness,75.31,70147 Amanda Fields,Saint Bonaventure,NY,14778,3a6445c53673a43f00e4f9802ef2d640,41.867684,-77.952224,0,Low Risk
+Allen,3559160581764413,2019-06-03 19:37:12,Rippin-VonRueden,health_fitness,70.99,70147 Amanda Fields,Saint Bonaventure,NY,14778,2ff92b19558db774de4a1488bd2659bd,42.265365,-77.892427,0,Low Risk
+Allen,3559160581764413,2019-06-04 08:05:29,Durgan-Auer,misc_net,119.51,70147 Amanda Fields,Saint Bonaventure,NY,14778,9bf2a4a15168101ee49db3448007a0e3,42.17611,-78.04414,0,Low Risk
+Allen,3559160581764413,2019-06-04 10:52:27,Bashirian Group,shopping_net,82.63,70147 Amanda Fields,Saint Bonaventure,NY,14778,abdec4b8f3a9f42fba7018e9c1839bc4,43.149297,-78.939819,0,Low Risk
+Allen,3559160581764413,2019-06-04 16:29:56,"Turcotte, Batz and Buckridge",health_fitness,77.82,70147 Amanda Fields,Saint Bonaventure,NY,14778,fec9d685259f5710c116cdb0509b6d4d,41.447616,-79.41599699999999,0,Low Risk
+Allen,3559160581764413,2019-06-04 20:47:38,"Schoen, Nienow and Bauch",personal_care,76.29,70147 Amanda Fields,Saint Bonaventure,NY,14778,24fdc112946e6f5ff758805d8d6e4ce1,41.564891,-79.61851899999999,0,Low Risk
+Allen,3559160581764413,2019-06-05 22:26:14,"Kutch, Steuber and Gerhold",food_dining,56.31,70147 Amanda Fields,Saint Bonaventure,NY,14778,dfd47f1b6466567dacb617e9945dd95e,41.713742,-78.611436,0,Low Risk
+Allen,3559160581764413,2019-06-05 23:32:19,Abshire PLC,entertainment,76.57,70147 Amanda Fields,Saint Bonaventure,NY,14778,aef4be519c82f94f81fa06053706635a,42.102986,-79.008562,0,Low Risk
+Allen,3559160581764413,2019-06-06 01:46:39,Huels-Nolan,gas_transport,69.64,70147 Amanda Fields,Saint Bonaventure,NY,14778,28a580f1f1ce72595c8df83a0102fab9,42.952196,-79.432785,0,High Risk
+Allen,3559160581764413,2019-06-06 04:41:42,Deckow-O'Conner,grocery_pos,79.21,70147 Amanda Fields,Saint Bonaventure,NY,14778,c41c8c0c40def4e987f5b6a941db922d,42.403638,-77.83929300000001,0,Low Risk
+Allen,3559160581764413,2019-06-06 18:00:40,"O'Connell, Botsford and Hand",home,84.14,70147 Amanda Fields,Saint Bonaventure,NY,14778,fde3e1005980998b9f704b577bf2d4f9,42.322946,-79.419967,0,Low Risk
+Allen,3559160581764413,2019-06-06 21:27:35,Torphy-Kertzmann,health_fitness,76.13,70147 Amanda Fields,Saint Bonaventure,NY,14778,891f8a44b082861ea4cbe4f77f8d4ed8,43.171494,-79.339954,0,Low Risk
+Allen,3559160581764413,2019-06-06 23:09:30,Bode-Rempel,kids_pets,49.76,70147 Amanda Fields,Saint Bonaventure,NY,14778,b86426ca28d9d175f1aabf175d9f7679,43.206551,-78.91508,0,Low Risk
+Allen,3559160581764413,2019-06-07 03:22:26,O'Keefe-Hudson,grocery_pos,90.45,70147 Amanda Fields,Saint Bonaventure,NY,14778,084211b6c472f881e362234e8d854b1a,41.879612,-78.722576,0,Low Risk
+Allen,3559160581764413,2019-06-07 14:20:19,Ullrich Ltd,kids_pets,65.82,70147 Amanda Fields,Saint Bonaventure,NY,14778,1e361da410d919015231aa7118a90d6c,41.418846,-79.073243,0,Low Risk
+Allen,3559160581764413,2019-06-08 09:50:42,Kemmer-Buckridge,misc_pos,38.79,70147 Amanda Fields,Saint Bonaventure,NY,14778,6006c184de596b052ed80dad3e6bb756,42.586588,-78.215885,0,High Risk
+Allen,3559160581764413,2019-06-08 10:03:43,Harber Inc,gas_transport,74.88,70147 Amanda Fields,Saint Bonaventure,NY,14778,647a80d4e399819c8accf54a10a8bc07,41.570745,-78.166438,0,High Risk
+Allen,3559160581764413,2019-06-08 11:58:23,Christiansen-Gusikowski,misc_pos,33.13,70147 Amanda Fields,Saint Bonaventure,NY,14778,db438a346648e85954914bc27ca0e16b,41.32719,-78.54748599999999,0,High Risk
+Allen,3559160581764413,2019-06-08 19:58:46,"Schiller, Blanda and Johnson",home,64.29,70147 Amanda Fields,Saint Bonaventure,NY,14778,ccfdfa6a9a01a0692f901b1aeb726ae4,43.179122,-79.237637,0,Low Risk
+Allen,3559160581764413,2019-06-09 04:20:05,Runolfsson and Sons,grocery_net,48.69,70147 Amanda Fields,Saint Bonaventure,NY,14778,d53bf6ef2c5d388282de0c1bd0961b1c,43.189523,-77.780159,0,Low Risk
+Allen,3559160581764413,2019-06-09 05:20:06,Gislason Group,misc_pos,27.74,70147 Amanda Fields,Saint Bonaventure,NY,14778,c6ab2c4b3640c6d4421aafe151deee3d,42.807946,-78.266736,0,High Risk
+Allen,3559160581764413,2019-06-09 06:28:10,Deckow-O'Conner,grocery_pos,95.16,70147 Amanda Fields,Saint Bonaventure,NY,14778,d2647ad7d0b6bbc42bd7b349516afa1b,43.183027,-78.777085,0,Low Risk
+Allen,3559160581764413,2019-06-09 08:09:35,"Monahan, Bogisich and Ledner",misc_pos,40.7,70147 Amanda Fields,Saint Bonaventure,NY,14778,5f91bdd6de242bbd43445ceecf86b719,42.496805,-78.041507,0,High Risk
+Allen,3559160581764413,2019-06-09 11:01:52,Kris-Weimann,misc_net,79.39,70147 Amanda Fields,Saint Bonaventure,NY,14778,cdc9f3e947a159bda7d17da487fc98b8,41.575515,-78.483549,0,Low Risk
+Allen,3559160581764413,2019-06-09 14:41:18,Altenwerth-Kilback,home,83.31,70147 Amanda Fields,Saint Bonaventure,NY,14778,f1b07c6cc8862507ebeeb54ea22d2937,42.764185,-78.520864,0,Low Risk
+Allen,3559160581764413,2019-06-09 16:27:43,"Moore, Williamson and Emmerich",home,80.77,70147 Amanda Fields,Saint Bonaventure,NY,14778,022e7e90c7899ef4912de49ab1e3c2e7,42.039233,-79.10505500000001,0,Low Risk
+Allen,3559160581764413,2019-06-10 01:57:29,Corwin-Collins,gas_transport,66.16,70147 Amanda Fields,Saint Bonaventure,NY,14778,855b8a41fee11fc64f463b1dc84b7188,43.121306,-79.607917,0,High Risk
+Allen,3559160581764413,2019-06-10 06:46:25,Rau and Sons,grocery_pos,129.25,70147 Amanda Fields,Saint Bonaventure,NY,14778,8380e6055b260bc98487b626f45161a7,42.748456,-78.09992700000001,0,Low Risk
+Allen,3559160581764413,2019-06-10 13:00:29,Beier and Sons,home,78.47,70147 Amanda Fields,Saint Bonaventure,NY,14778,8a2f0b1d08f57d18a05a84bac4fe718b,43.093069,-78.077603,0,Low Risk
+Allen,3559160581764413,2019-06-10 13:57:35,Beer-Jast,kids_pets,45.96,70147 Amanda Fields,Saint Bonaventure,NY,14778,548ccd2670d81f9ed9673fe614e216aa,41.554635,-78.763222,0,Low Risk
+Allen,3559160581764413,2019-06-10 15:44:05,Frami Group,entertainment,72.01,70147 Amanda Fields,Saint Bonaventure,NY,14778,9c4ac506711de99de9e888f6ddac0db5,41.708043,-79.663739,0,Low Risk
+Allen,3559160581764413,2019-06-10 19:33:04,Collier LLC,home,65.87,70147 Amanda Fields,Saint Bonaventure,NY,14778,881e23d73502c3d10695355ebc9c13ca,43.125469,-78.341717,0,Low Risk
+Allen,3559160581764413,2019-06-10 22:05:28,Erdman-Schaden,personal_care,78.92,70147 Amanda Fields,Saint Bonaventure,NY,14778,01ea769bbc40cc10e0c72a828e0ff804,41.86803,-78.846198,0,Low Risk
+Allen,3559160581764413,2019-06-10 22:14:34,Beier-Hyatt,shopping_pos,133.3,70147 Amanda Fields,Saint Bonaventure,NY,14778,883248548d4e2a06c580e3264716c18d,41.474358,-79.62270600000001,0,Low Risk
+Allen,3559160581764413,2019-06-10 23:24:56,"Schroeder, Hauck and Treutel",entertainment,76.98,70147 Amanda Fields,Saint Bonaventure,NY,14778,a12076d7b7705b216c6863db713d9fb4,41.519256,-79.041209,0,Low Risk
+Allen,3559160581764413,2019-06-11 12:56:01,"Kutch, Steuber and Gerhold",food_dining,49.58,70147 Amanda Fields,Saint Bonaventure,NY,14778,27d2e81d47fff1abf95584d5a0e07617,42.702764,-79.594273,0,Low Risk
+Allen,3559160581764413,2019-06-12 00:40:40,"Mosciski, Ziemann and Farrell",shopping_net,101.15,70147 Amanda Fields,Saint Bonaventure,NY,14778,44695708d18d68019372c4c1f6fe5af4,42.459237,-77.906318,0,Low Risk
+Allen,3559160581764413,2019-06-12 10:03:14,Schmitt Inc,gas_transport,76.97,70147 Amanda Fields,Saint Bonaventure,NY,14778,e01baff1b8b3ee1f5f60a1207f09c9ea,42.728417,-78.873595,0,High Risk
+Allen,3559160581764413,2019-06-12 14:35:48,Reilly and Sons,health_fitness,75.5,70147 Amanda Fields,Saint Bonaventure,NY,14778,26486e649155fef5c6016b9c9c64a6a8,41.49213,-77.709642,0,Low Risk
+Allen,3559160581764413,2019-06-13 13:35:28,Schroeder Group,health_fitness,79.5,70147 Amanda Fields,Saint Bonaventure,NY,14778,773013cb34ac357c558f58a2d230e26c,42.923473,-78.988957,0,Low Risk
+Allen,3559160581764413,2019-06-13 13:47:51,"O'Connell, Botsford and Hand",home,57.39,70147 Amanda Fields,Saint Bonaventure,NY,14778,75cb5eb2faac09f8828f3328bf61044f,42.234784000000005,-78.40567800000001,0,Low Risk
+Allen,3559160581764413,2019-06-14 02:36:54,Balistreri-Nader,misc_pos,34.39,70147 Amanda Fields,Saint Bonaventure,NY,14778,196093f33a1d8d966589becb2e663e66,42.952397,-78.849327,0,High Risk
+Allen,3559160581764413,2019-06-14 04:28:01,Kris-Weimann,misc_net,106.84,70147 Amanda Fields,Saint Bonaventure,NY,14778,b3da0e34b112ba95a592ab1ba2f32c99,42.670818,-78.00600899999999,0,Low Risk
+Allen,3559160581764413,2019-06-14 10:18:10,Koepp-Parker,grocery_pos,109.2,70147 Amanda Fields,Saint Bonaventure,NY,14778,5a53d7c7e3d5b76ee50a0088c5e40f07,42.394755,-79.640785,0,Low Risk
+Allen,3559160581764413,2019-06-14 22:11:41,"Yost, Schamberger and Windler",kids_pets,44.59,70147 Amanda Fields,Saint Bonaventure,NY,14778,ff6d736b95ef760adfa3af16822d30c0,41.702008,-78.970917,0,Low Risk
+Allen,3559160581764413,2019-06-15 01:15:05,Boyer-Reichert,shopping_net,111.85,70147 Amanda Fields,Saint Bonaventure,NY,14778,833319e4757a44bbd9ad3adca6144e67,42.001223,-78.790415,0,Low Risk
+Allen,3559160581764413,2019-06-15 02:38:19,Volkman-Predovic,shopping_net,108.73,70147 Amanda Fields,Saint Bonaventure,NY,14778,6fb1607f6b1905939a083e88f9051228,41.403871,-79.106085,0,Low Risk
+Allen,3559160581764413,2019-06-15 08:08:15,"Baumbach, Strosin and Nicolas",shopping_pos,128.83,70147 Amanda Fields,Saint Bonaventure,NY,14778,fcbb1df3f5863e0515f974b449694c8f,41.922521,-79.40505999999999,0,Low Risk
+Allen,3559160581764413,2019-06-15 13:01:32,Brown-Greenholt,entertainment,87.91,70147 Amanda Fields,Saint Bonaventure,NY,14778,c4edde6a4380e834c191f621fe7bac67,42.359059,-79.016061,0,Low Risk
+Allen,3559160581764413,2019-06-15 16:40:22,Gleason and Sons,kids_pets,52.79,70147 Amanda Fields,Saint Bonaventure,NY,14778,d2dcbddc5ed205867c1c4b6505a0a27b,41.421706,-79.092384,0,Low Risk
+Allen,3559160581764413,2019-06-15 22:13:37,"Windler, Goodwin and Kovacek",home,68.44,70147 Amanda Fields,Saint Bonaventure,NY,14778,2ab48d3867cc022ec42ca0ae0aa26c8a,42.786616,-77.983118,0,Low Risk
+Allen,3559160581764413,2019-06-16 00:13:05,Smitham-Boehm,grocery_net,46.48,70147 Amanda Fields,Saint Bonaventure,NY,14778,88443936bb19e2a728aa89501b563088,41.962551,-77.925471,0,Low Risk
+Allen,3559160581764413,2019-06-16 01:54:08,"Yost, Block and Koepp",misc_pos,33.64,70147 Amanda Fields,Saint Bonaventure,NY,14778,cdb62bb7199d7cf908c00aa98e3c5565,41.961985,-78.778083,0,High Risk
+Allen,3559160581764413,2019-06-16 17:50:53,Tillman LLC,travel,512.75,70147 Amanda Fields,Saint Bonaventure,NY,14778,2f2511ddcdd5a8a4229349237e37b184,41.8082,-79.611778,0,Low Risk
+Allen,3559160581764413,2019-06-16 18:29:40,"Nienow, Barrows and Romaguera",personal_care,71.23,70147 Amanda Fields,Saint Bonaventure,NY,14778,799ca99020930ee8dd38d50deae72cc3,42.691953000000005,-78.023546,0,Low Risk
+Allen,3559160581764413,2019-06-16 18:35:49,Denesik and Sons,shopping_pos,130.56,70147 Amanda Fields,Saint Bonaventure,NY,14778,678931fd4f7e87264ad0106466f30f2f,43.204208,-78.166617,0,Low Risk
+Allen,3559160581764413,2019-06-16 18:47:17,Leannon-Ward,food_dining,51.17,70147 Amanda Fields,Saint Bonaventure,NY,14778,bf59176349c2b0861017893af2df653b,41.529108,-79.624794,0,Low Risk
+Allen,3559160581764413,2019-06-17 03:17:28,Schamberger-O'Keefe,grocery_pos,92.32,70147 Amanda Fields,Saint Bonaventure,NY,14778,3086cc99dcd2bcd123ba7b41f354c1af,42.109351,-79.297138,0,Low Risk
+Allen,3559160581764413,2019-06-17 06:21:12,Bins-Rice,gas_transport,73.75,70147 Amanda Fields,Saint Bonaventure,NY,14778,e69539ca18f9e932aa923350bb700fe0,41.602964,-78.480117,0,High Risk
+Allen,3559160581764413,2019-06-17 10:14:20,"Adams, Kovacek and Kuhlman",grocery_net,45.71,70147 Amanda Fields,Saint Bonaventure,NY,14778,31a8ff9066500afd16ba0c20b6d9b093,42.590175,-78.728573,0,Low Risk
+Allen,3559160581764413,2019-06-17 16:30:26,"Lowe, Dietrich and Erdman",kids_pets,48.37,70147 Amanda Fields,Saint Bonaventure,NY,14778,a14f719d77d0ab0b20cd2c4829ab9b21,42.855198,-78.25580699999999,0,Low Risk
+Allen,3559160581764413,2019-06-17 20:17:07,Altenwerth-Kilback,home,75.67,70147 Amanda Fields,Saint Bonaventure,NY,14778,a8abcc99f26845c56fb0d725c1032ad1,42.970769,-79.224168,0,Low Risk
+Allen,3559160581764413,2019-06-17 23:41:52,Morissette PLC,shopping_pos,143.35,70147 Amanda Fields,Saint Bonaventure,NY,14778,e4c890df7005618d6abf154f848f6eee,42.797968,-77.94880500000001,0,Low Risk
+Allen,3559160581764413,2019-06-18 22:52:28,Ratke and Sons,health_fitness,77.57,70147 Amanda Fields,Saint Bonaventure,NY,14778,fbe6c7ba6b19f0a28b35b9711afd613b,42.528325,-79.280399,0,Low Risk
+Allen,3559160581764413,2019-06-19 01:27:49,Gutmann-Upton,misc_pos,33.21,70147 Amanda Fields,Saint Bonaventure,NY,14778,7ce45481b4af3218cbb54122f4148f00,42.264563,-77.989313,0,High Risk
+Allen,3559160581764413,2019-06-19 13:02:23,Reichel Inc,entertainment,70.17,70147 Amanda Fields,Saint Bonaventure,NY,14778,e9aa09db9c1fca033d62cd770c880c81,41.788595,-78.672051,0,Low Risk
+Allen,3559160581764413,2019-06-20 05:18:54,"Reichert, Shanahan and Hayes",shopping_net,102.69,70147 Amanda Fields,Saint Bonaventure,NY,14778,61bf3e1caefebbe46379a3a426277943,41.846340000000005,-79.034174,0,Low Risk
+Allen,3559160581764413,2019-06-20 09:09:09,Shields Inc,grocery_net,57.08,70147 Amanda Fields,Saint Bonaventure,NY,14778,df753ff057c39b3d224164a2b6a1a807,42.949456,-79.533505,0,Low Risk
+Allen,3559160581764413,2019-06-20 11:31:43,O'Keefe-Hudson,grocery_pos,93.71,70147 Amanda Fields,Saint Bonaventure,NY,14778,44e31b9c3411f2fbe95a1ceedd338c26,41.64253,-77.69243900000001,0,Low Risk
+Allen,3559160581764413,2019-06-20 19:36:15,Altenwerth-Kilback,home,70.03,70147 Amanda Fields,Saint Bonaventure,NY,14778,2259adbe62cb8102ae0a93cbc78dbfd3,41.619915,-79.08046800000001,0,Low Risk
+Allen,3559160581764413,2019-06-21 07:13:11,"Moen, Reinger and Murphy",grocery_pos,94.58,70147 Amanda Fields,Saint Bonaventure,NY,14778,e0b3bfc691fbdd94a651b1637223d5f3,43.183867,-79.248447,0,Low Risk
+Allen,3559160581764413,2019-06-21 15:02:35,Kovacek Ltd,travel,537.79,70147 Amanda Fields,Saint Bonaventure,NY,14778,aa8ba15aaf1924b22d000e937f68dafa,43.26489,-78.833704,0,Low Risk
+Allen,3559160581764413,2019-06-21 15:11:11,Bednar PLC,kids_pets,48.84,70147 Amanda Fields,Saint Bonaventure,NY,14778,21aa02301695591e87b78fe475d803b1,41.365028,-78.072261,0,Low Risk
+Allen,3559160581764413,2019-06-21 16:25:48,Ernser-Feest,home,95.85,70147 Amanda Fields,Saint Bonaventure,NY,14778,645ca8edc51b3f1c8db8642d5182c0a6,43.166979,-78.799003,0,Low Risk
+Allen,3559160581764413,2019-06-21 17:41:27,Schoen Ltd,kids_pets,57.8,70147 Amanda Fields,Saint Bonaventure,NY,14778,3541bb45b5665bf82c15c18cc4a2b97c,42.705344,-78.25894699999999,0,Low Risk
+Allen,3559160581764413,2019-06-21 21:08:59,Connelly-Carter,home,80.7,70147 Amanda Fields,Saint Bonaventure,NY,14778,a34d342faec79e2ba36a1abece1aea2d,43.142211,-78.447051,0,Low Risk
+Allen,3559160581764413,2019-06-22 01:04:53,Gleason-Macejkovic,shopping_net,88.17,70147 Amanda Fields,Saint Bonaventure,NY,14778,88709b882295182bb71acc2ba19b7452,42.210617,-77.737815,0,Low Risk
+Allen,3559160581764413,2019-06-22 01:14:10,"Towne, Walker and Borer",grocery_net,49.54,70147 Amanda Fields,Saint Bonaventure,NY,14778,1fa1d567bcd28e5d3a4641fe7eb91b72,42.855332,-77.72532199999999,0,Low Risk
+Allen,3559160581764413,2019-06-22 05:07:04,Bartoletti-Wunsch,gas_transport,69.61,70147 Amanda Fields,Saint Bonaventure,NY,14778,772d6683354fd20c3b09e2ff69026ce1,42.370693,-79.465466,0,High Risk
+Allen,3559160581764413,2019-06-22 18:24:01,"Zemlak, Tillman and Cremin",personal_care,72.62,70147 Amanda Fields,Saint Bonaventure,NY,14778,519c7fd2cde5cbee562ec53fa97500ba,43.216599,-78.256857,0,Low Risk
+Allen,3559160581764413,2019-06-22 19:30:38,"Cormier, Stracke and Thiel",entertainment,59.17,70147 Amanda Fields,Saint Bonaventure,NY,14778,de31f5341bdff2a8729c6303519a6a62,42.290516,-79.487247,0,Low Risk
+Allen,3559160581764413,2019-06-23 21:00:28,Jakubowski Group,food_dining,71.74,70147 Amanda Fields,Saint Bonaventure,NY,14778,d7f18b98d9e24ffdef890a07e3e73113,41.301113,-79.4636,0,Low Risk
+Allen,3559160581764413,2019-06-23 23:12:28,"Langosh, Wintheiser and Hyatt",food_dining,56.61,70147 Amanda Fields,Saint Bonaventure,NY,14778,2c446b1e08326f64f297cea893406621,41.614046,-77.767297,0,Low Risk
+Allen,3559160581764413,2019-06-24 03:37:03,Pouros-Haag,shopping_pos,136.7,70147 Amanda Fields,Saint Bonaventure,NY,14778,44b459016555015d4e7a321a23eebb74,42.433676,-77.866541,0,Low Risk
+Allen,3559160581764413,2019-06-24 09:05:05,Lynch Ltd,shopping_pos,129.14,70147 Amanda Fields,Saint Bonaventure,NY,14778,a4c01fc125ac6aa24d82fdfd17691899,41.665661,-79.065372,0,Low Risk
+Allen,3559160581764413,2019-06-24 11:00:55,Hermann and Sons,shopping_pos,155.67,70147 Amanda Fields,Saint Bonaventure,NY,14778,0dc751eddbbd2882df7322bb14f4d6c4,42.897413,-79.39513199999999,0,Low Risk
+Allen,3559160581764413,2019-06-24 13:01:11,Bernier and Sons,kids_pets,51.03,70147 Amanda Fields,Saint Bonaventure,NY,14778,93dbf1dc02f672fbe844365b266a0e24,43.110855,-78.12557,0,Low Risk
+Allen,3559160581764413,2019-06-24 13:32:53,"Yost, Schamberger and Windler",kids_pets,50.84,70147 Amanda Fields,Saint Bonaventure,NY,14778,037f5345c9671a3e39870d632fd6d3cc,43.000013,-77.963915,0,Low Risk
+Allen,3559160581764413,2019-06-24 14:27:49,Stiedemann Ltd,food_dining,52.29,70147 Amanda Fields,Saint Bonaventure,NY,14778,b26bb8a95df56d111ce6b3fbe819c1ea,41.729868,-78.052441,0,Low Risk
+Allen,3559160581764413,2019-06-25 03:01:44,Friesen Inc,shopping_pos,111.37,70147 Amanda Fields,Saint Bonaventure,NY,14778,150706a8dcda63670b3588713ba22e26,42.517503000000005,-78.076522,0,Low Risk
+Allen,3559160581764413,2019-06-25 09:00:40,Bradtke PLC,grocery_pos,117.86,70147 Amanda Fields,Saint Bonaventure,NY,14778,51e0118eed8d57035435cb607504d59c,41.852656,-78.890059,0,Low Risk
+Allen,3559160581764413,2019-06-25 09:30:11,Boyer PLC,shopping_net,96.11,70147 Amanda Fields,Saint Bonaventure,NY,14778,d53648fd0898234cab00b764dd007160,42.665837,-79.49721600000001,0,Low Risk
+Allen,3559160581764413,2019-06-25 12:59:54,"Schneider, Hayes and Nikolaus",food_dining,71.68,70147 Amanda Fields,Saint Bonaventure,NY,14778,c3307a4b9dcdbdf989a9e71de33278f3,42.001585,-79.0324,0,Low Risk
+Allen,3559160581764413,2019-06-25 20:40:41,Kassulke Inc,entertainment,78.72,70147 Amanda Fields,Saint Bonaventure,NY,14778,c164d2c36b0f0f4600699e1fcc5af8fa,41.766942,-78.14729100000001,0,Low Risk
+Allen,3559160581764413,2019-06-26 03:24:40,Padberg-Welch,grocery_pos,100.68,70147 Amanda Fields,Saint Bonaventure,NY,14778,42376eca7003176f9e85cdb1b237bec9,42.764546,-78.41089000000001,0,Low Risk
+Allen,3559160581764413,2019-06-26 16:51:23,"Watsica, Haag and Considine",shopping_pos,129.08,70147 Amanda Fields,Saint Bonaventure,NY,14778,7cba585941625fdf7e6444bee71e6f16,42.93276,-79.316077,0,Low Risk
+Allen,3559160581764413,2019-06-27 05:33:11,"Robel, Cummerata and Prosacco",gas_transport,61.38,70147 Amanda Fields,Saint Bonaventure,NY,14778,55914c96bcc1b568e0aef4041075700b,41.395794,-78.674797,0,High Risk
+Allen,3559160581764413,2019-06-27 09:00:49,Hackett-Lueilwitz,grocery_pos,80.06,70147 Amanda Fields,Saint Bonaventure,NY,14778,9e00d2e16c38fda670b52bd2b3887601,42.416456,-78.2029,0,Low Risk
+Allen,3559160581764413,2019-06-27 17:09:51,"Becker, Harris and Harvey",personal_care,73.34,70147 Amanda Fields,Saint Bonaventure,NY,14778,2585806edccebd61d473cc84eeaa0e05,42.599472,-78.84059,0,Low Risk
+Allen,3559160581764413,2019-06-27 18:08:52,"Schuppe, Nolan and Hoeger",shopping_pos,121.96,70147 Amanda Fields,Saint Bonaventure,NY,14778,e80dd86b2ebb4b736d5919c03d5e0b2b,42.308181,-79.452368,0,Low Risk
+Allen,3559160581764413,2019-06-27 21:58:40,"Welch, Rath and Koepp",entertainment,76.09,70147 Amanda Fields,Saint Bonaventure,NY,14778,8187ebba4f62d28bcbce358e6d8145c3,42.412218,-77.99481999999999,0,Low Risk
+Allen,3559160581764413,2019-06-28 02:25:56,"Schultz, Simonis and Little",grocery_pos,92.27,70147 Amanda Fields,Saint Bonaventure,NY,14778,bf5f1d698d966d02bdb7fde8d620d09e,41.832063,-78.165631,0,Low Risk
+Allen,3559160581764413,2019-06-28 09:34:32,"Stokes, Christiansen and Sipes",grocery_net,47.06,70147 Amanda Fields,Saint Bonaventure,NY,14778,350f8f2832a2d1994257878bd48162b7,42.90792,-78.573079,0,Low Risk

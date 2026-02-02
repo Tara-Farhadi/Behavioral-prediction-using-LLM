@@ -1,0 +1,891 @@
+first,cc_num,trans_date_trans_time,merchant,category,amt,street,city,state,zip,trans_num,merch_lat,merch_long,fraud_history,merchant_risk_category
+Allison,6011438889172900,2019-04-01 00:12:50,"Osinski, Ledner and Leuschke",grocery_pos,208.63,40624 Rebecca Spurs,De Witt,AR,72042,8bee840ca604e44ee1504c60f585154f,34.11912,-90.472484,0,Low Risk
+Allison,6011438889172900,2019-04-01 01:57:37,VonRueden Group,grocery_net,65.65,40624 Rebecca Spurs,De Witt,AR,72042,149fa413efbcfeef9321e0e760ff0e7e,33.702633,-91.658445,0,Low Risk
+Allison,6011438889172900,2019-04-01 02:29:28,Skiles-Ankunding,grocery_net,32.24,40624 Rebecca Spurs,De Witt,AR,72042,9ea62be2cef6735a34f378d9856480bc,33.773618,-92.096496,0,Low Risk
+Allison,30044330818990,2019-04-01 02:57:19,Ortiz Group,grocery_net,32.64,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,25042d2e3e72f84121a2f986bb58a08d,25.741007,-81.280074,0,Low Risk
+Allison,30044330818990,2019-04-01 07:34:22,Emmerich-Luettgen,grocery_net,34.1,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,cc14f3f02afc32935e10b40b8caccb94,25.482382,-81.825022,0,Low Risk
+Allison,6011438889172900,2019-04-01 07:57:10,"Rodriguez, Yost and Jenkins",misc_net,117.8,40624 Rebecca Spurs,De Witt,AR,72042,472b8f4e9f23e58c3c3599ed5a874f1c,35.240291,-92.09078,0,Low Risk
+Allison,6011438889172900,2019-04-01 09:46:30,Klocko LLC,misc_net,16.14,40624 Rebecca Spurs,De Witt,AR,72042,fe7fdc70ba8621dd303592ddf3d572dd,33.447278000000004,-91.843128,0,Low Risk
+Allison,6011438889172900,2019-04-01 10:36:22,Huel-Langworth,misc_net,216.3,40624 Rebecca Spurs,De Witt,AR,72042,4cf653428b946a924d59d2d1bdc34268,33.308528,-91.997478,0,Low Risk
+Allison,6011438889172900,2019-04-01 13:33:03,Hills-Boyer,personal_care,42.19,40624 Rebecca Spurs,De Witt,AR,72042,da491633e5d785e028bc1807faed4c38,34.532948,-90.338845,0,Low Risk
+Allison,6011438889172900,2019-04-01 14:18:59,"Windler, Goodwin and Kovacek",home,41.14,40624 Rebecca Spurs,De Witt,AR,72042,6f58b6481f7cb732a51b7670ccdf33e4,34.348504,-91.450244,0,Low Risk
+Allison,6011438889172900,2019-04-01 16:25:58,Jacobi and Sons,shopping_pos,8.4,40624 Rebecca Spurs,De Witt,AR,72042,0fd6365bb9c483036ef24d2e55fabe49,34.968451,-91.996164,0,Low Risk
+Allison,6011438889172900,2019-04-01 17:59:45,Beier LLC,entertainment,120.51,40624 Rebecca Spurs,De Witt,AR,72042,4616504086e5dab408a56e4fa74ef1e7,34.389897999999995,-92.272273,0,Low Risk
+Allison,30044330818990,2019-04-01 20:06:36,"Kutch, Steuber and Gerhold",food_dining,174.06,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,156fd1b3c3a8d04a77e7a0edc2571ded,27.295752,-81.508625,0,Low Risk
+Allison,30044330818990,2019-04-01 21:04:06,Cartwright PLC,kids_pets,73.05,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,600c6ab87c23ac6c32eb210114ef28b5,26.027569,-82.162856,0,Low Risk
+Allison,30044330818990,2019-04-01 22:09:15,Powlowski-Weimann,food_dining,91.13,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,ced96177c72fa455a08125322bda4c58,26.852846000000003,-82.284255,0,Low Risk
+Allison,30044330818990,2019-04-01 22:30:32,Bernhard-Lesch,food_dining,117.98,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,40103d7dffebd4c7e820d95ebe241cdd,26.930876,-82.57977,0,Low Risk
+Allison,6011438889172900,2019-04-01 23:47:51,Wuckert-Goldner,home,24.74,40624 Rebecca Spurs,De Witt,AR,72042,3f7f7a03bc5919245a014201654ec27d,34.866321,-91.976384,0,Low Risk
+Allison,6011438889172900,2019-04-02 15:25:22,Abbott-Rogahn,entertainment,114.85,40624 Rebecca Spurs,De Witt,AR,72042,dd3eaa455c9db0fe74f250da7471c554,33.823879,-90.33365,0,Low Risk
+Allison,6011438889172900,2019-04-02 17:45:50,"Kling, Howe and Schneider",home,5.86,40624 Rebecca Spurs,De Witt,AR,72042,c7f5c19ba83c0d9640a8b142f15d85e7,33.950825,-91.629278,0,Low Risk
+Allison,6011438889172900,2019-04-03 00:06:26,Cummings Group,grocery_net,48.5,40624 Rebecca Spurs,De Witt,AR,72042,ae4493e4c3a90dff8743fad2ebbba7cb,34.24244,-90.710168,0,Low Risk
+Allison,6011438889172900,2019-04-03 14:27:25,"Streich, Rolfson and Wilderman",kids_pets,35.02,40624 Rebecca Spurs,De Witt,AR,72042,1da9d73ed4fe980f44e47469d99395ae,34.841987,-91.76962,0,Low Risk
+Allison,30044330818990,2019-04-03 17:20:19,"Bernhard, Grant and Langworth",shopping_pos,3.83,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,34c043ef40dc0eb31eb2ba0bac837f29,25.671996,-82.053822,0,Low Risk
+Allison,6011438889172900,2019-04-03 18:13:52,"Bradtke, Torp and Bahringer",personal_care,28.53,40624 Rebecca Spurs,De Witt,AR,72042,2ca204dd310f98cd57677b3736413006,35.067633,-91.434823,0,Low Risk
+Allison,6011438889172900,2019-04-03 18:51:25,"Weber, Thiel and Hammes",kids_pets,17.31,40624 Rebecca Spurs,De Witt,AR,72042,3aa6738b1641c5479d1ec3e3bc962be4,33.994873,-91.160855,0,Low Risk
+Allison,6011438889172900,2019-04-03 19:21:03,Gleason and Sons,kids_pets,55.23,40624 Rebecca Spurs,De Witt,AR,72042,a42a4fb1cf06e484b371a199b059c7e3,33.929685,-90.779262,0,Low Risk
+Allison,30044330818990,2019-04-03 20:45:58,Pouros-Conroy,shopping_pos,215.94,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,1d6f57fddc67242e6fca6a4a6c5c82b5,25.757064,-82.361553,0,Low Risk
+Allison,6011438889172900,2019-04-03 21:38:07,Roob-Okuneva,health_fitness,66.01,40624 Rebecca Spurs,De Witt,AR,72042,903e3098e3407bb71cddd6b87991394b,34.690949,-90.59238,0,Low Risk
+Allison,6011438889172900,2019-04-03 23:45:12,Medhurst Inc,home,98.35,40624 Rebecca Spurs,De Witt,AR,72042,9177f1e302cff7100cdb6ff33c155003,35.000875,-91.483739,0,Low Risk
+Allison,6011438889172900,2019-04-04 07:57:58,Schamberger-O'Keefe,grocery_pos,255.58,40624 Rebecca Spurs,De Witt,AR,72042,589e1ba42a9ff3f12bd5cd97693ae079,34.127212,-90.830025,0,Low Risk
+Allison,30044330818990,2019-04-04 09:11:48,Brekke and Sons,gas_transport,67.29,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,5db73a4ef2432ecf3c8bbef51e898033,26.258091,-82.108029,0,High Risk
+Allison,6011438889172900,2019-04-04 09:46:34,"Schoen, Kuphal and Nitzsche",grocery_pos,195.34,40624 Rebecca Spurs,De Witt,AR,72042,c20b993140ac1e8db24592d17d53f2d0,34.68172,-90.735769,0,Low Risk
+Allison,30044330818990,2019-04-04 13:11:53,Bartoletti and Sons,personal_care,56.95,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,e37cdf4cf2c3a3010476fc75182964ab,25.681248,-81.081805,0,Low Risk
+Allison,6011438889172900,2019-04-04 14:48:02,Hills-Witting,shopping_net,96.06,40624 Rebecca Spurs,De Witt,AR,72042,c444ca1b6f91d50737b0451ed5c40934,34.93479,-92.310814,0,Low Risk
+Allison,30044330818990,2019-04-04 16:34:34,"Feil, Hilpert and Koss",food_dining,34.05,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b3a858829e9906d9aabe94348b84a9c1,26.159303,-81.719402,0,Low Risk
+Allison,6011438889172900,2019-04-04 16:55:51,"Greenholt, O'Hara and Balistreri",shopping_net,86.48,40624 Rebecca Spurs,De Witt,AR,72042,472aaefabfe81447302051de3be5ac39,34.913585999999995,-90.550844,0,Low Risk
+Allison,30044330818990,2019-04-04 21:53:30,"Windler, Goodwin and Kovacek",home,79.67,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,5f042c377ad5bcadf180e69f5ceb1cc3,26.72212,-81.875417,0,Low Risk
+Allison,30044330818990,2019-04-04 22:11:18,"Kihn, Abernathy and Douglas",shopping_net,361.73,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,5d493e0781d8e8ef8f533753e2b00a29,25.992486,-80.855032,0,Low Risk
+Allison,6011438889172900,2019-04-05 06:16:56,Rutherford-Mertz,grocery_pos,195.06,40624 Rebecca Spurs,De Witt,AR,72042,e2d655065f83b402d3c2df8171ecee49,33.606363,-91.772045,0,Low Risk
+Allison,30044330818990,2019-04-05 06:43:56,Kiehn-Emmerich,grocery_pos,188.66,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,663621d8931e833453b1f21ba774694a,25.700651,-81.33280400000001,0,Low Risk
+Allison,6011438889172900,2019-04-05 07:32:45,Runolfsson and Sons,grocery_net,60.99,40624 Rebecca Spurs,De Witt,AR,72042,2669588f4d081f7dd9a64c6ae2292cc4,34.495037,-90.856258,0,Low Risk
+Allison,30044330818990,2019-04-05 14:21:47,"Berge, Kautzer and Harris",personal_care,40.71,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c77bafec59fb6a5e7db7115b00bd806b,25.968361,-81.00551800000001,0,Low Risk
+Allison,6011438889172900,2019-04-05 14:34:53,Rolfson-Kunde,personal_care,56.16,40624 Rebecca Spurs,De Witt,AR,72042,dd8b0f404aced17d5b943433cb07468a,34.876071,-90.744284,0,Low Risk
+Allison,6011438889172900,2019-04-05 16:20:17,Renner Ltd,home,22.42,40624 Rebecca Spurs,De Witt,AR,72042,5b7e51d56826d44efdf7bec3becb883b,33.416177000000005,-91.046078,0,Low Risk
+Allison,6011438889172900,2019-04-05 17:41:32,Kozey-Boehm,shopping_net,73.34,40624 Rebecca Spurs,De Witt,AR,72042,aa1dbfb185633d8e71deead29653cd2c,33.901062,-90.339438,0,Low Risk
+Allison,6011438889172900,2019-04-05 18:45:09,"Nicolas, Hills and McGlynn",entertainment,161.89,40624 Rebecca Spurs,De Witt,AR,72042,40c083d8ade6f03ce63b48e2e3e3c0fc,34.657331,-91.808593,0,Low Risk
+Allison,6011438889172900,2019-04-05 22:28:01,Bashirian Group,shopping_net,7.62,40624 Rebecca Spurs,De Witt,AR,72042,042da2b647e6ade4792ecc7bc202000f,33.44106,-90.912951,0,Low Risk
+Allison,6011438889172900,2019-04-05 22:28:08,"Prosacco, Kreiger and Kovacek",home,16.12,40624 Rebecca Spurs,De Witt,AR,72042,6422d306e461baa33ab2c2318b109e3d,33.556859,-91.257898,0,Low Risk
+Allison,6011438889172900,2019-04-05 23:05:41,Greenholt Ltd,health_fitness,2.78,40624 Rebecca Spurs,De Witt,AR,72042,ed5a8e5527481267d63d6f865c1f008c,34.196283,-91.078778,0,Low Risk
+Allison,30044330818990,2019-04-05 23:18:57,Terry Ltd,home,98.19,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,9e986ba0e08c1a5a8c9df7edf24345a3,26.461396,-82.566313,0,Low Risk
+Allison,6011438889172900,2019-04-06 02:34:10,Spinka Inc,grocery_net,75.74,40624 Rebecca Spurs,De Witt,AR,72042,ee64f4c7896ef407c2c0e3e94f490be0,34.13095,-91.650083,0,Low Risk
+Allison,30044330818990,2019-04-06 03:09:07,Huel-Langworth,misc_net,467.23,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d9febcdec697c3e5d7669977c06a6700,26.844516,-81.122574,0,Low Risk
+Allison,30044330818990,2019-04-06 07:09:37,"Stehr, Jewess and Schimmel",misc_net,168.52,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b56387afa695b0f648119d08bc467a44,26.982368,-81.287072,0,Low Risk
+Allison,6011438889172900,2019-04-06 16:03:57,Thiel-Thiel,entertainment,47.18,40624 Rebecca Spurs,De Witt,AR,72042,1bd26faeb81b1168019401d10b39552d,33.792749,-90.920249,0,Low Risk
+Allison,30044330818990,2019-04-06 16:12:20,"Wuckert, Wintheiser and Friesen",home,46.34,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,8d5551c97fd06587ebe75fe505a9045f,26.948019,-81.360275,0,Low Risk
+Allison,6011438889172900,2019-04-06 17:46:09,"Klocko, Runolfsdottir and Breitenberg",health_fitness,75.03,40624 Rebecca Spurs,De Witt,AR,72042,b8640a707036b975d322ef93752f6aae,33.621837,-90.982394,0,Low Risk
+Allison,30044330818990,2019-04-06 20:30:24,"Streich, Rolfson and Wilderman",kids_pets,30.2,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d3c5a5ccf2bbdb66a76f66ef8a9861f5,25.611987,-81.60252,0,Low Risk
+Allison,30044330818990,2019-04-06 21:37:33,Parker-Kunde,personal_care,173.21,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,8ed582a9ca41eb5ecf17c0c4cc4503fc,25.621403,-81.21679,0,Low Risk
+Allison,30044330818990,2019-04-07 00:33:44,"Tillman, Fritsch and Schmitt",misc_net,86.17,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c9267ff58602d0402876f87a1fa8bf6a,27.064199,-81.857559,0,Low Risk
+Allison,6011438889172900,2019-04-07 02:11:35,McCullough Group,grocery_net,100.15,40624 Rebecca Spurs,De Witt,AR,72042,becfaa6d74cc4c4b9dc908a18f2e40ef,33.74398,-90.355555,0,Low Risk
+Allison,6011438889172900,2019-04-07 04:05:30,Simonis-Prohaska,misc_pos,9.17,40624 Rebecca Spurs,De Witt,AR,72042,39261fa1465b0806ddc82e35e82d466c,34.463048,-90.625266,0,High Risk
+Allison,30044330818990,2019-04-07 06:20:38,Deckow-O'Conner,grocery_pos,153.02,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,02560a6d07c19fba57ac2bdedf122af6,25.945758,-81.82765699999999,0,Low Risk
+Allison,6011438889172900,2019-04-07 07:07:41,"Moen, Reinger and Murphy",grocery_pos,176.39,40624 Rebecca Spurs,De Witt,AR,72042,c83e388785c084d0bd6993218473f262,33.659494,-91.893842,0,Low Risk
+Allison,30044330818990,2019-04-07 08:26:06,"Lehner, Reichert and Mills",misc_pos,14.73,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,ebc4db1aa8a401661d14312c345bccfb,26.961041,-81.161369,0,High Risk
+Allison,6011438889172900,2019-04-07 10:11:58,Jaskolski-Dibbert,grocery_net,60.91,40624 Rebecca Spurs,De Witt,AR,72042,c4980d78fb45193cc60fcaeec3197c71,33.86698,-92.30092,0,Low Risk
+Allison,30044330818990,2019-04-07 13:26:58,"Reichert, Rowe and Mraz",shopping_net,2.13,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,6777beca23599441dc234a59b6d50b81,26.652285,-82.047586,0,Low Risk
+Allison,6011438889172900,2019-04-07 15:44:43,Little-Gleichner,travel,6.02,40624 Rebecca Spurs,De Witt,AR,72042,cfd408e3ed58e9fee93eb6484a9cbed4,33.723197,-91.559588,0,Low Risk
+Allison,6011438889172900,2019-04-07 16:33:46,Nolan-Williamson,kids_pets,49.24,40624 Rebecca Spurs,De Witt,AR,72042,dda6208136b2dc7016cf912bd84dcfc7,34.1043,-90.995068,0,Low Risk
+Allison,6011438889172900,2019-04-07 16:51:43,"Quitzon, Green and Bashirian",shopping_pos,624.46,40624 Rebecca Spurs,De Witt,AR,72042,528b3c46ecfe66130dbaae87178b72e3,34.774057,-91.973302,0,Low Risk
+Allison,30044330818990,2019-04-07 19:17:14,Kozey-Boehm,shopping_net,1.08,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d3835d8557d48d8e2b3c13b9ff193f3d,27.35443,-80.82890400000001,0,Low Risk
+Allison,6011438889172900,2019-04-07 20:10:01,Quitzon-Goyette,home,113.38,40624 Rebecca Spurs,De Witt,AR,72042,aa8f33c4f49ee758d6e5676e94dff5f9,35.050802000000004,-90.886353,0,Low Risk
+Allison,6011438889172900,2019-04-07 21:20:16,Rempel Inc,shopping_net,7.55,40624 Rebecca Spurs,De Witt,AR,72042,ab4631f34e58b8ead9a735248e07c8bb,33.980739,-90.468965,0,Low Risk
+Allison,30044330818990,2019-04-07 23:48:04,Lynch-Mohr,travel,7.75,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,860af5f05b8505bf1c323930d87d7304,27.049935,-82.686309,0,Low Risk
+Allison,6011438889172900,2019-04-07 23:58:04,"Roberts, Ryan and Smith",personal_care,68.27,40624 Rebecca Spurs,De Witt,AR,72042,a1d45e8711d081f971d509fbec54885e,35.12829,-91.397285,0,Low Risk
+Allison,30044330818990,2019-04-08 05:15:42,"Wiza, Schaden and Stark",misc_pos,24.42,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,547c2414b35f47f64c044215faeeeb4d,27.41999,-81.923283,0,High Risk
+Allison,6011438889172900,2019-04-08 09:18:22,Heidenreich PLC,grocery_pos,193.52,40624 Rebecca Spurs,De Witt,AR,72042,031ccc9457217d51b8e39a660611461e,34.474875,-91.973423,0,Low Risk
+Allison,6011438889172900,2019-04-08 10:46:32,Hintz-Bruen,grocery_net,79.52,40624 Rebecca Spurs,De Witt,AR,72042,d72714f7d476b30ab8a7bb6b073de0f4,35.262108000000005,-91.371281,0,Low Risk
+Allison,6011438889172900,2019-04-08 13:02:59,"Kihn, Abernathy and Douglas",shopping_net,4.22,40624 Rebecca Spurs,De Witt,AR,72042,48839ff7d57f9cdcc315d3b4b9081a63,34.597644,-90.538345,0,Low Risk
+Allison,30044330818990,2019-04-08 14:42:41,Runte-Mohr,food_dining,40.38,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f199b8de16dbd04d521861c947b1b627,25.48594,-81.581926,0,Low Risk
+Allison,6011438889172900,2019-04-08 15:28:35,Deckow-Dare,food_dining,37.24,40624 Rebecca Spurs,De Witt,AR,72042,e7826578811957bc5f4601952e72fefa,33.812812,-92.110195,0,Low Risk
+Allison,30044330818990,2019-04-08 16:24:14,"Baumbach, Feeney and Morar",shopping_net,111.32,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a2125063333bd361f400d05ce0ed56ed,26.743885,-81.371054,0,Low Risk
+Allison,30044330818990,2019-04-08 16:38:16,Berge-Ullrich,home,44.97,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,e738ffee8e5a9ca1e115a7d796ac39ae,26.411347,-81.369457,0,Low Risk
+Allison,30044330818990,2019-04-08 16:39:49,Kassulke PLC,shopping_net,7.93,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,6276c05eb30b5ce1eba59b142e48b885,27.277341,-81.86511800000001,0,Low Risk
+Allison,6011438889172900,2019-04-08 16:56:02,Crona and Sons,kids_pets,57.8,40624 Rebecca Spurs,De Witt,AR,72042,235cc53429d75870d996771ebf55ab59,35.15776,-91.875488,0,Low Risk
+Allison,30044330818990,2019-04-08 17:27:00,Breitenberg-Hermiston,kids_pets,44.3,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,34e99494557936f687711aea08c04e45,27.173085,-81.65601099999999,0,Low Risk
+Allison,6011438889172900,2019-04-08 17:41:58,Watsica LLC,personal_care,43.75,40624 Rebecca Spurs,De Witt,AR,72042,d3fa76df66cad7532540fc975fe8cd78,34.398827000000004,-92.138186,0,Low Risk
+Allison,6011438889172900,2019-04-08 18:02:27,Morissette PLC,shopping_pos,4.5,40624 Rebecca Spurs,De Witt,AR,72042,15643c367041c660e28deb5d0620923e,34.471242,-91.666883,0,Low Risk
+Allison,30044330818990,2019-04-08 18:29:53,Pfeffer and Sons,shopping_pos,1.75,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,21ae863573cfd61a410c0e7b3eb4afc8,27.020669,-82.48104000000001,0,Low Risk
+Allison,6011438889172900,2019-04-08 23:57:19,Rau-Robel,kids_pets,41.72,40624 Rebecca Spurs,De Witt,AR,72042,6ef884aabb8db65ed0451fbce9f0b254,34.81904,-92.032868,0,Low Risk
+Allison,6011438889172900,2019-04-09 03:47:53,Zemlak Group,misc_net,119.33,40624 Rebecca Spurs,De Witt,AR,72042,94c6aa3260e1d6ec90c4ca6750326d59,35.04619,-91.325562,0,Low Risk
+Allison,6011438889172900,2019-04-09 19:25:55,Kub PLC,personal_care,15.64,40624 Rebecca Spurs,De Witt,AR,72042,6c1095928eb1e6ff9353c972c988fb77,34.242340000000006,-90.431072,0,Low Risk
+Allison,30044330818990,2019-04-09 19:30:35,Stark-Koss,home,13.86,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,534a42cd796c57ce14e41279adfaf3fd,25.913739,-82.091311,0,Low Risk
+Allison,30044330818990,2019-04-09 22:14:25,"Daugherty, Pouros and Beahan",shopping_pos,4.86,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,10b4a43bf811a35b1728d4b5a38957b0,25.490272,-82.341248,0,Low Risk
+Allison,6011438889172900,2019-04-10 07:57:16,Wuckert-Walter,grocery_net,63.54,40624 Rebecca Spurs,De Witt,AR,72042,2f2b737aea697020494e9c46eaf65409,33.381122999999995,-92.082836,0,Low Risk
+Allison,6011438889172900,2019-04-10 16:50:16,"Lubowitz, Terry and Stracke",personal_care,64.79,40624 Rebecca Spurs,De Witt,AR,72042,b4af0f64fbceccaf2b963707259aafce,33.896916999999995,-90.340603,0,Low Risk
+Allison,6011438889172900,2019-04-10 16:57:14,Gleason and Sons,kids_pets,40.71,40624 Rebecca Spurs,De Witt,AR,72042,bf27f1fcdebcc32cebe0ee5837a2e76d,34.421814000000005,-90.476586,0,Low Risk
+Allison,30044330818990,2019-04-10 17:16:00,"Feil, Hilpert and Koss",food_dining,204.23,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,54c94a11344a5bc1b1764edddaeb6319,26.325551,-82.179012,0,Low Risk
+Allison,6011438889172900,2019-04-10 19:22:32,Champlin-Casper,home,59.39,40624 Rebecca Spurs,De Witt,AR,72042,de0a25751bbeac70d4f9263c67e28aff,35.070879,-92.244119,0,Low Risk
+Allison,6011438889172900,2019-04-11 14:47:23,"Gutmann, McLaughlin and Wiza",home,17.05,40624 Rebecca Spurs,De Witt,AR,72042,a0664413cc1f18e690c53f479f3ac0c7,34.030614,-91.861651,0,Low Risk
+Allison,30044330818990,2019-04-11 15:18:26,Heathcote LLC,shopping_net,9.19,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,289879702a1d683830b9ab3322811314,27.427176,-80.903047,0,Low Risk
+Allison,6011438889172900,2019-04-11 16:21:28,"Watsica, Haag and Considine",shopping_pos,5.4,40624 Rebecca Spurs,De Witt,AR,72042,1bdec0be920cdc3d85e58451670eb9cf,33.952671,-92.25524,0,Low Risk
+Allison,6011438889172900,2019-04-11 18:58:11,Botsford Ltd,shopping_pos,8.28,40624 Rebecca Spurs,De Witt,AR,72042,8df1a90e1d83c50a5082f9482cd90d67,34.456521,-90.383847,0,Low Risk
+Allison,6011438889172900,2019-04-11 20:02:01,"Okuneva, Schneider and Rau",shopping_pos,3.07,40624 Rebecca Spurs,De Witt,AR,72042,bd0837a2cb9d91b788139ca32c8aec8d,33.654642,-90.859632,0,Low Risk
+Allison,30044330818990,2019-04-11 20:19:52,Sawayn PLC,shopping_pos,450.17,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c7cab5a64604e3ec1ef18866cc4dce19,26.337345000000003,-81.432687,0,Low Risk
+Allison,30044330818990,2019-04-11 20:38:31,"Dare, Casper and Bartoletti",kids_pets,157.42,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,8011603926efc85c8777674d74a5ddda,27.26015,-82.20872299999999,0,Low Risk
+Allison,6011438889172900,2019-04-11 21:38:53,Veum-Koelpin,travel,6.98,40624 Rebecca Spurs,De Witt,AR,72042,3765a31599674a05786e57c5ab0f6a68,33.375565,-90.690621,0,Low Risk
+Allison,30044330818990,2019-04-11 22:57:18,Zulauf LLC,personal_care,238.21,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,ee36ea4ceb28fe0ecc2e247249cb6d97,25.698657,-81.031749,0,Low Risk
+Allison,30044330818990,2019-04-11 23:09:34,"Okuneva, Schneider and Rau",shopping_pos,7.52,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,1e98102ced84d088853ce9a4c4f1138b,25.576231,-81.143059,0,Low Risk
+Allison,6011438889172900,2019-04-11 23:51:42,Ebert-Daugherty,travel,9.96,40624 Rebecca Spurs,De Witt,AR,72042,4efc4be9f879ae71d5dc0a9c3adf4fdf,34.416422,-91.41422,0,Low Risk
+Allison,6011438889172900,2019-04-12 10:25:20,Kilback LLC,grocery_pos,230.34,40624 Rebecca Spurs,De Witt,AR,72042,f74d0c0313a1cc2d0ea32827c29858bb,33.534485,-91.824329,0,Low Risk
+Allison,30044330818990,2019-04-12 14:27:02,Pfeffer and Sons,shopping_pos,5.13,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,9bd79fb4557ce5b22302f47a59d646cb,25.602124,-82.462625,0,Low Risk
+Allison,30044330818990,2019-04-12 15:25:30,O'Connell-Ullrich,home,34.24,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,77ee3295f7c2f16cf76ffa3bca87a3e7,27.250077,-80.995372,0,Low Risk
+Allison,30044330818990,2019-04-12 19:03:10,"Stanton, Jakubowski and Baumbach",shopping_net,11.46,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,25e44be39c42f51e42de1be939bcfb79,25.937199,-82.797507,0,Low Risk
+Allison,30044330818990,2019-04-12 21:46:22,"Reichert, Huels and Hoppe",shopping_net,6.16,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a43b34340b9b1b1f130a58a2ceb71184,25.793097,-82.650564,0,Low Risk
+Allison,6011438889172900,2019-04-12 22:44:11,Fadel-Hilpert,health_fitness,92.55,40624 Rebecca Spurs,De Witt,AR,72042,837d936aee0b2526f2d16f59e71bfebc,34.957146,-90.657603,0,Low Risk
+Allison,6011438889172900,2019-04-12 22:47:26,Dare-Marvin,entertainment,80.13,40624 Rebecca Spurs,De Witt,AR,72042,139fd742b5dcd053cef797a45b3569c4,34.663342,-91.327646,0,Low Risk
+Allison,6011438889172900,2019-04-12 23:04:53,Kassulke Inc,entertainment,71.77,40624 Rebecca Spurs,De Witt,AR,72042,459e388ba463f387ae57d0f05c99a683,33.655871000000005,-91.517067,0,Low Risk
+Allison,30044330818990,2019-04-13 06:57:41,"Schumm, Bauch and Ondricka",grocery_pos,207.63,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,323805242aa18aea684cb7fa1450136b,26.680679,-81.120238,0,Low Risk
+Allison,30044330818990,2019-04-13 07:51:16,Hudson-Ratke,grocery_pos,217.27,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,7a30f8c3c8be9232dfe9f87b9ffbe76f,26.694986,-82.424976,0,Low Risk
+Allison,6011438889172900,2019-04-13 08:55:46,Kling Inc,gas_transport,82.27,40624 Rebecca Spurs,De Witt,AR,72042,8797a4079c0875dd01fdf552cdda6b8d,34.378978000000004,-91.381368,0,High Risk
+Allison,30044330818990,2019-04-13 09:00:05,Murray-Smitham,grocery_pos,219.94,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a9eb7fee6874cf4aec0d99faeca08485,26.684707,-81.358098,0,Low Risk
+Allison,6011438889172900,2019-04-13 10:27:28,Koepp-Witting,grocery_pos,212.79,40624 Rebecca Spurs,De Witt,AR,72042,0daa215ce86326c4eed016d6a8edcde5,33.878836,-92.255069,0,Low Risk
+Allison,30044330818990,2019-04-13 12:15:38,Hudson-Grady,shopping_pos,237.72,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,e8a60f26c6c4726fabb6c1f25c002f1b,25.698652,-81.550256,0,Low Risk
+Allison,30044330818990,2019-04-13 12:23:29,Boyer PLC,shopping_net,49.26,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d7dea16d0b8cef3efa4b1f3f7cfb1096,26.403367,-81.521169,0,Low Risk
+Allison,6011438889172900,2019-04-13 13:10:07,"Swaniawski, Nitzsche and Welch",health_fitness,98.79,40624 Rebecca Spurs,De Witt,AR,72042,8ad7744e42fcab58190f9b5b75ebd026,33.511799,-91.317535,0,Low Risk
+Allison,30044330818990,2019-04-13 17:05:13,"Weber, Thiel and Hammes",kids_pets,51.64,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,18c723b37eec1012cb8e79112e908def,25.654219,-81.739889,0,Low Risk
+Allison,6011438889172900,2019-04-13 19:00:30,Lemke-Gutmann,shopping_net,6.78,40624 Rebecca Spurs,De Witt,AR,72042,f349d584aba24d333ee22d5d2cf67a4e,34.196721000000004,-91.105307,0,Low Risk
+Allison,30044330818990,2019-04-13 22:22:44,Botsford Ltd,shopping_pos,25.22,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,40555247f11c437ebb6796e4a18487f9,27.378117,-80.99297,0,Low Risk
+Allison,30044330818990,2019-04-13 23:16:25,"Lang, Towne and Schuppe",kids_pets,113.97,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a73f3dd961dfaa72b89efee73a733690,25.493186,-82.18581800000001,0,Low Risk
+Allison,30044330818990,2019-04-14 02:02:17,"Rutherford, Homenick and Bergstrom",grocery_net,47.26,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,224f2d2926f38ffcc067c0f3506d8661,26.514201,-81.507777,0,Low Risk
+Allison,30044330818990,2019-04-14 02:37:29,"Kerluke, Kertzmann and Wiza",misc_net,574.98,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,12ecfb12675a5d72fd82192729ef90e8,26.475023,-82.164613,0,Low Risk
+Allison,6011438889172900,2019-04-14 04:00:17,Smitham-Boehm,grocery_net,63.42,40624 Rebecca Spurs,De Witt,AR,72042,bcbaf37394fcdff2a1d3840b0464ca4f,34.858014000000004,-91.418929,0,Low Risk
+Allison,6011438889172900,2019-04-14 05:23:05,"Casper, Hand and Zulauf",grocery_pos,178.53,40624 Rebecca Spurs,De Witt,AR,72042,b0ead4e53913e17cc8cbf28645f2afe2,33.62372,-90.914368,0,Low Risk
+Allison,30044330818990,2019-04-14 12:41:16,"Brown, Homenick and Lesch",health_fitness,113.12,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,af48bfa4d154a331797c5aaa1c5877d3,26.325167,-80.836699,0,Low Risk
+Allison,30044330818990,2019-04-14 12:41:33,"Lakin, Ferry and Beatty",food_dining,30.15,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,00a835e5010c46374ac12bde9e4af832,27.070356,-81.57683399999999,0,Low Risk
+Allison,30044330818990,2019-04-14 14:59:16,Labadie LLC,personal_care,7.98,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,83b06a15f9768eb60c6a87f3e704031a,25.480174,-81.456476,0,Low Risk
+Allison,30044330818990,2019-04-14 18:14:18,Hills-Witting,shopping_net,13.83,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f76856b369292d1bb210a67f658ddd56,27.431285,-81.48995,0,Low Risk
+Allison,6011438889172900,2019-04-14 19:21:47,Morissette PLC,shopping_pos,3.22,40624 Rebecca Spurs,De Witt,AR,72042,af4163031acf10901c8eb39111b3676d,34.383271,-91.625835,0,Low Risk
+Allison,6011438889172900,2019-04-14 21:09:28,O'Connell-Ullrich,home,55.64,40624 Rebecca Spurs,De Witt,AR,72042,f8fd0c5bbcd2c3d7e0a2e5b222d66ef9,33.948932,-90.889382,0,Low Risk
+Allison,30044330818990,2019-04-14 21:13:43,Ziemann-Waters,health_fitness,231.76,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b36b88b6a03c6a86835ab59910528445,27.382402000000003,-81.380602,0,Low Risk
+Allison,6011438889172900,2019-04-14 23:12:06,"Graham, Hegmann and Hammes",food_dining,245.36,40624 Rebecca Spurs,De Witt,AR,72042,e9f1d38eb14b86085bcfbf4d7e601f8e,34.276794,-91.440321,0,Low Risk
+Allison,6011438889172900,2019-04-14 23:50:50,"Romaguera, Wehner and Tromp",kids_pets,84.47,40624 Rebecca Spurs,De Witt,AR,72042,2680a52afff0b27c610b067c0cee6dfc,33.921977000000005,-91.649446,0,Low Risk
+Allison,6011438889172900,2019-04-15 06:29:36,Wuckert-Walter,grocery_net,56.86,40624 Rebecca Spurs,De Witt,AR,72042,a8c4a11cc345bee1df6246bfd4ef4fc6,34.483470000000004,-90.558941,0,Low Risk
+Allison,6011438889172900,2019-04-15 07:50:22,Rau and Sons,grocery_pos,186.98,40624 Rebecca Spurs,De Witt,AR,72042,5f2e01a8423b055d5771a6b9c58cea27,34.921490000000006,-91.678659,0,Low Risk
+Allison,30044330818990,2019-04-15 13:55:29,"Effertz, Welch and Schowalter",entertainment,208.69,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,66c74b36a969ac450ccbd2d22da073d7,26.519573,-82.47241700000001,0,Low Risk
+Allison,30044330818990,2019-04-15 18:01:39,"Prosacco, Kreiger and Kovacek",home,116.85,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,7fe4db476505f88c5ff20cd5a32e6d21,26.517977,-81.783327,0,Low Risk
+Allison,30044330818990,2019-04-15 22:44:58,"Lubowitz, Terry and Stracke",personal_care,123.71,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,175855f2385b5816045354b65e4453bf,27.17789,-81.864205,0,Low Risk
+Allison,30044330818990,2019-04-15 22:45:24,"Torp, Muller and Borer",health_fitness,40.2,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,084cd235acb091d5658e28448924b365,25.538396,-82.81073,0,Low Risk
+Allison,6011438889172900,2019-04-15 23:24:05,"Roob, Conn and Tremblay",shopping_pos,1.2,40624 Rebecca Spurs,De Witt,AR,72042,9ef0e3078611f3963832d9e3edc1161b,34.619397,-92.297664,0,Low Risk
+Allison,6011438889172900,2019-04-16 07:53:47,Skiles-Ankunding,grocery_net,47.55,40624 Rebecca Spurs,De Witt,AR,72042,b9b83313e63d566a825bf4ea4f9416af,34.391886,-90.951105,0,Low Risk
+Allison,6011438889172900,2019-04-16 14:09:03,"Bahringer, Schoen and Corkery",shopping_pos,71.2,40624 Rebecca Spurs,De Witt,AR,72042,8a50e55219d94ecb0097a3f639874bd2,34.78991,-91.616591,0,Low Risk
+Allison,30044330818990,2019-04-16 16:32:21,"Cole, Hills and Jewess",home,47.33,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,47b3702f7b22c68eafb411fb1ebffd0a,25.854746,-81.375235,0,Low Risk
+Allison,6011438889172900,2019-04-17 09:22:49,Cummings Group,grocery_net,68.79,40624 Rebecca Spurs,De Witt,AR,72042,14bc04554c1002f94aac77375160c92f,33.832657,-91.258815,0,Low Risk
+Allison,30044330818990,2019-04-17 14:25:17,Thiel-Thiel,entertainment,64.06,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b6e32defcc3b7c00d5faaaa501e7b367,26.946493,-81.031193,0,Low Risk
+Allison,6011438889172900,2019-04-17 15:08:01,"Schoen, Nienow and Bauch",personal_care,22.43,40624 Rebecca Spurs,De Witt,AR,72042,c846488f3364bb8059737c54817a8eb7,33.703937,-91.464528,0,Low Risk
+Allison,30044330818990,2019-04-17 15:58:11,"Lubowitz, Terry and Stracke",personal_care,8.01,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,349775f07285ee01421383bf13413190,26.78419,-82.046018,0,Low Risk
+Allison,6011438889172900,2019-04-17 18:47:33,Pacocha-Bauch,shopping_pos,6.26,40624 Rebecca Spurs,De Witt,AR,72042,e107e80dbb9e7ac2e9fb84fbbe305fed,35.195032,-91.935525,0,Low Risk
+Allison,30044330818990,2019-04-17 20:02:54,Goyette-Gerhold,kids_pets,64.21,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,caef268c9c989ff89c9df42f0485eb4f,25.935589,-82.12905699999999,0,Low Risk
+Allison,6011438889172900,2019-04-17 22:13:08,"Crist, Jakubowski and Littel",home,37.33,40624 Rebecca Spurs,De Witt,AR,72042,d8ff6c5a5ccfc03c7230fc7a97e993dc,33.620416,-90.846546,0,Low Risk
+Allison,6011438889172900,2019-04-17 22:17:25,"Towne, Greenholt and Koepp",shopping_net,2.64,40624 Rebecca Spurs,De Witt,AR,72042,97f599188e446559ed3469d17e669bf1,33.467203999999995,-90.680483,0,Low Risk
+Allison,6011438889172900,2019-04-17 22:44:45,Mayert Group,shopping_pos,8.9,40624 Rebecca Spurs,De Witt,AR,72042,5de1cda0b250a2721583c86b511d97cf,34.289664,-91.806186,0,Low Risk
+Allison,6011438889172900,2019-04-17 23:17:02,"Turcotte, McKenzie and Koss",entertainment,94.16,40624 Rebecca Spurs,De Witt,AR,72042,f5b515a127ab0d76b4d817bafe7f89bb,33.589265000000005,-90.394213,0,Low Risk
+Allison,6011438889172900,2019-04-17 23:18:51,Keeling-Crist,misc_pos,13.84,40624 Rebecca Spurs,De Witt,AR,72042,2b90b535158bace5961ebb42ff90fbf2,33.613582,-90.939448,0,High Risk
+Allison,30044330818990,2019-04-18 00:33:21,Vandervort-Funk,grocery_pos,198.91,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,6c6b2344492d571dfd77b27eef8fda7c,25.703792,-81.167175,0,Low Risk
+Allison,6011438889172900,2019-04-18 06:03:10,Torp-Lemke,misc_pos,7.33,40624 Rebecca Spurs,De Witt,AR,72042,ca1eebb1ff3c590cca298203d9f6b628,33.667188,-90.974829,0,High Risk
+Allison,30044330818990,2019-04-18 08:39:54,Miller-Hauck,grocery_pos,152.03,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,faf3b619d76bd98630f29bf6970afdde,26.728643,-81.30994,0,Low Risk
+Allison,30044330818990,2019-04-18 10:58:34,Spinka Inc,grocery_net,112.12,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,07ce6c2f7438fd2c93203d8843bf7dbd,25.4766,-82.38395,0,Low Risk
+Allison,6011438889172900,2019-04-18 16:17:36,Marvin-Lind,personal_care,7.15,40624 Rebecca Spurs,De Witt,AR,72042,6f67d5847c67bedbb092273c67211a7a,35.013814,-90.623654,0,Low Risk
+Allison,30044330818990,2019-04-18 17:33:54,O'Hara-Wilderman,food_dining,23.63,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d894ec26854a63a787cee5aa162a17be,25.626893,-81.087195,0,Low Risk
+Allison,30044330818990,2019-04-18 17:45:34,Dickinson Ltd,personal_care,56.59,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c63651e9da1745499306de00116a415f,25.573694,-80.90622900000001,0,Low Risk
+Allison,30044330818990,2019-04-18 18:43:52,Greenholt Ltd,health_fitness,94.66,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,de922e964e4b7cbeebfff15799a0c302,26.237563,-82.223555,0,Low Risk
+Allison,30044330818990,2019-04-18 20:12:39,Kuhn LLC,shopping_pos,10.01,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,32194aacf23fd7ccc1861a1f670b8543,27.369512,-81.31385999999999,0,Low Risk
+Allison,30044330818990,2019-04-18 21:59:25,Kub PLC,personal_care,75.44,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,767065a35ddaf7e1cb134825687bfd04,26.429848,-80.970465,0,Low Risk
+Allison,6011438889172900,2019-04-19 00:40:53,Flatley-Durgan,misc_net,19.46,40624 Rebecca Spurs,De Witt,AR,72042,e9409fd972cfef6e1f5bbb1b983547b7,34.350473,-91.810654,0,Low Risk
+Allison,30044330818990,2019-04-19 02:33:56,O'Keefe-Hudson,grocery_pos,188.0,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,e8de7b6b0765e6191543b751a6337af0,27.146433,-82.54876,0,Low Risk
+Allison,30044330818990,2019-04-19 06:00:28,Bradtke PLC,grocery_pos,196.55,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b4106ed25798ad8d16dee72d804acfa0,27.351949,-82.473239,0,Low Risk
+Allison,6011438889172900,2019-04-19 09:01:05,Harber Inc,gas_transport,54.76,40624 Rebecca Spurs,De Witt,AR,72042,5b5028926b7bddfaf5e46c0c258656a1,34.039312,-90.803877,0,High Risk
+Allison,30044330818990,2019-04-19 09:07:10,"Parisian, Schiller and Altenwerth",misc_net,39.21,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,643adf054852d83671eac10b0e7d9b08,25.61416,-82.161458,0,Low Risk
+Allison,30044330818990,2019-04-19 13:26:45,Heathcote LLC,shopping_net,1.15,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,93366d856a827cbd0dbf52dcf5e45d7f,26.835799,-81.899855,0,Low Risk
+Allison,30044330818990,2019-04-19 20:39:24,Gottlieb-Hansen,personal_care,24.82,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,1752e595658883cf9cfb3d936cf83dfc,26.316792,-82.800844,0,Low Risk
+Allison,6011438889172900,2019-04-19 22:39:59,"Kling, Howe and Schneider",home,8.32,40624 Rebecca Spurs,De Witt,AR,72042,bda61e43b2897de4344e2ffccbfaa79d,33.442939,-91.729128,0,Low Risk
+Allison,6011438889172900,2019-04-19 23:04:19,"Lowe, Dietrich and Erdman",kids_pets,16.27,40624 Rebecca Spurs,De Witt,AR,72042,0595142d15df48a2b9baac203997fb03,34.160172,-91.177927,0,Low Risk
+Allison,30044330818990,2019-04-20 03:19:20,Hackett-Lueilwitz,grocery_pos,174.85,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,fb56964b0e3566dcadf99a7b2822d79b,26.269241,-81.002113,0,Low Risk
+Allison,6011438889172900,2019-04-20 12:43:25,"Schaefer, Fay and Hilll",entertainment,88.67,40624 Rebecca Spurs,De Witt,AR,72042,cac95650158d31e660597342c4e56a11,34.51031,-91.173494,0,Low Risk
+Allison,6011438889172900,2019-04-20 15:06:52,Lynch Ltd,shopping_pos,58.57,40624 Rebecca Spurs,De Witt,AR,72042,70d71a3149d794c1e8a450b779659dae,35.037849,-92.181361,0,Low Risk
+Allison,30044330818990,2019-04-20 17:01:59,Roob-Okuneva,health_fitness,55.22,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,91cf97adf99f3e62f561ea68304ec213,27.18826,-81.794394,0,Low Risk
+Allison,6011438889172900,2019-04-20 17:59:51,"Watsica, Haag and Considine",shopping_pos,1.58,40624 Rebecca Spurs,De Witt,AR,72042,7ff581cbaecca307c81ca169d8d3b9c7,34.98617,-91.427017,0,Low Risk
+Allison,30044330818990,2019-04-20 19:46:57,Heller PLC,health_fitness,13.3,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,e29a3301cbd14e213ce661944c443941,25.774142,-81.483695,0,Low Risk
+Allison,6011438889172900,2019-04-20 23:06:41,Kutch-Wilderman,home,40.85,40624 Rebecca Spurs,De Witt,AR,72042,54d2d195e0d2aa8e4215331795d3d924,33.64372,-90.612724,0,Low Risk
+Allison,6011438889172900,2019-04-21 00:13:45,"Streich, Hansen and Veum",gas_transport,51.07,40624 Rebecca Spurs,De Witt,AR,72042,1037b4d73f2c3853d3064c413c355dc1,33.57355,-90.521784,0,High Risk
+Allison,30044330818990,2019-04-21 09:17:10,"Connelly, Reichert and Fritsch",gas_transport,62.27,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,3e5f2274aa82bcf73e67b42b5606dedb,25.947868,-82.429461,0,High Risk
+Allison,6011438889172900,2019-04-21 12:58:55,"Reinger, Weissnat and Strosin",food_dining,60.54,40624 Rebecca Spurs,De Witt,AR,72042,d9f48639ebbb87440f04c240c9a771ad,35.258588,-92.210072,0,Low Risk
+Allison,30044330818990,2019-04-21 13:17:08,Jast Ltd,shopping_net,125.66,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,1d7ea5eb2eaedcdd8ee88dbbefae74a8,26.285083,-82.76311700000001,0,Low Risk
+Allison,6011438889172900,2019-04-21 16:40:02,Crooks and Sons,personal_care,27.49,40624 Rebecca Spurs,De Witt,AR,72042,5f1b4b14cf9280733a3a0c8e872b6c7b,33.993231,-92.055948,0,Low Risk
+Allison,30044330818990,2019-04-21 18:31:56,Champlin-Casper,home,13.79,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,57114e275f308f3787d525dbc5815144,25.625517,-82.28018,0,Low Risk
+Allison,6011438889172900,2019-04-21 19:05:11,Zboncak Ltd,food_dining,24.97,40624 Rebecca Spurs,De Witt,AR,72042,d75ba35ebd0122ad1ce6c313dfcaeb76,34.303488,-91.621156,0,Low Risk
+Allison,30044330818990,2019-04-21 20:06:13,Zboncak LLC,food_dining,38.77,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,4ac64428486a29177327552b2b591ab3,26.875490000000003,-82.618478,0,Low Risk
+Allison,6011438889172900,2019-04-21 21:14:34,Quitzon-Goyette,home,28.02,40624 Rebecca Spurs,De Witt,AR,72042,a9d60e8033bf5015b88b39e38909792b,33.723383,-91.505212,0,Low Risk
+Allison,6011438889172900,2019-04-21 22:14:22,Gerhold LLC,home,4.88,40624 Rebecca Spurs,De Witt,AR,72042,7d3758b25a7ebfcfc60645bcffef11f1,33.548428,-92.034804,0,Low Risk
+Allison,30044330818990,2019-04-21 23:01:20,"Schmeler, Bashirian and Price",shopping_net,162.62,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,6e4cd047fb8370e56474d757bb2c30d1,25.748143,-82.063009,0,Low Risk
+Allison,30044330818990,2019-04-21 23:04:15,Mohr-Bayer,shopping_net,267.37,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,e1adbd60640c16eb84f798e483bdfa57,26.587364,-82.593121,0,Low Risk
+Allison,30044330818990,2019-04-22 02:25:10,Pfeffer LLC,grocery_net,54.13,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,9c3c474e87770dddf56c744b261cc08d,26.487182,-81.086011,0,Low Risk
+Allison,6011438889172900,2019-04-22 12:02:32,Wuckert-Goldner,home,21.82,40624 Rebecca Spurs,De Witt,AR,72042,a70bf3d351c4017ec712fd4ce759eb75,34.508684,-91.684269,0,Low Risk
+Allison,6011438889172900,2019-04-22 13:38:26,"Reichert, Rowe and Mraz",shopping_net,73.89,40624 Rebecca Spurs,De Witt,AR,72042,efbb5be5add3182cc2d16545c8c7e747,34.501587,-91.636037,0,Low Risk
+Allison,30044330818990,2019-04-22 14:24:36,Streich Ltd,home,7.32,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d0e5d2e31433a1a89c26befc12f8d242,26.322661,-82.36286700000001,0,Low Risk
+Allison,30044330818990,2019-04-22 16:11:53,"Roberts, Daniel and Macejkovic",kids_pets,224.64,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a3de0ad47d4155df62142fe5bbbeb774,26.267883,-81.587928,0,Low Risk
+Allison,30044330818990,2019-04-22 18:50:36,Zboncak LLC,food_dining,54.01,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,5d4539989764ea99f6b578af54595eda,25.941429,-80.988814,0,Low Risk
+Allison,30044330818990,2019-04-22 19:22:22,Marvin-Lind,personal_care,53.61,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c9328df13eea90bca138f037adc03d19,27.452672,-81.343663,0,Low Risk
+Allison,30044330818990,2019-04-22 20:17:44,Lemke-Gutmann,shopping_net,71.13,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c05f89823187b79f0dccdb617f505f28,26.103488,-82.61211999999999,0,Low Risk
+Allison,30044330818990,2019-04-22 22:41:59,"Effertz, Welch and Schowalter",entertainment,72.01,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,8311c4a100257ae3f14bd6db7433f929,26.553349,-81.282042,0,Low Risk
+Allison,6011438889172900,2019-04-23 01:03:42,Halvorson Group,misc_pos,4.94,40624 Rebecca Spurs,De Witt,AR,72042,85e0991eabc722b85baefde448b8ada4,34.218677,-91.215409,0,High Risk
+Allison,6011438889172900,2019-04-23 03:21:03,Kris-Weimann,misc_net,47.1,40624 Rebecca Spurs,De Witt,AR,72042,9ba234ea42e9eed2236ce781c10b5dfb,34.628435,-91.550991,0,Low Risk
+Allison,30044330818990,2019-04-23 03:29:36,Kuhn LLC,misc_net,214.74,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,92270ff72635b130c9e6a2d20501f92c,26.643217,-81.557903,0,Low Risk
+Allison,6011438889172900,2019-04-23 13:48:40,Leannon-Ward,food_dining,51.39,40624 Rebecca Spurs,De Witt,AR,72042,ccdbdffe6fc019a3fdba6398c7e7bac7,34.723865999999994,-92.116974,0,Low Risk
+Allison,30044330818990,2019-04-24 01:17:05,Block Group,misc_pos,3.01,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,117ed350d02afd7581a6e0d6ea1cd22e,26.432865000000003,-82.137847,0,High Risk
+Allison,30044330818990,2019-04-24 01:44:07,"Casper, Hand and Zulauf",grocery_pos,215.68,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c828d7fada739a9254a8b5b4b91170bb,26.095218,-81.333062,0,Low Risk
+Allison,30044330818990,2019-04-24 02:54:13,Maggio-Fahey,misc_pos,403.81,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,118240cc2197fe4f4f4441c6bd35856f,25.920739,-81.93245300000001,0,High Risk
+Allison,30044330818990,2019-04-24 09:10:11,Heller-Langosh,gas_transport,49.67,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,fdf7ecc24c81b7cdef3103f1f1beb6c5,25.883894,-81.870366,0,High Risk
+Allison,30044330818990,2019-04-24 12:39:32,"Konopelski, Schneider and Hartmann",food_dining,54.99,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f2300a8491812bc7602a189be8fbdf42,25.520116,-82.104093,0,Low Risk
+Allison,30044330818990,2019-04-24 13:21:24,Kuhn LLC,shopping_pos,3.83,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,dad5fe5e1d4906abb430449ccffe6380,27.262911,-81.066048,0,Low Risk
+Allison,30044330818990,2019-04-24 13:26:59,Schimmel-Olson,kids_pets,59.99,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,26ce53e94944b3abd649ca64fb5f7569,26.556401,-82.090212,0,Low Risk
+Allison,30044330818990,2019-04-24 14:08:36,"Crist, Jakubowski and Littel",home,63.27,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b30f720670c73ecdfa618fadcbc98be1,26.807213,-82.727374,0,Low Risk
+Allison,6011438889172900,2019-04-24 18:38:02,Gibson-Deckow,entertainment,77.93,40624 Rebecca Spurs,De Witt,AR,72042,3719b9f3b3cc74ab2c7158f15f39cfdd,34.82869,-90.802225,0,Low Risk
+Allison,6011438889172900,2019-04-24 22:25:19,Kerluke-Abshire,shopping_net,7.4,40624 Rebecca Spurs,De Witt,AR,72042,84c77de5b91ccc672ff15784c4de4e0b,34.097403,-90.586463,0,Low Risk
+Allison,6011438889172900,2019-04-25 01:34:55,Miller-Hauck,grocery_pos,193.65,40624 Rebecca Spurs,De Witt,AR,72042,6a6b5f3f9caa0a2fa7d75f829287918d,34.902817,-91.605525,0,Low Risk
+Allison,6011438889172900,2019-04-25 05:49:29,Dicki Ltd,grocery_net,81.58,40624 Rebecca Spurs,De Witt,AR,72042,f50678f7763dc6f474b0ed966f587241,33.434824,-91.909345,0,Low Risk
+Allison,30044330818990,2019-04-25 08:42:02,"Heller, Gutmann and Zieme",grocery_pos,180.16,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,44180ef7f5d9cc87642a6d6a61c9664c,27.147269,-81.206237,0,Low Risk
+Allison,30044330818990,2019-04-25 10:04:46,Funk Group,grocery_net,65.05,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d114755d43a018ed5b787d9119725e70,27.046411,-81.766177,0,Low Risk
+Allison,6011438889172900,2019-04-25 11:47:29,Corwin-Collins,gas_transport,61.64,40624 Rebecca Spurs,De Witt,AR,72042,72102f643459182d844dc32dfbe6747c,33.734918,-91.613426,0,High Risk
+Allison,30044330818990,2019-04-25 12:17:12,Mohr Inc,shopping_pos,48.89,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d1499e25bae0f683a9baf202cf4fe4e3,26.599504,-80.869201,0,Low Risk
+Allison,30044330818990,2019-04-25 14:24:15,"Runte, Green and Emard",health_fitness,132.47,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,060aed72515b0841844303cd803150d4,26.408977,-82.023416,0,Low Risk
+Allison,6011438889172900,2019-04-25 14:33:25,"Heathcote, Yost and Kertzmann",shopping_net,67.56,40624 Rebecca Spurs,De Witt,AR,72042,f21ade9ecda9b222437d91596f7a8ab2,34.452306,-90.711966,0,Low Risk
+Allison,30044330818990,2019-04-25 16:04:25,Pacocha-Weissnat,kids_pets,71.65,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,5ea8ddff86786ed40710372410ca024d,26.525351,-82.077922,0,Low Risk
+Allison,6011438889172900,2019-04-25 17:31:34,Torphy-Goyette,shopping_pos,127.76,40624 Rebecca Spurs,De Witt,AR,72042,a403a1de3d2ae2baefcf9287accf56f2,35.027419,-92.251337,0,Low Risk
+Allison,30044330818990,2019-04-25 17:39:12,"Koss, Hansen and Lueilwitz",home,14.94,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,39af6afe97f9b8182e0453b03c552305,26.114858,-81.37247099999999,0,Low Risk
+Allison,30044330818990,2019-04-25 17:48:15,"Schroeder, Hauck and Treutel",entertainment,254.02,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,ee5c94c39022b19bc28fafd29485e511,26.809378,-82.519626,0,Low Risk
+Allison,6011438889172900,2019-04-26 00:55:28,McDermott-Rice,misc_pos,146.77,40624 Rebecca Spurs,De Witt,AR,72042,fa9d507997ede293818e88e2f8f74a83,34.049342,-91.761523,0,High Risk
+Allison,6011438889172900,2019-04-26 07:47:35,Block-Parisian,misc_net,3.49,40624 Rebecca Spurs,De Witt,AR,72042,696adea3b76af3039d3d054ea6292af4,35.200928000000005,-91.808676,0,Low Risk
+Allison,30044330818990,2019-04-26 12:34:57,Lemke-Gutmann,shopping_net,154.42,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,eb9ebf4182caefe7e4db6bf327cfb62b,25.836396,-82.445695,0,Low Risk
+Allison,6011438889172900,2019-04-26 13:07:52,"Douglas, Schneider and Turner",shopping_pos,3.69,40624 Rebecca Spurs,De Witt,AR,72042,64e20468fb92a3df7aa46b2f2f5cf558,35.242279,-91.930502,0,Low Risk
+Allison,6011438889172900,2019-04-26 17:11:01,Goyette-Gerhold,kids_pets,95.78,40624 Rebecca Spurs,De Witt,AR,72042,65f640adac7a47d76e0acc28c59f20ab,35.256652,-90.558953,0,Low Risk
+Allison,6011438889172900,2019-04-26 17:23:11,Weimann-Lockman,kids_pets,94.65,40624 Rebecca Spurs,De Witt,AR,72042,cb2049f6d5e4fe911237dd53579e0e18,34.287216,-90.638311,0,Low Risk
+Allison,30044330818990,2019-04-26 18:32:19,Wuckert-Goldner,home,35.51,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,fd8a6b5291999c01e6ed3fb7b16673f9,25.676889000000003,-82.166963,0,Low Risk
+Allison,6011438889172900,2019-04-26 19:33:35,Greenholt Ltd,health_fitness,35.85,40624 Rebecca Spurs,De Witt,AR,72042,8fd9d83ffff1b206ead83a396ebd9cf5,34.099601,-90.647894,0,Low Risk
+Allison,30044330818990,2019-04-26 20:31:49,Schroeder Group,health_fitness,35.56,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,53fe0219cf0f94ae5abe29ac62df5a93,27.251715,-81.37059599999999,0,Low Risk
+Allison,6011438889172900,2019-04-26 20:46:27,Jakubowski Group,food_dining,15.81,40624 Rebecca Spurs,De Witt,AR,72042,a7060d20f63291b2d30059204a4bdfd7,34.882149,-90.731859,0,Low Risk
+Allison,6011438889172900,2019-04-26 20:52:59,Kozey-Kuhlman,personal_care,70.68,40624 Rebecca Spurs,De Witt,AR,72042,604b3e64b4257c4ee5bfc2d6cd479a4d,35.064966,-90.889763,0,Low Risk
+Allison,30044330818990,2019-04-26 20:56:22,Swift PLC,kids_pets,43.65,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,102117fe5e51a6a16c3315c948fa8eb9,27.067651,-82.518538,0,Low Risk
+Allison,6011438889172900,2019-04-26 21:12:27,"Prosacco, Kreiger and Kovacek",home,41.06,40624 Rebecca Spurs,De Witt,AR,72042,c90135a770e6132f65ee3fb755cdc8e9,33.599447,-91.802857,0,Low Risk
+Allison,6011438889172900,2019-04-27 02:41:56,Vandervort-Funk,grocery_pos,200.33,40624 Rebecca Spurs,De Witt,AR,72042,b572e7500db146a92c29ac7a5d0625a4,33.595245,-91.012124,0,Low Risk
+Allison,6011438889172900,2019-04-27 08:05:08,"Lind, Huel and McClure",gas_transport,37.09,40624 Rebecca Spurs,De Witt,AR,72042,66bfee2027df2028bdd8c8032eba6c50,34.219809000000005,-91.097763,0,High Risk
+Allison,6011438889172900,2019-04-27 14:14:54,Friesen Ltd,health_fitness,6.5,40624 Rebecca Spurs,De Witt,AR,72042,da0045fc66de9840114655ee3c014023,34.129029,-90.94817,0,Low Risk
+Allison,30044330818990,2019-04-27 14:17:04,"Dare, Casper and Bartoletti",kids_pets,14.36,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,aa2860a75b85c93734aee30025b4e640,27.226626,-82.338746,0,Low Risk
+Allison,6011438889172900,2019-04-27 14:36:21,Morissette LLC,entertainment,30.28,40624 Rebecca Spurs,De Witt,AR,72042,47e569185bb50032b85d6e939db4288c,34.862163,-90.470161,0,Low Risk
+Allison,6011438889172900,2019-04-27 15:23:26,"Okuneva, Schneider and Rau",shopping_pos,4.2,40624 Rebecca Spurs,De Witt,AR,72042,e383080624aa7b59e8072c148f78a3c5,33.89047,-92.079512,0,Low Risk
+Allison,6011438889172900,2019-04-27 20:54:51,Brown-Greenholt,entertainment,268.49,40624 Rebecca Spurs,De Witt,AR,72042,1d105150cab1484344f398157f22e4cf,34.682952,-91.07168,0,Low Risk
+Allison,30044330818990,2019-04-27 21:35:19,"Hermiston, Pacocha and Smith",health_fitness,32.42,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,5c3a5fde20720c2afa48a9ea20904198,27.003441,-81.325579,0,Low Risk
+Allison,30044330818990,2019-04-28 01:37:42,Kuphal-Predovic,misc_net,210.49,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,ff390d6a8f1cd752423f2dc74158e183,26.609418,-81.093249,0,Low Risk
+Allison,30044330818990,2019-04-28 14:04:58,Schoen Ltd,kids_pets,93.2,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,2a7a49145c7202d96f67295cd43ec5bb,25.676754000000003,-82.458534,0,Low Risk
+Allison,30044330818990,2019-04-28 15:17:48,O'Connell-Ullrich,home,190.08,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,3979189a649ab32762a401001532f55f,27.317015,-81.608788,0,Low Risk
+Allison,6011438889172900,2019-04-28 15:41:34,Kling-Ernser,entertainment,37.48,40624 Rebecca Spurs,De Witt,AR,72042,bfb33204c59a707668a7d0995497f25e,34.137159999999994,-90.734837,0,Low Risk
+Allison,6011438889172900,2019-04-28 17:31:07,Lesch Ltd,shopping_pos,7.43,40624 Rebecca Spurs,De Witt,AR,72042,95a3937107ac71aadc9358d86af4dbc6,34.571308,-91.237525,0,Low Risk
+Allison,30044330818990,2019-04-28 18:10:56,Wilkinson PLC,kids_pets,13.14,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,0224c261e61f5154c8666e22f3916746,26.448467,-82.251855,0,Low Risk
+Allison,6011438889172900,2019-04-28 21:35:39,Thiel-Thiel,entertainment,130.82,40624 Rebecca Spurs,De Witt,AR,72042,9281f71f2194f049e03feb7c1a089bdd,33.766882,-91.514277,0,Low Risk
+Allison,30044330818990,2019-04-28 21:36:39,Boyer PLC,shopping_net,125.16,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f20dde1bbf9bb744f39ae1b13043193b,27.046072,-81.732108,0,Low Risk
+Allison,30044330818990,2019-04-28 22:42:59,Hickle Group,shopping_pos,41.61,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,39b73d640389acb2474b7d003d6a0a78,26.934913,-82.41124599999999,0,Low Risk
+Allison,6011438889172900,2019-04-29 00:06:03,"Stokes, Christiansen and Sipes",grocery_net,62.78,40624 Rebecca Spurs,De Witt,AR,72042,b73c57e44893956c11666b97fce3e817,33.294711,-92.043228,0,Low Risk
+Allison,30044330818990,2019-04-29 05:41:09,"Ferry, Reichel and DuBuque",grocery_net,77.18,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,ac7c95e30c4ab2b02146805a7b4b2bc0,25.7902,-82.14319,0,Low Risk
+Allison,30044330818990,2019-04-29 08:34:55,Wiza LLC,misc_pos,15.29,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,ac3e62b4d998acbd06eb9fb60658be35,27.086742,-82.34141600000001,0,High Risk
+Allison,30044330818990,2019-04-29 09:25:44,Koepp-Witting,grocery_pos,217.82,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,617e4f02f2f02f4e5be3cb81df6f12f8,26.098533,-81.51115,0,Low Risk
+Allison,6011438889172900,2019-04-29 11:43:39,Kerluke Inc,misc_net,16.88,40624 Rebecca Spurs,De Witt,AR,72042,b219bea97a8be28972e9ae12e93ac3ad,35.013992,-90.459794,0,Low Risk
+Allison,30044330818990,2019-04-29 13:42:53,"Stanton, Jakubowski and Baumbach",shopping_net,47.22,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,3f938f4d044360d2f445712942761ce2,26.189574,-82.605616,0,Low Risk
+Allison,6011438889172900,2019-04-29 14:57:05,"Klocko, Runolfsdottir and Breitenberg",health_fitness,21.92,40624 Rebecca Spurs,De Witt,AR,72042,916a6bf96d0206c1fba6bd63a0734f4f,35.056021,-91.739755,0,Low Risk
+Allison,6011438889172900,2019-04-29 15:06:53,Hackett Group,travel,9.81,40624 Rebecca Spurs,De Witt,AR,72042,ed56ea86a702ed3930fe17bdf8f2f24b,33.865755,-90.612132,0,Low Risk
+Allison,30044330818990,2019-04-29 15:58:41,"Towne, Greenholt and Koepp",shopping_net,16.69,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,705398fa3aef2f4a12fa164822060397,26.988071,-81.832525,0,Low Risk
+Allison,30044330818990,2019-04-29 16:45:29,Kuphal-Toy,food_dining,56.58,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c007aedb5b67688b2454ca4d44bdd27d,26.838254,-82.271363,0,Low Risk
+Allison,6011438889172900,2019-04-29 17:43:50,Heaney-Marquardt,entertainment,154.36,40624 Rebecca Spurs,De Witt,AR,72042,85e348d1f24cd01ed3c560e61ab2586c,34.339759,-90.550977,0,Low Risk
+Allison,30044330818990,2019-04-29 18:59:12,"Dare, Casper and Bartoletti",kids_pets,37.83,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f5a1bfd090e06d5ac6e09185e0ae729d,26.783164000000003,-82.0545,0,Low Risk
+Allison,6011438889172900,2019-04-29 22:15:58,Howe PLC,entertainment,105.98,40624 Rebecca Spurs,De Witt,AR,72042,6a34ecd8ad5922cb3fd794ed35325ce4,34.340938,-91.081863,0,Low Risk
+Allison,6011438889172900,2019-04-29 23:07:47,"Hahn, Bahringer and McLaughlin",personal_care,39.14,40624 Rebecca Spurs,De Witt,AR,72042,7f140bcd7c0d2a260f2d5da565d3d769,33.600201,-90.99087,0,Low Risk
+Allison,6011438889172900,2019-04-30 03:23:27,McCullough LLC,misc_pos,53.99,40624 Rebecca Spurs,De Witt,AR,72042,aa2a59dfcf58ced06e73ffb929d722fc,35.017561,-90.764784,0,High Risk
+Allison,30044330818990,2019-04-30 10:27:32,"Schaefer, McGlynn and Bosco",gas_transport,60.24,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,7071a5e7359e6cb6d335afdf78b84f8a,26.21848,-81.956345,0,High Risk
+Allison,30044330818990,2019-04-30 11:16:16,Bogisich Inc,grocery_pos,166.94,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c277bab48804be899cd69f10a7a523f2,26.91701,-82.33905,0,Low Risk
+Allison,6011438889172900,2019-04-30 17:42:59,Parker-Kunde,personal_care,17.51,40624 Rebecca Spurs,De Witt,AR,72042,93f45b5903212fe799dbacd55d9b0f8b,33.431067,-92.328831,0,Low Risk
+Allison,6011438889172900,2019-04-30 19:00:10,Schmidt-Larkin,home,90.12,40624 Rebecca Spurs,De Witt,AR,72042,0a9f4a48f8b0a94e4bd10064a54a1d91,34.111497,-90.361766,0,Low Risk
+Allison,6011438889172900,2019-04-30 20:50:13,Terry-Huel,shopping_net,255.75,40624 Rebecca Spurs,De Witt,AR,72042,c9dcc89e717bb52c770c3f2c26cbeaae,33.425502,-91.424423,0,Low Risk
+Allison,30044330818990,2019-04-30 21:10:01,Gleason-Macejkovic,shopping_net,13.3,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,2d94e05bac869b2379f71aa6d3d4d154,25.573546,-81.257369,0,Low Risk
+Allison,6011438889172900,2019-05-01 11:55:48,Trantow PLC,grocery_net,57.79,40624 Rebecca Spurs,De Witt,AR,72042,cecb160a41a3907d63833da45cbab471,35.184259999999995,-91.057938,0,Low Risk
+Allison,6011438889172900,2019-05-01 12:06:29,Stoltenberg-Beatty,shopping_pos,9.84,40624 Rebecca Spurs,De Witt,AR,72042,6a785800af7d3b5fecb8426fe86cfb37,33.765805,-92.197088,0,Low Risk
+Allison,6011438889172900,2019-05-01 16:25:25,Reichert-Weissnat,travel,4.12,40624 Rebecca Spurs,De Witt,AR,72042,15f9e79d92f9ce9fa352f8956a332171,34.755394,-90.730797,0,Low Risk
+Allison,30044330818990,2019-05-01 22:37:01,"Hagenes, Hermann and Stroman",travel,8.87,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f57d024368ad25d85622ab2ae14e5f32,26.78449,-82.685393,0,Low Risk
+Allison,6011438889172900,2019-05-01 22:46:50,Erdman-Ebert,personal_care,27.28,40624 Rebecca Spurs,De Witt,AR,72042,b010446703b8d60b52fc0c441f46e2f0,35.148358,-90.601975,0,Low Risk
+Allison,6011438889172900,2019-05-02 04:36:45,Marks Inc,gas_transport,99.05,40624 Rebecca Spurs,De Witt,AR,72042,ec560ce26046e1b250f10694cef219ce,34.734678,-92.268342,0,High Risk
+Allison,6011438889172900,2019-05-02 12:02:57,Kihn-Schuster,food_dining,21.86,40624 Rebecca Spurs,De Witt,AR,72042,7ef421ef9b91f38bc9f75d739302d8ab,34.895092,-90.845788,0,Low Risk
+Allison,30044330818990,2019-05-02 12:27:47,Mayert Group,shopping_pos,419.02,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,54b2206b37c56f1621e162905091a15b,27.242938,-81.113446,0,Low Risk
+Allison,6011438889172900,2019-05-02 14:11:22,Kilback LLC,food_dining,204.25,40624 Rebecca Spurs,De Witt,AR,72042,10e21682532e4764b166889178ddd64b,33.814033,-91.190076,0,Low Risk
+Allison,6011438889172900,2019-05-02 14:21:43,Stoltenberg-Beatty,shopping_pos,7.56,40624 Rebecca Spurs,De Witt,AR,72042,86ffeb1b53b61db7d3320967d29a1033,33.808027,-90.5211,0,Low Risk
+Allison,6011438889172900,2019-05-02 14:46:36,Frami Group,entertainment,87.35,40624 Rebecca Spurs,De Witt,AR,72042,fc7d5c3d81c4d6d3528ca1622c9879bf,35.076288,-90.934715,0,Low Risk
+Allison,30044330818990,2019-05-02 17:10:12,Terry-Huel,shopping_net,9.48,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,822ed9d5daf27f85b52e06ffaec57d16,25.812153,-82.255374,0,Low Risk
+Allison,30044330818990,2019-05-02 21:56:33,"Bernhard, Grant and Langworth",shopping_pos,4.01,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,9f559424a1b855a4461ed133e4c2af9b,26.952664,-82.587528,0,Low Risk
+Allison,30044330818990,2019-05-02 22:11:59,"Walter, Hettinger and Kessler",personal_care,67.94,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,6aad30138fbb6f5c1afcc737e4151909,26.425846000000003,-82.529441,0,Low Risk
+Allison,30044330818990,2019-05-02 22:39:41,Kozey-Kuhlman,personal_care,22.21,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,ec60891513d93920959056cda505d718,26.917929,-82.390567,0,Low Risk
+Allison,6011438889172900,2019-05-03 01:56:33,Kuhic Inc,grocery_pos,215.52,40624 Rebecca Spurs,De Witt,AR,72042,2464344877c4b5183bb4e855657e2430,34.575024,-90.657311,0,Low Risk
+Allison,30044330818990,2019-05-03 05:27:34,"Raynor, Reinger and Hagenes",gas_transport,89.26,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,189d6d33d549cdee3090ad1233e6ab52,25.780626,-82.143762,0,High Risk
+Allison,6011438889172900,2019-05-03 08:01:35,Mraz-Herzog,gas_transport,76.29,40624 Rebecca Spurs,De Witt,AR,72042,56ccc58b3ddacf473561b6ffcd3aa04a,34.257832,-91.545516,0,High Risk
+Allison,30044330818990,2019-05-03 09:40:08,"Rowe, Batz and Goodwin",grocery_pos,203.57,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,36470b7b7c901c8c5e6afa2d0d2478cf,27.312693,-81.585672,0,Low Risk
+Allison,30044330818990,2019-05-03 12:26:54,"Moore, Williamson and Emmerich",home,122.04,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,8dcbbd4f6c6c049d66d7a4070919768a,27.465779,-82.699238,0,Low Risk
+Allison,6011438889172900,2019-05-03 18:19:23,Torphy-Kertzmann,health_fitness,54.22,40624 Rebecca Spurs,De Witt,AR,72042,d80bb7791ae8163c23ede643108e3448,33.659685,-91.044332,0,Low Risk
+Allison,30044330818990,2019-05-04 02:18:11,Heller-Abshire,grocery_net,68.93,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,54955a7505986bdb178a0db770789afc,26.631425,-82.48564,0,Low Risk
+Allison,30044330818990,2019-05-04 09:29:27,"Wintheiser, Dietrich and Schimmel",misc_pos,148.02,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,24d50d217ce6e97bead4fae8cf1299c3,27.000821,-81.601264,0,High Risk
+Allison,6011438889172900,2019-05-04 12:39:21,"Altenwerth, Cartwright and Koss",shopping_net,36.77,40624 Rebecca Spurs,De Witt,AR,72042,b6580a4b345f50d34ba8b9684cff30e7,35.103218,-92.090276,0,Low Risk
+Allison,30044330818990,2019-05-04 15:11:50,Bechtelar-Rippin,food_dining,53.59,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b56547764c701e0f89b649166c86b04f,26.605269,-82.088441,0,Low Risk
+Allison,6011438889172900,2019-05-04 16:57:57,Haag-Blanda,food_dining,43.59,40624 Rebecca Spurs,De Witt,AR,72042,9574cc05820390611541321bd16fc39a,34.075346,-90.885179,0,Low Risk
+Allison,30044330818990,2019-05-04 17:42:18,Bahringer Group,health_fitness,80.38,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,70de34c4e0e244b7ef503967c056c639,26.220698,-82.519152,0,Low Risk
+Allison,6011438889172900,2019-05-04 19:49:43,Hermann and Sons,shopping_pos,239.08,40624 Rebecca Spurs,De Witt,AR,72042,411900aadb5e27bbc87e024c9a80978b,33.581053000000004,-91.066273,0,Low Risk
+Allison,30044330818990,2019-05-04 20:04:57,"Roberts, Daniel and Macejkovic",kids_pets,32.68,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,ccbb1950598a291827141e53b6a5548c,26.385343,-81.85863499999999,0,Low Risk
+Allison,30044330818990,2019-05-04 21:07:10,Pollich LLC,home,16.94,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,3df4a3d2b4f47db8074d9a9f2f359cc0,25.563892000000003,-81.47976899999999,0,Low Risk
+Allison,30044330818990,2019-05-04 22:23:23,Marvin-Lind,personal_care,42.46,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,2020fc0795570a7ba0b3cac6a678b544,27.393298,-82.049137,0,Low Risk
+Allison,6011438889172900,2019-05-04 23:52:07,"Mante, Luettgen and Hackett",health_fitness,169.72,40624 Rebecca Spurs,De Witt,AR,72042,fc9b9da29af93b377035c0d619e2083c,34.387633,-91.007244,0,Low Risk
+Allison,6011438889172900,2019-05-05 02:13:37,Dickinson-Rempel,misc_pos,29.56,40624 Rebecca Spurs,De Witt,AR,72042,62929684657f0087abe1d5d8c38ea025,34.637896000000005,-91.425612,0,High Risk
+Allison,30044330818990,2019-05-05 02:50:53,Hamill-Daugherty,misc_net,22.46,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f68e40ff8bba176e12f74df1fce9ec39,25.757163,-81.35854,0,Low Risk
+Allison,6011438889172900,2019-05-05 07:26:58,Funk Group,grocery_net,71.91,40624 Rebecca Spurs,De Witt,AR,72042,8256310e10319378b642b63276c25810,33.389618,-91.207408,0,Low Risk
+Allison,6011438889172900,2019-05-05 08:06:11,Kling-Grant,grocery_net,70.08,40624 Rebecca Spurs,De Witt,AR,72042,402cb9dbbe301e2385ecbe92b3e19f27,35.268474,-90.748534,0,Low Risk
+Allison,6011438889172900,2019-05-05 08:51:49,Gutmann-Upton,misc_pos,56.82,40624 Rebecca Spurs,De Witt,AR,72042,348b097de96241eed0715d7d3bd0f33d,33.84697,-90.956427,0,High Risk
+Allison,6011438889172900,2019-05-05 09:14:13,Ortiz Group,grocery_net,22.41,40624 Rebecca Spurs,De Witt,AR,72042,1c5d563ac24b3a94708cad12380c3169,35.268124,-91.606094,0,Low Risk
+Allison,6011438889172900,2019-05-05 10:15:14,"Swaniawski, Bahringer and Ledner",grocery_net,49.56,40624 Rebecca Spurs,De Witt,AR,72042,7c3f054d0be9626448b0f7dcc0f02812,34.518531,-91.410146,0,Low Risk
+Allison,30044330818990,2019-05-05 13:00:31,"Bahringer, Schoen and Corkery",shopping_pos,39.16,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d0967a4536a8b8797a55f26eee57b621,26.429862,-81.730029,0,Low Risk
+Allison,6011438889172900,2019-05-05 13:18:27,"Mosciski, Ziemann and Farrell",shopping_net,169.91,40624 Rebecca Spurs,De Witt,AR,72042,ec4fd37eefb67a715b8246b8c193c9b8,33.640556,-90.356982,0,Low Risk
+Allison,30044330818990,2019-05-05 16:12:06,"Schoen, Nienow and Bauch",personal_care,127.37,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,167d1c992112d9f3c0b6f17eccf6f5b3,25.671441,-81.410715,0,Low Risk
+Allison,30044330818990,2019-05-05 16:18:55,Heathcote LLC,shopping_net,8.53,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,6a7f661380523362d3b58e67a540d779,27.286898,-81.704913,0,Low Risk
+Allison,6011438889172900,2019-05-05 16:59:21,Haag-Blanda,food_dining,97.77,40624 Rebecca Spurs,De Witt,AR,72042,72955a9d87ffbe33c5caaa0bdda821fd,34.359459,-90.81226,0,Low Risk
+Allison,6011438889172900,2019-05-05 17:00:12,"Romaguera, Cruickshank and Greenholt",shopping_net,160.19,40624 Rebecca Spurs,De Witt,AR,72042,077210d5ebd0a12be1f83ba0d911a327,34.751298,-91.537493,0,Low Risk
+Allison,6011438889172900,2019-05-05 17:10:56,"Turcotte, Batz and Buckridge",health_fitness,8.96,40624 Rebecca Spurs,De Witt,AR,72042,99dd94d622adc0e4b7989d01057c7efb,35.260228999999995,-91.765309,0,Low Risk
+Allison,30044330818990,2019-05-05 17:36:58,Stamm-Witting,shopping_net,2.16,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,4334813ddc5a6676b0e03bc7c0f95e37,26.465776,-82.387235,0,Low Risk
+Allison,6011438889172900,2019-05-05 17:56:57,Lubowitz-Walter,kids_pets,24.4,40624 Rebecca Spurs,De Witt,AR,72042,899608222e99d0e49e5d15b14be496d1,34.142481,-91.474029,0,Low Risk
+Allison,6011438889172900,2019-05-05 17:59:43,Stamm-Witting,shopping_net,1.71,40624 Rebecca Spurs,De Witt,AR,72042,6873529abbee47a94a389a21e8c94f2c,34.306802000000005,-91.997803,0,Low Risk
+Allison,30044330818990,2019-05-05 18:12:30,Kerluke-Abshire,shopping_net,5.59,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,1198ddcd8bfe2ee5d39388a40302966d,26.92101,-82.62769499999999,0,Low Risk
+Allison,30044330818990,2019-05-05 19:05:20,Bahringer-Streich,food_dining,19.71,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,bc8c728077f6fbc031ac2954a5bc0751,25.666528,-81.648622,0,Low Risk
+Allison,6011438889172900,2019-05-05 23:56:09,"Metz, Russel and Metz",kids_pets,30.35,40624 Rebecca Spurs,De Witt,AR,72042,c475d302d69387f83daf91ede160b262,35.250151,-90.576946,0,Low Risk
+Allison,6011438889172900,2019-05-06 00:08:30,Miller-Harris,misc_net,9.84,40624 Rebecca Spurs,De Witt,AR,72042,b84e2943610ee4d86fecd20c21faec2d,33.864678999999995,-91.70338,0,Low Risk
+Allison,30044330818990,2019-05-06 00:11:06,Conroy-Cruickshank,gas_transport,54.3,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a94c376ed86c32853cd463f2ac059293,26.289317,-82.616864,0,High Risk
+Allison,6011438889172900,2019-05-06 00:17:02,Schamberger-O'Keefe,grocery_pos,194.9,40624 Rebecca Spurs,De Witt,AR,72042,056fe883195f6cf9e7e1e3044925a89c,33.952701,-91.341787,0,Low Risk
+Allison,30044330818990,2019-05-06 00:48:32,Runolfsson and Sons,grocery_net,47.26,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,bb0cdf39d588d441cbb2d84416f8f52e,27.069967,-81.446915,0,Low Risk
+Allison,30044330818990,2019-05-06 05:47:07,Kunze Inc,grocery_pos,166.44,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,e0f7e173fefb91c77769b6f19f8877ae,26.472302000000003,-81.008156,0,Low Risk
+Allison,6011438889172900,2019-05-06 11:04:08,Hackett-Lueilwitz,grocery_pos,212.58,40624 Rebecca Spurs,De Witt,AR,72042,7bfeda6e05556b66c43c9fca89262b38,33.779944,-90.50573,0,Low Risk
+Allison,30044330818990,2019-05-06 13:12:59,Labadie LLC,personal_care,155.11,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b2d26203c28699ef6c424632aa89b22b,26.837906,-82.380179,0,Low Risk
+Allison,6011438889172900,2019-05-06 13:26:39,Waelchi-Wolf,kids_pets,17.34,40624 Rebecca Spurs,De Witt,AR,72042,05d89c346d57d9ef4c91dde5fd876274,34.247406,-90.776429,0,Low Risk
+Allison,6011438889172900,2019-05-06 16:48:23,"Nienow, Barrows and Romaguera",personal_care,3.69,40624 Rebecca Spurs,De Witt,AR,72042,e398aaee7d028b71f8e7371eb8d2f04b,33.846378,-91.230885,0,Low Risk
+Allison,6011438889172900,2019-05-06 17:40:03,"Weimann, Kuhic and Beahan",shopping_pos,6.56,40624 Rebecca Spurs,De Witt,AR,72042,a896f97be71980b0e90d972e52e5c1e4,33.922373,-91.061327,0,Low Risk
+Allison,30044330818990,2019-05-06 18:29:27,"Labadie, Treutel and Bode",shopping_net,74.08,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,479f753f9fb2753ba13f0dfd1675001e,26.390572,-81.483132,0,Low Risk
+Allison,30044330818990,2019-05-06 19:32:52,Berge-Ullrich,home,19.35,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,4a331ce1fd66e9216af81bc28fb1c7ed,27.461164,-81.239372,0,Low Risk
+Allison,6011438889172900,2019-05-06 21:22:04,Kuhn LLC,shopping_pos,44.33,40624 Rebecca Spurs,De Witt,AR,72042,92c739489575f88ecb0393b514f91cd2,33.706022,-91.892645,0,Low Risk
+Allison,30044330818990,2019-05-07 00:40:35,"Raynor, Feest and Miller",gas_transport,85.31,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,9bef2cb992a01a91c2bffa79a86d1138,26.658995,-82.182604,0,High Risk
+Allison,30044330818990,2019-05-07 01:59:07,Dickinson Ltd,misc_pos,132.86,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,4c36aa15563531af1822a03a37eb5466,27.459018,-81.658562,0,High Risk
+Allison,30044330818990,2019-05-07 03:25:26,Auer-Mosciski,grocery_pos,152.03,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,14b837a47fd3c5aa8f1db9b4250f8f76,26.891056,-80.93988900000001,0,Low Risk
+Allison,30044330818990,2019-05-07 05:23:09,Kutch and Sons,grocery_pos,192.24,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,80c4bdf833928e97608575a908f6fcbd,25.881419,-81.120728,0,Low Risk
+Allison,30044330818990,2019-05-07 22:17:27,Little Ltd,kids_pets,79.36,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b8b5cd2bd68f4f0d396ef69317f12c02,26.362998,-82.27283100000001,0,Low Risk
+Allison,30044330818990,2019-05-07 22:53:21,"Streich, Rolfson and Wilderman",kids_pets,75.87,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b3d06a03d604ddce075e2b93f3386768,26.670867,-81.487032,0,Low Risk
+Allison,30044330818990,2019-05-07 23:32:25,Pouros-Haag,shopping_pos,1.83,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,9b9035e19303d47b00bf3873b2e8a859,25.494698,-81.675128,0,Low Risk
+Allison,6011438889172900,2019-05-08 08:36:33,Kutch and Sons,grocery_pos,207.85,40624 Rebecca Spurs,De Witt,AR,72042,e104562f283b0d0070b3329723cfc071,34.533504,-92.201141,0,Low Risk
+Allison,6011438889172900,2019-05-08 15:45:58,Reichel Inc,entertainment,169.08,40624 Rebecca Spurs,De Witt,AR,72042,948cc48cc5d2aab0714f09ece90fd498,34.217946999999995,-91.618288,0,Low Risk
+Allison,30044330818990,2019-05-08 19:34:26,Nolan-Williamson,kids_pets,4.99,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c5a0a41f978f445972d3f19780f7cd9a,27.271589,-82.755762,0,Low Risk
+Allison,6011438889172900,2019-05-08 20:16:51,Block-Hauck,travel,3.14,40624 Rebecca Spurs,De Witt,AR,72042,304b28d4c382d832d85338977ec32173,34.064205,-91.715929,0,Low Risk
+Allison,6011438889172900,2019-05-08 23:36:16,Douglas-White,entertainment,260.68,40624 Rebecca Spurs,De Witt,AR,72042,7214fcf477190e939983faf1dadb0203,34.347189,-90.765811,0,Low Risk
+Allison,30044330818990,2019-05-09 12:49:38,"Windler, Goodwin and Kovacek",home,104.73,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,9cfa7f1fd975814e0779fa127977da76,26.463013,-82.80341899999999,0,Low Risk
+Allison,6011438889172900,2019-05-09 13:17:33,"Bradtke, Torp and Bahringer",personal_care,35.8,40624 Rebecca Spurs,De Witt,AR,72042,e10fe195ca557e991ffe901d55c621ba,35.097546,-91.000558,0,Low Risk
+Allison,30044330818990,2019-05-09 14:12:38,Metz-Boehm,shopping_pos,94.88,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,cefb04cc5c3707f6865f0fee2f3cdda2,26.182944,-81.53013299999999,0,Low Risk
+Allison,6011438889172900,2019-05-09 16:31:43,Upton PLC,entertainment,125.16,40624 Rebecca Spurs,De Witt,AR,72042,5b46244cecf77362bba3dd5bd28086f6,34.200533,-91.448513,0,Low Risk
+Allison,30044330818990,2019-05-09 18:20:53,Yost-Rogahn,personal_care,91.91,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,14102025b708008ad72710378ae1abe8,26.795116,-81.045078,0,Low Risk
+Allison,30044330818990,2019-05-09 19:08:19,Hills-Boyer,personal_care,42.11,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b5556bf0c6d6cf63a659ea371ccd2404,26.717592,-82.559558,0,Low Risk
+Allison,30044330818990,2019-05-09 19:54:05,"O'Connell, Botsford and Hand",home,100.75,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,39231cde5192510c8636a28f2c630cfc,27.103188,-81.963134,0,Low Risk
+Allison,30044330818990,2019-05-09 21:18:07,Ernser-Feest,home,26.45,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,445099ba74677cd3c0c08db3cc3341f2,25.673203,-82.757253,0,Low Risk
+Allison,30044330818990,2019-05-10 01:02:48,Eichmann-Russel,misc_pos,140.69,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,e6dbac1d9874141efecc215ba61e5935,26.28331,-82.649251,0,High Risk
+Allison,6011438889172900,2019-05-10 07:43:17,Wiza LLC,misc_pos,1.76,40624 Rebecca Spurs,De Witt,AR,72042,425ed14c9e616d2916df3fe981b0c976,34.892149,-92.173603,0,High Risk
+Allison,30044330818990,2019-05-10 11:43:59,Lockman Ltd,grocery_pos,184.43,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,25108b416024641c56bfd5bbb51024d7,25.675683,-82.532308,0,Low Risk
+Allison,6011438889172900,2019-05-10 12:55:56,Hermann and Sons,shopping_pos,787.49,40624 Rebecca Spurs,De Witt,AR,72042,e5cbd51f76df72271e6406bec7e236af,34.888169,-91.474615,0,Low Risk
+Allison,6011438889172900,2019-05-10 13:22:07,Gottlieb Group,kids_pets,44.22,40624 Rebecca Spurs,De Witt,AR,72042,faa3ca772717aa18a288f6fbdd9e7027,34.461219,-90.922326,0,Low Risk
+Allison,6011438889172900,2019-05-10 17:23:11,"Reichert, Rowe and Mraz",shopping_net,1.0,40624 Rebecca Spurs,De Witt,AR,72042,99eede30aa1beb5beadb4b41e397e16c,34.534403999999995,-92.100124,0,Low Risk
+Allison,30044330818990,2019-05-10 23:47:39,"Roob, Conn and Tremblay",shopping_pos,5.85,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,6dae6527fcfdc0f1eade85f7e2e70e86,25.940831,-81.89880600000001,0,Low Risk
+Allison,30044330818990,2019-05-11 11:22:10,Dickinson-Rempel,misc_pos,135.69,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,2aeff966eddd3181eec7159a5698872a,25.970523,-82.73855,0,High Risk
+Allison,30044330818990,2019-05-11 13:21:10,Morissette PLC,shopping_pos,4.57,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,165de0b7fcb9f8cb19081bbdb6019920,27.350453,-81.623348,0,Low Risk
+Allison,6011438889172900,2019-05-11 13:23:50,Parker-Kunde,personal_care,65.24,40624 Rebecca Spurs,De Witt,AR,72042,b037c65f4df7e569d745de19800f7cc7,34.324923,-92.136921,0,Low Risk
+Allison,30044330818990,2019-05-11 20:34:01,Stamm-Witting,shopping_net,81.0,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,7e32d15ed452beecac60c64973dd22c7,26.094555,-80.98015600000001,0,Low Risk
+Allison,6011438889172900,2019-05-11 20:44:15,Pouros-Haag,shopping_pos,5.61,40624 Rebecca Spurs,De Witt,AR,72042,4c85a92a455e0f56935e3b39b20fcf9f,34.844726,-92.299934,0,Low Risk
+Allison,6011438889172900,2019-05-11 23:08:01,"Weber, Thiel and Hammes",kids_pets,72.78,40624 Rebecca Spurs,De Witt,AR,72042,545e3ba5290aa326258aaf777590821b,35.264221,-91.040695,0,Low Risk
+Allison,6011438889172900,2019-05-12 00:04:27,Bradtke PLC,grocery_pos,230.9,40624 Rebecca Spurs,De Witt,AR,72042,1f1fb90dd1bd25577803c61a19548d75,34.765089,-91.617129,0,Low Risk
+Allison,30044330818990,2019-05-12 05:14:34,"Lind, Huel and McClure",gas_transport,62.21,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,5918793e16888ecd74e830b670d04953,26.304575,-81.938683,0,High Risk
+Allison,6011438889172900,2019-05-12 05:46:47,Smith-Stokes,misc_pos,3.05,40624 Rebecca Spurs,De Witt,AR,72042,63d2c3a03a75c053bf63340fa65b05e7,34.313728999999995,-91.490784,0,High Risk
+Allison,6011438889172900,2019-05-12 06:17:46,Maggio-Fahey,misc_pos,6.43,40624 Rebecca Spurs,De Witt,AR,72042,67e5f943e5fa37de1a7f0a684f450201,33.350401,-90.734297,0,High Risk
+Allison,6011438889172900,2019-05-12 06:35:49,Rodriguez Group,gas_transport,78.94,40624 Rebecca Spurs,De Witt,AR,72042,be1b07702b7671cde4cebd8adf10c9fb,35.253716,-92.137969,0,High Risk
+Allison,6011438889172900,2019-05-12 12:41:21,Dare-Marvin,entertainment,146.4,40624 Rebecca Spurs,De Witt,AR,72042,a700025fc65d6fa624607f145b5964af,34.989978,-91.546652,0,Low Risk
+Allison,6011438889172900,2019-05-12 14:59:35,"Goyette, Howell and Collier",shopping_pos,24.24,40624 Rebecca Spurs,De Witt,AR,72042,5659480bc54e4b454854e4b278c97371,34.609907,-91.906899,0,Low Risk
+Allison,6011438889172900,2019-05-12 15:25:39,Collier LLC,home,6.41,40624 Rebecca Spurs,De Witt,AR,72042,ae65ca47dad1f0dbf79bee9af75b342a,34.824119,-90.944975,0,Low Risk
+Allison,6011438889172900,2019-05-12 16:09:45,Fisher-Schowalter,shopping_net,60.72,40624 Rebecca Spurs,De Witt,AR,72042,3aa3e18c9235de4377edf9a090deb092,33.868471,-91.401815,0,Low Risk
+Allison,30044330818990,2019-05-12 17:20:16,Eichmann-Kilback,home,85.49,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,5e1658d6564ec9aafb7f8c65fe2de650,25.646428,-81.81680899999999,0,Low Risk
+Allison,6011438889172900,2019-05-12 17:46:18,Lynch Ltd,shopping_pos,103.15,40624 Rebecca Spurs,De Witt,AR,72042,b82f69f2823eff3150a7171cb050befb,33.906803000000004,-90.963011,0,Low Risk
+Allison,30044330818990,2019-05-12 18:38:41,Crooks and Sons,personal_care,45.45,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,972e93e395796b81566ff934492682aa,26.481472,-81.79224599999999,0,Low Risk
+Allison,30044330818990,2019-05-12 19:07:23,Fadel Inc,health_fitness,105.89,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,9c00ca9f2b5531965adc30f051211573,26.681414,-81.096777,0,Low Risk
+Allison,6011438889172900,2019-05-12 20:52:35,Swift PLC,kids_pets,8.26,40624 Rebecca Spurs,De Witt,AR,72042,925db6a30971da52b598218f6ff3883e,34.615843,-90.595818,0,Low Risk
+Allison,6011438889172900,2019-05-13 01:27:07,Cummings Group,grocery_net,70.34,40624 Rebecca Spurs,De Witt,AR,72042,3e28e3ce6dde9fb3cd0ebef047cbbcb1,34.403972,-90.747016,0,Low Risk
+Allison,30044330818990,2019-05-13 02:49:07,"Harris, Gusikowski and Heaney",grocery_net,56.56,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,4acd692a50ed5551deb8ed0d6d2cbbce,25.690959,-81.427763,0,Low Risk
+Allison,30044330818990,2019-05-13 03:53:43,McDermott-Rice,misc_pos,600.1,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b81f3796bf437b746f0ecd11853ace53,27.406622,-82.49560600000001,0,High Risk
+Allison,6011438889172900,2019-05-13 04:01:57,"Kovacek, Dibbert and Ondricka",grocery_pos,192.34,40624 Rebecca Spurs,De Witt,AR,72042,b19ad6102f1472b0914e8804b4925c13,34.397349,-91.686581,0,Low Risk
+Allison,30044330818990,2019-05-13 04:17:25,Bogisich Inc,grocery_pos,167.2,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a12c410640eb49c221e9a3baa7edd09e,25.526855,-82.190262,0,Low Risk
+Allison,6011438889172900,2019-05-13 10:10:07,Stiedemann Inc,misc_pos,70.77,40624 Rebecca Spurs,De Witt,AR,72042,45a8381f6fecc110a4848f3aabd9ae92,34.413906,-90.431724,0,High Risk
+Allison,30044330818990,2019-05-13 13:25:25,Jakubowski Group,food_dining,19.64,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a8c234e3d27e1f7507b25acac1a4af54,26.128445000000003,-82.562205,0,Low Risk
+Allison,6011438889172900,2019-05-13 14:10:18,Graham and Sons,health_fitness,13.4,40624 Rebecca Spurs,De Witt,AR,72042,94634071fbd83a9f9be1f14a14bc06c1,34.854191,-91.857426,0,Low Risk
+Allison,30044330818990,2019-05-13 14:31:46,Beer-Jast,kids_pets,39.92,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,1275e20c9bb7fd06391eea2634e3145b,27.29809,-81.642462,0,Low Risk
+Allison,6011438889172900,2019-05-13 16:34:06,Botsford PLC,home,34.51,40624 Rebecca Spurs,De Witt,AR,72042,ea330ad1cab5f1f4124706ec5ca81208,34.108107000000004,-92.299188,0,Low Risk
+Allison,6011438889172900,2019-05-13 17:45:23,"Schiller, Blanda and Johnson",home,20.6,40624 Rebecca Spurs,De Witt,AR,72042,1da5ee2bd303c25a08e9f12267c1497c,33.330692,-90.736811,0,Low Risk
+Allison,30044330818990,2019-05-13 18:13:00,Eichmann-Kilback,home,2.74,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,5c6c3b11560c8ebd5bb7f10fc89812c6,25.524866,-81.487511,0,Low Risk
+Allison,30044330818990,2019-05-13 20:38:12,Bins-Tillman,entertainment,85.78,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,eccd681bcbd89301ce801ef7d14965ec,26.05961,-81.133615,0,Low Risk
+Allison,30044330818990,2019-05-13 21:27:08,Skiles LLC,home,130.83,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,4064d6d411e417b2abf6076dd7e6a0f7,26.979925,-81.161185,0,Low Risk
+Allison,30044330818990,2019-05-14 00:51:43,Deckow-O'Conner,grocery_pos,219.18,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,fc8a3afead3e679a9ad0e2a60e4f0787,26.730472,-81.828485,0,Low Risk
+Allison,6011438889172900,2019-05-14 12:51:42,Kozey-Boehm,shopping_net,437.73,40624 Rebecca Spurs,De Witt,AR,72042,e02e7e630e6e5e361a1001b96479ab68,34.862829999999995,-92.155798,0,Low Risk
+Allison,30044330818990,2019-05-14 17:40:42,Kilback and Sons,entertainment,57.6,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,fd6202833dbfd98f2d5b76cb20748835,26.129187,-81.163763,0,Low Risk
+Allison,30044330818990,2019-05-14 19:26:17,Wuckert-Goldner,home,20.0,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,7323b6600716e9159a226a4a2f9d2f08,27.089014,-82.263198,0,Low Risk
+Allison,6011438889172900,2019-05-15 01:10:09,Smitham-Schiller,grocery_net,49.13,40624 Rebecca Spurs,De Witt,AR,72042,8bb73198d4d946f75b5704b29d247deb,34.379814,-90.603493,0,Low Risk
+Allison,30044330818990,2019-05-15 06:37:19,Simonis-Prohaska,misc_pos,12.0,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,2c505bb3fb50a757391f2e41a0b386c0,26.889943,-82.496849,0,High Risk
+Allison,30044330818990,2019-05-15 13:37:37,Howe PLC,entertainment,186.19,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,6da340b5477ece8549eb80b11cb0e861,26.288626,-82.011589,0,Low Risk
+Allison,30044330818990,2019-05-16 10:11:23,Stamm-Rodriguez,misc_pos,9.44,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,670698f0b0e40913dd9ff0b1961f74c6,26.188389,-81.382625,0,High Risk
+Allison,30044330818990,2019-05-16 11:05:21,Klocko LLC,misc_net,23.29,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,5d573a254653a731f167021b76e4f6e7,26.239237,-82.23776,0,Low Risk
+Allison,30044330818990,2019-05-16 12:57:48,Lind-Buckridge,entertainment,176.36,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d0af9cc9db635781a9bd3ed094809b4e,27.276282,-81.592263,0,Low Risk
+Allison,30044330818990,2019-05-16 17:45:48,Schulist Ltd,food_dining,47.77,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,ad8018814bda4a37d1cb10aa8e950f8c,27.198067,-81.83832199999999,0,Low Risk
+Allison,30044330818990,2019-05-16 20:46:57,"Lowe, Dietrich and Erdman",kids_pets,119.44,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d60ad7ad979917861c1b45c02eb14b34,25.513443,-82.659748,0,Low Risk
+Allison,6011438889172900,2019-05-16 21:44:26,Marvin-Lind,personal_care,2.05,40624 Rebecca Spurs,De Witt,AR,72042,ca94ff00a160551f3f348368ca8c2bea,34.599007,-90.730814,0,Low Risk
+Allison,30044330818990,2019-05-17 03:00:59,Christiansen-Gusikowski,misc_pos,40.94,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,27b0a3be7bfa608f0e55e0ad9d2291db,25.741298,-81.353236,0,High Risk
+Allison,30044330818990,2019-05-17 15:16:09,Yost-Rogahn,personal_care,37.5,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,36b6fbbc04ab5edd05f90eb32f7814a7,27.446551,-81.48612800000001,0,Low Risk
+Allison,6011438889172900,2019-05-17 16:37:37,"Ruecker, Beer and Collier",shopping_net,8.53,40624 Rebecca Spurs,De Witt,AR,72042,70a1d6e003d8a50e7b4dc8b5027ad53e,34.348726,-91.893004,0,Low Risk
+Allison,6011438889172900,2019-05-17 21:33:56,White and Sons,home,182.42,40624 Rebecca Spurs,De Witt,AR,72042,d8bce87a979483e7e79b4adbea17d0eb,35.033522999999995,-90.4035,0,Low Risk
+Allison,6011438889172900,2019-05-18 10:18:41,Zemlak Group,misc_net,3.05,40624 Rebecca Spurs,De Witt,AR,72042,30fede16536569be6600bb693909c76e,34.77153,-90.650098,0,Low Risk
+Allison,6011438889172900,2019-05-18 13:37:37,Parker-Kunde,personal_care,29.21,40624 Rebecca Spurs,De Witt,AR,72042,ff573589de5bfeb3e1b6f539f3e00c28,35.003871999999994,-90.996111,0,Low Risk
+Allison,6011438889172900,2019-05-18 18:09:57,Jast-McDermott,shopping_pos,4.43,40624 Rebecca Spurs,De Witt,AR,72042,70f1a5ef02e9705a077e14e5ef779146,34.789471,-90.415144,0,Low Risk
+Allison,30044330818990,2019-05-18 19:17:10,"McDermott, Osinski and Morar",home,22.3,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f2ccbb8c6a30af3e129be6fa3dee27b6,25.845214,-82.295342,0,Low Risk
+Allison,30044330818990,2019-05-18 20:38:38,Bogisich-Weimann,kids_pets,67.16,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b75476dfe6a250466d0b15956a1f0483,26.232176000000003,-82.012576,0,Low Risk
+Allison,30044330818990,2019-05-18 22:07:08,"Stanton, Jakubowski and Baumbach",shopping_net,12.07,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,0900c3cd115a6ff4fe289900cb293652,26.201539,-82.446602,0,Low Risk
+Allison,30044330818990,2019-05-18 22:41:09,"Moore, Williamson and Emmerich",home,25.88,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,6b0aedc3d3bb4c1b3ee3ad13af932108,26.538048,-81.974986,0,Low Risk
+Allison,30044330818990,2019-05-18 22:41:35,"Metz, Russel and Metz",kids_pets,14.41,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,7036e6d161903d1a01a5a50f09d33040,26.461968,-81.668406,0,Low Risk
+Allison,6011438889172900,2019-05-18 23:22:45,Abernathy and Sons,food_dining,47.99,40624 Rebecca Spurs,De Witt,AR,72042,0c661f89d884dcfce97862ff223320e8,34.737274,-91.553191,0,Low Risk
+Allison,6011438889172900,2019-05-19 02:45:49,Kuhn LLC,misc_net,128.77,40624 Rebecca Spurs,De Witt,AR,72042,73618cbfc2af66f639e930af00bfde7a,33.419527,-91.263713,0,Low Risk
+Allison,6011438889172900,2019-05-19 05:43:52,Cummerata-Jones,gas_transport,74.11,40624 Rebecca Spurs,De Witt,AR,72042,cfb9de6ee1d708db0033a533106438bf,35.093595,-92.1434,0,High Risk
+Allison,6011438889172900,2019-05-19 06:41:01,Stiedemann Inc,misc_pos,1.75,40624 Rebecca Spurs,De Witt,AR,72042,faf5d1d63d8cab2c7d516ee77c5b11e3,34.937632,-92.256743,0,High Risk
+Allison,6011438889172900,2019-05-19 09:11:36,"Lehner, Mosciski and King",misc_net,23.43,40624 Rebecca Spurs,De Witt,AR,72042,234590c82b9cd2bf68ebcae68520943b,34.304903,-91.072424,0,Low Risk
+Allison,6011438889172900,2019-05-19 13:27:25,Hammes-Beatty,kids_pets,27.96,40624 Rebecca Spurs,De Witt,AR,72042,de3ea1e6b4c9a2294bb6c9dd48a5eda2,34.449798,-90.495175,0,Low Risk
+Allison,6011438889172900,2019-05-19 16:28:32,"Lesch, D'Amore and Brown",food_dining,25.35,40624 Rebecca Spurs,De Witt,AR,72042,27527fc9f92d8fb95285f4b161390b76,34.563084,-92.224307,0,Low Risk
+Allison,30044330818990,2019-05-19 17:43:19,Brown-Greenholt,entertainment,83.27,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,5cc7515264d349f1c251623853621c6d,26.015235,-81.366066,0,Low Risk
+Allison,30044330818990,2019-05-19 18:58:37,"Yost, Schamberger and Windler",kids_pets,175.64,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,59e5a60d24c9fc61f7360a387914aa36,26.802061,-80.89274,0,Low Risk
+Allison,30044330818990,2019-05-19 20:01:20,Hudson-Grady,shopping_pos,624.3,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b605d517160d37a4c9407bdac42c3bc3,26.997452000000003,-81.70630600000001,0,Low Risk
+Allison,6011438889172900,2019-05-19 20:42:03,Jast-McDermott,shopping_pos,759.78,40624 Rebecca Spurs,De Witt,AR,72042,e048ffe1e33ac8eaf368f2a917606491,35.247789000000004,-91.569917,0,Low Risk
+Allison,6011438889172900,2019-05-19 21:13:37,Schoen Ltd,kids_pets,88.21,40624 Rebecca Spurs,De Witt,AR,72042,a468f75c98c4391fe30fe9232a2003aa,35.16713,-90.77588,0,Low Risk
+Allison,30044330818990,2019-05-19 21:25:23,Nader-Maggio,personal_care,40.25,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,bcdba8a66fce9b6be8d2cbe3aacb1d5b,25.706288,-81.154838,0,Low Risk
+Allison,30044330818990,2019-05-19 21:38:30,"Langosh, Wintheiser and Hyatt",food_dining,70.7,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,ac03c94c8f44d798eda0f4bbfc2c9488,27.102333,-81.839821,0,Low Risk
+Allison,30044330818990,2019-05-19 21:58:07,Bernier and Sons,kids_pets,23.01,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,536bb03687599f9af9d468bdf536559f,27.080547,-82.092854,0,Low Risk
+Allison,30044330818990,2019-05-19 23:02:11,Abbott-Steuber,personal_care,48.81,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,3696543c7524b5af351e4a72eb5b0219,26.67498,-82.103998,0,Low Risk
+Allison,6011438889172900,2019-05-20 01:02:38,"Langworth, Boehm and Gulgowski",shopping_net,909.24,40624 Rebecca Spurs,De Witt,AR,72042,af8e52076ff3749bddc72bb2f9f6e86b,34.850095,-92.234714,1,Low Risk
+Allison,6011438889172900,2019-05-20 01:02:54,"Hoppe, Harris and Bednar",entertainment,449.67,40624 Rebecca Spurs,De Witt,AR,72042,7552b16b2d3db1752269a96148af5fc6,33.327923,-91.661265,1,Low Risk
+Allison,6011438889172900,2019-05-20 01:18:13,"Hayes, Marquardt and Dibbert",misc_net,850.47,40624 Rebecca Spurs,De Witt,AR,72042,2a0c2ef365a20b965321238c64d36494,34.92158,-92.282132,1,Low Risk
+Allison,6011438889172900,2019-05-20 01:29:29,"Altenwerth, Cartwright and Koss",shopping_net,972.82,40624 Rebecca Spurs,De Witt,AR,72042,a6da99910c5e6cc884536a833e0dc95c,34.156813,-90.408773,1,Low Risk
+Allison,6011438889172900,2019-05-20 02:41:43,"Yost, Block and Koepp",misc_pos,7.52,40624 Rebecca Spurs,De Witt,AR,72042,182c9e0c75282b116c4b0103ffc3a521,34.577799,-91.379526,1,High Risk
+Allison,6011438889172900,2019-05-20 02:48:37,"Altenwerth, Cartwright and Koss",shopping_net,958.33,40624 Rebecca Spurs,De Witt,AR,72042,d7a5aa3da85d2fdcb535dde2ce4f543c,34.516845,-91.385451,1,Low Risk
+Allison,6011438889172900,2019-05-20 03:49:03,Ankunding LLC,shopping_net,1025.83,40624 Rebecca Spurs,De Witt,AR,72042,da0f3cef8d7708a1a130d425b4b4e237,33.797864000000004,-92.228039,1,Low Risk
+Allison,30044330818990,2019-05-20 05:29:54,Kuhn LLC,misc_net,6.82,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,5b76c7deb5f7939f0c7820bcbeb18d70,26.045073,-81.166415,0,Low Risk
+Allison,30044330818990,2019-05-20 15:29:25,Turner and Sons,shopping_pos,8.39,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,030e293276f7f080da16b88aacdfac81,25.98926,-82.346582,0,Low Risk
+Allison,6011438889172900,2019-05-20 17:27:08,Rau-Grant,kids_pets,19.82,40624 Rebecca Spurs,De Witt,AR,72042,6a3cf3be6609fcf15fee453881198ba7,34.061912,-91.073377,1,Low Risk
+Allison,6011438889172900,2019-05-20 22:03:30,Abernathy and Sons,food_dining,126.96,40624 Rebecca Spurs,De Witt,AR,72042,1ca48c31512f09368dbad57a87ba5bca,34.021363,-91.823343,1,Low Risk
+Allison,6011438889172900,2019-05-20 23:14:54,"Lowe, Dietrich and Erdman",kids_pets,24.14,40624 Rebecca Spurs,De Witt,AR,72042,bc0cf43fd734d3c011f6ef029ed94d59,34.412382,-91.544078,1,Low Risk
+Allison,6011438889172900,2019-05-21 02:44:10,Vandervort-Funk,grocery_pos,371.7,40624 Rebecca Spurs,De Witt,AR,72042,c62e51be3b21baaa5bea85a84d784e27,33.890441,-92.229934,1,Low Risk
+Allison,6011438889172900,2019-05-21 04:15:06,Kling-Grant,grocery_net,14.43,40624 Rebecca Spurs,De Witt,AR,72042,a04d3e26489f4f25647cb8886b3d9408,34.384624,-91.177773,1,Low Risk
+Allison,6011438889172900,2019-05-21 23:40:29,Abbott-Steuber,personal_care,20.17,40624 Rebecca Spurs,De Witt,AR,72042,7ee7d688375a880b732e1054346cd535,34.678448,-90.498247,1,Low Risk
+Allison,6011438889172900,2019-05-21 23:40:42,Watsica LLC,personal_care,22.51,40624 Rebecca Spurs,De Witt,AR,72042,73fd7f644dc3f6eed6a20b452faa3a4a,33.744638,-91.781429,1,Low Risk
+Allison,6011438889172900,2019-05-22 13:15:42,Wilkinson PLC,kids_pets,77.12,40624 Rebecca Spurs,De Witt,AR,72042,c884d25bd4ea8b24c80f0dedb189dc45,34.434262,-90.754722,0,Low Risk
+Allison,30044330818990,2019-05-22 14:23:42,Abernathy and Sons,food_dining,8.07,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,7ff0db060c62ae5d8653117581a638a7,25.88293,-82.568792,0,Low Risk
+Allison,30044330818990,2019-05-22 14:28:56,Kulas Group,health_fitness,60.46,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,776c2ab500e3750133696d559e03c2d0,26.154316,-81.29151800000001,0,Low Risk
+Allison,30044330818990,2019-05-22 14:40:15,Stoltenberg-Beatty,shopping_pos,3.13,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,7c371f3afbb81568f49ba6af79f08d37,26.858348,-81.05359200000001,0,Low Risk
+Allison,30044330818990,2019-05-22 17:24:00,Windler LLC,kids_pets,73.69,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b8167129f9328679a7080057eaa65e9a,26.962393,-81.447423,0,Low Risk
+Allison,30044330818990,2019-05-23 06:41:49,Wolf Inc,grocery_pos,207.69,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,341da01a445387b2c5ba613437461af0,25.941398,-81.83152199999999,0,Low Risk
+Allison,6011438889172900,2019-05-23 13:27:08,"Mante, Luettgen and Hackett",health_fitness,91.59,40624 Rebecca Spurs,De Witt,AR,72042,349873c7eca7759b6d7764832264ed81,34.762266,-91.510881,0,Low Risk
+Allison,30044330818990,2019-05-23 14:46:01,"McCullough, Hudson and Schuster",food_dining,48.61,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,3a078431aa69732d1a3b8faab1954715,25.884464,-82.657893,0,Low Risk
+Allison,30044330818990,2019-05-23 20:03:44,Reichel LLC,personal_care,12.45,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,79422f9d60b048597b480a2f6d3c3f22,26.196103,-82.553876,0,Low Risk
+Allison,30044330818990,2019-05-24 05:30:38,Zemlak Group,misc_net,22.23,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,69d45dd938772759e9b7808bf1d38d49,25.707113,-82.609832,0,Low Risk
+Allison,30044330818990,2019-05-24 06:05:38,Stracke-Lemke,grocery_pos,205.04,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,8c658aaad55f63c9972adbedd73065ff,25.93268,-81.33697,0,Low Risk
+Allison,30044330818990,2019-05-24 13:56:43,Langworth LLC,personal_care,51.4,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a28ba2ce069e367fbab85045e1da67a8,25.739473,-82.087928,0,Low Risk
+Allison,6011438889172900,2019-05-24 19:11:28,Yost-Rogahn,personal_care,76.42,40624 Rebecca Spurs,De Witt,AR,72042,be2cea6f7436c8efc7284ed3efea5b43,33.797358,-91.089305,0,Low Risk
+Allison,30044330818990,2019-05-24 20:09:41,Kihn-Fritsch,food_dining,118.51,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b7b95601241f3179536065af8a9c1ccc,27.312149,-80.97018299999999,0,Low Risk
+Allison,30044330818990,2019-05-24 22:45:09,Conroy Ltd,shopping_pos,1.72,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,e73d01d6d4b07a139eb707176b3ec974,26.037956,-82.745531,0,Low Risk
+Allison,6011438889172900,2019-05-25 00:22:00,Rau and Sons,grocery_pos,192.24,40624 Rebecca Spurs,De Witt,AR,72042,c14c9618dc669933ebaf81c72499802c,34.110826,-92.012119,0,Low Risk
+Allison,6011438889172900,2019-05-25 01:22:22,McGlynn-Jaskolski,misc_pos,59.09,40624 Rebecca Spurs,De Witt,AR,72042,0ca33f6198742de1c67cac59b8c7035b,35.242455,-91.997732,0,High Risk
+Allison,6011438889172900,2019-05-25 07:42:59,Bradtke PLC,grocery_pos,202.09,40624 Rebecca Spurs,De Witt,AR,72042,bd11ce2acb15b1f3354c8ba84ac405d0,35.141968,-90.74393,0,Low Risk
+Allison,6011438889172900,2019-05-25 07:44:49,Spinka-Welch,grocery_net,41.42,40624 Rebecca Spurs,De Witt,AR,72042,5d39afb73cd6a742e89e8a65ad66e375,33.828293,-92.182851,0,Low Risk
+Allison,6011438889172900,2019-05-25 08:17:16,Barton Inc,grocery_pos,210.6,40624 Rebecca Spurs,De Witt,AR,72042,a21f4112ecb54de1f6a3dd416133cad0,33.923287,-91.233969,0,Low Risk
+Allison,6011438889172900,2019-05-25 11:17:40,"Moore, Dibbert and Koepp",misc_net,6.03,40624 Rebecca Spurs,De Witt,AR,72042,c3757312ccc9e3a669b06886fa149e58,34.087734000000005,-92.28787,0,Low Risk
+Allison,6011438889172900,2019-05-25 12:12:11,Hermann and Sons,shopping_pos,1.42,40624 Rebecca Spurs,De Witt,AR,72042,492b8544e584e6001eddfe69ed37bfea,33.891618,-92.024655,0,Low Risk
+Allison,6011438889172900,2019-05-25 12:30:13,Mohr Inc,shopping_pos,242.83,40624 Rebecca Spurs,De Witt,AR,72042,ac8e0dcf60c97b7f8daddc2911efe631,33.933816,-92.02108,0,Low Risk
+Allison,30044330818990,2019-05-25 13:50:20,"Kuhic, Bins and Pfeffer",shopping_net,33.5,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,420a8fa98a41ba59603b8558fc5bb012,27.273665,-82.63703199999999,0,Low Risk
+Allison,30044330818990,2019-05-25 15:59:38,"Romaguera, Wehner and Tromp",kids_pets,21.28,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,685ff52bc7c8117715b422ca7aa2d536,25.846583,-82.76097299999999,0,Low Risk
+Allison,30044330818990,2019-05-25 20:56:23,"Nienow, Barrows and Romaguera",personal_care,43.61,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,32f75ea88e2e0249c2b7152a77df88be,26.132149,-81.009338,0,Low Risk
+Allison,30044330818990,2019-05-25 21:35:55,Kuhn LLC,shopping_pos,185.6,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,301597e48174e7a001e57237ceedc36a,26.007024,-81.698231,0,Low Risk
+Allison,30044330818990,2019-05-25 22:24:35,Quitzon-Goyette,home,12.5,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c9850697cf3cab6e2ac1323915ecc2b3,26.793311,-81.871636,0,Low Risk
+Allison,30044330818990,2019-05-25 23:17:45,Fahey Inc,kids_pets,92.27,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,bc32b33ed0d1c8a9098d7cb4c7b5fa35,26.519913,-80.83152199999999,0,Low Risk
+Allison,30044330818990,2019-05-26 01:58:07,Bednar Group,misc_net,562.62,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f860fa477ec5903d2cac7abdac1e82c2,26.341428000000004,-82.06777,0,Low Risk
+Allison,6011438889172900,2019-05-26 03:07:09,Cummerata-Jones,gas_transport,55.23,40624 Rebecca Spurs,De Witt,AR,72042,e2ae7e6c627efe483ed2b755272801fb,35.223586,-91.799502,0,High Risk
+Allison,30044330818990,2019-05-26 05:17:52,Harber Inc,gas_transport,95.26,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,eb7deeeb50274c956fb5f09d72455486,26.445924,-82.03452800000001,0,High Risk
+Allison,6011438889172900,2019-05-26 05:47:18,Roob LLC,grocery_net,33.27,40624 Rebecca Spurs,De Witt,AR,72042,dff712dcdbe31b6af983a33f3fef99d8,35.209853,-90.996933,0,Low Risk
+Allison,30044330818990,2019-05-26 10:33:54,Strosin-Cruickshank,grocery_pos,167.77,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,76ed529665d714963f7637330970a1ac,26.353918,-81.44671600000001,0,Low Risk
+Allison,30044330818990,2019-05-26 10:48:59,Wuckert-Walter,grocery_net,73.0,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c6bbcd6d857fd1a768b744ef390e0238,26.296538,-82.106324,0,Low Risk
+Allison,30044330818990,2019-05-26 11:08:38,Roberts-Beahan,misc_pos,5.63,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,259ffd4f1c2c3d0af2c328b5e97fa0c0,27.088262,-81.146136,0,High Risk
+Allison,30044330818990,2019-05-26 12:09:24,Connelly-Carter,home,76.91,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,0f1d9b9897ca4c80da446a514570ef77,25.996272,-82.124608,0,Low Risk
+Allison,6011438889172900,2019-05-26 12:13:26,"Okuneva, Schneider and Rau",shopping_pos,26.58,40624 Rebecca Spurs,De Witt,AR,72042,26763d2b49505fcd67c666228da4c00f,34.533018,-90.556575,0,Low Risk
+Allison,30044330818990,2019-05-26 12:23:02,"Mante, Luettgen and Hackett",health_fitness,153.05,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b2a6726438b020c79290b31a3bd131f1,26.240938,-81.659406,0,Low Risk
+Allison,6011438889172900,2019-05-26 12:38:48,Prosacco LLC,personal_care,106.29,40624 Rebecca Spurs,De Witt,AR,72042,024e424e4dba793edee4d0857c0ceb92,34.865615000000005,-91.939662,0,Low Risk
+Allison,30044330818990,2019-05-26 14:21:02,Wilkinson LLC,personal_care,55.68,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,3ecdcc0f26609def5faccd9ae1ad5fd6,25.84646,-80.814215,0,Low Risk
+Allison,30044330818990,2019-05-26 14:39:24,Mohr Inc,shopping_pos,46.14,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c62ee0e8e53e72bd7763d346b569ee6c,25.672808,-82.257888,0,Low Risk
+Allison,6011438889172900,2019-05-26 16:46:32,Fisher-Schowalter,shopping_net,38.42,40624 Rebecca Spurs,De Witt,AR,72042,23280110f932f758bb1ba6210d7265d3,33.799429,-91.836445,0,Low Risk
+Allison,30044330818990,2019-05-26 17:56:15,Haag-Blanda,food_dining,77.57,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b4e457fd73703b5eb15f00ae6a63c8ee,26.363985,-82.47570400000001,0,Low Risk
+Allison,6011438889172900,2019-05-26 18:43:57,"Okuneva, Schneider and Rau",shopping_pos,5.49,40624 Rebecca Spurs,De Witt,AR,72042,2bdf5e4ea725cafab78876766b09c1c8,34.762474,-90.487917,0,Low Risk
+Allison,30044330818990,2019-05-26 20:49:40,Yost-Rogahn,personal_care,27.51,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a094a95f3c9985b3f86894339342e755,27.199732,-81.804589,0,Low Risk
+Allison,6011438889172900,2019-05-26 20:49:44,"Quitzon, Green and Bashirian",shopping_pos,322.42,40624 Rebecca Spurs,De Witt,AR,72042,081e6646ad7e1b95d922b9eb57fac016,33.997419,-91.038556,0,Low Risk
+Allison,6011438889172900,2019-05-26 21:55:22,Lubowitz-Walter,kids_pets,27.51,40624 Rebecca Spurs,De Witt,AR,72042,4f0766077d9e924f48880a1683cb928d,35.094674,-91.775256,0,Low Risk
+Allison,6011438889172900,2019-05-26 23:11:32,Kilback and Sons,entertainment,123.17,40624 Rebecca Spurs,De Witt,AR,72042,95a1299a268909ab5d4e318768514cb4,33.889795,-91.571409,0,Low Risk
+Allison,6011438889172900,2019-05-26 23:42:03,Hilpert-Conroy,kids_pets,15.95,40624 Rebecca Spurs,De Witt,AR,72042,c17f4f586a24f77d58d8d608961b1bb0,34.086259000000005,-92.288482,0,Low Risk
+Allison,6011438889172900,2019-05-27 00:02:50,"Rowe, Batz and Goodwin",grocery_pos,194.72,40624 Rebecca Spurs,De Witt,AR,72042,acef0bc13a70773a694a56661111129d,33.818576,-90.699999,0,Low Risk
+Allison,30044330818990,2019-05-27 03:38:48,Spencer-Runolfsson,misc_pos,40.59,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,4afd5ed0d75c2eb7a9649d5581d69813,26.956884,-82.03143,0,High Risk
+Allison,30044330818990,2019-05-27 05:44:53,"Terry, Johns and Bins",misc_pos,87.64,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,84cd093f6e77e360e06b7834646311df,26.179482,-81.956215,0,High Risk
+Allison,6011438889172900,2019-05-27 07:25:23,Harber Inc,gas_transport,107.83,40624 Rebecca Spurs,De Witt,AR,72042,c6347d250a80d15d64ed4db8e7c9aaf3,35.101129,-91.982293,0,High Risk
+Allison,6011438889172900,2019-05-27 08:45:31,"Huel, Hammes and Witting",grocery_pos,215.65,40624 Rebecca Spurs,De Witt,AR,72042,90198bc813e05b86ac9a621fea0396ce,34.940148,-91.134507,0,Low Risk
+Allison,6011438889172900,2019-05-27 09:32:55,Friesen-Stamm,gas_transport,77.15,40624 Rebecca Spurs,De Witt,AR,72042,9bd5555c606987ca4facfb4e8e22483e,34.127921,-91.008646,0,High Risk
+Allison,30044330818990,2019-05-27 14:35:56,Kihn-Schuster,food_dining,17.43,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,aaf2f1f305f61a63ffa7b1012c1b2b46,26.900632,-81.028954,0,Low Risk
+Allison,6011438889172900,2019-05-27 14:39:35,Nader-Maggio,personal_care,6.24,40624 Rebecca Spurs,De Witt,AR,72042,9a7b31d5ef3089fef3bd5d6782091ed9,35.108918,-91.962633,0,Low Risk
+Allison,30044330818990,2019-05-27 15:10:19,"Weimann, Kuhic and Beahan",shopping_pos,655.67,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,57a91721d2f56fe273b8c504f6b95e98,26.666162,-82.717163,0,Low Risk
+Allison,30044330818990,2019-05-27 15:26:26,Fadel-Hilpert,health_fitness,40.71,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,0bec50dadf461ecfe1008affaf650c00,25.484005,-82.658874,0,Low Risk
+Allison,30044330818990,2019-05-27 15:58:25,Ernser-Feest,home,142.83,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,cba4b486ae5139dd37e7d23f597624a6,25.532685,-81.667978,0,Low Risk
+Allison,6011438889172900,2019-05-27 16:57:43,Conroy-Emard,food_dining,177.05,40624 Rebecca Spurs,De Witt,AR,72042,754d0a66b17a33bcc6b58cdc262c759e,34.38708,-91.437824,0,Low Risk
+Allison,30044330818990,2019-05-27 17:38:17,"Walter, Hettinger and Kessler",personal_care,25.79,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d18fbdca31ff484e3845a27614a62567,25.769817,-80.838162,0,Low Risk
+Allison,6011438889172900,2019-05-27 17:42:38,Torphy-Kertzmann,health_fitness,20.12,40624 Rebecca Spurs,De Witt,AR,72042,7a8589cff263335eab35500535069d4f,34.466974,-90.954994,0,Low Risk
+Allison,30044330818990,2019-05-27 18:22:12,"Dare, Casper and Bartoletti",kids_pets,2.55,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,4a87fb6c66e650ae4a3831ad6560d550,26.914486,-81.501014,0,Low Risk
+Allison,6011438889172900,2019-05-27 18:55:30,Shields-Wunsch,health_fitness,65.37,40624 Rebecca Spurs,De Witt,AR,72042,ee697044547244139a445cdde55dcb19,33.425446,-91.151713,0,Low Risk
+Allison,6011438889172900,2019-05-27 19:15:45,Bashirian Group,shopping_net,32.3,40624 Rebecca Spurs,De Witt,AR,72042,a4ea0febff30dbd5ddc249d159a47f38,35.103596,-91.099689,0,Low Risk
+Allison,30044330818990,2019-05-27 19:26:16,"Turner, Ziemann and Lehner",food_dining,41.12,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,bb81240022b18d9e304128d7a65b1a5b,26.213581,-82.659811,0,Low Risk
+Allison,30044330818990,2019-05-27 19:32:42,Friesen Ltd,health_fitness,20.58,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,54f84a2934a6836753f2b4f589849d52,26.614369,-82.01783499999999,0,Low Risk
+Allison,6011438889172900,2019-05-27 20:19:57,Jacobi and Sons,shopping_pos,303.67,40624 Rebecca Spurs,De Witt,AR,72042,9f89ba4b38259c9464fc2074ec902f4d,35.127295000000004,-91.497452,0,Low Risk
+Allison,30044330818990,2019-05-27 20:26:57,"Fadel, Mertz and Rippin",entertainment,77.29,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b03d390bb6b3da6648d5b40dbaf9770b,26.409843,-81.263681,0,Low Risk
+Allison,6011438889172900,2019-05-27 21:29:23,Bernier and Sons,kids_pets,167.42,40624 Rebecca Spurs,De Witt,AR,72042,b385065a8e72cbef9a510993f9ab19d7,33.838487,-92.090197,0,Low Risk
+Allison,30044330818990,2019-05-27 22:10:44,Schuppe-Schuppe,food_dining,141.59,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,020b89c7417ba3afaf71da9b128b9d78,26.506387,-80.976831,0,Low Risk
+Allison,6011438889172900,2019-05-27 23:38:47,Cormier LLC,shopping_net,3.65,40624 Rebecca Spurs,De Witt,AR,72042,3ab235a4897073ab7d6fbce1b354375c,34.813812,-90.579241,0,Low Risk
+Allison,30044330818990,2019-05-28 01:46:56,Rowe-Vandervort,grocery_net,57.54,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,9edea28dff87d25ae9efd2f37ddc143c,27.278022,-82.373576,0,Low Risk
+Allison,6011438889172900,2019-05-28 10:44:28,Bartoletti-Wunsch,gas_transport,69.21,40624 Rebecca Spurs,De Witt,AR,72042,40f873b96e04fbbe57e06f5fc2c7998f,33.668587,-90.893295,0,High Risk
+Allison,6011438889172900,2019-05-28 10:56:37,"Mosciski, Gislason and Mertz",grocery_pos,171.12,40624 Rebecca Spurs,De Witt,AR,72042,3d81dd80b939fa688cc85cbe9c0d367e,33.612189,-91.157697,0,Low Risk
+Allison,6011438889172900,2019-05-28 13:42:30,"Swaniawski, Lowe and Robel",shopping_pos,13.42,40624 Rebecca Spurs,De Witt,AR,72042,de120a4405f118f137fcdefee2973376,33.892228,-90.912819,0,Low Risk
+Allison,30044330818990,2019-05-28 13:54:51,"Baumbach, Feeney and Morar",shopping_net,19.68,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,13885785cdbccfdff7ea2b9bf3c89259,26.480131,-82.082729,0,Low Risk
+Allison,6011438889172900,2019-05-28 14:57:16,Terry-Huel,shopping_net,137.54,40624 Rebecca Spurs,De Witt,AR,72042,744af72775e085a737a7433592e1fdd6,34.95511,-91.138826,0,Low Risk
+Allison,30044330818990,2019-05-28 17:54:20,"Altenwerth, Cartwright and Koss",shopping_net,29.33,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,477c03b9c6bbb3be147a73dbac8a068e,27.022368,-81.087901,0,Low Risk
+Allison,6011438889172900,2019-05-28 18:19:44,Johns Inc,entertainment,92.67,40624 Rebecca Spurs,De Witt,AR,72042,427daa57f606bfe98e55f39f44a2ff20,34.890553999999995,-91.418785,0,Low Risk
+Allison,30044330818990,2019-05-28 21:36:24,Bednar PLC,kids_pets,60.8,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b62e45ed3755afec59a5c048b429b1b9,26.758839,-81.854923,0,Low Risk
+Allison,6011438889172900,2019-05-29 07:44:38,"Kohler, Lindgren and Koelpin",grocery_net,51.12,40624 Rebecca Spurs,De Witt,AR,72042,11801e45e1118a16af54de0a602b12c6,33.845206,-91.507983,0,Low Risk
+Allison,30044330818990,2019-05-29 11:36:08,Schmitt Ltd,misc_net,56.04,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,9fb07cdd5c7e242323b827d5eec0c677,27.29791,-82.403798,0,Low Risk
+Allison,6011438889172900,2019-05-29 13:29:05,Baumbach Ltd,personal_care,13.08,40624 Rebecca Spurs,De Witt,AR,72042,c6c836b2c05450bbe7cc3980595d3ee6,35.157798,-91.524143,0,Low Risk
+Allison,6011438889172900,2019-05-29 14:07:11,Stamm-Witting,shopping_net,7.47,40624 Rebecca Spurs,De Witt,AR,72042,5e2eefb967454f03e7c85da82e65250d,34.100484,-92.309014,0,Low Risk
+Allison,30044330818990,2019-05-29 21:22:06,Daugherty LLC,kids_pets,116.6,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f15ad03a710e62b21a0399ea59b4f8a9,25.891306,-81.907923,0,Low Risk
+Allison,6011438889172900,2019-05-30 02:58:07,Lockman Ltd,grocery_pos,189.9,40624 Rebecca Spurs,De Witt,AR,72042,448c22f3e9697cfa8e2f32af77c0671a,34.263045,-90.973212,0,Low Risk
+Allison,6011438889172900,2019-05-30 03:21:42,Doyle Ltd,grocery_pos,229.4,40624 Rebecca Spurs,De Witt,AR,72042,1de81846d6e6f9e08e6a568aa33edae7,35.113964,-90.593705,0,Low Risk
+Allison,6011438889172900,2019-05-30 03:41:20,"Monahan, Bogisich and Ledner",misc_pos,47.73,40624 Rebecca Spurs,De Witt,AR,72042,18b4e94704598b2d9f908bbcb19fb52f,34.576584999999994,-91.159704,0,High Risk
+Allison,30044330818990,2019-05-30 06:53:48,Trantow PLC,grocery_net,41.32,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,12b94660213894acf7db6c44d32f0c25,27.088549,-82.15716,0,Low Risk
+Allison,6011438889172900,2019-05-30 08:29:48,"Casper, Hand and Zulauf",grocery_pos,200.73,40624 Rebecca Spurs,De Witt,AR,72042,a6da71997a3dcd866479b7450a2b7146,34.258408,-91.935555,0,Low Risk
+Allison,6011438889172900,2019-05-30 10:51:38,"Olson, Becker and Koch",gas_transport,49.33,40624 Rebecca Spurs,De Witt,AR,72042,031f1aee57a4c7c4d253ff831753e0af,35.091159999999995,-91.397647,0,High Risk
+Allison,30044330818990,2019-05-30 11:18:05,Funk Group,grocery_net,56.11,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f5e82315fa42bde34aedc39df32e1a0a,25.878554,-81.75030500000001,0,Low Risk
+Allison,30044330818990,2019-05-30 15:06:01,Schulist Ltd,food_dining,72.83,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a07e7fa531a16cd58146c44053ba96b1,27.138535,-82.31853100000001,0,Low Risk
+Allison,6011438889172900,2019-05-30 20:55:24,"Hyatt, Russel and Gleichner",health_fitness,50.85,40624 Rebecca Spurs,De Witt,AR,72042,b8369020d8c73e6f3776d4eebacaaca1,33.83897,-90.662966,0,Low Risk
+Allison,6011438889172900,2019-05-30 22:41:56,Kris-Padberg,shopping_pos,27.38,40624 Rebecca Spurs,De Witt,AR,72042,582f3718582139f56a64ca3939b78928,35.103835,-91.562534,0,Low Risk
+Allison,6011438889172900,2019-05-30 22:57:52,Jerde-Hermann,travel,8.97,40624 Rebecca Spurs,De Witt,AR,72042,e1bc3e7e3282e121b3c051649ad60ea1,34.939412,-91.966066,0,Low Risk
+Allison,6011438889172900,2019-05-31 01:35:56,"Stroman, Hudson and Erdman",gas_transport,86.18,40624 Rebecca Spurs,De Witt,AR,72042,318bc71b27b274267fbab9bbdd899e09,33.549476,-92.212398,0,High Risk
+Allison,30044330818990,2019-05-31 15:23:51,Breitenberg-Hermiston,kids_pets,78.67,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b2ea3f99f36e32e7b888ac0a259259f1,26.818407,-82.26493599999999,0,Low Risk
+Allison,6011438889172900,2019-05-31 16:12:37,Morissette LLC,entertainment,155.7,40624 Rebecca Spurs,De Witt,AR,72042,a2d24114934a4e065af3e15120c75a5e,33.586278,-91.835778,0,Low Risk
+Allison,30044330818990,2019-05-31 17:38:24,"Bahringer, Bergnaum and Quitzon",home,34.82,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,6c2b5075a9cf741b7a8f12e293721d17,27.340184000000004,-81.96434599999999,0,Low Risk
+Allison,30044330818990,2019-05-31 20:43:30,Lynch-Mohr,travel,3.08,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,179bfc6d7de7e3351c5b4f6b64e19e1e,27.267892,-81.400515,0,Low Risk
+Allison,30044330818990,2019-05-31 21:03:49,Rolfson-Kunde,personal_care,114.84,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,1de37f2fd0d2c165533f62d18b023e00,25.802362,-81.248909,0,Low Risk
+Allison,6011438889172900,2019-05-31 21:55:38,"Altenwerth, Cartwright and Koss",shopping_net,243.45,40624 Rebecca Spurs,De Witt,AR,72042,9e6c9a4246b028bd1ed1b42800cf0a41,33.936177,-92.309065,0,Low Risk
+Allison,30044330818990,2019-06-01 08:46:32,Hintz-Bruen,grocery_net,44.69,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,1eab524d8e406d4d3c1915e198415553,27.364061,-81.146804,0,Low Risk
+Allison,6011438889172900,2019-06-01 08:52:42,"Schultz, Simonis and Little",grocery_pos,215.99,40624 Rebecca Spurs,De Witt,AR,72042,40f852ed87fc510e232986e604dad1d5,33.469001,-90.630683,0,Low Risk
+Allison,30044330818990,2019-06-01 10:48:57,Kutch and Sons,grocery_pos,172.64,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,004b229f9fb1c1f4c16e62830e50791f,26.52736,-82.17407299999999,0,Low Risk
+Allison,6011438889172900,2019-06-01 13:42:12,"Reichert, Huels and Hoppe",shopping_net,34.08,40624 Rebecca Spurs,De Witt,AR,72042,02f20c0f70380932e50bc4e20ff5281e,33.418338,-91.99139,0,Low Risk
+Allison,30044330818990,2019-06-01 13:54:25,Connelly PLC,food_dining,99.63,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,555a3e103f1ce6aaafe37e73a06d073c,26.708884,-82.143952,0,Low Risk
+Allison,30044330818990,2019-06-01 14:14:03,Lynch-Wisozk,home,75.47,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,8cdab52d1dd65294b7e0f035e76a0d53,27.271375,-80.914307,0,Low Risk
+Allison,6011438889172900,2019-06-01 15:51:34,Lynch-Mohr,travel,4.43,40624 Rebecca Spurs,De Witt,AR,72042,aeb02ee10443f78a8777d3d36c9d078c,34.252035,-91.376178,0,Low Risk
+Allison,6011438889172900,2019-06-01 17:35:28,Renner Ltd,home,39.53,40624 Rebecca Spurs,De Witt,AR,72042,1176f073971190293cebc6fe6c932a4b,33.95009,-90.963128,0,Low Risk
+Allison,6011438889172900,2019-06-01 19:04:46,"Hagenes, Kohler and Hoppe",food_dining,28.86,40624 Rebecca Spurs,De Witt,AR,72042,e0527348fa205d176668d1343309ef41,33.747546,-92.3197,0,Low Risk
+Allison,6011438889172900,2019-06-01 20:26:50,Beier-Hyatt,shopping_pos,9.56,40624 Rebecca Spurs,De Witt,AR,72042,17a382451955dd4cd358729e97dc95c8,34.640515,-91.072525,0,Low Risk
+Allison,30044330818990,2019-06-01 21:49:26,"Lang, Towne and Schuppe",kids_pets,30.83,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,3f216dbedece6a3621cd2ebda306641e,25.509408,-82.054516,0,Low Risk
+Allison,6011438889172900,2019-06-01 22:43:52,Gottlieb Group,kids_pets,59.26,40624 Rebecca Spurs,De Witt,AR,72042,17260df608cde993fa8c58cff39db28e,34.840178,-90.679091,0,Low Risk
+Allison,30044330818990,2019-06-02 03:58:15,Cole PLC,grocery_pos,218.51,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d60793ac0183bb9a8077c73a762fdc62,26.831323,-81.009208,0,Low Risk
+Allison,6011438889172900,2019-06-02 04:35:23,"Adams, Kovacek and Kuhlman",grocery_net,37.56,40624 Rebecca Spurs,De Witt,AR,72042,26ca90117920b0be8ba8586fec55d1cf,35.229327000000005,-90.92658,0,Low Risk
+Allison,6011438889172900,2019-06-02 08:24:19,Kuhn LLC,misc_net,19.41,40624 Rebecca Spurs,De Witt,AR,72042,456a6b0b4d2a116e3be72c2631f8e15f,34.037451000000004,-92.319208,0,Low Risk
+Allison,6011438889172900,2019-06-02 08:25:38,"Rodriguez, Yost and Jenkins",misc_net,87.23,40624 Rebecca Spurs,De Witt,AR,72042,95e30e81828beab6cfdb08fd7a9f035d,34.886491,-91.2795,0,Low Risk
+Allison,6011438889172900,2019-06-02 13:41:04,Gottlieb Group,kids_pets,37.67,40624 Rebecca Spurs,De Witt,AR,72042,5c7bbefe4f5274f4e6489ab84e84dbcd,33.424242,-92.144831,0,Low Risk
+Allison,6011438889172900,2019-06-02 15:59:33,Graham and Sons,health_fitness,43.41,40624 Rebecca Spurs,De Witt,AR,72042,866c715577ad87bc1392c7e1b6accb40,34.70189,-90.666857,0,Low Risk
+Allison,30044330818990,2019-06-02 16:29:44,"Streich, Dietrich and Barton",shopping_net,13.34,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,0574da11dcb718394d174ef918eef71e,25.665817,-82.805114,0,Low Risk
+Allison,6011438889172900,2019-06-02 17:33:43,Goyette-Gerhold,kids_pets,50.25,40624 Rebecca Spurs,De Witt,AR,72042,eab8c3962613edf1c3c0daefd8a27b8d,34.611471,-91.756708,0,Low Risk
+Allison,30044330818990,2019-06-02 18:39:23,Dickinson Ltd,personal_care,31.67,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,e1c91b140ca0f6aada8fa72a4923e790,27.419354,-81.936268,0,Low Risk
+Allison,6011438889172900,2019-06-02 18:48:42,Pagac LLC,shopping_pos,9.8,40624 Rebecca Spurs,De Witt,AR,72042,ec667ec5c2e2c60941c4deaccaabb39b,34.549738,-91.277803,0,Low Risk
+Allison,30044330818990,2019-06-02 19:22:36,"Hahn, Bahringer and McLaughlin",personal_care,87.28,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,8bbc65fa907daea09b68016384506a52,26.291985,-81.202976,0,Low Risk
+Allison,30044330818990,2019-06-02 19:41:00,Ernser-Lynch,food_dining,38.57,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,44a384db24dd9870d7995fbe2107cf13,26.541416,-81.206991,0,Low Risk
+Allison,6011438889172900,2019-06-02 22:57:29,Gerlach Inc,shopping_net,13.26,40624 Rebecca Spurs,De Witt,AR,72042,cd64317de854e3624e0e4d15fd33882b,34.75331,-91.266587,0,Low Risk
+Allison,6011438889172900,2019-06-03 00:43:09,Cummings Group,grocery_net,48.75,40624 Rebecca Spurs,De Witt,AR,72042,48312dc82a2cb10027c7b46d8be933cc,33.885907,-91.251137,0,Low Risk
+Allison,30044330818990,2019-06-03 01:38:23,Kiehn-Emmerich,grocery_pos,204.35,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,454cc2a7c0dd4bbd381b3429c24133d4,26.666696,-82.020558,0,Low Risk
+Allison,6011438889172900,2019-06-03 02:00:49,Thiel PLC,misc_pos,75.27,40624 Rebecca Spurs,De Witt,AR,72042,a7b56fc59d770fba66c95a49f299e8f1,34.958058,-92.197456,0,High Risk
+Allison,6011438889172900,2019-06-03 02:58:42,Kling Inc,gas_transport,82.55,40624 Rebecca Spurs,De Witt,AR,72042,e25eda351bc4f74aa2db07c79f6cd5a3,34.044385,-91.564473,0,High Risk
+Allison,6011438889172900,2019-06-03 04:47:07,Ortiz Group,grocery_net,44.79,40624 Rebecca Spurs,De Witt,AR,72042,bf44fb035d3ed231089c9e85470d667a,33.882321000000005,-91.165776,0,Low Risk
+Allison,6011438889172900,2019-06-03 05:32:22,Kuhic Inc,grocery_pos,167.18,40624 Rebecca Spurs,De Witt,AR,72042,6b9059894503f0e38231f9c69dadf10e,33.308482,-92.264471,0,Low Risk
+Allison,6011438889172900,2019-06-03 06:39:38,Smitham-Schiller,grocery_net,37.67,40624 Rebecca Spurs,De Witt,AR,72042,c008bdfb24899d8f8144e5c261947c83,34.12437,-91.252846,0,Low Risk
+Allison,6011438889172900,2019-06-03 06:52:57,Schmeler Inc,misc_pos,309.39,40624 Rebecca Spurs,De Witt,AR,72042,1827e7b7dd84dcb0b3916ad41c892993,33.643312,-91.022155,0,High Risk
+Allison,6011438889172900,2019-06-03 07:07:20,Dach-Nader,misc_net,140.03,40624 Rebecca Spurs,De Witt,AR,72042,50c3993950420de27f43017bad2ef6d2,33.515887,-90.749565,0,Low Risk
+Allison,30044330818990,2019-06-03 12:14:42,Schumm PLC,shopping_net,3.18,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,2c128c6d90c160d3a5981c4912c44b49,27.268466,-82.766501,0,Low Risk
+Allison,6011438889172900,2019-06-03 12:21:18,"Towne, Greenholt and Koepp",shopping_net,79.0,40624 Rebecca Spurs,De Witt,AR,72042,f366bd05d9aabc5b7a0af9ceb6761b27,33.681269,-91.939279,0,Low Risk
+Allison,30044330818990,2019-06-03 12:37:52,"Eichmann, Hayes and Treutel",travel,1.86,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c855be541215b41c0ecc5100b39a9860,25.669215,-82.027406,0,Low Risk
+Allison,6011438889172900,2019-06-03 13:17:34,Heller PLC,health_fitness,65.61,40624 Rebecca Spurs,De Witt,AR,72042,92155c2d6cf789339d7b0a95a9bba892,34.414314000000005,-90.525197,0,Low Risk
+Allison,6011438889172900,2019-06-03 13:44:26,"Gutmann, McLaughlin and Wiza",home,29.19,40624 Rebecca Spurs,De Witt,AR,72042,269c6367105332bd210935776dac4f96,34.766382,-90.64223,0,Low Risk
+Allison,30044330818990,2019-06-03 14:23:45,Leannon-Nikolaus,travel,4.26,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c93f7124b9fd9a07a77c37ed6e750c09,26.890777000000003,-81.947623,0,Low Risk
+Allison,30044330818990,2019-06-03 15:20:48,Hudson-Grady,shopping_pos,7.32,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,ee784a5d8f17641f348f61183c1550e3,26.161378,-81.96633100000001,0,Low Risk
+Allison,6011438889172900,2019-06-03 18:26:42,Jast Ltd,shopping_net,7.88,40624 Rebecca Spurs,De Witt,AR,72042,41e8f7a6fb890d8b0ac65a30c3896114,34.227921,-90.485855,0,Low Risk
+Allison,6011438889172900,2019-06-03 19:28:21,"Ruecker, Beer and Collier",shopping_net,124.4,40624 Rebecca Spurs,De Witt,AR,72042,78524d018fa14784057a2583f647dedc,33.339985,-91.860705,0,Low Risk
+Allison,6011438889172900,2019-06-03 20:54:02,Volkman-Predovic,shopping_net,9.0,40624 Rebecca Spurs,De Witt,AR,72042,fbc04aed479d92914296187170b6d57f,33.304989,-91.320657,0,Low Risk
+Allison,30044330818990,2019-06-03 22:02:18,"Hermiston, Pacocha and Smith",health_fitness,18.11,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,43f4dfa32cee58d6d9ee2a86e54ed271,26.174649,-81.734661,0,Low Risk
+Allison,6011438889172900,2019-06-03 23:00:38,"Streich, Rolfson and Wilderman",kids_pets,49.91,40624 Rebecca Spurs,De Witt,AR,72042,f3ccc4b94c35dfba7d03ab6b14587fc7,33.767864,-92.322372,0,Low Risk
+Allison,6011438889172900,2019-06-04 12:16:03,Bednar Inc,travel,2.47,40624 Rebecca Spurs,De Witt,AR,72042,b68beeed80ccaa4adffa9e8db337a673,33.626067,-90.722682,0,Low Risk
+Allison,30044330818990,2019-06-04 16:38:42,"Little, Gutmann and Lynch",shopping_net,31.84,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,4e1c452ba579bd77f3ff691aac8ddafe,25.53465,-81.753909,0,Low Risk
+Allison,6011438889172900,2019-06-04 20:04:54,"Kuhic, Bins and Pfeffer",shopping_net,5.99,40624 Rebecca Spurs,De Witt,AR,72042,77ef87f1bec629706152b8e7085b19a8,34.889793,-91.083394,0,Low Risk
+Allison,6011438889172900,2019-06-04 22:28:59,"Berge, Kautzer and Harris",personal_care,62.57,40624 Rebecca Spurs,De Witt,AR,72042,28d241d6f0e732f016c3e5fa7a1d8330,34.51222,-92.274093,0,Low Risk
+Allison,30044330818990,2019-06-05 04:59:34,"Schumm, Bauch and Ondricka",grocery_pos,178.59,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,3e373d052750fdb6dba97e368cbc6398,25.860861,-81.92210899999999,0,Low Risk
+Allison,6011438889172900,2019-06-05 12:56:00,Botsford Ltd,shopping_pos,1.89,40624 Rebecca Spurs,De Witt,AR,72042,c4982c2cbe58b595ab971c0613c0b454,34.753731,-92.313303,0,Low Risk
+Allison,6011438889172900,2019-06-05 12:57:58,Gleason and Sons,kids_pets,83.56,40624 Rebecca Spurs,De Witt,AR,72042,b42618b1dff0976ba2c676185a2a7f2a,35.0988,-91.542385,0,Low Risk
+Allison,30044330818990,2019-06-05 15:36:37,Fahey Inc,kids_pets,5.24,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,5bb02bb3570b61ec44979fdccb737f23,27.161129,-82.295208,0,Low Risk
+Allison,30044330818990,2019-06-05 16:59:40,"Gottlieb, Considine and Schultz",shopping_net,59.76,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d6447abede76755a5915470b745f39db,25.508195,-81.59938199999999,0,Low Risk
+Allison,30044330818990,2019-06-05 22:31:45,Botsford and Sons,home,113.17,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,6160767b7d3bffbbeae0a29a0bb61df8,26.0595,-81.45093100000001,0,Low Risk
+Allison,6011438889172900,2019-06-06 00:03:28,Huel Ltd,misc_net,8.21,40624 Rebecca Spurs,De Witt,AR,72042,cd4a0645f898a0bb59254bd11a3eabca,33.57135,-90.378865,0,Low Risk
+Allison,30044330818990,2019-06-06 05:21:00,Murray Ltd,grocery_net,35.61,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f0599f2b0aed09735a7fc9e22d812614,26.757489,-81.344948,0,Low Risk
+Allison,30044330818990,2019-06-06 06:06:01,McGlynn-Heathcote,misc_net,10.03,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,dd66c4831ada5b78fae914b0fe1b6dc1,26.667544,-82.156644,0,Low Risk
+Allison,30044330818990,2019-06-06 09:05:11,Pfeffer LLC,grocery_net,23.51,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a59221b02f65a7c878fe2b907ede60bc,25.597932,-82.341516,0,Low Risk
+Allison,30044330818990,2019-06-06 11:06:33,Pacocha-O'Reilly,grocery_pos,203.89,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,0f3c8898b6aadaf13da673d1ca4475dd,25.814638,-81.298741,0,Low Risk
+Allison,6011438889172900,2019-06-06 11:07:08,Roob LLC,grocery_net,69.17,40624 Rebecca Spurs,De Witt,AR,72042,e462f762777f89d42fbace4bb55507a3,35.133089,-91.009792,0,Low Risk
+Allison,30044330818990,2019-06-06 12:03:38,"Bahringer, Osinski and Block",food_dining,43.84,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,3891ea71b98f11c399bc9502609ddd68,27.059706,-82.10499300000001,0,Low Risk
+Allison,30044330818990,2019-06-06 12:09:12,Kris-Padberg,shopping_pos,1.25,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f23568962e676d20ccf63e43a5147f7d,27.281440000000003,-81.57386,0,Low Risk
+Allison,6011438889172900,2019-06-06 13:18:17,Erdman-Schaden,personal_care,331.36,40624 Rebecca Spurs,De Witt,AR,72042,21f752e3b0a8cd401d282685df363e55,34.365712,-92.06412,0,Low Risk
+Allison,6011438889172900,2019-06-06 13:34:29,"Gutmann, McLaughlin and Wiza",home,50.66,40624 Rebecca Spurs,De Witt,AR,72042,e51f743ab4abc63b28a58b6b0eaae718,35.049167,-91.342401,0,Low Risk
+Allison,6011438889172900,2019-06-06 13:54:36,Ullrich Ltd,kids_pets,71.91,40624 Rebecca Spurs,De Witt,AR,72042,9f4f8a4286fac80c57139e6d47e09c94,35.151636,-90.757978,0,Low Risk
+Allison,30044330818990,2019-06-06 14:18:03,"Pouros, Walker and Spencer",kids_pets,46.94,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,6b71313c711be27604a4b355344328ce,26.801315,-82.00666700000001,0,Low Risk
+Allison,6011438889172900,2019-06-06 15:16:19,Boyer-Reichert,shopping_net,228.45,40624 Rebecca Spurs,De Witt,AR,72042,e2e99133d026cb5d227a475815a2d06f,33.530351,-91.62268,0,Low Risk
+Allison,6011438889172900,2019-06-06 15:54:10,"Ruecker, Beer and Collier",shopping_net,61.79,40624 Rebecca Spurs,De Witt,AR,72042,3ac74e88992df9096690153746521263,34.064832,-91.319112,0,Low Risk
+Allison,6011438889172900,2019-06-06 19:04:33,Pouros-Haag,shopping_pos,9.07,40624 Rebecca Spurs,De Witt,AR,72042,129972a4d2c828e92b6adb0f1f10f040,33.958558000000004,-90.64082,0,Low Risk
+Allison,6011438889172900,2019-06-07 05:48:14,Welch Inc,misc_net,2.49,40624 Rebecca Spurs,De Witt,AR,72042,0ef592347af48149459ce1cf73c6be05,33.599823,-91.030753,0,Low Risk
+Allison,30044330818990,2019-06-07 10:07:38,"Tillman, Fritsch and Schmitt",misc_net,18.66,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,4f9c0150af16a57ccc3162dcf225502d,25.889758,-81.96346,0,Low Risk
+Allison,30044330818990,2019-06-07 11:31:29,Murray Ltd,grocery_net,33.31,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,abe77b2e21a4b05079d6df4291891dbe,26.15722,-80.844706,0,Low Risk
+Allison,30044330818990,2019-06-07 14:42:02,"Reichert, Huels and Hoppe",shopping_net,1.79,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,06d221b00e595d474ae7b1a5fec10d0f,26.817967,-80.822738,0,Low Risk
+Allison,6011438889172900,2019-06-07 14:52:12,Shanahan-Lehner,personal_care,49.67,40624 Rebecca Spurs,De Witt,AR,72042,ec310593842641f4181e9ab384eeee17,34.782098,-90.704051,0,Low Risk
+Allison,30044330818990,2019-06-07 15:30:06,Upton PLC,entertainment,93.56,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,5fc72b3aebb3d25c04c3b8a342cf07ee,27.136342,-81.674635,0,Low Risk
+Allison,30044330818990,2019-06-07 15:36:26,Lind-Buckridge,entertainment,100.58,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c94fcbbb1d54192f702a86427730b0a0,26.29471,-82.516499,0,Low Risk
+Allison,30044330818990,2019-06-07 15:52:18,Conroy Ltd,shopping_pos,6.67,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c58a330cf641ad1ad7784cb826c5a8a6,27.157524,-82.670865,0,Low Risk
+Allison,6011438889172900,2019-06-07 16:52:17,Pacocha-Weissnat,kids_pets,98.02,40624 Rebecca Spurs,De Witt,AR,72042,82313a3cb824319c506e3743a2079d25,34.914027000000004,-92.321722,0,Low Risk
+Allison,6011438889172900,2019-06-07 16:58:05,Roob-Okuneva,health_fitness,9.88,40624 Rebecca Spurs,De Witt,AR,72042,c99d73b99670482ff69097c531d74e34,33.702226,-92.135447,0,Low Risk
+Allison,30044330818990,2019-06-07 18:14:59,Cormier LLC,health_fitness,146.87,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,786f73581f6aefb66b194e32cd9cf380,25.514428,-82.137695,0,Low Risk
+Allison,30044330818990,2019-06-07 20:18:47,Morissette LLC,entertainment,60.68,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f4ff3515386632b7c65837077a7c3c71,27.454727,-82.205751,0,Low Risk
+Allison,30044330818990,2019-06-07 21:31:46,"Hagenes, Kohler and Hoppe",food_dining,25.74,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,de1f9682a64a4df67208f176faefb77f,26.420743,-81.35327,0,Low Risk
+Allison,30044330818990,2019-06-07 21:34:51,Brown-Greenholt,entertainment,153.44,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,ffcf9d4e70f42293b049eedbe7836eba,26.499223,-81.725078,0,Low Risk
+Allison,30044330818990,2019-06-07 23:54:46,"Roob, Conn and Tremblay",shopping_pos,6.66,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,365c608d7b0af6ce3102482dce881340,25.508732,-82.717952,0,Low Risk
+Allison,6011438889172900,2019-06-08 00:56:51,Ledner-Pfannerstill,gas_transport,48.1,40624 Rebecca Spurs,De Witt,AR,72042,c1e1d400f77a4f8a4eff5e7c07da3aff,34.542676,-90.681273,0,High Risk
+Allison,6011438889172900,2019-06-08 02:11:30,"Rodriguez, Yost and Jenkins",misc_net,15.45,40624 Rebecca Spurs,De Witt,AR,72042,cb50c22e5162aae22ffb417011ecf941,33.394094,-92.191296,0,Low Risk
+Allison,6011438889172900,2019-06-08 05:24:50,"Moore, Dibbert and Koepp",misc_net,411.9,40624 Rebecca Spurs,De Witt,AR,72042,5c53d9eb33791475dea170b7a68a3daf,34.733144,-92.173966,0,Low Risk
+Allison,6011438889172900,2019-06-08 14:25:02,"Langworth, Boehm and Gulgowski",shopping_net,8.55,40624 Rebecca Spurs,De Witt,AR,72042,9878c6e2f07db5e580bbbeb6296b79b0,33.491376,-91.222256,0,Low Risk
+Allison,30044330818990,2019-06-08 15:11:04,Gleason and Sons,kids_pets,39.21,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,167612294027f88c922afd419071575b,27.235062,-81.03827700000001,0,Low Risk
+Allison,6011438889172900,2019-06-08 16:11:54,Botsford Ltd,shopping_pos,6.91,40624 Rebecca Spurs,De Witt,AR,72042,6b1dc37e389bdfc24b290dd2626cf49c,34.016798,-91.657721,0,Low Risk
+Allison,30044330818990,2019-06-08 16:25:53,Daugherty-Thompson,food_dining,54.57,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,48d8a51ade959034d6c3f179ba71d4ec,27.011744,-82.105127,0,Low Risk
+Allison,30044330818990,2019-06-08 17:50:39,Pacocha-Weissnat,kids_pets,17.8,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,0bfa4add24dfc07cf88116abdc141a91,25.973382,-82.010524,0,Low Risk
+Allison,6011438889172900,2019-06-08 19:15:12,Gottlieb Group,kids_pets,55.28,40624 Rebecca Spurs,De Witt,AR,72042,e29bccb523baaa00bfb804132befc349,34.730778,-91.03748,0,Low Risk
+Allison,30044330818990,2019-06-08 19:19:57,Cartwright PLC,kids_pets,12.86,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d9a8897e98d0f940768973e5b03cd887,27.467551,-82.754921,0,Low Risk
+Allison,6011438889172900,2019-06-08 21:55:03,Ankunding LLC,shopping_net,4.73,40624 Rebecca Spurs,De Witt,AR,72042,5d2604646130fbf526e339d5f6d41216,34.095456,-91.597724,0,Low Risk
+Allison,30044330818990,2019-06-08 23:03:52,"Koss, McLaughlin and Mayer",food_dining,48.57,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,cf3f04f61f50cfec96d311c14d87e79d,26.516418,-81.489903,0,Low Risk
+Allison,6011438889172900,2019-06-08 23:44:08,Medhurst Inc,home,32.72,40624 Rebecca Spurs,De Witt,AR,72042,1610f1fe6ff67dd2e7bf407d651735ea,35.025023,-91.841708,0,Low Risk
+Allison,6011438889172900,2019-06-09 00:58:12,Block Group,misc_pos,12.68,40624 Rebecca Spurs,De Witt,AR,72042,b3fba255a700942e6170189fb2a30b11,34.784972,-91.028955,0,High Risk
+Allison,30044330818990,2019-06-09 01:43:12,"Zieme, Bode and Dooley",gas_transport,67.61,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b3901ba5d67792ab9de05b2bff745410,26.769385,-81.79934899999999,0,High Risk
+Allison,6011438889172900,2019-06-09 03:17:16,Koelpin and Sons,misc_net,5.85,40624 Rebecca Spurs,De Witt,AR,72042,ba120f8dd1a812b6988e816741e383a9,34.069519,-91.858676,0,Low Risk
+Allison,6011438889172900,2019-06-09 07:58:06,Simonis-Prohaska,misc_pos,9.96,40624 Rebecca Spurs,De Witt,AR,72042,f41953e1d2ba112fd9868981d72ed862,34.779149,-91.167919,0,High Risk
+Allison,6011438889172900,2019-06-09 08:14:37,Kemmer-Buckridge,misc_pos,54.77,40624 Rebecca Spurs,De Witt,AR,72042,f2a0124dc3606e3a74620564d2be3ee4,34.300383000000004,-90.386777,0,High Risk
+Allison,6011438889172900,2019-06-09 11:48:09,Rau and Sons,grocery_pos,194.12,40624 Rebecca Spurs,De Witt,AR,72042,c9c5d3b9b77721792247782a96b3bc3d,33.755915,-90.593053,0,Low Risk
+Allison,6011438889172900,2019-06-09 13:23:36,Schoen-Quigley,kids_pets,83.45,40624 Rebecca Spurs,De Witt,AR,72042,a868fbb01fe0283fcf66604aea38f504,35.228625,-90.79635,0,Low Risk
+Allison,30044330818990,2019-06-09 14:54:59,Satterfield-Lowe,travel,2.22,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a2769cca6251199392d91ef6a44ea80f,27.241191,-82.184505,0,Low Risk
+Allison,6011438889172900,2019-06-09 17:36:36,"Conroy, Balistreri and Gorczany",health_fitness,37.11,40624 Rebecca Spurs,De Witt,AR,72042,4c083d8a760c7bd3c2385b63f7efc7d2,34.517893,-90.821931,0,Low Risk
+Allison,6011438889172900,2019-06-09 17:44:42,Mohr Inc,shopping_pos,6.97,40624 Rebecca Spurs,De Witt,AR,72042,9a6ea76b6a0b89684a53a90d27eda70e,33.387638,-92.233546,0,Low Risk
+Allison,30044330818990,2019-06-09 17:57:13,Erdman-Schaden,personal_care,46.28,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,9bd854f9aabf6771afeae63e57749b8f,27.271227000000003,-82.16908199999999,0,Low Risk
+Allison,30044330818990,2019-06-09 19:59:37,Kilback LLC,food_dining,124.46,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,71c40cdd8d98700e12b12d495a2209d2,27.046121000000003,-81.14870400000001,0,Low Risk
+Allison,30044330818990,2019-06-09 23:15:37,Bashirian Group,shopping_net,211.18,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,17833e0e56c3a866d46362acc4880ecc,27.116037,-81.528337,0,Low Risk
+Allison,30044330818990,2019-06-09 23:35:59,Medhurst Inc,home,22.68,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,60818ec21213ab2812fe49c849800ab5,25.917147,-81.942645,0,Low Risk
+Allison,6011438889172900,2019-06-09 23:53:13,Ruecker-Mayert,kids_pets,52.17,40624 Rebecca Spurs,De Witt,AR,72042,4f7f69b6284eca01acb4a7a4bf33e134,34.462905,-91.116354,0,Low Risk
+Allison,6011438889172900,2019-06-10 03:58:57,Hamill-Daugherty,misc_net,155.48,40624 Rebecca Spurs,De Witt,AR,72042,fedd4810e649f9ee7db390767735a952,33.675858000000005,-92.30256,0,Low Risk
+Allison,6011438889172900,2019-06-10 06:37:10,Bauch-Raynor,grocery_pos,196.89,40624 Rebecca Spurs,De Witt,AR,72042,13f8f3d1a5e42f37653f30c9dd5d5281,34.044563000000004,-91.846404,0,Low Risk
+Allison,6011438889172900,2019-06-10 12:31:07,Botsford PLC,home,81.35,40624 Rebecca Spurs,De Witt,AR,72042,4945ba574e6412800152bca9549e17ef,34.248878000000005,-91.461558,0,Low Risk
+Allison,6011438889172900,2019-06-10 13:40:16,Romaguera and Sons,travel,5.77,40624 Rebecca Spurs,De Witt,AR,72042,a3e54addf19df6a76ae5ca96ad0f5444,34.233943,-90.8031,0,Low Risk
+Allison,30044330818990,2019-06-10 14:52:05,"Windler, Goodwin and Kovacek",home,86.95,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,2acb0c6a3f0140ce16be9bfb059582ad,27.14815,-82.578153,0,Low Risk
+Allison,6011438889172900,2019-06-10 14:57:02,Fritsch LLC,travel,5.08,40624 Rebecca Spurs,De Witt,AR,72042,1793be95fa2c8a5eedc3163c11e3a58d,35.137463000000004,-92.321156,0,Low Risk
+Allison,6011438889172900,2019-06-10 16:02:23,Bashirian Group,shopping_net,54.28,40624 Rebecca Spurs,De Witt,AR,72042,d0d3d9247f55d387b7f3d98cf3900d41,33.958040999999994,-91.505442,0,Low Risk
+Allison,6011438889172900,2019-06-10 16:19:15,"Quitzon, Green and Bashirian",shopping_pos,684.82,40624 Rebecca Spurs,De Witt,AR,72042,4ccd0194463f59c8375e025ce197c862,35.220638,-92.319625,0,Low Risk
+Allison,30044330818990,2019-06-10 18:41:53,Schmidt-Larkin,home,114.87,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a4017327f57bdb710c2f078eea50e8fa,27.037346000000003,-81.777976,0,Low Risk
+Allison,6011438889172900,2019-06-10 21:25:24,Schiller Ltd,personal_care,18.23,40624 Rebecca Spurs,De Witt,AR,72042,a0886af1647a8bbd4464f9b128394698,33.743185,-91.630413,0,Low Risk
+Allison,6011438889172900,2019-06-10 22:38:44,Jast Ltd,shopping_net,5.82,40624 Rebecca Spurs,De Witt,AR,72042,dad00bd26a44b305634a5f98f565eeab,33.56523,-92.264921,0,Low Risk
+Allison,6011438889172900,2019-06-10 23:18:44,Gulgowski LLC,home,150.39,40624 Rebecca Spurs,De Witt,AR,72042,41673817037141c7c10403cbdeb67402,34.798164,-92.042977,0,Low Risk
+Allison,6011438889172900,2019-06-11 00:53:44,Doyle Ltd,grocery_pos,198.41,40624 Rebecca Spurs,De Witt,AR,72042,5673e6b2b27ef538cf02919fb6705920,33.35164,-90.394215,0,Low Risk
+Allison,6011438889172900,2019-06-11 02:20:43,McGlynn-Heathcote,misc_net,201.51,40624 Rebecca Spurs,De Witt,AR,72042,0cc49879ae43e76e1b1a6bfd5daf28ef,35.041985,-90.443431,0,Low Risk
+Allison,30044330818990,2019-06-11 04:15:40,McGlynn-Jaskolski,misc_pos,3.26,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,951860d16e1999230c97c9798b952ac3,27.153152,-81.95769,0,High Risk
+Allison,30044330818990,2019-06-11 07:00:04,Kuphal-Bartoletti,misc_net,8.53,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,989ade39ed15dfeef2b8901c88ba4a9b,25.702432,-82.269736,0,Low Risk
+Allison,6011438889172900,2019-06-11 11:38:02,Kris-Weimann,misc_net,245.3,40624 Rebecca Spurs,De Witt,AR,72042,cdf995d9dd3f0860a6437a481109f86d,34.886295000000004,-91.032367,0,Low Risk
+Allison,6011438889172900,2019-06-11 12:26:35,Treutel-King,travel,5.79,40624 Rebecca Spurs,De Witt,AR,72042,a8732cab6b02c254f316de8935455f7e,34.355053000000005,-92.289641,0,Low Risk
+Allison,30044330818990,2019-06-11 13:37:17,"Willms, Kris and Bergnaum",shopping_pos,79.24,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,19f8496d616a1011e33b50567c94aa52,26.835106,-80.999955,0,Low Risk
+Allison,6011438889172900,2019-06-11 14:53:09,"Haley, Jewess and Bechtelar",shopping_pos,248.93,40624 Rebecca Spurs,De Witt,AR,72042,7c4e10cd3635d3d4ad2cc7c792168a0b,34.645827000000004,-90.803297,0,Low Risk
+Allison,30044330818990,2019-06-11 15:58:05,Hickle Group,shopping_pos,3.07,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,dceeadce2a4ac61298d1edfbe2e5470f,26.818963,-82.681791,0,Low Risk
+Allison,6011438889172900,2019-06-12 03:19:21,"Connelly, Reichert and Fritsch",gas_transport,79.5,40624 Rebecca Spurs,De Witt,AR,72042,048f5a5a02f5823b9591c63470b3df54,33.332151,-90.864667,0,High Risk
+Allison,30044330818990,2019-06-12 04:05:39,Bernhard Inc,gas_transport,67.5,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,68f5fbfe4078111b1b23aa106c8af3a8,26.091051,-81.109949,0,High Risk
+Allison,30044330818990,2019-06-12 04:37:26,Spinka Inc,grocery_net,68.24,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,14730a970bbacfa625ff1c11c691ec61,26.125608,-82.649873,0,Low Risk
+Allison,6011438889172900,2019-06-12 09:14:14,Bruen-Yost,misc_pos,52.59,40624 Rebecca Spurs,De Witt,AR,72042,9543edad395aba111e1a5d16ec0369dc,34.712837,-91.862647,0,High Risk
+Allison,6011438889172900,2019-06-12 19:04:53,Kihn Inc,shopping_pos,4.19,40624 Rebecca Spurs,De Witt,AR,72042,a864bc787f7e8a5ea181037c90cac25a,33.784383,-90.823299,0,Low Risk
+Allison,30044330818990,2019-06-12 19:34:50,Jast-McDermott,shopping_pos,3.97,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,226c150847e431eaec1c9ed55ee69d8e,26.034798,-81.86782,0,Low Risk
+Allison,30044330818990,2019-06-13 01:40:13,Herman Inc,misc_pos,3.1,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,0e908f55671043ec22fc1b335b8d53e2,27.181332,-82.409033,0,High Risk
+Allison,6011438889172900,2019-06-13 05:30:32,Herzog Ltd,misc_pos,12.77,40624 Rebecca Spurs,De Witt,AR,72042,7e6352d62bf89267e3482d90c229843e,33.554322,-91.868572,0,High Risk
+Allison,30044330818990,2019-06-13 05:57:07,O'Keefe-Hudson,grocery_pos,176.25,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,bcbd8f9f5e24794d6abc7d55137d4f73,26.198904,-82.795603,0,Low Risk
+Allison,30044330818990,2019-06-13 11:21:33,Kutch LLC,gas_transport,73.4,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,1e321fe79d217dd130c79f5c02287cdd,25.649665,-82.668299,0,High Risk
+Allison,6011438889172900,2019-06-13 12:09:13,Jast-McDermott,shopping_pos,802.58,40624 Rebecca Spurs,De Witt,AR,72042,83eec1dd1e1275f39b46aa0cf4e03595,34.819787,-90.747128,0,Low Risk
+Allison,30044330818990,2019-06-13 12:12:40,"Nitzsche, Kessler and Wolff",shopping_pos,7.53,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,e7387daa9767de10c0202b4fd98d68f7,27.234627000000003,-81.519295,0,Low Risk
+Allison,6011438889172900,2019-06-13 12:27:48,Dare-Marvin,entertainment,76.04,40624 Rebecca Spurs,De Witt,AR,72042,9115609c630e8bf3eb52f83e0121def9,33.670817,-91.325016,0,Low Risk
+Allison,30044330818990,2019-06-13 14:45:02,"Baumbach, Feeney and Morar",shopping_net,74.79,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,12192347f592c6f6739cee663e82b57f,26.418028000000003,-81.781692,0,Low Risk
+Allison,6011438889172900,2019-06-13 16:25:10,"Parker, Nolan and Trantow",entertainment,37.87,40624 Rebecca Spurs,De Witt,AR,72042,e513190ef81b79487035b12ea0c94557,33.464126,-91.328533,0,Low Risk
+Allison,30044330818990,2019-06-13 19:15:09,Denesik and Sons,shopping_pos,206.2,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,0325f56cc8318762fe318c4a9c935206,25.58845,-82.37537900000001,0,Low Risk
+Allison,30044330818990,2019-06-13 21:00:08,"Larkin, Stracke and Greenfelder",entertainment,14.25,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,7ca959cda20d285d23e1fa2335ddeb46,26.245929,-81.101667,0,Low Risk
+Allison,6011438889172900,2019-06-14 10:05:15,Christiansen-Gusikowski,misc_pos,99.16,40624 Rebecca Spurs,De Witt,AR,72042,f8e78085e14bf232a48501356682f87e,34.911921,-91.714066,0,High Risk
+Allison,6011438889172900,2019-06-14 10:07:07,"Rodriguez, Yost and Jenkins",misc_net,5.51,40624 Rebecca Spurs,De Witt,AR,72042,a017990109094d44437dfa2897b23c17,33.447948,-90.381132,0,Low Risk
+Allison,6011438889172900,2019-06-14 12:23:57,"Schoen, Nienow and Bauch",personal_care,46.42,40624 Rebecca Spurs,De Witt,AR,72042,0756780ac36cf03a6022b863b7f779e7,35.199548,-92.285957,0,Low Risk
+Allison,30044330818990,2019-06-14 14:18:13,Stiedemann Inc,misc_pos,238.67,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,4ba6c37641e44f21c741f15fe3d05c20,26.343792,-80.93810500000001,0,High Risk
+Allison,6011438889172900,2019-06-14 15:00:46,Gaylord-Powlowski,home,2.56,40624 Rebecca Spurs,De Witt,AR,72042,2a762469209cced3ba8eccbc0d0e196d,35.250195,-90.376487,0,Low Risk
+Allison,30044330818990,2019-06-14 16:40:19,Cruickshank-Mills,entertainment,168.23,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,84f81b1ef1ad30fa2d9e1b25734c3080,27.262362,-82.349338,0,Low Risk
+Allison,6011438889172900,2019-06-14 20:14:53,"Windler, Goodwin and Kovacek",home,63.71,40624 Rebecca Spurs,De Witt,AR,72042,4e572b09ab980f8278cdf347a0dccc7a,34.146272,-92.31765,0,Low Risk
+Allison,30044330818990,2019-06-14 20:36:45,Jast and Sons,food_dining,39.45,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,8328dd0c67b16bf242eb8b16a731cd71,26.491899,-81.679014,0,Low Risk
+Allison,30044330818990,2019-06-15 01:41:21,Deckow-O'Conner,grocery_pos,185.42,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,74e39340a32595890e546f4c056a3f9c,26.485161,-82.49446,0,Low Risk
+Allison,30044330818990,2019-06-15 03:49:12,Barton Inc,grocery_pos,195.15,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d0282d5247221697c5e2140a6f0e4a38,26.807569,-82.097077,0,Low Risk
+Allison,6011438889172900,2019-06-15 10:28:16,Bogisich-Homenick,misc_net,16.9,40624 Rebecca Spurs,De Witt,AR,72042,a9739f092ad4303b4e0b630133bdab80,35.125748,-90.950202,0,Low Risk
+Allison,30044330818990,2019-06-15 11:26:08,Boyer PLC,misc_pos,3.76,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,ffdb806352baf0dbecb4d1c15a98edcf,26.557094,-81.588606,0,High Risk
+Allison,6011438889172900,2019-06-15 12:01:59,Pollich LLC,home,3.86,40624 Rebecca Spurs,De Witt,AR,72042,a79209473f54fdb81657b9f533cc7cc9,35.013265999999994,-90.479588,0,Low Risk
+Allison,6011438889172900,2019-06-15 14:11:35,Homenick LLC,personal_care,36.83,40624 Rebecca Spurs,De Witt,AR,72042,a2a58cc4fbc8336f9b8eb3ae0d15d3fc,35.012681,-90.674471,0,Low Risk
+Allison,6011438889172900,2019-06-15 17:40:57,Jakubowski Inc,home,12.24,40624 Rebecca Spurs,De Witt,AR,72042,58de837751c5aa2d691cb6e5347a9111,34.27212,-91.150368,0,Low Risk
+Allison,30044330818990,2019-06-15 18:41:46,Reilly LLC,home,46.12,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,9e8449cb614eae1c7a8e9870d5683cd0,25.514461,-81.678372,0,Low Risk
+Allison,30044330818990,2019-06-15 19:48:32,"Greenholt, O'Hara and Balistreri",shopping_net,646.79,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,7def6d2c9cc0970580bea5c2a5a65152,25.542945,-81.199012,0,Low Risk
+Allison,30044330818990,2019-06-15 22:00:59,"Reichert, Huels and Hoppe",shopping_net,6.86,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a95e78e237058eb532fc89e1a3dbd8b2,26.746823,-82.691101,0,Low Risk
+Allison,30044330818990,2019-06-15 22:05:03,Kerluke-Abshire,shopping_net,69.69,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,867cd85b99ac403ca8298860b78e6bc9,26.684531,-80.92554,0,Low Risk
+Allison,6011438889172900,2019-06-15 22:12:30,Jewess LLC,shopping_pos,30.81,40624 Rebecca Spurs,De Witt,AR,72042,689fd9bbd9c61cdbc8e74839bb849e99,34.27836,-91.559264,0,Low Risk
+Allison,30044330818990,2019-06-15 22:23:05,Cummerata-Hilpert,entertainment,316.97,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,931326156bcf790990bde56761bb368c,26.765811,-82.182478,0,Low Risk
+Allison,30044330818990,2019-06-16 01:01:41,"Parisian, Schiller and Altenwerth",misc_net,83.44,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d19c950ce151e54d03f0c10d6b20b20e,25.551966,-80.86111700000001,0,Low Risk
+Allison,30044330818990,2019-06-16 04:31:09,Smitham-Boehm,grocery_net,37.49,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,bef672708138fac4515bea85399389bd,27.371526,-82.64826500000001,0,Low Risk
+Allison,6011438889172900,2019-06-16 05:26:03,Stiedemann Inc,misc_pos,139.4,40624 Rebecca Spurs,De Witt,AR,72042,641c0f51b259d03078a4e6006d118dca,34.196069,-91.320409,0,High Risk
+Allison,30044330818990,2019-06-16 08:00:37,Block Group,misc_pos,127.65,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,625a8e92aa747d4661822baf3e8a5a9a,26.265297,-82.168433,0,High Risk
+Allison,30044330818990,2019-06-16 12:50:00,"Mante, Luettgen and Hackett",health_fitness,90.44,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,8c0f173cfab8dba54035f415994eb31a,26.030721,-82.09769399999999,0,Low Risk
+Allison,30044330818990,2019-06-16 13:01:45,Pouros-Haag,shopping_pos,3.05,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,938d35e6a37031cddaad4c59772ffd18,27.101367,-81.22545799999999,0,Low Risk
+Allison,6011438889172900,2019-06-16 13:37:55,"Romaguera, Wehner and Tromp",kids_pets,54.11,40624 Rebecca Spurs,De Witt,AR,72042,84836c56c21a233c8e2428f2da764b3e,35.071166,-90.571329,0,Low Risk
+Allison,6011438889172900,2019-06-16 15:29:27,Ankunding LLC,shopping_net,3.92,40624 Rebecca Spurs,De Witt,AR,72042,1ebc518a12b8b6c0fc20f89ad5a4ec37,33.601463,-91.823802,0,Low Risk
+Allison,6011438889172900,2019-06-16 18:43:34,"Kunze, Larkin and Mayert",travel,2.13,40624 Rebecca Spurs,De Witt,AR,72042,0f6246dcbb2754e0780ff1a4d123f244,34.752973,-90.805522,0,Low Risk
+Allison,30044330818990,2019-06-16 18:50:36,Hamill-D'Amore,health_fitness,30.8,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a4aba1cd003de73a6636284addaabda2,25.736309,-81.594631,0,Low Risk
+Allison,6011438889172900,2019-06-16 19:24:44,Kuhn LLC,shopping_pos,82.93,40624 Rebecca Spurs,De Witt,AR,72042,edd0fa4e6fe80571f99cd55a16735a9b,35.059523,-90.847821,0,Low Risk
+Allison,30044330818990,2019-06-16 21:54:23,Cartwright PLC,kids_pets,2.42,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,3c2ef08f8113c34dc143e7812301a0e7,26.486162,-82.368052,0,Low Risk
+Allison,6011438889172900,2019-06-16 21:59:04,Weimann-Lockman,kids_pets,101.45,40624 Rebecca Spurs,De Witt,AR,72042,d7e16a40e5a2530e80cedac4984ea25b,35.119581,-90.533664,0,Low Risk
+Allison,30044330818990,2019-06-16 22:54:27,Klein Group,entertainment,34.96,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,405987bb19397aff634d44c0c7daf79d,26.007892,-82.20479499999999,0,Low Risk
+Allison,30044330818990,2019-06-17 08:08:41,"Adams, Kovacek and Kuhlman",grocery_net,31.65,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,4722de3743c958c01535803e0c776370,26.126795,-82.64433000000001,0,Low Risk
+Allison,6011438889172900,2019-06-17 11:05:17,Bartoletti-Wunsch,gas_transport,86.17,40624 Rebecca Spurs,De Witt,AR,72042,746e8604ec6c1c29ee2d346493a0b0fb,33.947196000000005,-91.09695,0,High Risk
+Allison,30044330818990,2019-06-17 12:17:16,"Watsica, Haag and Considine",shopping_pos,5.45,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,de6a067b22ab98693397604bd7e4c515,25.601948,-81.903176,0,Low Risk
+Allison,30044330818990,2019-06-17 12:31:02,Botsford PLC,home,43.4,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,112d1f738d64dda6cbf4542f7313fe77,26.525656,-81.437038,0,Low Risk
+Allison,6011438889172900,2019-06-17 12:45:24,Kilback Group,food_dining,9.64,40624 Rebecca Spurs,De Witt,AR,72042,b2e660cf10f26938fd3912de17b295c6,34.667735,-90.581072,0,Low Risk
+Allison,30044330818990,2019-06-17 13:32:50,Schmidt and Sons,shopping_net,4.01,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,edb71d4c5c8abe00903303c45d5e9c55,27.229783,-82.74479699999999,0,Low Risk
+Allison,6011438889172900,2019-06-17 14:53:04,Kris-Padberg,shopping_pos,7.5,40624 Rebecca Spurs,De Witt,AR,72042,0fc259c49ebaea2869c090fcd68aedbf,34.782422,-91.09975,0,Low Risk
+Allison,6011438889172900,2019-06-17 15:38:32,Grimes LLC,entertainment,132.13,40624 Rebecca Spurs,De Witt,AR,72042,265aa8ba086d85477dceb77a6971150b,34.719425,-90.901675,0,Low Risk
+Allison,30044330818990,2019-06-17 16:19:31,"Schoen, Nienow and Bauch",personal_care,24.23,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,2ee6f227b47e6d36fb6fbfb2087b5092,26.693593,-81.931476,0,Low Risk
+Allison,6011438889172900,2019-06-17 22:22:15,Botsford Ltd,shopping_pos,8.09,40624 Rebecca Spurs,De Witt,AR,72042,35c5060025c8ef0858caa9b3a01a2e6c,34.38327,-92.197931,0,Low Risk
+Allison,6011438889172900,2019-06-17 23:25:22,Macejkovic-Lesch,shopping_pos,309.76,40624 Rebecca Spurs,De Witt,AR,72042,c467645a1378360d9b436cc5141e2206,33.497619,-90.429501,0,Low Risk
+Allison,30044330818990,2019-06-17 23:52:22,Jast-McDermott,shopping_pos,155.07,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,0c1cc2208c2746a255fd1c824e71faa8,25.709703,-81.367025,0,Low Risk
+Allison,6011438889172900,2019-06-18 03:20:20,"Schultz, Simonis and Little",grocery_pos,227.17,40624 Rebecca Spurs,De Witt,AR,72042,caf96459deed4bac1113ea28b8f6471c,33.663535,-90.609536,0,Low Risk
+Allison,6011438889172900,2019-06-18 09:12:42,Kunde-Sanford,misc_net,40.86,40624 Rebecca Spurs,De Witt,AR,72042,25e6c4a8fd188bda7875ac6edd769277,34.502511,-90.34584,0,Low Risk
+Allison,30044330818990,2019-06-18 11:31:38,Dickinson-Rempel,misc_pos,1.72,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,eb4e26bf63446899428586400a259049,26.075703,-80.910658,0,High Risk
+Allison,6011438889172900,2019-06-18 12:19:23,Homenick LLC,personal_care,36.51,40624 Rebecca Spurs,De Witt,AR,72042,695b1a9a5f9b366824a09f23bb404311,34.901073,-91.207694,0,Low Risk
+Allison,30044330818990,2019-06-18 12:39:24,Hills-Boyer,personal_care,99.55,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,97d30658d1711661d37663db3f186039,26.536319,-81.412609,0,Low Risk
+Allison,6011438889172900,2019-06-18 13:16:40,Hills-Boyer,personal_care,37.24,40624 Rebecca Spurs,De Witt,AR,72042,34e3f52240410a2b8cfed4f23eb695fd,34.283613,-92.014105,0,Low Risk
+Allison,30044330818990,2019-06-18 16:37:56,"Daugherty, Pouros and Beahan",shopping_pos,6.93,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,80e8dc4d4ff583a04329247bc440b784,27.290038,-81.54717099999999,0,Low Risk
+Allison,30044330818990,2019-06-18 17:19:44,Reilly LLC,home,318.85,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,3906d51fa644616c06a60495ee73d66c,26.88977,-81.13396999999999,0,Low Risk
+Allison,6011438889172900,2019-06-18 17:59:20,Crooks and Sons,personal_care,16.86,40624 Rebecca Spurs,De Witt,AR,72042,cacc33cf8b8bcb41e881c85cdb6ce6fa,33.475476,-92.034763,0,Low Risk
+Allison,6011438889172900,2019-06-18 18:37:26,Abernathy and Sons,food_dining,65.04,40624 Rebecca Spurs,De Witt,AR,72042,386b284656405e9c232ec44d3b533c9d,33.565407,-91.683572,0,Low Risk
+Allison,6011438889172900,2019-06-18 19:01:57,Price Inc,shopping_net,75.39,40624 Rebecca Spurs,De Witt,AR,72042,925f582e43cbc5c0996ef60a567aba0e,34.103145,-90.446371,0,Low Risk
+Allison,6011438889172900,2019-06-19 01:52:31,"Swaniawski, Bahringer and Ledner",grocery_net,51.77,40624 Rebecca Spurs,De Witt,AR,72042,ccf5cfb74bf5b7c382180719bf6131fa,34.012787,-91.518582,0,Low Risk
+Allison,6011438889172900,2019-06-19 16:15:38,Schiller Ltd,personal_care,83.2,40624 Rebecca Spurs,De Witt,AR,72042,1ea5214f32a8b933d1b041fd30040b5e,34.815584,-90.428773,0,Low Risk
+Allison,6011438889172900,2019-06-19 16:19:47,"Heathcote, Yost and Kertzmann",shopping_net,1.97,40624 Rebecca Spurs,De Witt,AR,72042,0df42a5dc905116194ff3317e2496297,33.386817,-90.83786,0,Low Risk
+Allison,30044330818990,2019-06-19 18:42:19,Leannon-Nikolaus,travel,4.31,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,6e3874eb22a7f01a63252d812ef76795,26.656997,-81.258339,0,Low Risk
+Allison,6011438889172900,2019-06-19 19:07:24,Bins-Tillman,entertainment,115.17,40624 Rebecca Spurs,De Witt,AR,72042,ec28573d1603cddc964108ea301fe842,34.826666,-90.725677,0,Low Risk
+Allison,30044330818990,2019-06-19 22:02:33,Champlin and Sons,home,11.69,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,8fe79656f83ea7719c01c2db3e6167c6,26.50524,-81.714737,0,Low Risk
+Allison,6011438889172900,2019-06-19 22:45:23,Abbott-Steuber,personal_care,16.4,40624 Rebecca Spurs,De Witt,AR,72042,3da9fdffa828fd8f07b46a19f689fd78,33.977937,-91.423826,0,Low Risk
+Allison,30044330818990,2019-06-19 22:59:52,Deckow-Dare,food_dining,22.88,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,3b794db1898443fc2c2eafaa8970ff74,25.721703,-81.335787,0,Low Risk
+Allison,30044330818990,2019-06-20 03:56:12,Lockman Ltd,grocery_pos,186.09,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,5d0dd17ff690e6fd874e3efca73eb3c4,26.944493,-81.196536,0,Low Risk
+Allison,6011438889172900,2019-06-20 14:31:32,Johnston-Casper,travel,8.15,40624 Rebecca Spurs,De Witt,AR,72042,e5860c1124bfeaeac340e36f656a66af,34.950051,-90.992543,0,Low Risk
+Allison,6011438889172900,2019-06-20 15:43:29,Klein Group,entertainment,218.93,40624 Rebecca Spurs,De Witt,AR,72042,df492bc4d10faee5f6c03d4b31dbb8a9,34.357531,-90.375508,0,Low Risk
+Allison,6011438889172900,2019-06-20 15:49:01,Hilpert-Conroy,kids_pets,48.42,40624 Rebecca Spurs,De Witt,AR,72042,065fd79e6d390ace4ad2fd181b3b203b,34.21441,-90.65465,0,Low Risk
+Allison,6011438889172900,2019-06-20 17:00:29,Torphy-Goyette,shopping_pos,66.52,40624 Rebecca Spurs,De Witt,AR,72042,7815e047312ece446f3ffc8ab0ff4fc2,35.051096,-92.087737,0,Low Risk
+Allison,30044330818990,2019-06-20 17:26:36,Prosacco LLC,personal_care,8.04,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,e3ff7db24959e5942491dbeaf1fe9669,27.132861,-82.120971,0,Low Risk
+Allison,6011438889172900,2019-06-20 17:41:07,"Reichert, Rowe and Mraz",shopping_net,158.46,40624 Rebecca Spurs,De Witt,AR,72042,084f57236083b42e806d194687266a4c,34.590553,-91.725789,0,Low Risk
+Allison,6011438889172900,2019-06-20 21:08:53,Kassulke PLC,shopping_net,77.68,40624 Rebecca Spurs,De Witt,AR,72042,ab5408b6da1f0e768d2cbb547b12360b,35.077254,-90.946736,0,Low Risk
+Allison,6011438889172900,2019-06-20 21:46:52,Gottlieb Group,kids_pets,20.63,40624 Rebecca Spurs,De Witt,AR,72042,1bd88d9c98a488010b06e8d68ea7e66d,33.973001000000004,-91.057839,0,Low Risk
+Allison,30044330818990,2019-06-20 22:00:24,"Konopelski, Schneider and Hartmann",food_dining,29.91,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f0abc10866a7a9467e7699b446505039,27.056858,-81.394053,0,Low Risk
+Allison,6011438889172900,2019-06-20 22:15:17,Gottlieb-Hansen,personal_care,67.21,40624 Rebecca Spurs,De Witt,AR,72042,c15cc0a3b55e5bf371388d548bc11c1e,35.091625,-90.664449,0,Low Risk
+Allison,6011438889172900,2019-06-20 23:01:41,White and Sons,home,17.15,40624 Rebecca Spurs,De Witt,AR,72042,cd0da267ca300e9142fdf97c88dbb0f0,34.296044,-90.483493,0,Low Risk
+Allison,6011438889172900,2019-06-21 04:04:19,"Rodriguez, Yost and Jenkins",misc_net,1.58,40624 Rebecca Spurs,De Witt,AR,72042,72041c9e5e907c59da4ae5fdf1383244,33.999331,-91.672557,0,Low Risk
+Allison,6011438889172900,2019-06-21 06:12:29,Kuphal-Predovic,misc_net,6.71,40624 Rebecca Spurs,De Witt,AR,72042,1b288ebde5d24a1bb47cdd06fa75e390,33.49983,-91.806526,0,Low Risk
+Allison,6011438889172900,2019-06-21 07:58:19,Zemlak Group,misc_net,2.01,40624 Rebecca Spurs,De Witt,AR,72042,390a1824000233c777d67cc215850b40,34.376446,-91.387429,0,Low Risk
+Allison,6011438889172900,2019-06-21 09:52:00,Rau and Sons,grocery_pos,183.69,40624 Rebecca Spurs,De Witt,AR,72042,687fe22030a5b4707f1702518a46bdb3,33.310814,-90.606073,0,Low Risk
+Allison,30044330818990,2019-06-21 10:36:37,"Osinski, Ledner and Leuschke",grocery_pos,207.92,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,42ce0095672f575c36b82f39a2153ec8,27.272147,-81.555888,0,Low Risk
+Allison,30044330818990,2019-06-21 12:30:11,Jast Ltd,shopping_net,1.42,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,c1030d1b4efeb04dc6b5fa6c23195f83,26.751436,-81.202841,0,Low Risk
+Allison,30044330818990,2019-06-21 12:38:14,Wilkinson LLC,personal_care,45.68,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,0c9e759181696e964cd0741d14fb2b6b,26.856252,-81.97921,0,Low Risk
+Allison,6011438889172900,2019-06-21 12:41:52,Skiles LLC,home,43.9,40624 Rebecca Spurs,De Witt,AR,72042,be0b7ff6c9833f1b650afffb24ca504a,34.11614,-91.71412,0,Low Risk
+Allison,6011438889172900,2019-06-21 14:03:28,Schumm PLC,health_fitness,70.28,40624 Rebecca Spurs,De Witt,AR,72042,f5b53f5e2737c694b8c3b74b7bd8a9ac,33.689082,-90.715126,0,Low Risk
+Allison,6011438889172900,2019-06-21 15:28:13,"Streich, Rolfson and Wilderman",kids_pets,36.01,40624 Rebecca Spurs,De Witt,AR,72042,c911d06ba1ea43236bfed40d0f95dfaf,35.141231,-91.470547,0,Low Risk
+Allison,6011438889172900,2019-06-21 15:52:36,Weimann-Lockman,kids_pets,41.79,40624 Rebecca Spurs,De Witt,AR,72042,217db307144c02280a61260b20d9076d,34.878155,-91.309023,0,Low Risk
+Allison,6011438889172900,2019-06-21 21:13:32,Dibbert-Green,entertainment,29.95,40624 Rebecca Spurs,De Witt,AR,72042,12cccc6b006742823bea085932c92bbf,34.021572,-91.854101,0,Low Risk
+Allison,6011438889172900,2019-06-21 22:27:33,"Prosacco, Kreiger and Kovacek",home,10.3,40624 Rebecca Spurs,De Witt,AR,72042,98782aa5ff9bd604587b3497132ee3d4,33.653512,-91.543613,0,Low Risk
+Allison,30044330818990,2019-06-21 22:36:20,"O'Connell, Botsford and Hand",home,208.82,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d6005c5704bcf68a40b49c9e4f75489f,25.85926,-81.329332,0,Low Risk
+Allison,6011438889172900,2019-06-21 22:48:37,Schaefer Ltd,kids_pets,116.96,40624 Rebecca Spurs,De Witt,AR,72042,34765c99e7e00bfe1b0bf8bc8cab316f,33.389194,-92.234329,0,Low Risk
+Allison,30044330818990,2019-06-22 03:35:18,Heller-Abshire,grocery_net,21.97,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,4c79c235bfaa300d6ca00221f8a18120,26.12157,-82.134966,0,Low Risk
+Allison,6011438889172900,2019-06-22 04:06:27,Cummings Group,grocery_net,21.37,40624 Rebecca Spurs,De Witt,AR,72042,1e0c756b56a93084d2ee36fdd6c49f3b,34.880507,-91.018529,0,Low Risk
+Allison,6011438889172900,2019-06-22 04:47:39,Morar Inc,grocery_net,103.43,40624 Rebecca Spurs,De Witt,AR,72042,c78ea9b6b16585ec04f3a14d03a0515b,35.145244,-90.502276,0,Low Risk
+Allison,6011438889172900,2019-06-22 06:04:36,Prohaska-Murray,gas_transport,64.08,40624 Rebecca Spurs,De Witt,AR,72042,751e82ea1da26d26a4e7a87fd65cb26f,34.137785,-90.981672,0,High Risk
+Allison,6011438889172900,2019-06-22 06:16:23,Murray-Smitham,grocery_pos,184.89,40624 Rebecca Spurs,De Witt,AR,72042,30a3dc65161f5d2c7b82682a8325ec78,35.149677000000004,-90.378583,0,Low Risk
+Allison,6011438889172900,2019-06-22 06:50:11,Volkman Ltd,misc_net,27.94,40624 Rebecca Spurs,De Witt,AR,72042,730f3149571eef331dd2de787e579c67,34.360772999999995,-91.498281,0,Low Risk
+Allison,30044330818990,2019-06-22 09:43:49,Christiansen-Gusikowski,misc_pos,7.92,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,0090c6721438991724b2f9772b54ad91,25.807729,-81.20775400000001,0,High Risk
+Allison,6011438889172900,2019-06-22 12:17:44,Goldner-Lemke,entertainment,133.08,40624 Rebecca Spurs,De Witt,AR,72042,4f06809173e772fb16b812b5a0ee3149,33.457659,-91.754938,0,Low Risk
+Allison,6011438889172900,2019-06-22 14:50:05,Bode-Rempel,kids_pets,6.14,40624 Rebecca Spurs,De Witt,AR,72042,6649d340bccb2d261e1c77d85e0e9af3,34.884765,-92.091027,0,Low Risk
+Allison,30044330818990,2019-06-22 16:10:29,Mayert Group,shopping_pos,166.36,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,4c91cf169d7187d7aff0d8ca724a50af,26.93103,-80.88565200000001,0,Low Risk
+Allison,30044330818990,2019-06-22 18:41:46,"Daugherty, Pouros and Beahan",shopping_pos,341.69,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f04ec87e978bbc2a20923062e8b423c0,25.995006,-82.23742299999999,0,Low Risk
+Allison,6011438889172900,2019-06-22 19:07:14,"Quitzon, Green and Bashirian",shopping_pos,10.95,40624 Rebecca Spurs,De Witt,AR,72042,d3f0eae494e846006e3e37e0dc9863ef,34.592579,-92.21574,0,Low Risk
+Allison,30044330818990,2019-06-22 21:01:31,"Quitzon, Green and Bashirian",shopping_pos,9.09,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,7cf00fec9f64b78b85367577ea97e519,27.314783,-81.36927800000001,0,Low Risk
+Allison,6011438889172900,2019-06-22 21:27:13,"Monahan, Hermann and Johns",travel,1.55,40624 Rebecca Spurs,De Witt,AR,72042,688592801fe48e01cfcbce9cba8345fb,34.367515000000004,-91.946732,0,Low Risk
+Allison,6011438889172900,2019-06-23 00:37:51,Hermann-Gaylord,misc_pos,122.0,40624 Rebecca Spurs,De Witt,AR,72042,1d284f4ba6e9e75e7de64654c06b6dba,34.820052000000004,-91.216026,0,High Risk
+Allison,6011438889172900,2019-06-23 02:40:07,Kuhn LLC,misc_net,47.98,40624 Rebecca Spurs,De Witt,AR,72042,9bf72327ba69ba0a1ec593de0d427191,35.230096,-91.04284,0,Low Risk
+Allison,6011438889172900,2019-06-23 03:19:15,"Kutch, Hermiston and Farrell",gas_transport,53.63,40624 Rebecca Spurs,De Witt,AR,72042,4548223bdb3bfad3ffa74835d5f51e64,34.708037,-90.960905,0,High Risk
+Allison,6011438889172900,2019-06-23 12:29:14,"Kilback, Nitzsche and Leffler",travel,1.54,40624 Rebecca Spurs,De Witt,AR,72042,c3abf3a157512ad40d48e62b3b2baf91,34.496749,-90.991512,0,Low Risk
+Allison,6011438889172900,2019-06-23 12:32:40,Conroy Ltd,shopping_pos,11.87,40624 Rebecca Spurs,De Witt,AR,72042,cde7da5255844077718c4e2322d0afbd,34.465768,-90.561856,0,Low Risk
+Allison,6011438889172900,2019-06-23 15:34:19,Schaefer Ltd,kids_pets,22.78,40624 Rebecca Spurs,De Witt,AR,72042,b7f437ec54f523225a36bd663b8604d5,35.115377,-91.765471,0,Low Risk
+Allison,6011438889172900,2019-06-23 15:43:35,"Zboncak, Rowe and Murazik",shopping_net,117.98,40624 Rebecca Spurs,De Witt,AR,72042,e12857376cef2a499de37e4e2cadf0ee,34.374264000000004,-91.65893,0,Low Risk
+Allison,30044330818990,2019-06-23 15:43:46,Jacobi and Sons,shopping_pos,6.9,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,15b2e5d951e820d0f97a198da8507202,26.124209,-82.743848,0,Low Risk
+Allison,6011438889172900,2019-06-23 16:05:02,Waters-Cruickshank,health_fitness,11.1,40624 Rebecca Spurs,De Witt,AR,72042,1d5ee42c631fb8e32a33f3fe47e0dab5,35.142032,-91.635795,0,Low Risk
+Allison,6011438889172900,2019-06-23 17:22:54,Spencer PLC,entertainment,36.67,40624 Rebecca Spurs,De Witt,AR,72042,e045c663ed47700bcb02132f75f2accf,33.883178,-90.780371,0,Low Risk
+Allison,6011438889172900,2019-06-23 19:35:19,"Lubowitz, Terry and Stracke",personal_care,42.29,40624 Rebecca Spurs,De Witt,AR,72042,3afaeb3972e76b9d504b4cd8a0a8135d,35.080143,-90.73,0,Low Risk
+Allison,30044330818990,2019-06-23 21:52:38,Zboncak LLC,food_dining,43.74,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,ebe68bc83436a69d965c9378766761ea,25.67686,-82.734662,0,Low Risk
+Allison,6011438889172900,2019-06-23 23:57:15,Beier and Sons,home,24.25,40624 Rebecca Spurs,De Witt,AR,72042,fe4198fbd5c1f70a541bb72cdd86d86b,34.731649,-91.07757,0,Low Risk
+Allison,6011438889172900,2019-06-24 03:44:22,"Yost, Block and Koepp",misc_pos,128.25,40624 Rebecca Spurs,De Witt,AR,72042,f1fd45bf70109a81edb960c78150eaa6,33.554296,-90.644368,0,High Risk
+Allison,30044330818990,2019-06-24 04:36:42,Kiehn Inc,grocery_pos,230.78,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,659248a4e3049b6140a6ebab24d2c30c,25.526993,-82.547392,0,Low Risk
+Allison,6011438889172900,2019-06-24 08:50:36,Hamill-Daugherty,misc_net,34.83,40624 Rebecca Spurs,De Witt,AR,72042,6eb858ff0b14cc57bf8edafe87383127,34.09169,-91.044415,0,Low Risk
+Allison,30044330818990,2019-06-24 09:21:41,"Huel, Hammes and Witting",grocery_pos,200.19,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f3bb669ef40a3c00b18e4815215cb950,27.163737,-81.249084,0,Low Risk
+Allison,6011438889172900,2019-06-24 09:41:13,Wuckert-Walter,grocery_net,82.14,40624 Rebecca Spurs,De Witt,AR,72042,3dad585d2bf6b3a5d4871dae8ce23446,34.396743,-90.614092,0,Low Risk
+Allison,6011438889172900,2019-06-24 11:55:14,Morar Inc,grocery_net,59.09,40624 Rebecca Spurs,De Witt,AR,72042,bb46dcd9f8cad8baf66c781bec9d960d,33.330143,-92.21073,0,Low Risk
+Allison,30044330818990,2019-06-24 12:04:51,"Weimann, Kuhic and Beahan",shopping_pos,150.06,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,938a9b99c1a48fe18edffeb4047d2baf,25.895784,-82.616976,0,Low Risk
+Allison,30044330818990,2019-06-24 12:43:43,Altenwerth-Kilback,home,172.7,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,7885ee7560ca93182d0b1ae906840f23,26.800708,-81.668584,0,Low Risk
+Allison,30044330818990,2019-06-24 13:24:30,Osinski Inc,personal_care,22.91,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,b0108598c4dc8801d60ebe91d00c5311,27.044668,-82.54106800000001,0,Low Risk
+Allison,6011438889172900,2019-06-24 14:10:12,"Towne, Greenholt and Koepp",shopping_net,116.52,40624 Rebecca Spurs,De Witt,AR,72042,45c443fbf5a9cc0910d32a8c7ca1a52f,33.416754,-91.108433,0,Low Risk
+Allison,30044330818990,2019-06-24 16:00:47,"Schneider, Hayes and Nikolaus",food_dining,59.79,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a62ac79920388d19960e58e3bbe0b33f,26.27717,-81.558435,0,Low Risk
+Allison,6011438889172900,2019-06-24 16:39:56,Runte-Mohr,food_dining,97.89,40624 Rebecca Spurs,De Witt,AR,72042,f48a29a24a1312471447c220832f700e,35.031378000000004,-90.993025,0,Low Risk
+Allison,6011438889172900,2019-06-24 17:19:04,"Hauck, Dietrich and Funk",kids_pets,18.62,40624 Rebecca Spurs,De Witt,AR,72042,452a5f4fb2c847b229a71175910d0154,33.581539,-91.199535,0,Low Risk
+Allison,30044330818990,2019-06-24 18:54:49,"Ruecker, Beer and Collier",shopping_net,84.89,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,aaa8c29447f0b15174dd5b31728b0f6c,26.399375,-82.700071,0,Low Risk
+Allison,30044330818990,2019-06-24 20:14:51,Lynch-Mohr,travel,1.27,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d797641488510e8e9bdeb2139b94407d,27.054719,-81.112251,0,Low Risk
+Allison,6011438889172900,2019-06-24 20:38:03,Botsford Ltd,shopping_pos,2.07,40624 Rebecca Spurs,De Witt,AR,72042,51223e7af6fd6105a649ee884ac1571d,34.050931,-91.380028,0,Low Risk
+Allison,6011438889172900,2019-06-24 22:56:24,Schoen-Quigley,kids_pets,86.82,40624 Rebecca Spurs,De Witt,AR,72042,3d63e5188b24776f08810bb06e785c20,34.702538,-91.63386,0,Low Risk
+Allison,30044330818990,2019-06-24 23:00:51,Kulas Group,health_fitness,59.52,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,6726c307e813b73b6fa0d163564b9c89,26.649056,-81.460261,0,Low Risk
+Allison,6011438889172900,2019-06-25 03:31:59,Pfeffer LLC,grocery_net,54.83,40624 Rebecca Spurs,De Witt,AR,72042,bfa1ac5b604d61c8b8f5a9d0cadb340f,34.838856,-92.031019,0,Low Risk
+Allison,30044330818990,2019-06-25 14:56:29,Monahan-Morar,personal_care,49.28,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,772b528f614363ba364084d8eda62a2a,26.132122,-80.856667,0,Low Risk
+Allison,6011438889172900,2019-06-25 15:26:38,"Turcotte, Batz and Buckridge",health_fitness,5.79,40624 Rebecca Spurs,De Witt,AR,72042,d55936e23e58550d9507fe361eb90c34,34.139602000000004,-90.619062,0,Low Risk
+Allison,30044330818990,2019-06-25 17:55:48,Kozey-Boehm,shopping_net,62.56,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,7ee104137f016d9eb3b951768430c09a,26.325108,-82.288381,0,Low Risk
+Allison,6011438889172900,2019-06-25 18:38:24,Abshire PLC,entertainment,133.77,40624 Rebecca Spurs,De Witt,AR,72042,6a406de9c5ed4f3e49ab27c4743ec447,34.470828000000004,-90.51275,0,Low Risk
+Allison,30044330818990,2019-06-25 21:15:30,Schmeler-Howe,personal_care,20.78,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,4bf689edf5e9e2b2f2c7cf3011c87630,26.566742,-82.611508,0,Low Risk
+Allison,30044330818990,2019-06-26 07:01:13,Kris-Weimann,misc_net,225.16,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,e8b43a4e61b6d89718ab4c2d3b7f1996,25.935522,-82.764669,0,Low Risk
+Allison,6011438889172900,2019-06-26 08:56:50,Jaskolski-Dibbert,grocery_net,60.21,40624 Rebecca Spurs,De Witt,AR,72042,3e96820f3ea81a91c1da87cb9350d7e2,34.327802,-91.549004,0,Low Risk
+Allison,30044330818990,2019-06-26 13:50:53,"Weimann, Kuhic and Beahan",shopping_pos,5.39,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,0db4ef0e07bb6a65a86564da1c879a18,26.152715,-81.869663,0,Low Risk
+Allison,6011438889172900,2019-06-26 20:32:56,Jast-McDermott,shopping_pos,2.94,40624 Rebecca Spurs,De Witt,AR,72042,11e5b863900112d4aed3266b4a93c065,34.476914,-91.468981,0,Low Risk
+Allison,6011438889172900,2019-06-26 23:22:46,Windler LLC,kids_pets,89.67,40624 Rebecca Spurs,De Witt,AR,72042,c327076e8aebc3fd2854d3033eb41bae,34.816451,-91.250669,0,Low Risk
+Allison,30044330818990,2019-06-27 03:28:07,"Heller, Gutmann and Zieme",grocery_pos,195.94,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,f99dc29a40aaa17624cdc761063e38f9,26.601349,-81.166037,0,Low Risk
+Allison,30044330818990,2019-06-27 09:17:44,Kemmer-Reinger,grocery_net,48.03,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,d1baad36af8168651fd87f210f133976,26.286767,-80.82865799999999,0,Low Risk
+Allison,6011438889172900,2019-06-27 11:54:11,"Osinski, Ledner and Leuschke",grocery_pos,230.25,40624 Rebecca Spurs,De Witt,AR,72042,9ac1084ebaed7f1d9a082375ec85a321,35.274972,-91.674657,0,Low Risk
+Allison,6011438889172900,2019-06-27 19:51:54,Pollich LLC,home,102.85,40624 Rebecca Spurs,De Witt,AR,72042,01ccc746933f8332cf27ab99cee71305,33.891337,-91.431797,0,Low Risk
+Allison,30044330818990,2019-06-27 20:22:54,Pacocha-Bauch,shopping_pos,288.77,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,080ff019798f0bee22e76f6366db9d7d,26.289537,-82.603481,0,Low Risk
+Allison,6011438889172900,2019-06-27 22:30:35,Mohr-Bayer,shopping_net,19.85,40624 Rebecca Spurs,De Witt,AR,72042,1f86ceaaeefb7a48aa8591e50edee552,33.524504,-91.071323,0,Low Risk
+Allison,6011438889172900,2019-06-28 01:45:15,Trantow PLC,grocery_net,58.18,40624 Rebecca Spurs,De Witt,AR,72042,0311f81f7cac2efc2fad8654cb1481df,33.511427000000005,-91.93963,0,Low Risk
+Allison,6011438889172900,2019-06-28 09:17:40,Mraz-Herzog,gas_transport,59.87,40624 Rebecca Spurs,De Witt,AR,72042,d478b5bd9e68eaacb2b6d57f60d5f45f,35.276643,-91.671211,0,High Risk
+Allison,6011438889172900,2019-06-28 11:05:03,"Harris, Gusikowski and Heaney",grocery_net,46.67,40624 Rebecca Spurs,De Witt,AR,72042,eef0c218557c05efcb429d92040137d2,34.156331,-91.678277,0,Low Risk
+Allison,30044330818990,2019-06-28 20:05:14,"Okuneva, Schneider and Rau",shopping_pos,8.56,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,a7fb913304b0708d4d0f8c2cba467ecc,25.549378,-81.358388,0,Low Risk
+Allison,6011438889172900,2019-06-28 20:24:33,Schimmel-Olson,kids_pets,48.32,40624 Rebecca Spurs,De Witt,AR,72042,96e7cfa12e4912c6568e09d5f16ec23d,34.891775,-91.61198,0,Low Risk
+Allison,6011438889172900,2019-06-28 21:21:02,"Schuppe, Nolan and Hoeger",shopping_pos,1.08,40624 Rebecca Spurs,De Witt,AR,72042,4bee3e37ce827bc7de2ecb2e02fe01dc,34.566872,-91.860458,0,Low Risk
+Allison,30044330818990,2019-06-28 21:43:11,"Schiller, Blanda and Johnson",home,91.56,87665 Karen Mill Apt. 586,Fort Myers,FL,33967,6047671f58395866155c22011b9bbbaa,26.505979,-82.094278,0,Low Risk
+Allison,6011438889172900,2019-06-28 22:04:07,"Reichert, Rowe and Mraz",shopping_net,76.04,40624 Rebecca Spurs,De Witt,AR,72042,ab8fabf36315e92c47a03906842792df,34.116056,-91.72397,0,Low Risk

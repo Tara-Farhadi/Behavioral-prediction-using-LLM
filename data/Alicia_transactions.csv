@@ -1,0 +1,1037 @@
+first,cc_num,trans_date_trans_time,merchant,category,amt,street,city,state,zip,trans_num,merch_lat,merch_long,fraud_history,merchant_risk_category
+Alicia,676281772837,2019-04-01 00:11:05,"Huel, Hammes and Witting",grocery_pos,85.19,222 Freeman Islands,Whigham,GA,39897,171bea22add64a6890ea5bf7274fab2b,31.735968,-84.47979699999999,0,Low Risk
+Alicia,676281772837,2019-04-01 02:28:32,Nienow PLC,entertainment,23.86,222 Freeman Islands,Whigham,GA,39897,8676006bb8436958cded3e592e2b617a,31.330468,-84.218029,0,Low Risk
+Alicia,4657269323674365,2019-04-01 02:28:42,Keeling-Crist,misc_pos,44.55,125 Kristen Dale,Grand Ridge,FL,32442,1fc3f99a7ad8289330d6f43d703f5d82,30.151837,-84.905767,0,High Risk
+Alicia,4158008602445,2019-04-01 03:26:06,"Raynor, Reinger and Hagenes",gas_transport,58.52,976 Hubbard Lodge,Randolph,MN,55065,404aa5d89c732a57c742babf9f380667,44.400209,-92.637571,0,High Risk
+Alicia,676281772837,2019-04-01 05:43:41,Luettgen PLC,gas_transport,62.63,222 Freeman Islands,Whigham,GA,39897,0beb5582bdfd495ce320999d696f0414,29.961936,-84.454337,0,High Risk
+Alicia,676281772837,2019-04-01 06:16:29,"Connelly, Reichert and Fritsch",gas_transport,82.39,222 Freeman Islands,Whigham,GA,39897,da8c6dceb181f9aee04779d8f5dd0981,31.177173,-84.93672600000001,0,High Risk
+Alicia,676281772837,2019-04-01 07:40:14,"Lesch, D'Amore and Brown",food_dining,124.49,222 Freeman Islands,Whigham,GA,39897,eadff4f5e19ffd6652ea79ff4ce7e778,30.747932,-83.798573,0,Low Risk
+Alicia,4430881574719618,2019-04-01 08:36:21,Pacocha-Bauch,shopping_pos,27.67,4456 Dunn Roads,Meredith,CO,81642,1b07cf23d5ab2f78a5879141e343c067,38.833758,-106.901896,0,Low Risk
+Alicia,4158008602445,2019-04-01 08:48:39,"Raynor, Reinger and Hagenes",gas_transport,79.75,976 Hubbard Lodge,Randolph,MN,55065,c2b6dc784abdcf693acc96019600f573,43.960066,-93.695124,0,High Risk
+Alicia,4430881574719618,2019-04-01 09:27:15,McDermott-Weimann,grocery_pos,125.06,4456 Dunn Roads,Meredith,CO,81642,dd01515f090afa1449d468efd6cd7ecb,38.734448,-107.370614,0,Low Risk
+Alicia,4657269323674365,2019-04-01 11:18:46,Mayert Group,shopping_pos,1.42,125 Kristen Dale,Grand Ridge,FL,32442,f76cadd3a3cb41d29f649b205ca36e90,30.072761,-85.677001,0,Low Risk
+Alicia,4430881574719618,2019-04-01 19:25:55,"Fadel, Mertz and Rippin",entertainment,25.13,4456 Dunn Roads,Meredith,CO,81642,63d38c71e7228051c78d9ffe79c747b3,39.660848,-107.022354,0,Low Risk
+Alicia,4657269323674365,2019-04-01 19:38:48,Gottlieb Group,kids_pets,63.43,125 Kristen Dale,Grand Ridge,FL,32442,f8295e4fd9ddb0a2aab5145334622671,31.354540000000004,-85.348122,0,Low Risk
+Alicia,676281772837,2019-04-01 19:49:35,Ernser-Feest,home,21.04,222 Freeman Islands,Whigham,GA,39897,29de00c95009c189f94821adbe6110e5,31.452789000000003,-84.451197,0,Low Risk
+Alicia,4505383113689,2019-04-01 20:50:44,Erdman-Schaden,personal_care,81.28,507 John Overpass Suite 424,Harwood,MD,20776,1c2c7b0b1fa58add95c412b399c0ed2a,39.63891,-77.599378,0,Low Risk
+Alicia,4505383113689,2019-04-01 21:47:38,"Zemlak, Tillman and Cremin",personal_care,50.88,507 John Overpass Suite 424,Harwood,MD,20776,9e7deceb076ba127718778803a064fb0,38.31553,-76.718469,0,Low Risk
+Alicia,4158008602445,2019-04-01 22:02:44,Labadie LLC,personal_care,38.58,976 Hubbard Lodge,Randolph,MN,55065,d446a7681582adf30d2aa3a13599dc85,43.69336,-93.392832,0,Low Risk
+Alicia,4158008602445,2019-04-01 23:13:09,Roberts-Beahan,misc_pos,18.73,976 Hubbard Lodge,Randolph,MN,55065,5fdb4a76dd5c0e52d16c34246cb85913,45.012328,-92.714153,0,High Risk
+Alicia,4430881574719618,2019-04-02 03:33:44,"Bins, Balistreri and Beatty",shopping_pos,4.22,4456 Dunn Roads,Meredith,CO,81642,c7b8341b4f642dff755ac9880cdbc043,38.381982,-107.151223,0,Low Risk
+Alicia,4430881574719618,2019-04-02 03:57:03,"Kutch, Hermiston and Farrell",gas_transport,54.54,4456 Dunn Roads,Meredith,CO,81642,835f3a43e6429ef74abaa20e0f882d15,39.819037,-106.705065,0,High Risk
+Alicia,4430881574719618,2019-04-02 16:00:47,Dibbert-Green,entertainment,6.09,4456 Dunn Roads,Meredith,CO,81642,a659df4b579f008087fda82db8c25f13,39.703323,-106.884054,0,Low Risk
+Alicia,4505383113689,2019-04-03 01:08:02,Cummerata-Hilpert,entertainment,101.85,507 John Overpass Suite 424,Harwood,MD,20776,8a70ff831f0376398f2ea14144b13b17,39.627463,-77.524946,0,Low Risk
+Alicia,4657269323674365,2019-04-03 01:46:39,Torphy-Goyette,shopping_pos,6.0,125 Kristen Dale,Grand Ridge,FL,32442,5e48332b96f5a9383b913a0924c33299,31.048511,-84.74448000000001,0,Low Risk
+Alicia,4657269323674365,2019-04-03 05:39:00,"Roob, Conn and Tremblay",shopping_pos,4.67,125 Kristen Dale,Grand Ridge,FL,32442,ace5216d0f0163916054ec9b743222f2,31.388904,-85.810144,0,Low Risk
+Alicia,4158008602445,2019-04-03 16:32:20,Stoltenberg-Beatty,shopping_pos,9.79,976 Hubbard Lodge,Randolph,MN,55065,42e39c06d83d3fba63d2ed7f57c7cd42,44.294894,-93.998092,0,Low Risk
+Alicia,4505383113689,2019-04-03 17:27:16,"Brown, Homenick and Lesch",health_fitness,315.62,507 John Overpass Suite 424,Harwood,MD,20776,aebbc589cb989d0e39941fd7376db84d,38.713497,-75.742644,0,Low Risk
+Alicia,4430881574719618,2019-04-03 18:01:29,"Brown, Homenick and Lesch",health_fitness,5.75,4456 Dunn Roads,Meredith,CO,81642,5c729ae1f4014f9803c2120d125f2fa1,39.494229,-106.941189,0,Low Risk
+Alicia,4430881574719618,2019-04-03 20:44:57,"Swaniawski, Nitzsche and Welch",health_fitness,103.37,4456 Dunn Roads,Meredith,CO,81642,ee409942cfa7ecbf46b3ed57e5189224,40.102642,-107.526433,0,Low Risk
+Alicia,4430881574719618,2019-04-03 23:47:58,"Kilback, Nitzsche and Leffler",travel,8.86,4456 Dunn Roads,Meredith,CO,81642,52787a754e451f25282f6a723d66e515,39.778222,-106.684738,0,Low Risk
+Alicia,4657269323674365,2019-04-04 07:29:38,Hickle Group,shopping_pos,146.98,125 Kristen Dale,Grand Ridge,FL,32442,a30099ed8dfb409bdcdd5efbd84f7df1,31.502035,-85.969972,0,Low Risk
+Alicia,4430881574719618,2019-04-04 08:10:20,"Baumbach, Feeney and Morar",shopping_net,20.55,4456 Dunn Roads,Meredith,CO,81642,857e8676877e1e3381cbd2dd603f3d50,39.600604,-107.031215,0,Low Risk
+Alicia,676281772837,2019-04-04 09:25:13,Corwin-Collins,gas_transport,63.36,222 Freeman Islands,Whigham,GA,39897,2e38733e52e1b2e69d909a4cf1877082,30.283333,-84.41441400000001,0,High Risk
+Alicia,4430881574719618,2019-04-04 09:56:51,Murray-Smitham,grocery_pos,110.17,4456 Dunn Roads,Meredith,CO,81642,f588cd171f60df223afbd6ba07bad98e,39.146772,-107.529116,0,Low Risk
+Alicia,4430881574719618,2019-04-04 17:37:02,"Kihn, Brakus and Goyette",personal_care,19.39,4456 Dunn Roads,Meredith,CO,81642,9cea432d4b2fcc2c839132379ad630f4,38.84574,-106.035519,0,Low Risk
+Alicia,676281772837,2019-04-04 18:40:00,Erdman-Durgan,health_fitness,71.8,222 Freeman Islands,Whigham,GA,39897,705f4de5fe231dc4fdd43f4a6b51f6ac,31.438423,-84.712689,0,Low Risk
+Alicia,4158008602445,2019-04-04 22:18:09,"Roberts, Daniel and Macejkovic",kids_pets,3.01,976 Hubbard Lodge,Randolph,MN,55065,a77c4af60322dbe6a7ecfebd423d6fc4,44.113557,-93.277643,0,Low Risk
+Alicia,676281772837,2019-04-05 00:31:41,"Koss, McLaughlin and Mayer",food_dining,62.64,222 Freeman Islands,Whigham,GA,39897,1139d7f9c23cca6f2cb00ba4168d8483,31.017782,-83.38816800000001,0,Low Risk
+Alicia,4430881574719618,2019-04-05 00:49:02,"Adams, Kovacek and Kuhlman",grocery_net,100.67,4456 Dunn Roads,Meredith,CO,81642,decb243027cec7b230df77bc801112f3,39.190233,-106.65178799999998,0,Low Risk
+Alicia,676281772837,2019-04-05 02:49:29,"Cormier, Stracke and Thiel",entertainment,7.16,222 Freeman Islands,Whigham,GA,39897,df446218ea45968b4e202c332344bc7d,31.487247,-83.737563,0,Low Risk
+Alicia,4505383113689,2019-04-05 15:01:30,"Dare, Casper and Bartoletti",kids_pets,97.18,507 John Overpass Suite 424,Harwood,MD,20776,ee2894a35bb9ec5f088a2e555e1e2142,39.256704,-75.89777,0,Low Risk
+Alicia,4158008602445,2019-04-05 17:29:25,"McCullough, Hudson and Schuster",food_dining,4.84,976 Hubbard Lodge,Randolph,MN,55065,470b0141dea649b579e82e4a15b5a912,44.798929,-93.110774,0,Low Risk
+Alicia,4430881574719618,2019-04-05 17:52:56,"Feil, Hilpert and Koss",food_dining,8.74,4456 Dunn Roads,Meredith,CO,81642,7ffd526e9abc940f7d983b24fed40cdf,38.794933,-107.598825,0,Low Risk
+Alicia,4430881574719618,2019-04-05 18:09:43,Bernhard-Lesch,food_dining,18.3,4456 Dunn Roads,Meredith,CO,81642,549a1638cf58447ab92227cbfe8b0f39,39.924221,-106.782868,0,Low Risk
+Alicia,4430881574719618,2019-04-06 05:01:15,Hudson-Ratke,grocery_pos,120.06,4456 Dunn Roads,Meredith,CO,81642,a7ee748371837ced7e0815c52fd0c390,39.384966,-106.748314,0,Low Risk
+Alicia,4430881574719618,2019-04-06 05:02:54,"Reichert, Shanahan and Hayes",shopping_net,145.07,4456 Dunn Roads,Meredith,CO,81642,82b4d683a23f0025bebbbf38db6bd60c,38.843086,-106.972952,0,Low Risk
+Alicia,676281772837,2019-04-06 06:32:04,Wolf Inc,grocery_pos,130.88,222 Freeman Islands,Whigham,GA,39897,f66612c622902bc6ac0b16056d7ee281,31.41463,-84.204824,0,Low Risk
+Alicia,4657269323674365,2019-04-06 07:21:50,"Bins, Balistreri and Beatty",shopping_pos,4.79,125 Kristen Dale,Grand Ridge,FL,32442,3c2fe447a5bcd9c948d8e33a0756bbe2,29.845009,-84.599191,0,Low Risk
+Alicia,4505383113689,2019-04-06 07:25:38,"Lind, Huel and McClure",gas_transport,69.05,507 John Overpass Suite 424,Harwood,MD,20776,b86ae2de45af6c62dbf589006c892e50,39.427091,-76.433131,0,High Risk
+Alicia,676281772837,2019-04-06 10:15:54,"Schuppe, Nolan and Hoeger",shopping_pos,6.71,222 Freeman Islands,Whigham,GA,39897,374fea0ddfd5a4789bd6393055d00cb1,30.100954,-85.300273,0,Low Risk
+Alicia,4158008602445,2019-04-06 12:04:47,Hammes-Beatty,kids_pets,24.12,976 Hubbard Lodge,Randolph,MN,55065,efbb3a9ca46676091f14d4a339a07534,44.858236,-92.589872,0,Low Risk
+Alicia,676281772837,2019-04-06 12:35:31,"Lowe, Dietrich and Erdman",kids_pets,114.08,222 Freeman Islands,Whigham,GA,39897,9f9ce5d445f0522d23bef45a4d4eb5a2,31.339125,-83.406981,0,Low Risk
+Alicia,676281772837,2019-04-06 14:52:07,Hammes-Beatty,kids_pets,35.85,222 Freeman Islands,Whigham,GA,39897,a4afbb46abec81a3858e27c3c075d01a,31.855815000000003,-84.585123,0,Low Risk
+Alicia,4505383113689,2019-04-06 19:30:54,Hirthe-Beier,health_fitness,7.02,507 John Overpass Suite 424,Harwood,MD,20776,cc0edcec58e00a30b90298b7ea2eaab8,39.391827,-77.263633,0,Low Risk
+Alicia,4430881574719618,2019-04-06 20:00:45,Schmidt-Larkin,home,26.35,4456 Dunn Roads,Meredith,CO,81642,ab0472fce05b7ce674e59ab125ace361,38.873488,-106.537568,0,Low Risk
+Alicia,4430881574719618,2019-04-06 20:30:39,Gaylord-Powlowski,home,2.03,4456 Dunn Roads,Meredith,CO,81642,a90368ef431d76e8f6a9370a45d25867,39.704112,-107.546949,0,Low Risk
+Alicia,4430881574719618,2019-04-06 23:05:05,"Lang, Towne and Schuppe",kids_pets,15.57,4456 Dunn Roads,Meredith,CO,81642,85a7e829dc422027c90067789ad16b58,40.311164,-105.684579,0,Low Risk
+Alicia,4657269323674365,2019-04-07 01:25:04,Erdman-Kertzmann,gas_transport,52.46,125 Kristen Dale,Grand Ridge,FL,32442,726ad24de07d164c60399f79d11592e2,30.34917,-85.161244,0,High Risk
+Alicia,4430881574719618,2019-04-07 04:01:05,"Labadie, Treutel and Bode",shopping_net,2.38,4456 Dunn Roads,Meredith,CO,81642,f51b36ce3c444250363b8d6cfc757fbf,39.561523,-107.013738,0,Low Risk
+Alicia,4505383113689,2019-04-07 04:16:15,Stiedemann Ltd,food_dining,69.64,507 John Overpass Suite 424,Harwood,MD,20776,667a2389625cbbd90b1d14590935c845,38.196326,-75.99171899999999,0,Low Risk
+Alicia,4657269323674365,2019-04-07 05:22:48,"Boehm, Block and Jakubowski",misc_pos,7.8,125 Kristen Dale,Grand Ridge,FL,32442,4bf630b0d6e9c1ccb921a4ff0520e462,30.153304,-85.40888299999999,0,High Risk
+Alicia,4505383113689,2019-04-07 05:27:02,"Altenwerth, Cartwright and Koss",shopping_net,5.82,507 John Overpass Suite 424,Harwood,MD,20776,28b70b078ca3978a0332811e4fb54653,39.087629,-76.647823,0,Low Risk
+Alicia,676281772837,2019-04-07 06:49:03,Nienow PLC,entertainment,2.18,222 Freeman Islands,Whigham,GA,39897,ac6ac8e26541efd2a3bf391e66129b46,30.755432,-84.040525,0,Low Risk
+Alicia,4657269323674365,2019-04-07 06:58:40,Kuhic Inc,grocery_pos,53.87,125 Kristen Dale,Grand Ridge,FL,32442,15bfc1f5314fd6691d4c4e26ff999948,30.905691,-85.97045200000001,0,Low Risk
+Alicia,4657269323674365,2019-04-07 07:54:55,"Tillman, Dickinson and Labadie",gas_transport,53.04,125 Kristen Dale,Grand Ridge,FL,32442,fb032e41a9dae808eed2cbc7f566fd30,31.071989,-84.475234,0,High Risk
+Alicia,4657269323674365,2019-04-07 08:46:25,"Mosciski, Gislason and Mertz",grocery_pos,110.78,125 Kristen Dale,Grand Ridge,FL,32442,86c11b59b56bd7da517d6e3ffbef237b,30.823427,-85.71951,0,Low Risk
+Alicia,4505383113689,2019-04-07 09:20:54,"Streich, Hansen and Veum",gas_transport,67.56,507 John Overpass Suite 424,Harwood,MD,20776,7be732e36bb2f4659c0f21c52d421db8,38.766184,-77.487721,0,High Risk
+Alicia,676281772837,2019-04-07 09:22:27,Halvorson Group,misc_pos,9.85,222 Freeman Islands,Whigham,GA,39897,785fc149de1326ee70376893792ecb94,29.964344,-84.46195300000001,0,High Risk
+Alicia,4657269323674365,2019-04-07 10:14:59,Macejkovic-Lesch,shopping_pos,2.22,125 Kristen Dale,Grand Ridge,FL,32442,93aa43246e36fce87a4c903f1dcee067,29.988897,-84.057637,0,Low Risk
+Alicia,676281772837,2019-04-07 10:33:32,"Olson, Becker and Koch",gas_transport,87.67,222 Freeman Islands,Whigham,GA,39897,8c62dfb3e40e8b7da4cac1840b3176d3,31.182326,-84.414846,0,High Risk
+Alicia,4430881574719618,2019-04-07 14:41:52,Dibbert and Sons,entertainment,16.81,4456 Dunn Roads,Meredith,CO,81642,f944db570f4f22c668bb5857d0129e78,39.94378,-107.461594,0,Low Risk
+Alicia,4430881574719618,2019-04-07 15:05:18,"Monahan, Hermann and Johns",travel,92.11,4456 Dunn Roads,Meredith,CO,81642,5e9ce408897003dfd332fb8f05bb8877,38.625121,-107.292594,0,Low Risk
+Alicia,4430881574719618,2019-04-07 16:42:23,Skiles LLC,home,74.32,4456 Dunn Roads,Meredith,CO,81642,e2e1f635a40f3e0852f617a6b981e25f,38.469475,-106.48313600000002,0,Low Risk
+Alicia,4505383113689,2019-04-07 16:50:13,"Lowe, Dietrich and Erdman",kids_pets,60.41,507 John Overpass Suite 424,Harwood,MD,20776,de0942d964d07bf7cd564bf4fdf909e3,38.546262,-77.223549,0,Low Risk
+Alicia,676281772837,2019-04-07 18:16:23,Cartwright PLC,kids_pets,127.78,222 Freeman Islands,Whigham,GA,39897,077d88214dc26e58c609ab669422b454,31.05912,-83.356342,0,Low Risk
+Alicia,4505383113689,2019-04-07 20:04:49,Kutch-Wilderman,home,38.41,507 John Overpass Suite 424,Harwood,MD,20776,a4fa18ded55f1f79be29d40217a56b5e,39.319921,-77.27940799999999,0,Low Risk
+Alicia,4505383113689,2019-04-07 21:15:01,Bernier and Sons,kids_pets,160.18,507 John Overpass Suite 424,Harwood,MD,20776,2a91c4bc65f5548674a8918098d0b161,38.941938,-77.374685,0,Low Risk
+Alicia,4505383113689,2019-04-07 21:27:32,Waelchi-Wolf,kids_pets,83.2,507 John Overpass Suite 424,Harwood,MD,20776,e4ae4f0c472048e5a8c0ed77f5864faa,39.779502,-77.427029,0,Low Risk
+Alicia,4430881574719618,2019-04-07 22:01:40,Kihn-Fritsch,food_dining,53.31,4456 Dunn Roads,Meredith,CO,81642,0016e1b0b8939efa49fafd9dd74108cc,39.777265,-107.356551,0,Low Risk
+Alicia,4657269323674365,2019-04-07 22:16:34,Homenick LLC,personal_care,74.31,125 Kristen Dale,Grand Ridge,FL,32442,a8f5aff8fec691480adaf7db592893da,31.425272,-84.805952,0,Low Risk
+Alicia,4430881574719618,2019-04-07 22:25:39,Bahringer-Streich,food_dining,6.88,4456 Dunn Roads,Meredith,CO,81642,6c4d63ce0ca188187855dac0e0c05ce1,38.973290000000006,-106.535021,0,Low Risk
+Alicia,4657269323674365,2019-04-07 23:08:00,Kuhn Group,food_dining,62.43,125 Kristen Dale,Grand Ridge,FL,32442,7997aa6c6b4fa085e25748134bf6cbcb,29.790653,-84.695574,0,Low Risk
+Alicia,4158008602445,2019-04-07 23:37:36,"McCullough, Hudson and Schuster",food_dining,72.75,976 Hubbard Lodge,Randolph,MN,55065,c386d4f1d146ca45e4beeb6ae2c7062a,45.218064,-93.092618,0,Low Risk
+Alicia,676281772837,2019-04-08 06:30:46,Cummings Group,grocery_net,112.77,222 Freeman Islands,Whigham,GA,39897,878dad6fe069ed70d9f16ed83c1d6b10,30.488682,-84.411688,0,Low Risk
+Alicia,676281772837,2019-04-08 09:55:03,Hills-Witting,shopping_net,4.87,222 Freeman Islands,Whigham,GA,39897,a3dbaa2aeac664ab90a0f4ba663ede6b,31.635528000000004,-84.152139,0,Low Risk
+Alicia,4158008602445,2019-04-08 14:59:56,Schuppe LLC,entertainment,50.67,976 Hubbard Lodge,Randolph,MN,55065,197a1155bf8e6239c5d68455c825f642,43.966915,-92.162952,0,Low Risk
+Alicia,676281772837,2019-04-08 18:50:15,Schmidt-Larkin,home,90.85,222 Freeman Islands,Whigham,GA,39897,fff4dcc406e14fd0ccbef64a3ac373a7,31.519622,-83.57937700000001,0,Low Risk
+Alicia,676281772837,2019-04-08 19:10:13,Hoppe-Parisian,kids_pets,249.14,222 Freeman Islands,Whigham,GA,39897,740b8d8ba9ad7326676f998e999653da,30.468259000000003,-84.35018000000001,0,Low Risk
+Alicia,4505383113689,2019-04-08 20:59:23,Nader-Maggio,personal_care,35.29,507 John Overpass Suite 424,Harwood,MD,20776,94830c4a6b922b56a5a767e59fd2b6d7,38.338076,-77.015679,0,Low Risk
+Alicia,4430881574719618,2019-04-08 21:28:53,Schuppe LLC,entertainment,12.76,4456 Dunn Roads,Meredith,CO,81642,56a4b36ed56bd31f5f54ea2cda703c18,38.384513,-106.72063,0,Low Risk
+Alicia,4505383113689,2019-04-09 01:45:16,"Hoppe, Harris and Bednar",entertainment,9.19,507 John Overpass Suite 424,Harwood,MD,20776,6a8122a7a8d23f5660acb4926a0d7550,38.989264,-75.795276,0,Low Risk
+Alicia,4505383113689,2019-04-09 13:52:48,Schaefer Ltd,kids_pets,122.33,507 John Overpass Suite 424,Harwood,MD,20776,2c297615fea648d49fdd4f30b8c84fc4,39.398915,-77.15601600000001,0,Low Risk
+Alicia,676281772837,2019-04-09 17:29:47,Roob-Okuneva,health_fitness,71.92,222 Freeman Islands,Whigham,GA,39897,b8d05ca082f06d46aed5e4bfd7db1a6b,30.563927000000003,-84.797332,0,Low Risk
+Alicia,4158008602445,2019-04-09 21:44:03,"Roob, Conn and Tremblay",shopping_pos,8.92,976 Hubbard Lodge,Randolph,MN,55065,bd93c6ab1916445f54fcc10b2b98a40e,43.629651,-92.321048,0,Low Risk
+Alicia,4430881574719618,2019-04-09 22:01:19,"Hermiston, Pacocha and Smith",health_fitness,5.53,4456 Dunn Roads,Meredith,CO,81642,bd33cd7d8d0626b0b3caac621d49a9e0,39.57165,-106.954174,0,Low Risk
+Alicia,676281772837,2019-04-10 03:16:17,"Schaefer, McGlynn and Bosco",gas_transport,54.61,222 Freeman Islands,Whigham,GA,39897,36cbf1d757715c7ef59e443bfb10864a,30.751114,-84.432245,0,High Risk
+Alicia,4430881574719618,2019-04-10 03:46:34,Deckow-O'Conner,grocery_pos,145.61,4456 Dunn Roads,Meredith,CO,81642,0ff4b26d1aecb1981b49892e45b67b3b,38.781116,-106.793294,0,Low Risk
+Alicia,4505383113689,2019-04-10 07:35:49,"Schaefer, Fay and Hilll",entertainment,8.58,507 John Overpass Suite 424,Harwood,MD,20776,ff1b0ba1f44b5aaadc719ed515df2787,38.76822,-77.25008199999999,0,Low Risk
+Alicia,4657269323674365,2019-04-10 12:19:48,Renner Ltd,home,27.07,125 Kristen Dale,Grand Ridge,FL,32442,cdac64bccf287ed2b06719d734da31c9,29.786675,-85.432402,0,Low Risk
+Alicia,4430881574719618,2019-04-10 15:59:46,Grimes LLC,entertainment,11.79,4456 Dunn Roads,Meredith,CO,81642,9cc575c8775444614c2db63fe423bdb1,39.666287,-105.876839,0,Low Risk
+Alicia,4430881574719618,2019-04-10 20:00:34,Botsford and Sons,home,264.76,4456 Dunn Roads,Meredith,CO,81642,ba16ff699438cc3fc7c3ee3e8819970e,39.191311,-106.54789,0,Low Risk
+Alicia,4505383113689,2019-04-10 22:26:57,"Roberts, Daniel and Macejkovic",kids_pets,64.73,507 John Overpass Suite 424,Harwood,MD,20776,5122a7a282a27d95184539065a914a05,39.330404,-77.40768,0,Low Risk
+Alicia,676281772837,2019-04-10 22:41:21,"Prosacco, Kreiger and Kovacek",home,26.23,222 Freeman Islands,Whigham,GA,39897,3153d21d77f59dcf79d89aa82c93585e,30.807787,-83.453369,0,Low Risk
+Alicia,4430881574719618,2019-04-10 23:08:09,Johns-Hoeger,entertainment,13.22,4456 Dunn Roads,Meredith,CO,81642,2592b35ccfd0263ce4eca4bf7f7c80c5,38.568924,-107.244346,0,Low Risk
+Alicia,4657269323674365,2019-04-11 01:26:23,Kris-Padberg,shopping_pos,9.59,125 Kristen Dale,Grand Ridge,FL,32442,cd433ae8548954b4b1dde4a17e37ae55,30.050627,-85.079087,0,Low Risk
+Alicia,4505383113689,2019-04-11 02:10:59,Rodriguez Group,gas_transport,86.1,507 John Overpass Suite 424,Harwood,MD,20776,0cffd6e4d677f651d137275d8105729d,38.086982,-76.593448,0,High Risk
+Alicia,4430881574719618,2019-04-11 06:32:15,"Schaefer, McGlynn and Bosco",gas_transport,65.08,4456 Dunn Roads,Meredith,CO,81642,26c002807b1647403b28905c44ebbde8,38.907842,-106.900957,0,High Risk
+Alicia,676281772837,2019-04-11 10:03:45,Mohr Inc,shopping_pos,2.87,222 Freeman Islands,Whigham,GA,39897,5ed3945fc67aa9e5f7cddfb3d34c2c9d,31.093508,-84.61896800000001,0,Low Risk
+Alicia,4505383113689,2019-04-11 10:44:36,DuBuque LLC,grocery_pos,79.97,507 John Overpass Suite 424,Harwood,MD,20776,e37e4ee11056400e8743ae81ccd1182a,37.932794,-76.626,0,Low Risk
+Alicia,4657269323674365,2019-04-11 11:22:53,"Huel, Hammes and Witting",grocery_pos,99.59,125 Kristen Dale,Grand Ridge,FL,32442,001ee695f3a1189b9ed8e67c276c04d6,30.251888,-84.134862,0,Low Risk
+Alicia,676281772837,2019-04-11 12:30:54,"O'Connell, Botsford and Hand",home,45.25,222 Freeman Islands,Whigham,GA,39897,363a8bf2ab82ac9fc53de51b91caef47,30.915908,-84.205898,0,Low Risk
+Alicia,4430881574719618,2019-04-11 15:47:32,"Mante, Luettgen and Hackett",health_fitness,128.92,4456 Dunn Roads,Meredith,CO,81642,2a57512d64beeaa28eb1e429551a67a2,39.441428,-107.247102,0,Low Risk
+Alicia,4657269323674365,2019-04-11 15:53:00,"Roberts, Daniel and Macejkovic",kids_pets,95.1,125 Kristen Dale,Grand Ridge,FL,32442,2c81076a88e1d43100d7e178f26eefcf,31.165758,-85.73570500000001,0,Low Risk
+Alicia,4657269323674365,2019-04-11 17:03:19,"Kilback, Nitzsche and Leffler",travel,2.31,125 Kristen Dale,Grand Ridge,FL,32442,5b32f41a191d117cb081a3aabad70151,30.387119,-84.636932,0,Low Risk
+Alicia,4158008602445,2019-04-11 18:12:49,Eichmann-Kilback,home,9.13,976 Hubbard Lodge,Randolph,MN,55065,272e6bed25d2f2e306f9a296de77cc95,44.16777,-93.520024,0,Low Risk
+Alicia,4430881574719618,2019-04-12 00:29:20,Kling Inc,gas_transport,37.36,4456 Dunn Roads,Meredith,CO,81642,0ac70e70e9c2bad73c396a576cd44c78,40.055119,-105.847545,0,High Risk
+Alicia,4505383113689,2019-04-12 04:01:36,Barrows PLC,shopping_pos,3.56,507 John Overpass Suite 424,Harwood,MD,20776,dfdb9afd7a1a49d09024df3c4fea22b6,39.269642,-76.955499,0,Low Risk
+Alicia,4657269323674365,2019-04-12 08:24:13,Heller-Langosh,gas_transport,62.56,125 Kristen Dale,Grand Ridge,FL,32442,d6f569fe4f2ad86792abfcd1476a5198,31.191256,-85.953952,0,High Risk
+Alicia,4657269323674365,2019-04-12 09:09:54,"Bahringer, Osinski and Block",food_dining,143.62,125 Kristen Dale,Grand Ridge,FL,32442,0a0d995ba5638e03099e5d4daadf94c5,30.653572,-84.55972,0,Low Risk
+Alicia,4657269323674365,2019-04-12 10:45:36,Hudson-Ratke,grocery_pos,86.7,125 Kristen Dale,Grand Ridge,FL,32442,c848faf4d9a10d5a77cb873978225569,30.705911,-84.585189,0,Low Risk
+Alicia,676281772837,2019-04-12 12:44:06,Block-Hauck,travel,9.03,222 Freeman Islands,Whigham,GA,39897,4790e46ef19999430f043c021a3f7e17,30.133367,-84.035555,0,Low Risk
+Alicia,4657269323674365,2019-04-12 17:46:55,"Lakin, Ferry and Beatty",food_dining,43.81,125 Kristen Dale,Grand Ridge,FL,32442,9b2d38ad41ab08efe529aeb334793808,30.255301,-84.568916,0,Low Risk
+Alicia,4158008602445,2019-04-12 17:50:12,Schmeler Inc,misc_pos,24.22,976 Hubbard Lodge,Randolph,MN,55065,1d1fa18a6efed155b76486b8c292a387,44.663756,-92.469334,0,High Risk
+Alicia,676281772837,2019-04-13 02:58:10,Johns-Hoeger,entertainment,122.93,222 Freeman Islands,Whigham,GA,39897,54c9ab66ff402349ccdd57ba7ea43c24,31.214533000000003,-85.318613,0,Low Risk
+Alicia,4430881574719618,2019-04-13 04:03:24,"Parisian, Schiller and Altenwerth",misc_net,1.42,4456 Dunn Roads,Meredith,CO,81642,fb05bd2f8bd41e3c87024c2025a642ba,39.198654,-106.595117,0,Low Risk
+Alicia,4505383113689,2019-04-13 04:15:52,Auer-West,shopping_net,20.46,507 John Overpass Suite 424,Harwood,MD,20776,655b05142f53d7a30cc312432b2750a3,38.615795,-76.393238,0,Low Risk
+Alicia,676281772837,2019-04-13 04:29:33,Vandervort-Funk,grocery_pos,108.18,222 Freeman Islands,Whigham,GA,39897,a32671f0e4a50f74c220b20bfdb179a0,31.374988,-84.970244,0,Low Risk
+Alicia,4657269323674365,2019-04-13 05:23:56,Torphy-Goyette,shopping_pos,9.63,125 Kristen Dale,Grand Ridge,FL,32442,1f98cc4ca69258d634ecb507845297a2,31.154414000000003,-84.97813000000001,0,Low Risk
+Alicia,4430881574719618,2019-04-13 06:15:05,Lockman Ltd,grocery_pos,107.4,4456 Dunn Roads,Meredith,CO,81642,ea4c8ec29c9bde0d580e4205e852bbf1,39.461045,-107.580495,0,Low Risk
+Alicia,4430881574719618,2019-04-13 07:08:42,"Streich, Hansen and Veum",gas_transport,51.66,4456 Dunn Roads,Meredith,CO,81642,f7fc06f01d94c60375495093fed2a6f8,38.489674,-105.982768,0,High Risk
+Alicia,4505383113689,2019-04-13 07:44:16,Will Ltd,food_dining,246.62,507 John Overpass Suite 424,Harwood,MD,20776,6f7d7438701847ab01704dda63c1cfaa,38.589965,-77.60649000000001,0,Low Risk
+Alicia,4430881574719618,2019-04-13 09:06:20,Strosin-Cruickshank,grocery_pos,141.02,4456 Dunn Roads,Meredith,CO,81642,ec34844c968534a8e363bc0cf9c49c61,39.246325,-106.630172,0,Low Risk
+Alicia,4430881574719618,2019-04-13 09:28:10,Mante Group,misc_net,137.79,4456 Dunn Roads,Meredith,CO,81642,8c4085aed36d27c08e99d16f1b166217,40.289959,-107.138809,0,Low Risk
+Alicia,4430881574719618,2019-04-13 11:36:47,Block Group,misc_pos,7.8,4456 Dunn Roads,Meredith,CO,81642,903883ba86c9200f564e1938a984a514,38.9383,-106.003198,0,High Risk
+Alicia,676281772837,2019-04-13 15:27:59,"Conroy, Balistreri and Gorczany",health_fitness,7.92,222 Freeman Islands,Whigham,GA,39897,5160d83353392f2c8af2d508483cc600,30.144977,-83.932255,0,Low Risk
+Alicia,4430881574719618,2019-04-13 16:46:15,Swift PLC,kids_pets,72.04,4456 Dunn Roads,Meredith,CO,81642,4dad99798d37e6047bf7d4587cc69a8c,39.888383000000005,-105.935046,0,Low Risk
+Alicia,4505383113689,2019-04-13 17:21:05,"Streich, Rolfson and Wilderman",kids_pets,70.85,507 John Overpass Suite 424,Harwood,MD,20776,037cc9d897e821a56cf35d9953a60e80,38.652202,-76.97798399999999,0,Low Risk
+Alicia,676281772837,2019-04-13 18:53:48,Kutch-Wilderman,home,40.86,222 Freeman Islands,Whigham,GA,39897,597e11521724949ecf075d38853858a3,30.21779,-85.238709,0,Low Risk
+Alicia,676281772837,2019-04-13 20:35:49,"Streich, Rolfson and Wilderman",kids_pets,55.88,222 Freeman Islands,Whigham,GA,39897,c54fe6f167fb5592057caddff15d79ec,30.204052,-83.953278,0,Low Risk
+Alicia,4430881574719618,2019-04-13 20:55:40,Bahringer Group,health_fitness,7.65,4456 Dunn Roads,Meredith,CO,81642,410b4316a0081651942978e1b8f913a3,38.526959000000005,-105.956604,0,Low Risk
+Alicia,4430881574719618,2019-04-14 00:56:55,Smith-Stokes,misc_pos,2.38,4456 Dunn Roads,Meredith,CO,81642,eb1ec49d84ca2101074f107aa286144f,38.510058,-107.513602,0,High Risk
+Alicia,4657269323674365,2019-04-14 01:46:31,Turner and Sons,shopping_pos,3.67,125 Kristen Dale,Grand Ridge,FL,32442,13d668baabc8ef120fbee68c85eb2c41,31.449008000000003,-84.923335,0,Low Risk
+Alicia,4430881574719618,2019-04-14 08:56:31,Hamill-Daugherty,misc_net,4.33,4456 Dunn Roads,Meredith,CO,81642,4126e044ca5cf9315b7b2fd5c000a78d,38.910419,-106.017577,0,Low Risk
+Alicia,4657269323674365,2019-04-14 11:10:20,Stark-Batz,entertainment,7.04,125 Kristen Dale,Grand Ridge,FL,32442,7163ab1ba22e54ba6d281e282aff57c0,30.839473,-84.95613,0,Low Risk
+Alicia,4430881574719618,2019-04-14 14:20:42,"Hagenes, Hermann and Stroman",travel,1.48,4456 Dunn Roads,Meredith,CO,81642,4b26e491a6b7607e5283b0693cff2600,39.081823,-106.67806000000002,0,Low Risk
+Alicia,4430881574719618,2019-04-14 15:19:38,Schoen Ltd,kids_pets,216.62,4456 Dunn Roads,Meredith,CO,81642,17a9d9b45b9bc44d026ea882d1354cfa,38.429095,-107.632607,0,Low Risk
+Alicia,4505383113689,2019-04-14 16:55:55,Hammes-Beatty,kids_pets,140.24,507 John Overpass Suite 424,Harwood,MD,20776,83f1c1ae1d1ff150b508dc184ba3c07c,38.771226,-77.10058599999999,0,Low Risk
+Alicia,4505383113689,2019-04-14 17:05:31,Emmerich-Rau,personal_care,29.46,507 John Overpass Suite 424,Harwood,MD,20776,8d83e1a1de8f408d60aff3a086eec35e,39.143301,-76.346836,0,Low Risk
+Alicia,676281772837,2019-04-14 18:30:04,Schimmel-Olson,kids_pets,26.14,222 Freeman Islands,Whigham,GA,39897,fa4e4a56730a0b9f1d72dc38d4b5dc36,31.099773,-84.93219599999999,0,Low Risk
+Alicia,4430881574719618,2019-04-14 20:12:49,"Durgan, Gislason and Spencer",home,3.76,4456 Dunn Roads,Meredith,CO,81642,67aae41fcd21f3e8fb3babaed3e697cb,38.33174,-105.831301,0,Low Risk
+Alicia,4430881574719618,2019-04-14 21:03:06,Bins-Howell,personal_care,3.0,4456 Dunn Roads,Meredith,CO,81642,662a0640d1aa9189bbf7c10a2c6076f1,40.134517,-106.820336,0,Low Risk
+Alicia,4430881574719618,2019-04-14 21:11:47,"Lowe, Dietrich and Erdman",kids_pets,81.5,4456 Dunn Roads,Meredith,CO,81642,c44deeb53c7eddec4759b517c79d435e,39.72119,-107.622489,0,Low Risk
+Alicia,4657269323674365,2019-04-14 22:16:37,Watsica LLC,personal_care,41.54,125 Kristen Dale,Grand Ridge,FL,32442,b6c2d75bb6f3a38c894db4b552a4eaa3,30.010927,-84.863785,0,Low Risk
+Alicia,4430881574719618,2019-04-14 22:56:05,Reilly and Sons,health_fitness,140.76,4456 Dunn Roads,Meredith,CO,81642,12d28a8bae08b41c8a42762a1e4692fe,40.271525,-106.526914,0,Low Risk
+Alicia,4657269323674365,2019-04-14 23:59:46,Little Ltd,kids_pets,37.78,125 Kristen Dale,Grand Ridge,FL,32442,a82cf34f990899619cf63226bf891883,30.990269,-85.707657,0,Low Risk
+Alicia,676281772837,2019-04-15 04:34:57,Keeling-Crist,misc_pos,10.13,222 Freeman Islands,Whigham,GA,39897,387b82d2a95c82c0f4183a2c3fe5a8c8,31.528151,-84.217764,0,High Risk
+Alicia,4158008602445,2019-04-15 05:19:07,"Schumm, Bauch and Ondricka",grocery_pos,71.81,976 Hubbard Lodge,Randolph,MN,55065,e6b6f0c911698574028939f67a5c4bfb,44.769241,-93.765524,0,Low Risk
+Alicia,676281772837,2019-04-15 05:58:32,Kuhn Group,food_dining,48.5,222 Freeman Islands,Whigham,GA,39897,d6ed110a2eb896083102c6fcc7abca6c,31.142696,-83.484319,0,Low Risk
+Alicia,4430881574719618,2019-04-15 06:42:49,Torp-Labadie,gas_transport,71.57,4456 Dunn Roads,Meredith,CO,81642,d3561a49ef1e4ec84d1e762bfe1118ba,38.488797,-106.326765,0,High Risk
+Alicia,4657269323674365,2019-04-15 06:55:56,"Schoen, Kuphal and Nitzsche",grocery_pos,104.99,125 Kristen Dale,Grand Ridge,FL,32442,a53e6e2320377862b07a7bb170f38594,29.759919,-84.621386,0,Low Risk
+Alicia,676281772837,2019-04-15 07:34:01,Gislason Group,misc_pos,82.16,222 Freeman Islands,Whigham,GA,39897,e10c7559ecbcc4166dea1c8baee66754,31.35586,-84.340858,0,High Risk
+Alicia,4657269323674365,2019-04-15 08:17:57,Kling-Grant,grocery_net,88.15,125 Kristen Dale,Grand Ridge,FL,32442,97c945cdc7e39b886b1388bc550e1e52,31.629345,-84.403181,0,Low Risk
+Alicia,4657269323674365,2019-04-15 09:20:56,"Stroman, Hudson and Erdman",gas_transport,63.68,125 Kristen Dale,Grand Ridge,FL,32442,ed6295af3f09b88f0839283e87bb4ae3,31.504571,-84.767556,0,High Risk
+Alicia,4430881574719618,2019-04-15 11:58:36,Rodriguez Group,gas_transport,49.4,4456 Dunn Roads,Meredith,CO,81642,283891f5c39b9c59dadc9d37f7ad77c2,39.974244,-106.354818,0,High Risk
+Alicia,4430881574719618,2019-04-15 14:00:14,Lubowitz-Walter,kids_pets,79.39,4456 Dunn Roads,Meredith,CO,81642,31dd05f24243e1e17095a63b8f348e5b,39.128663,-107.384747,0,Low Risk
+Alicia,4505383113689,2019-04-15 15:02:29,Brown Inc,kids_pets,58.78,507 John Overpass Suite 424,Harwood,MD,20776,a31b4b0bd30e5aa1d8396e4df4e77883,38.274404,-76.936775,0,Low Risk
+Alicia,4430881574719618,2019-04-15 20:25:26,Brown Inc,kids_pets,115.48,4456 Dunn Roads,Meredith,CO,81642,3a41270fe44c95131304ae5510150f8c,39.307683,-106.122968,0,Low Risk
+Alicia,4430881574719618,2019-04-15 22:40:39,Morissette-Schaefer,personal_care,72.63,4456 Dunn Roads,Meredith,CO,81642,fa27424ad2f11ad81d47bd3743ccc2c4,39.442107,-107.176669,0,Low Risk
+Alicia,4505383113689,2019-04-16 08:11:48,Torp-Lemke,misc_pos,7.85,507 John Overpass Suite 424,Harwood,MD,20776,4e9555c60bbeb64a56854e70f1796db2,39.707969,-75.77485899999999,0,High Risk
+Alicia,4505383113689,2019-04-16 11:59:52,Schamberger-O'Keefe,grocery_pos,51.21,507 John Overpass Suite 424,Harwood,MD,20776,838a7d1ee312191fa48764e58aaccc4f,39.698123,-76.614118,0,Low Risk
+Alicia,4430881574719618,2019-04-16 18:58:13,Goldner-Lemke,entertainment,4.2,4456 Dunn Roads,Meredith,CO,81642,364d31d271db346a49021aa020b44ac5,38.912524,-106.219075,0,Low Risk
+Alicia,676281772837,2019-04-16 19:07:30,"Zemlak, Tillman and Cremin",personal_care,265.95,222 Freeman Islands,Whigham,GA,39897,c8886808b38e0284aa072fd940b95f95,30.80987,-84.410526,0,Low Risk
+Alicia,4430881574719618,2019-04-16 20:22:35,Gerhold LLC,home,17.56,4456 Dunn Roads,Meredith,CO,81642,d9dbb247c31b68d346d7e430da9b4854,39.742281,-107.533172,0,Low Risk
+Alicia,4430881574719618,2019-04-16 23:55:47,Dare-Gibson,health_fitness,47.29,4456 Dunn Roads,Meredith,CO,81642,7b2b9d76a8e3ebb39aa9ad7af70ec3c1,39.49299,-106.087708,0,Low Risk
+Alicia,676281772837,2019-04-17 00:59:53,Corwin-Collins,gas_transport,51.49,222 Freeman Islands,Whigham,GA,39897,3ee33e68247ef1f8fb6d29744b256333,31.635774,-84.385762,0,High Risk
+Alicia,676281772837,2019-04-17 04:37:04,Stracke-Lemke,grocery_pos,102.98,222 Freeman Islands,Whigham,GA,39897,fa285aeaa0559b2c65c77e85de4c0d56,31.745236,-84.23248000000001,0,Low Risk
+Alicia,676281772837,2019-04-17 08:52:08,"Reilly, Heaney and Cole",gas_transport,77.34,222 Freeman Islands,Whigham,GA,39897,def03eb1c210097c15d6e97446411138,30.874155,-83.777709,0,High Risk
+Alicia,676281772837,2019-04-17 11:03:37,"Nicolas, Hills and McGlynn",entertainment,5.41,222 Freeman Islands,Whigham,GA,39897,fcff4b515701cfa9d7e3084692cd5771,31.331918,-84.238417,0,Low Risk
+Alicia,676281772837,2019-04-17 12:11:22,Waelchi Inc,kids_pets,68.25,222 Freeman Islands,Whigham,GA,39897,dde42593861f290168d1da6d31dff36e,31.146149,-84.349104,0,Low Risk
+Alicia,4158008602445,2019-04-17 21:15:35,"Zboncak, Rowe and Murazik",shopping_net,4.25,976 Hubbard Lodge,Randolph,MN,55065,81c8a25a316510972e3e4e5eb2348da9,44.045756,-93.58272,0,Low Risk
+Alicia,4505383113689,2019-04-17 21:23:40,Gerhold LLC,home,45.75,507 John Overpass Suite 424,Harwood,MD,20776,8d6aef9448faba64568f5ea552a39849,38.993731,-77.372476,0,Low Risk
+Alicia,4430881574719618,2019-04-17 23:08:23,Monahan-Morar,personal_care,154.05,4456 Dunn Roads,Meredith,CO,81642,fc94d248431958452e451327fac758d1,40.281402,-106.38618999999998,0,Low Risk
+Alicia,4430881574719618,2019-04-18 02:41:03,Kunze Inc,grocery_pos,164.19,4456 Dunn Roads,Meredith,CO,81642,2db523b3602448f4c3ce98b2d06d9102,38.543326,-105.79698,0,Low Risk
+Alicia,4430881574719618,2019-04-18 08:15:38,"Goldner, Kovacek and Abbott",grocery_pos,143.06,4456 Dunn Roads,Meredith,CO,81642,fc8a726744b73699b17df61b6802bf12,38.816802,-106.6003,0,Low Risk
+Alicia,4657269323674365,2019-04-18 09:06:14,Schuppe LLC,entertainment,116.14,125 Kristen Dale,Grand Ridge,FL,32442,f17f4bf266618c31413143ef20e3a97e,30.363138,-84.718476,0,Low Risk
+Alicia,4430881574719618,2019-04-18 11:44:42,Murray-Smitham,grocery_pos,147.23,4456 Dunn Roads,Meredith,CO,81642,1df8a016670e2000189fb84fc23ef809,40.311511,-106.596553,0,Low Risk
+Alicia,676281772837,2019-04-18 13:00:37,"Mueller, Gerhold and Mueller",health_fitness,15.21,222 Freeman Islands,Whigham,GA,39897,5b37f771a459836f0188c3fca76a2d93,30.644793,-84.61685200000001,0,Low Risk
+Alicia,676281772837,2019-04-18 16:50:56,"Hagenes, Hermann and Stroman",travel,5.18,222 Freeman Islands,Whigham,GA,39897,cc53026d5da055a0e2556de03cc1e3ae,31.769837,-84.472311,0,Low Risk
+Alicia,676281772837,2019-04-18 19:44:31,Schoen Ltd,kids_pets,36.98,222 Freeman Islands,Whigham,GA,39897,1c60a74b89a0e03efbe2ddd4dc317499,30.580865000000003,-84.13351800000001,0,Low Risk
+Alicia,4657269323674365,2019-04-18 20:40:40,Rau-Grant,kids_pets,21.31,125 Kristen Dale,Grand Ridge,FL,32442,c81ca07aa5ed6461bed78ab3fa9f5c6f,31.071028,-85.636699,0,Low Risk
+Alicia,676281772837,2019-04-18 21:01:21,Lubowitz-Walter,kids_pets,53.02,222 Freeman Islands,Whigham,GA,39897,d80a41ca574c446fe4e5cf4521fe0c33,31.416321000000003,-84.274801,0,Low Risk
+Alicia,676281772837,2019-04-18 21:10:31,Hirthe-Beier,health_fitness,13.89,222 Freeman Islands,Whigham,GA,39897,f3f05980d2a84f1ac1fc7c2d39ec7bb4,31.7152,-83.62414799999999,0,Low Risk
+Alicia,4505383113689,2019-04-19 01:17:31,Ledner-Pfannerstill,gas_transport,83.25,507 John Overpass Suite 424,Harwood,MD,20776,8c44d0ccb4b15b71f015a1c325c9684a,39.815335,-76.437022,0,High Risk
+Alicia,676281772837,2019-04-19 03:01:27,Heidenreich PLC,grocery_pos,54.47,222 Freeman Islands,Whigham,GA,39897,2f8dcab4c4456d325c1ca1fe2e95a626,30.1392,-85.306522,0,Low Risk
+Alicia,4657269323674365,2019-04-19 03:23:09,Doyle Ltd,grocery_pos,128.0,125 Kristen Dale,Grand Ridge,FL,32442,f2e2dd9a1009a6cbe6f8b07bc8b9c54f,31.631852,-84.76516,0,Low Risk
+Alicia,676281772837,2019-04-19 03:55:32,Upton PLC,entertainment,171.36,222 Freeman Islands,Whigham,GA,39897,d0d95ee5a23e273c4881f3c25200b462,31.8743,-84.205788,0,Low Risk
+Alicia,4430881574719618,2019-04-19 04:59:09,Ledner-Pfannerstill,gas_transport,69.44,4456 Dunn Roads,Meredith,CO,81642,ab7924fc1259dbbe04f9bd9f88836c11,38.624522,-106.537592,0,High Risk
+Alicia,676281772837,2019-04-19 05:19:46,Kassulke PLC,shopping_net,9.46,222 Freeman Islands,Whigham,GA,39897,dc96ee6256d6f6bcef8372fb2dae02cd,30.089016,-83.85091,0,Low Risk
+Alicia,4430881574719618,2019-04-19 07:34:02,Kuphal-Predovic,misc_net,7.3,4456 Dunn Roads,Meredith,CO,81642,754895e9041e22dba4380467b8420f4f,38.564414,-106.460793,0,Low Risk
+Alicia,4430881574719618,2019-04-19 10:55:38,O'Keefe-Hudson,grocery_pos,107.42,4456 Dunn Roads,Meredith,CO,81642,28b2162f537f5b1fa3c0f1a20928d64f,39.793255,-106.879008,0,Low Risk
+Alicia,676281772837,2019-04-19 13:26:39,Rau-Grant,kids_pets,102.46,222 Freeman Islands,Whigham,GA,39897,6ac04c61689b3d2d11a70eb8219e5772,31.769346,-84.18059000000001,0,Low Risk
+Alicia,4430881574719618,2019-04-19 17:28:23,Stiedemann Ltd,food_dining,13.77,4456 Dunn Roads,Meredith,CO,81642,bcfbc33f7ae92c404ab63a56640ac17b,38.572423,-106.911916,0,Low Risk
+Alicia,676281772837,2019-04-19 22:04:35,"Konopelski, Schneider and Hartmann",food_dining,49.41,222 Freeman Islands,Whigham,GA,39897,0450a49c133a1ad6badb6875fde5a768,30.431773,-84.444682,0,Low Risk
+Alicia,676281772837,2019-04-20 02:04:01,Pacocha-Bauch,shopping_pos,6.03,222 Freeman Islands,Whigham,GA,39897,9254360eaab9f5d604058e5fc27cceda,30.841769,-84.906814,0,Low Risk
+Alicia,4657269323674365,2019-04-20 04:36:35,Sawayn PLC,shopping_pos,9.73,125 Kristen Dale,Grand Ridge,FL,32442,fbf526fbf96027ae191c19ea62f927fa,30.554921000000004,-85.807997,0,Low Risk
+Alicia,4657269323674365,2019-04-20 05:25:14,Beier-Hyatt,shopping_pos,8.33,125 Kristen Dale,Grand Ridge,FL,32442,60ceb2469be9b839ead737c3dbda90d6,31.410023,-85.94157,0,Low Risk
+Alicia,676281772837,2019-04-20 05:46:29,Kerluke Inc,misc_net,1.01,222 Freeman Islands,Whigham,GA,39897,f75f975c963dca91c4a06884c8f32725,31.030109000000003,-84.88950799999999,0,Low Risk
+Alicia,4430881574719618,2019-04-20 07:49:49,Kunze Inc,grocery_pos,153.28,4456 Dunn Roads,Meredith,CO,81642,5a2a0c05e8f10ee963feb092f8ed3e16,38.79288,-107.582065,0,Low Risk
+Alicia,676281772837,2019-04-20 08:16:28,Dooley Inc,shopping_pos,2.65,222 Freeman Islands,Whigham,GA,39897,46a846ebc7d3ed761ac314626ca91295,30.934862,-83.427624,0,Low Risk
+Alicia,4430881574719618,2019-04-20 15:12:12,"Armstrong, Walter and Gottlieb",food_dining,4.94,4456 Dunn Roads,Meredith,CO,81642,ed501e9e11879746eb8a24e628e3a55d,38.809847,-106.333418,0,Low Risk
+Alicia,4657269323674365,2019-04-20 16:53:52,"Romaguera, Wehner and Tromp",kids_pets,41.47,125 Kristen Dale,Grand Ridge,FL,32442,4caa7c81fe1ae86acfb760bb267ab63f,30.196107,-84.238403,0,Low Risk
+Alicia,4430881574719618,2019-04-20 18:22:11,Spencer PLC,entertainment,25.78,4456 Dunn Roads,Meredith,CO,81642,d0c51f1f2f042a56653a16b61933f43b,40.078149,-107.077078,0,Low Risk
+Alicia,676281772837,2019-04-20 19:32:53,"McDermott, Osinski and Morar",home,68.95,222 Freeman Islands,Whigham,GA,39897,301d02801f81506279c3bcf4e89a0b6f,31.282593,-84.981707,0,Low Risk
+Alicia,4430881574719618,2019-04-20 21:17:56,Schoen Ltd,kids_pets,40.96,4456 Dunn Roads,Meredith,CO,81642,6856eb0d8c69455dd7b1bca0a7d57133,38.772039,-106.107561,0,Low Risk
+Alicia,4430881574719618,2019-04-21 01:02:23,Ankunding LLC,shopping_net,77.67,4456 Dunn Roads,Meredith,CO,81642,cb98a9a4b2250eff4928c791bc107ed8,39.198953,-107.619661,0,Low Risk
+Alicia,676281772837,2019-04-21 01:23:41,Torphy-Goyette,shopping_pos,5.63,222 Freeman Islands,Whigham,GA,39897,d9dc853e86d1a8925756d195a9aa0442,31.677785,-84.560749,0,Low Risk
+Alicia,676281772837,2019-04-21 05:18:00,"Schaefer, Maggio and Daugherty",gas_transport,51.11,222 Freeman Islands,Whigham,GA,39897,936a60dce2895931fe64da522f45937d,30.092193,-83.80959399999999,0,High Risk
+Alicia,4657269323674365,2019-04-21 08:15:23,Sporer Inc,gas_transport,59.04,125 Kristen Dale,Grand Ridge,FL,32442,784038ae6faea7441c0a6336b3a59599,29.944182,-84.711235,0,High Risk
+Alicia,4505383113689,2019-04-21 08:58:43,Jast Ltd,shopping_net,5.62,507 John Overpass Suite 424,Harwood,MD,20776,d1d83947dfa79c88404fb982c597e83e,38.187724,-76.907291,0,Low Risk
+Alicia,676281772837,2019-04-21 09:03:56,Smith-Stokes,misc_pos,21.29,222 Freeman Islands,Whigham,GA,39897,0400385d2226b9ba232a7c204b75825f,30.219953000000004,-84.383024,0,High Risk
+Alicia,4430881574719618,2019-04-21 09:19:23,Dooley-Thompson,misc_net,6.48,4456 Dunn Roads,Meredith,CO,81642,b222791ab12ac49af2995c2535a0a9b9,38.632143,-106.147789,0,Low Risk
+Alicia,4657269323674365,2019-04-21 09:23:29,"Weimann, Kuhic and Beahan",shopping_pos,9.53,125 Kristen Dale,Grand Ridge,FL,32442,b07479e1b4f1d5b00fbd7365c45884c0,30.011715,-85.655727,0,Low Risk
+Alicia,4505383113689,2019-04-21 12:43:15,"McLaughlin, Armstrong and Koepp",travel,8.91,507 John Overpass Suite 424,Harwood,MD,20776,d928eb2c79e31bf12ec7c83bc28776e9,38.172142,-76.80076600000001,0,Low Risk
+Alicia,4430881574719618,2019-04-21 12:48:51,Kirlin and Sons,personal_care,32.91,4456 Dunn Roads,Meredith,CO,81642,4f29592c4168ab58aec6541183bc46b0,40.079539,-107.004194,0,Low Risk
+Alicia,4158008602445,2019-04-21 13:05:16,Barton LLC,kids_pets,123.76,976 Hubbard Lodge,Randolph,MN,55065,572b3701689cf908fd60b01ede2b99ae,44.701206,-92.265629,0,Low Risk
+Alicia,4505383113689,2019-04-21 15:05:38,Wilkinson PLC,kids_pets,51.04,507 John Overpass Suite 424,Harwood,MD,20776,7aeb93a8831746012a72800957284f1e,39.803709000000005,-76.067036,0,Low Risk
+Alicia,4430881574719618,2019-04-21 15:39:16,Gislason Group,travel,4.24,4456 Dunn Roads,Meredith,CO,81642,b640d5ce00bfb79d676945388c6adbd4,39.949747,-107.505275,0,Low Risk
+Alicia,676281772837,2019-04-21 19:58:40,"Dare, Fritsch and Zboncak",health_fitness,13.3,222 Freeman Islands,Whigham,GA,39897,2bfdf0b6634ff24a8e1117e50289bfa9,30.813654,-83.938435,0,Low Risk
+Alicia,676281772837,2019-04-21 20:31:26,Ratke and Sons,health_fitness,23.77,222 Freeman Islands,Whigham,GA,39897,16348adb6cc68e50e8f4d886752ab767,31.517149,-83.461225,0,Low Risk
+Alicia,4430881574719618,2019-04-22 00:04:22,"Schaefer, McGlynn and Bosco",gas_transport,51.42,4456 Dunn Roads,Meredith,CO,81642,0e76af9a79e2ab68dafcfba740e2aaba,40.036393,-106.255255,0,High Risk
+Alicia,676281772837,2019-04-22 01:03:28,Maggio-Fahey,misc_pos,41.2,222 Freeman Islands,Whigham,GA,39897,f9b50fb9dac4924d3d552c20675f838d,30.128286,-84.468336,0,High Risk
+Alicia,4505383113689,2019-04-22 01:36:06,Bailey-Morar,grocery_pos,92.52,507 John Overpass Suite 424,Harwood,MD,20776,15198cdcfca4752fd2e2dd91cf495752,38.060849,-75.858375,0,Low Risk
+Alicia,4505383113689,2019-04-22 04:26:32,Pouros-Haag,shopping_pos,8.12,507 John Overpass Suite 424,Harwood,MD,20776,a34f42eee3f40ed75ca8991674ae22d7,38.662243,-76.143022,0,Low Risk
+Alicia,676281772837,2019-04-22 09:50:56,Bins-Tillman,entertainment,7.59,222 Freeman Islands,Whigham,GA,39897,202310dee56988200aef802dcfca1888,31.022178000000004,-83.951339,0,Low Risk
+Alicia,4430881574719618,2019-04-22 12:55:26,"Brown, Homenick and Lesch",health_fitness,54.78,4456 Dunn Roads,Meredith,CO,81642,40d82477dc9105d85806d5d92a330bda,39.007854,-105.704543,0,Low Risk
+Alicia,4430881574719618,2019-04-22 12:58:47,Gerhold LLC,home,53.77,4456 Dunn Roads,Meredith,CO,81642,3d9713b332dec7d0ecf3d5bd7b8f962a,39.139368,-106.679326,0,Low Risk
+Alicia,4430881574719618,2019-04-22 13:09:49,"Metz, Russel and Metz",kids_pets,94.35,4456 Dunn Roads,Meredith,CO,81642,fa0d433bd0d8450ce0427aec15c4f028,39.084259,-107.376946,0,Low Risk
+Alicia,4430881574719618,2019-04-22 23:46:35,Parker-Kunde,personal_care,171.67,4456 Dunn Roads,Meredith,CO,81642,8cefa8b08587adb2dcf1f4934336abad,39.992424,-107.60973,0,Low Risk
+Alicia,4430881574719618,2019-04-23 01:57:02,"Roob, Conn and Tremblay",shopping_pos,6.63,4456 Dunn Roads,Meredith,CO,81642,b11a823eaa8def6d27808cb27d27fc39,38.617157,-105.918419,0,Low Risk
+Alicia,676281772837,2019-04-23 02:09:34,"Casper, Hand and Zulauf",grocery_pos,65.83,222 Freeman Islands,Whigham,GA,39897,108e71552ec0a72578a76b359b19848f,31.682344,-83.592722,0,Low Risk
+Alicia,4505383113689,2019-04-23 08:38:12,"Robel, Cummerata and Prosacco",gas_transport,78.39,507 John Overpass Suite 424,Harwood,MD,20776,57ea89021fe530152100fcbad03b8aa1,38.873307,-76.105036,0,High Risk
+Alicia,4657269323674365,2019-04-23 11:27:31,"Gottlieb, Considine and Schultz",shopping_net,51.73,125 Kristen Dale,Grand Ridge,FL,32442,87f3baea04f78b2b12e69df109da9253,29.759054,-84.025518,0,Low Risk
+Alicia,676281772837,2019-04-23 12:57:54,Wuckert-Goldner,home,19.57,222 Freeman Islands,Whigham,GA,39897,5ddc37de9a190232d1b904e60b0ed484,31.358177,-83.434973,0,Low Risk
+Alicia,676281772837,2019-04-23 16:36:06,Homenick LLC,personal_care,170.73,222 Freeman Islands,Whigham,GA,39897,5f1359a1b9880199f48d477a896ba777,31.626351,-83.842426,0,Low Risk
+Alicia,4505383113689,2019-04-24 06:03:20,Dibbert and Sons,entertainment,78.83,507 John Overpass Suite 424,Harwood,MD,20776,bef0c38e362d9a6a851fea7304b228d5,39.493339,-76.710812,0,Low Risk
+Alicia,4657269323674365,2019-04-24 10:52:56,Wilkinson Ltd,entertainment,57.1,125 Kristen Dale,Grand Ridge,FL,32442,f2eda7dd080cb015e5d4e48ac5fdd628,30.345758,-85.540062,0,Low Risk
+Alicia,676281772837,2019-04-24 13:28:30,Dickinson Ltd,personal_care,210.48,222 Freeman Islands,Whigham,GA,39897,c0cd7d68e0a7df2809be47d7d089abeb,30.801508,-84.461492,0,Low Risk
+Alicia,4158008602445,2019-04-24 14:50:53,Leannon-Ward,food_dining,20.79,976 Hubbard Lodge,Randolph,MN,55065,cc083147e8d097c01b83ef1a8f4aeb78,43.579334,-93.893304,0,Low Risk
+Alicia,4430881574719618,2019-04-24 16:51:59,Donnelly LLC,entertainment,111.95,4456 Dunn Roads,Meredith,CO,81642,033af414caac083f518b53d783eba271,40.259203,-106.218203,0,Low Risk
+Alicia,4505383113689,2019-04-25 02:19:19,Donnelly PLC,misc_net,61.16,507 John Overpass Suite 424,Harwood,MD,20776,869c4e29a7331b4d54b4c1433755ebf0,38.738342,-75.726781,0,Low Risk
+Alicia,676281772837,2019-04-25 03:33:53,Kling Inc,gas_transport,100.57,222 Freeman Islands,Whigham,GA,39897,f218a5732cf59dda7e268a473d846903,29.967289,-83.52691800000001,0,High Risk
+Alicia,4657269323674365,2019-04-25 04:17:00,Marks Inc,gas_transport,41.18,125 Kristen Dale,Grand Ridge,FL,32442,39b4fb442eec154ef2f8748a2703120c,31.156063,-84.527557,0,High Risk
+Alicia,4505383113689,2019-04-25 05:11:14,Zboncak Ltd,food_dining,18.63,507 John Overpass Suite 424,Harwood,MD,20776,35e27dc32e4fec6d7f484b0f30c65d57,38.152122,-77.065812,0,Low Risk
+Alicia,676281772837,2019-04-25 07:18:08,"Bernhard, Grant and Langworth",shopping_pos,3.55,222 Freeman Islands,Whigham,GA,39897,aabb4d451aed50e709378e7e113ab6d4,31.786446999999995,-83.703281,0,Low Risk
+Alicia,676281772837,2019-04-25 07:50:03,"Weimann, Kuhic and Beahan",shopping_pos,9.06,222 Freeman Islands,Whigham,GA,39897,1179a8cfe71800bb7b0ac5e976d73161,31.610397,-83.615027,0,Low Risk
+Alicia,4430881574719618,2019-04-25 08:27:09,Beier-Hyatt,shopping_pos,123.35,4456 Dunn Roads,Meredith,CO,81642,14bf8c80b33acbaba4182663e45940f7,39.011126,-106.433285,0,Low Risk
+Alicia,676281772837,2019-04-25 11:20:48,Larson-Moen,entertainment,36.16,222 Freeman Islands,Whigham,GA,39897,024201642698d729cba4e0ea1b605354,30.49596,-84.98331800000001,0,Low Risk
+Alicia,4505383113689,2019-04-25 13:06:24,Gleason and Sons,kids_pets,46.28,507 John Overpass Suite 424,Harwood,MD,20776,fc27ed924f2bcba7de40fd6fa229d1b6,37.938522,-75.915304,0,Low Risk
+Alicia,676281772837,2019-04-25 20:14:47,Carroll PLC,health_fitness,65.77,222 Freeman Islands,Whigham,GA,39897,7eadbf9b17808cf09c28413e1b10652b,31.430538,-84.326833,0,Low Risk
+Alicia,676281772837,2019-04-25 23:01:08,Gleason and Sons,kids_pets,229.57,222 Freeman Islands,Whigham,GA,39897,8cc24daf3afcfcffb75597ec7cea6e44,31.70799,-85.125579,0,Low Risk
+Alicia,4505383113689,2019-04-26 00:54:18,"Heathcote, Yost and Kertzmann",shopping_net,195.57,507 John Overpass Suite 424,Harwood,MD,20776,ef8812c89ca48fe9a1f017eb1987b774,39.118248,-75.709789,0,Low Risk
+Alicia,676281772837,2019-04-26 01:00:02,Simonis-Prohaska,misc_pos,63.85,222 Freeman Islands,Whigham,GA,39897,ed7a25d06989d69dad97ab96c36ee59a,30.044692,-84.481307,0,High Risk
+Alicia,4505383113689,2019-04-26 05:06:43,Jast-McDermott,shopping_pos,6.28,507 John Overpass Suite 424,Harwood,MD,20776,e4d5de96eaa41ec618cf7ce49dbbc8dd,39.634174,-76.497282,0,Low Risk
+Alicia,676281772837,2019-04-26 06:14:16,Padberg-Welch,grocery_pos,83.25,222 Freeman Islands,Whigham,GA,39897,17c8655e225b4cf6ee9d555e23cb8da3,30.106554,-84.09320600000001,0,Low Risk
+Alicia,4657269323674365,2019-04-26 07:52:32,Conroy-Cruickshank,gas_transport,67.58,125 Kristen Dale,Grand Ridge,FL,32442,0b848c40495699d3dd2a6ea163198418,30.516172,-84.773013,0,High Risk
+Alicia,4430881574719618,2019-04-26 08:26:28,Strosin-Cruickshank,grocery_pos,148.83,4456 Dunn Roads,Meredith,CO,81642,8d57ea3a852548a7dbd12a09aa500ce7,39.675031,-106.397265,0,Low Risk
+Alicia,4657269323674365,2019-04-26 08:28:40,Schumm PLC,shopping_net,1.23,125 Kristen Dale,Grand Ridge,FL,32442,54b41a55bc34177e6a72dcd83398e21b,29.958183,-84.403635,0,Low Risk
+Alicia,4505383113689,2019-04-26 09:52:40,Hackett-Lueilwitz,grocery_pos,72.53,507 John Overpass Suite 424,Harwood,MD,20776,778e4f6c29393097e94e122a9c1d81fe,39.381072,-77.123164,0,Low Risk
+Alicia,4430881574719618,2019-04-26 09:57:41,"Greenfelder, Bartoletti and Davis",misc_net,293.19,4456 Dunn Roads,Meredith,CO,81642,d2085a36759defd6c4956ac3915d05f5,39.825961,-107.276717,0,Low Risk
+Alicia,4430881574719618,2019-04-26 10:31:46,Hudson-Ratke,grocery_pos,141.51,4456 Dunn Roads,Meredith,CO,81642,db0876bd1800348c8266748a3620d4ff,39.733712,-106.584312,0,Low Risk
+Alicia,4505383113689,2019-04-26 19:35:09,Baumbach Ltd,personal_care,34.19,507 John Overpass Suite 424,Harwood,MD,20776,7c8fffca3c792da91a746060084cbc98,37.975592,-75.93651,0,Low Risk
+Alicia,4657269323674365,2019-04-26 19:43:48,Langworth LLC,personal_care,28.04,125 Kristen Dale,Grand Ridge,FL,32442,c7c2ed47633ce384e15547bd6bf5c2a6,31.498156,-85.583203,0,Low Risk
+Alicia,4430881574719618,2019-04-26 20:33:33,Corwin-Romaguera,travel,2304.46,4456 Dunn Roads,Meredith,CO,81642,f775b96b7017139beb80a64761da8d45,39.160251,-106.534389,0,Low Risk
+Alicia,4657269323674365,2019-04-26 23:30:33,Bode-Schuster,kids_pets,74.55,125 Kristen Dale,Grand Ridge,FL,32442,43ffff97d6c3155a16e9c6ec7b8953bc,29.920678,-84.22275,0,Low Risk
+Alicia,676281772837,2019-04-27 01:12:24,"Schaefer, McGlynn and Bosco",gas_transport,38.64,222 Freeman Islands,Whigham,GA,39897,4b49710a3bce27624b13506614833f4c,30.651128000000003,-83.55071,0,High Risk
+Alicia,4505383113689,2019-04-27 05:14:05,"Watsica, Haag and Considine",shopping_pos,1.6,507 John Overpass Suite 424,Harwood,MD,20776,b06850526fa7267872d08ffdfa7046f1,37.87149,-75.67911600000001,0,Low Risk
+Alicia,4430881574719618,2019-04-27 06:12:14,Emard Inc,gas_transport,57.05,4456 Dunn Roads,Meredith,CO,81642,12ad35d8d8df49081cf30165f703edf7,38.715446,-107.603852,0,High Risk
+Alicia,4430881574719618,2019-04-27 07:05:08,Kuphal-Predovic,misc_net,87.76,4456 Dunn Roads,Meredith,CO,81642,14462f1980785a65b334e4f40e64e4a5,39.240603,-106.24868700000002,0,Low Risk
+Alicia,4505383113689,2019-04-27 07:39:12,"Parker, Nolan and Trantow",entertainment,131.55,507 John Overpass Suite 424,Harwood,MD,20776,542e94add1d9e424404d9cca27f8a132,39.485458,-77.161825,0,Low Risk
+Alicia,4505383113689,2019-04-27 09:38:01,"Stokes, Christiansen and Sipes",grocery_net,126.56,507 John Overpass Suite 424,Harwood,MD,20776,fc5d5f8ff3c5afb676b4a3fa7777b935,38.112843,-75.81608,0,Low Risk
+Alicia,676281772837,2019-04-27 11:52:18,"Welch, Rath and Koepp",entertainment,252.72,222 Freeman Islands,Whigham,GA,39897,99c15b0c5df8dcbbc5bb58cee610ced4,30.884719,-84.857423,0,Low Risk
+Alicia,4430881574719618,2019-04-27 17:04:56,Berge-Ullrich,home,3.91,4456 Dunn Roads,Meredith,CO,81642,748274a5ace9c9f5d43387b3b4a0ba68,39.166588,-106.996756,0,Low Risk
+Alicia,676281772837,2019-04-27 18:22:50,Connelly-Carter,home,92.94,222 Freeman Islands,Whigham,GA,39897,0f250f0a37080f09b5e7880b8be163ef,30.405019,-83.812038,0,Low Risk
+Alicia,4505383113689,2019-04-27 19:39:05,"McDermott, Osinski and Morar",home,73.98,507 John Overpass Suite 424,Harwood,MD,20776,937424a361b80b83fe4589d133f719e0,39.385107,-76.756077,0,Low Risk
+Alicia,4430881574719618,2019-04-28 02:39:09,Barrows PLC,shopping_pos,1.84,4456 Dunn Roads,Meredith,CO,81642,c41189d7703285530a8561ad6f7b8c76,39.006873,-106.240681,0,Low Risk
+Alicia,4657269323674365,2019-04-28 06:43:24,Pacocha-O'Reilly,grocery_pos,97.22,125 Kristen Dale,Grand Ridge,FL,32442,0dfbedfc83a7e9832e1744f0a685b89c,30.208842,-84.375588,0,Low Risk
+Alicia,4430881574719618,2019-04-28 09:01:53,Kuhn LLC,misc_net,9.96,4456 Dunn Roads,Meredith,CO,81642,326a061446e4407dffe27035e9d22019,39.4225,-107.429408,0,Low Risk
+Alicia,4430881574719618,2019-04-28 10:32:19,Balistreri-Nader,misc_pos,3.22,4456 Dunn Roads,Meredith,CO,81642,b9dff46d34c1ede1f6d208ac2885cbff,38.392727,-106.804256,0,High Risk
+Alicia,4158008602445,2019-04-28 11:58:11,Berge LLC,gas_transport,40.48,976 Hubbard Lodge,Randolph,MN,55065,9bb91038f87d2e33f60d7cbb77669cfb,44.376012,-93.762724,0,High Risk
+Alicia,4158008602445,2019-04-28 12:02:14,Erdman-Ebert,personal_care,3.65,976 Hubbard Lodge,Randolph,MN,55065,25b1c91f62123cb793a28130fca6740a,44.787913,-93.225452,0,Low Risk
+Alicia,4657269323674365,2019-04-28 12:41:20,"Gutmann, McLaughlin and Wiza",home,60.4,125 Kristen Dale,Grand Ridge,FL,32442,6dd14aa5114c0e5b62e551c417c08730,31.039427000000003,-85.96145,0,Low Risk
+Alicia,4430881574719618,2019-04-28 12:49:34,Barton LLC,kids_pets,17.58,4456 Dunn Roads,Meredith,CO,81642,1ea4e97fce122967e2d7380e14d1e56d,39.301504,-105.786444,0,Low Risk
+Alicia,4158008602445,2019-04-28 14:08:00,Barton LLC,kids_pets,68.08,976 Hubbard Lodge,Randolph,MN,55065,a046e98ca8389f70ad0e4270c6fda64b,44.597922,-92.837672,0,Low Risk
+Alicia,676281772837,2019-04-28 14:20:48,Sporer-Keebler,personal_care,11.65,222 Freeman Islands,Whigham,GA,39897,693c6deea3f45590cee2ee1f009b2852,30.31632,-84.689719,0,Low Risk
+Alicia,4657269323674365,2019-04-28 14:30:02,Botsford and Sons,home,61.21,125 Kristen Dale,Grand Ridge,FL,32442,e8dc818b8119986c9385c2018c8d8729,29.895919,-85.346645,0,Low Risk
+Alicia,4657269323674365,2019-04-28 17:45:57,Dare-Gibson,health_fitness,3.05,125 Kristen Dale,Grand Ridge,FL,32442,227ebb748f38efa094eb7df38f9852b7,31.37433,-84.91121899999999,0,Low Risk
+Alicia,4430881574719618,2019-04-28 18:42:08,"Windler, Goodwin and Kovacek",home,28.34,4456 Dunn Roads,Meredith,CO,81642,a38f5f9e2eeeae1105b7024b7a93a50a,38.964056,-107.125476,0,Low Risk
+Alicia,4657269323674365,2019-04-28 20:52:50,"Yost, Schamberger and Windler",kids_pets,57.15,125 Kristen Dale,Grand Ridge,FL,32442,fabb93e21a3b19baf2ea80e359ad45e7,29.724648,-84.49949699999999,0,Low Risk
+Alicia,4158008602445,2019-04-28 20:52:59,Gislason Group,misc_pos,91.34,976 Hubbard Lodge,Randolph,MN,55065,76f64faa9bc687002c5b3e23ebb68cd6,44.393818,-92.748173,0,High Risk
+Alicia,4158008602445,2019-04-28 21:18:19,"Windler, Goodwin and Kovacek",home,114.1,976 Hubbard Lodge,Randolph,MN,55065,042d17712abb906aaeebd514040864e2,44.071655,-92.624661,0,Low Risk
+Alicia,4657269323674365,2019-04-28 21:34:02,Kirlin and Sons,personal_care,2.43,125 Kristen Dale,Grand Ridge,FL,32442,b594d1077af69fe3348fdd15183d18a6,30.826994,-84.34544,0,Low Risk
+Alicia,4430881574719618,2019-04-28 22:34:26,Friesen-Ortiz,personal_care,27.74,4456 Dunn Roads,Meredith,CO,81642,49fb03be6b64090c42d1cf3842a29aaf,40.001025,-105.770456,0,Low Risk
+Alicia,676281772837,2019-04-28 22:45:42,Goyette-Herzog,travel,8.56,222 Freeman Islands,Whigham,GA,39897,606eda0a0c2a2173eb9f430be4aba306,31.864696,-85.062118,0,Low Risk
+Alicia,4657269323674365,2019-04-29 00:19:14,Eichmann-Russel,misc_pos,119.28,125 Kristen Dale,Grand Ridge,FL,32442,a4924386066601f52f48f015b7984d58,31.018893,-84.356748,0,High Risk
+Alicia,676281772837,2019-04-29 02:06:10,Boyer-Reichert,shopping_net,390.51,222 Freeman Islands,Whigham,GA,39897,113885aa6b2448d8433d2909a2669ee4,31.857265,-85.009869,0,Low Risk
+Alicia,4505383113689,2019-04-29 02:19:17,"Schuppe, Nolan and Hoeger",shopping_pos,711.0,507 John Overpass Suite 424,Harwood,MD,20776,36f2cb5d0787ef363ecf70c13a7c9b76,39.58282,-76.343184,0,Low Risk
+Alicia,676281772837,2019-04-29 03:06:02,"Bernhard, Grant and Langworth",shopping_pos,23.64,222 Freeman Islands,Whigham,GA,39897,3b110c1e1fbee370a50cf90bd4a70289,31.45623,-84.970387,0,Low Risk
+Alicia,4430881574719618,2019-04-29 06:53:03,"Raynor, Reinger and Hagenes",gas_transport,91.11,4456 Dunn Roads,Meredith,CO,81642,713d72fa82c33aeac2559dc687dbf56d,39.932874,-107.539774,0,High Risk
+Alicia,4505383113689,2019-04-29 07:27:12,"Robel, Cummerata and Prosacco",gas_transport,78.25,507 John Overpass Suite 424,Harwood,MD,20776,6ec71b59c21050e2bd94dee43e87031c,38.110998,-75.939807,0,High Risk
+Alicia,4657269323674365,2019-04-29 07:42:08,"Lockman, West and Runte",grocery_pos,90.79,125 Kristen Dale,Grand Ridge,FL,32442,122226f6e2048e9f6f13a7a09afd7e6b,30.983707,-84.730489,0,Low Risk
+Alicia,4430881574719618,2019-04-29 10:11:35,Huels-Nolan,gas_transport,52.98,4456 Dunn Roads,Meredith,CO,81642,362cf54e1c73f882b170b1d7f33c3545,38.514022,-106.012336,0,High Risk
+Alicia,676281772837,2019-04-29 10:14:14,"Jenkins, Hauck and Friesen",gas_transport,63.6,222 Freeman Islands,Whigham,GA,39897,2c705e6d1c13b26952554311b08d962e,30.334694,-85.193278,0,High Risk
+Alicia,676281772837,2019-04-29 13:15:32,Schmidt-Larkin,home,53.26,222 Freeman Islands,Whigham,GA,39897,69be61077ea2df4573e9b20b01a1c747,31.461538,-85.25310999999999,0,Low Risk
+Alicia,4657269323674365,2019-04-29 13:16:09,"Hahn, Bahringer and McLaughlin",personal_care,64.85,125 Kristen Dale,Grand Ridge,FL,32442,d9696d7419f292b9868ec66773d39dc5,31.227161,-85.673402,0,Low Risk
+Alicia,4505383113689,2019-04-29 13:48:22,Langworth LLC,personal_care,69.43,507 John Overpass Suite 424,Harwood,MD,20776,b1f83f262921d6f4778790f3cd7ff329,38.999254,-76.711185,0,Low Risk
+Alicia,4158008602445,2019-04-29 17:47:03,Heathcote LLC,shopping_net,4.08,976 Hubbard Lodge,Randolph,MN,55065,b4e2640239ddbe14d18667567efc5670,43.82625,-93.006432,0,Low Risk
+Alicia,676281772837,2019-04-29 18:30:00,Reichert-Weissnat,travel,1.33,222 Freeman Islands,Whigham,GA,39897,29df0fbbab8cce38c160e079031a21ad,31.489622,-84.73340999999999,0,Low Risk
+Alicia,4657269323674365,2019-04-29 19:42:10,"Hills, Hegmann and Schaefer",health_fitness,93.95,125 Kristen Dale,Grand Ridge,FL,32442,ce4efd74388c4a973dbd69b98bf7828c,31.092521,-84.963112,0,Low Risk
+Alicia,4505383113689,2019-04-29 21:03:31,Brown Inc,kids_pets,31.8,507 John Overpass Suite 424,Harwood,MD,20776,5fc8eee7933acfa08e3b23b307decf83,39.856118,-76.290585,0,Low Risk
+Alicia,676281772837,2019-04-29 22:20:54,Schimmel-Olson,kids_pets,148.96,222 Freeman Islands,Whigham,GA,39897,c116e84edd706ac3f9d434dc6237eb9f,31.829277,-85.29499100000001,0,Low Risk
+Alicia,4430881574719618,2019-04-30 01:38:36,Schumm PLC,shopping_net,3.01,4456 Dunn Roads,Meredith,CO,81642,f2ec9460709dd1f7adb8f3dd439bdd24,38.831079,-105.95851,0,Low Risk
+Alicia,676281772837,2019-04-30 09:06:14,Schuppe-Schuppe,food_dining,43.87,222 Freeman Islands,Whigham,GA,39897,ab0d47fffb32864d780de39f2e3f1218,31.082136,-84.445225,0,Low Risk
+Alicia,676281772837,2019-04-30 13:52:47,Jerde-Hermann,travel,6.4,222 Freeman Islands,Whigham,GA,39897,377761c662a564e1e45ca0fa68c45932,31.769158,-83.37534000000001,0,Low Risk
+Alicia,4430881574719618,2019-04-30 17:11:20,Frami Group,entertainment,56.66,4456 Dunn Roads,Meredith,CO,81642,5b545c5073fcfe7177aeef397d351ed2,40.190213,-107.433225,0,Low Risk
+Alicia,4430881574719618,2019-04-30 17:18:54,"Haley, Batz and Auer",health_fitness,12.0,4456 Dunn Roads,Meredith,CO,81642,de4330266112ba70e5da24c0c5ace00e,38.393373,-107.370666,0,Low Risk
+Alicia,4430881574719618,2019-04-30 18:42:20,Friesen-Ortiz,personal_care,41.38,4456 Dunn Roads,Meredith,CO,81642,dc0fc79d3a391b096bd26089358d9afb,39.930985,-107.313752,0,Low Risk
+Alicia,4430881574719618,2019-04-30 21:51:52,Schuppe LLC,entertainment,28.61,4456 Dunn Roads,Meredith,CO,81642,89aa5d8963a9b69690403043d7d90314,39.649015000000006,-106.105133,0,Low Risk
+Alicia,676281772837,2019-05-01 06:25:50,Medhurst PLC,shopping_net,261.39,222 Freeman Islands,Whigham,GA,39897,fd51bf942b66be0f1757c8de868c8849,31.28978,-84.535895,0,Low Risk
+Alicia,4430881574719618,2019-05-01 07:09:52,Terry-Huel,shopping_net,4.89,4456 Dunn Roads,Meredith,CO,81642,18e136d2778ad419b60febb6e8ed5898,38.886767,-105.696095,0,Low Risk
+Alicia,4158008602445,2019-05-01 13:21:57,"Hahn, Bahringer and McLaughlin",personal_care,23.26,976 Hubbard Lodge,Randolph,MN,55065,0b1388afc3bfffbdc4a3e410e8a89b65,44.626488,-92.955455,0,Low Risk
+Alicia,4158008602445,2019-05-01 18:17:21,Ernser-Feest,home,11.85,976 Hubbard Lodge,Randolph,MN,55065,79d9fd64b155f783eb0914c227d65731,44.561896,-92.793859,0,Low Risk
+Alicia,4430881574719618,2019-05-01 20:46:00,Will Ltd,food_dining,16.62,4456 Dunn Roads,Meredith,CO,81642,ce46b532b6d65663d5a2dedbb41ed03c,38.607542,-105.726768,0,Low Risk
+Alicia,676281772837,2019-05-02 00:33:00,Heidenreich PLC,grocery_pos,108.05,222 Freeman Islands,Whigham,GA,39897,2d8971c0848f3e3c0e355912cccdd972,31.022349,-84.37487,0,Low Risk
+Alicia,4430881574719618,2019-05-02 01:29:39,"Lind, Huel and McClure",gas_transport,68.4,4456 Dunn Roads,Meredith,CO,81642,acb4c08721d4155a31aa3ee1ca0509f2,40.267599,-105.81168,0,High Risk
+Alicia,4505383113689,2019-05-02 03:26:13,"Hagenes, Kohler and Hoppe",food_dining,90.25,507 John Overpass Suite 424,Harwood,MD,20776,d8cf2cb0fff785c4b14ffefeb7e5336c,37.939946,-75.839515,0,Low Risk
+Alicia,4505383113689,2019-05-02 14:17:42,McKenzie-Huels,food_dining,89.96,507 John Overpass Suite 424,Harwood,MD,20776,55a831468f2c34f7aef53a4d4ce87500,39.441935,-77.05888,0,Low Risk
+Alicia,4430881574719618,2019-05-02 20:36:02,Kautzer and Sons,personal_care,89.09,4456 Dunn Roads,Meredith,CO,81642,c7bf09ba33d22e5ea3384f328e16dc6b,39.75313,-105.972906,0,Low Risk
+Alicia,4657269323674365,2019-05-03 03:01:58,Schuppe LLC,entertainment,11.37,125 Kristen Dale,Grand Ridge,FL,32442,874e2722a541e81e7fbedb3e32d8e154,29.94692,-85.622856,0,Low Risk
+Alicia,4657269323674365,2019-05-03 17:25:52,Wuckert-Goldner,home,11.14,125 Kristen Dale,Grand Ridge,FL,32442,e443b40d742b69a8cc86189456dbb857,29.907983,-85.079776,0,Low Risk
+Alicia,4430881574719618,2019-05-03 20:47:41,"McDermott, Osinski and Morar",home,50.72,4456 Dunn Roads,Meredith,CO,81642,51347a5993e897f0aadbd52a276cb52f,39.641097,-106.077996,0,Low Risk
+Alicia,676281772837,2019-05-04 00:28:05,Upton PLC,entertainment,17.53,222 Freeman Islands,Whigham,GA,39897,5154e8c5a08c2b708e3b21938d69452d,30.362019,-83.92388100000001,0,Low Risk
+Alicia,676281772837,2019-05-04 01:03:53,"Terry, Johns and Bins",misc_pos,5.89,222 Freeman Islands,Whigham,GA,39897,8ea8c3eeb5df69b9603ae4d3ae64954c,31.100932,-84.661361,0,High Risk
+Alicia,4505383113689,2019-05-04 04:32:08,"Altenwerth, Cartwright and Koss",shopping_net,23.27,507 John Overpass Suite 424,Harwood,MD,20776,8ba40735ef41ccb7e4929cc38c84cc21,37.888708,-75.883514,0,Low Risk
+Alicia,676281772837,2019-05-04 07:54:55,"Rowe, Batz and Goodwin",grocery_pos,132.38,222 Freeman Islands,Whigham,GA,39897,b59a2ead6f4e6f5c6ceb32e01463a192,30.621518,-85.036141,0,Low Risk
+Alicia,676281772837,2019-05-04 08:41:09,Roberts-Beahan,misc_pos,129.27,222 Freeman Islands,Whigham,GA,39897,5e75649a3e1de517ea0c8a015c67517f,30.12998,-83.94415500000001,0,High Risk
+Alicia,4430881574719618,2019-05-04 10:49:49,Lebsack and Sons,misc_net,7.32,4456 Dunn Roads,Meredith,CO,81642,c204e165ce7b1322f7780e6575933b91,39.48776,-107.589355,0,Low Risk
+Alicia,676281772837,2019-05-04 12:25:45,Bartoletti and Sons,personal_care,16.69,222 Freeman Islands,Whigham,GA,39897,ddcb9a00d077876ed2cf289393134492,30.71214,-85.14497800000001,0,Low Risk
+Alicia,676281772837,2019-05-04 17:14:11,Powlowski-Weimann,food_dining,79.09,222 Freeman Islands,Whigham,GA,39897,9a53e924d6dd8f18ec23354504f85aee,30.87733,-83.95996600000001,0,Low Risk
+Alicia,4430881574719618,2019-05-04 17:30:46,Reilly and Sons,health_fitness,101.04,4456 Dunn Roads,Meredith,CO,81642,4850b4c5c347d5808adf5c853148c296,38.969549,-106.45093,0,Low Risk
+Alicia,4430881574719618,2019-05-04 21:46:13,"Nicolas, Hills and McGlynn",entertainment,82.35,4456 Dunn Roads,Meredith,CO,81642,6295c0590632fa6d371746c990fdbed6,38.923305,-106.072894,0,Low Risk
+Alicia,676281772837,2019-05-05 01:15:00,Nader-Heller,misc_net,3.26,222 Freeman Islands,Whigham,GA,39897,0f3913f6564987781cf4eecdd8dfd930,30.830627000000003,-84.976929,0,Low Risk
+Alicia,676281772837,2019-05-05 02:50:35,DuBuque LLC,grocery_pos,78.33,222 Freeman Islands,Whigham,GA,39897,6514899f2fd78cd91f5c2b2d5cb5d961,30.318018,-84.524349,0,Low Risk
+Alicia,4657269323674365,2019-05-05 03:44:55,"Eichmann, Bogan and Rodriguez",gas_transport,94.88,125 Kristen Dale,Grand Ridge,FL,32442,7d1b4d1735b2af4279644ffc1226bb81,29.998437,-85.092773,0,High Risk
+Alicia,4430881574719618,2019-05-05 04:58:58,Bradtke PLC,grocery_pos,107.28,4456 Dunn Roads,Meredith,CO,81642,51a0330b2d84837d0d6dc58e1487cee1,40.0235,-107.395332,0,Low Risk
+Alicia,4430881574719618,2019-05-05 07:05:56,"Turner, Ruecker and Parisian",misc_pos,3.93,4456 Dunn Roads,Meredith,CO,81642,db23e73806797e569c920c0f15362cac,40.223098,-106.225626,0,High Risk
+Alicia,676281772837,2019-05-05 08:32:08,Terry-Huel,shopping_net,4.6,222 Freeman Islands,Whigham,GA,39897,640ac7cf44094e393b201e959462a742,31.79379,-83.411826,0,Low Risk
+Alicia,4505383113689,2019-05-05 09:03:51,"Swaniawski, Bahringer and Ledner",grocery_net,73.84,507 John Overpass Suite 424,Harwood,MD,20776,0e3d203d1ea72c93cc56137153803ce2,38.668744,-76.296334,0,Low Risk
+Alicia,4505383113689,2019-05-05 09:46:19,O'Keefe-Hudson,grocery_pos,91.74,507 John Overpass Suite 424,Harwood,MD,20776,a3fb6097f6cb83268a1b41765c21c990,38.019022,-76.79486999999999,0,Low Risk
+Alicia,676281772837,2019-05-05 14:15:46,Botsford and Sons,home,30.8,222 Freeman Islands,Whigham,GA,39897,fc8e5037216c55e6427ccfd8f5c51833,31.247721,-83.843965,0,Low Risk
+Alicia,4158008602445,2019-05-05 15:39:18,"Lang, Towne and Schuppe",kids_pets,34.41,976 Hubbard Lodge,Randolph,MN,55065,2172093ccb3721a1b417f89434f20998,44.584790000000005,-92.674123,0,Low Risk
+Alicia,4657269323674365,2019-05-05 15:52:53,Jast and Sons,food_dining,64.2,125 Kristen Dale,Grand Ridge,FL,32442,88f3e501075608d28da517a5993af191,31.079008,-85.084956,0,Low Risk
+Alicia,676281772837,2019-05-05 17:47:23,"Runte, Green and Emard",health_fitness,1.73,222 Freeman Islands,Whigham,GA,39897,738bd67c25a679c2c5bb9246a300cb5a,31.506090000000004,-85.303286,0,Low Risk
+Alicia,676281772837,2019-05-05 19:42:12,"Koss, McLaughlin and Mayer",food_dining,69.22,222 Freeman Islands,Whigham,GA,39897,f43e7e7f3a03748c162b03a7bb58a120,30.361687,-85.125077,0,Low Risk
+Alicia,676281772837,2019-05-05 20:54:06,Schmidt-Larkin,home,26.43,222 Freeman Islands,Whigham,GA,39897,d01700b39b595adeb8164f5601d469e6,30.397517,-84.91714,0,Low Risk
+Alicia,4430881574719618,2019-05-06 00:51:04,Ledner-Pfannerstill,gas_transport,50.15,4456 Dunn Roads,Meredith,CO,81642,2a0276f12e12793774cf999865a16b57,39.379763,-105.897751,0,High Risk
+Alicia,4430881574719618,2019-05-06 01:18:36,"Lehner, Mosciski and King",misc_net,6.04,4456 Dunn Roads,Meredith,CO,81642,2dd86048f14ec9a331f69a2770a247ff,38.768143,-106.620097,0,Low Risk
+Alicia,4430881574719618,2019-05-06 01:50:27,Sporer Inc,gas_transport,55.82,4456 Dunn Roads,Meredith,CO,81642,c54b7603a5faaf37d99408df6fdac038,38.712327,-107.361461,0,High Risk
+Alicia,4430881574719618,2019-05-06 03:44:34,Kutch LLC,gas_transport,54.08,4456 Dunn Roads,Meredith,CO,81642,ffee742cff4eed863ec965812a8a26fa,39.259165,-106.414953,0,High Risk
+Alicia,4430881574719618,2019-05-06 05:36:31,Turcotte-Halvorson,misc_pos,5.52,4456 Dunn Roads,Meredith,CO,81642,44d53efe26e7c55482c303a61d93b728,38.648748,-106.885984,0,High Risk
+Alicia,676281772837,2019-05-06 07:17:22,Conroy-Cruickshank,gas_transport,88.44,222 Freeman Islands,Whigham,GA,39897,d496b3030e22f9feeaa3626138b93381,30.168035,-84.263155,0,High Risk
+Alicia,4657269323674365,2019-05-06 07:37:30,Smitham-Boehm,grocery_net,91.05,125 Kristen Dale,Grand Ridge,FL,32442,40b242f7fffce11f1d9ce6dd2cddfc0f,31.106321,-84.171859,0,Low Risk
+Alicia,4430881574719618,2019-05-06 09:03:34,Kerluke Inc,misc_net,5.11,4456 Dunn Roads,Meredith,CO,81642,b7472c0efc0dd9e754ae95dfadd1435c,40.089436,-106.501496,0,Low Risk
+Alicia,676281772837,2019-05-06 10:45:23,Huel-Langworth,misc_net,6.64,222 Freeman Islands,Whigham,GA,39897,244d228559a81c96fb727fa70f17e0f6,31.633759,-84.41584300000001,0,Low Risk
+Alicia,4657269323674365,2019-05-06 13:04:02,Kautzer and Sons,personal_care,3.85,125 Kristen Dale,Grand Ridge,FL,32442,7abc118d2f35e2d2c8c0e05470230196,31.326946000000003,-85.704945,0,Low Risk
+Alicia,4430881574719618,2019-05-06 13:04:18,Little Ltd,kids_pets,136.21,4456 Dunn Roads,Meredith,CO,81642,08da28da8d0c127bb85dfeaba2991b21,39.994116,-106.457856,0,Low Risk
+Alicia,4657269323674365,2019-05-06 14:09:02,Botsford PLC,home,47.31,125 Kristen Dale,Grand Ridge,FL,32442,330b00135bcd364307a64135879e2863,31.611875,-85.678554,0,Low Risk
+Alicia,4158008602445,2019-05-06 14:42:42,Keeling-Crist,misc_pos,7.46,976 Hubbard Lodge,Randolph,MN,55065,d609c9adfc6f6738972b6a552d78e6f9,44.074705,-92.902121,0,High Risk
+Alicia,4505383113689,2019-05-06 19:35:56,Waelchi-Wolf,kids_pets,62.13,507 John Overpass Suite 424,Harwood,MD,20776,3b43c40eb9fceccb79c8931edd86ca6d,38.109551,-76.125675,0,Low Risk
+Alicia,4430881574719618,2019-05-06 21:36:27,Gaylord-Powlowski,home,2.67,4456 Dunn Roads,Meredith,CO,81642,ddc0e56627029493111f83b1df8a8a31,40.245951,-105.828749,0,Low Risk
+Alicia,676281772837,2019-05-06 21:40:19,Weimann-Lockman,kids_pets,71.15,222 Freeman Islands,Whigham,GA,39897,c7f9d7150c276f4d32465ca25996ee83,31.367414,-83.885138,0,Low Risk
+Alicia,4657269323674365,2019-05-07 01:45:53,Bashirian Group,shopping_net,2.09,125 Kristen Dale,Grand Ridge,FL,32442,b57a5b4f7ef0b2d286c77192e033aeab,30.043168,-84.331255,0,Low Risk
+Alicia,4430881574719618,2019-05-07 03:08:51,"Little, Gutmann and Lynch",shopping_net,2.57,4456 Dunn Roads,Meredith,CO,81642,0179658e44e4db44fbc80e8b246ffeb8,39.815881,-106.919807,0,Low Risk
+Alicia,4657269323674365,2019-05-07 05:07:27,"Romaguera, Cruickshank and Greenholt",shopping_net,13.34,125 Kristen Dale,Grand Ridge,FL,32442,6d3813796a8bd0efba2e5bdb21a68027,30.642147,-85.33240500000001,0,Low Risk
+Alicia,676281772837,2019-05-07 05:30:58,"Lockman, West and Runte",grocery_pos,62.06,222 Freeman Islands,Whigham,GA,39897,f0d1d511778ce62792c0d4ce764d1070,31.014921,-84.465425,0,Low Risk
+Alicia,4657269323674365,2019-05-07 09:19:51,Botsford Ltd,shopping_pos,6.33,125 Kristen Dale,Grand Ridge,FL,32442,1c5160c93e686abff5e3ae8f8ed92918,30.313347,-84.574308,0,Low Risk
+Alicia,4430881574719618,2019-05-07 10:06:25,"Parisian, Schiller and Altenwerth",misc_net,9.7,4456 Dunn Roads,Meredith,CO,81642,39846fe54cc0c89363cded45472cab6e,40.162475,-106.501146,0,Low Risk
+Alicia,4657269323674365,2019-05-07 14:12:14,"Pouros, Walker and Spencer",kids_pets,24.9,125 Kristen Dale,Grand Ridge,FL,32442,d159d483637119f1cb686541afc1dd37,31.156299,-85.007653,0,Low Risk
+Alicia,4657269323674365,2019-05-07 15:02:27,Lubowitz-Walter,kids_pets,164.45,125 Kristen Dale,Grand Ridge,FL,32442,9286742622a519347ece534df3ac1812,30.295267,-86.011245,0,Low Risk
+Alicia,4505383113689,2019-05-07 16:43:58,Kirlin and Sons,personal_care,164.53,507 John Overpass Suite 424,Harwood,MD,20776,dbfc05cbaf62e4558b6144658695c31a,39.587487,-76.448348,0,Low Risk
+Alicia,4430881574719618,2019-05-08 01:18:14,Heller-Langosh,gas_transport,58.19,4456 Dunn Roads,Meredith,CO,81642,07510492122cbc0a7b17c02329f51c4d,40.311466,-106.821931,0,High Risk
+Alicia,4430881574719618,2019-05-08 05:24:57,"Towne, Greenholt and Koepp",shopping_net,1.62,4456 Dunn Roads,Meredith,CO,81642,062d6960ac6d501862f039b06433a0a2,39.865307,-107.19956,0,Low Risk
+Alicia,4505383113689,2019-05-08 05:28:21,"Greenholt, Jacobi and Gleason",gas_transport,70.07,507 John Overpass Suite 424,Harwood,MD,20776,fc3ce4b8da11d5e96d70291614bc73ea,38.683106,-75.815309,0,High Risk
+Alicia,4505383113689,2019-05-08 11:02:36,Kemmer-Buckridge,misc_pos,1.12,507 John Overpass Suite 424,Harwood,MD,20776,88a6b054a7fa57a0970f01dbc1364c3c,39.523485,-75.666824,0,High Risk
+Alicia,4430881574719618,2019-05-08 21:57:49,"Champlin, Rolfson and Connelly",travel,4.58,4456 Dunn Roads,Meredith,CO,81642,4c9f63d574802ebaa42054235b7ea631,39.108595,-107.139719,0,Low Risk
+Alicia,4505383113689,2019-05-08 23:17:19,Brown Inc,kids_pets,83.93,507 John Overpass Suite 424,Harwood,MD,20776,140a05b4e7e77e8809d27ac1fadd515f,37.985092,-77.552711,0,Low Risk
+Alicia,4430881574719618,2019-05-08 23:37:18,"Cole, Hills and Jewess",home,3.68,4456 Dunn Roads,Meredith,CO,81642,2f71a9371833c86eadb27a77310a6826,38.360599,-106.333719,0,Low Risk
+Alicia,4657269323674365,2019-05-09 00:31:38,Christiansen-Gusikowski,misc_pos,25.41,125 Kristen Dale,Grand Ridge,FL,32442,96db578e5e4b96c3d2a9988230f950d5,31.35806,-85.064295,0,High Risk
+Alicia,676281772837,2019-05-09 04:44:37,Kerluke Inc,misc_net,345.63,222 Freeman Islands,Whigham,GA,39897,2a5c5308faeeb731412b7cb5b5cefce0,30.351931,-84.334144,0,Low Risk
+Alicia,4657269323674365,2019-05-09 05:19:30,Murray-Smitham,grocery_pos,102.18,125 Kristen Dale,Grand Ridge,FL,32442,725d3bbf0683c0b8010ba07e670e154b,31.65446,-84.067205,0,Low Risk
+Alicia,4657269323674365,2019-05-09 07:35:39,"Streich, Hansen and Veum",gas_transport,69.52,125 Kristen Dale,Grand Ridge,FL,32442,7ff2bf9d6d43cb5fff2ef62fb951f65b,31.542627000000003,-84.536743,0,High Risk
+Alicia,4430881574719618,2019-05-09 09:18:04,"Schuppe, Nolan and Hoeger",shopping_pos,4.24,4456 Dunn Roads,Meredith,CO,81642,f09d92ea265533ed9eb45e5cfb1284c6,38.381236,-107.4953,0,Low Risk
+Alicia,4430881574719618,2019-05-09 12:16:20,Kautzer and Sons,personal_care,14.89,4456 Dunn Roads,Meredith,CO,81642,4a922a96e0ce56bd9c68905140356aab,39.520236,-105.671437,0,Low Risk
+Alicia,4657269323674365,2019-05-09 13:51:26,"O'Reilly, Mohr and Purdy",home,63.35,125 Kristen Dale,Grand Ridge,FL,32442,d47e4fba02c1c876578e1d24f01e9179,30.743118,-85.785174,0,Low Risk
+Alicia,676281772837,2019-05-09 19:21:08,Schoen Ltd,kids_pets,172.09,222 Freeman Islands,Whigham,GA,39897,122e188fa863784490996a19c5951dc2,30.439953000000003,-84.881028,0,Low Risk
+Alicia,4505383113689,2019-05-09 20:50:10,"Konopelski, Schneider and Hartmann",food_dining,33.67,507 John Overpass Suite 424,Harwood,MD,20776,dc2637efc6a67e1db3014d31576f6a35,38.512631,-75.934203,0,Low Risk
+Alicia,676281772837,2019-05-09 21:12:38,"Langosh, Wintheiser and Hyatt",food_dining,25.81,222 Freeman Islands,Whigham,GA,39897,322933bd52ea39bca4662c2841695342,31.273996,-84.738218,0,Low Risk
+Alicia,4430881574719618,2019-05-09 23:03:25,Turner LLC,travel,6.44,4456 Dunn Roads,Meredith,CO,81642,d674177d4ca1b411ba484f35641925ad,38.44669,-107.280651,0,Low Risk
+Alicia,4505383113689,2019-05-10 00:55:59,Kuphal-Predovic,misc_net,7.29,507 John Overpass Suite 424,Harwood,MD,20776,c756bcfcb2021937bd7dd8aae8668e41,38.467747,-76.63190999999999,0,Low Risk
+Alicia,4505383113689,2019-05-10 01:29:25,Denesik and Sons,shopping_pos,1.48,507 John Overpass Suite 424,Harwood,MD,20776,8eb8bba7c34dab97c3109b0131612539,38.208452,-76.98915600000001,0,Low Risk
+Alicia,4430881574719618,2019-05-10 02:23:50,"Kerluke, Kertzmann and Wiza",misc_net,96.89,4456 Dunn Roads,Meredith,CO,81642,b3e955cb5993b57a60ecfc37639c905a,39.465962,-106.579375,0,Low Risk
+Alicia,4430881574719618,2019-05-10 03:00:08,Deckow-O'Conner,grocery_pos,119.58,4456 Dunn Roads,Meredith,CO,81642,ab3681d9b2251ca526ff14bdc3742a3f,38.573604,-107.211532,0,Low Risk
+Alicia,4430881574719618,2019-05-10 05:22:51,"Mosciski, Ziemann and Farrell",shopping_net,3.45,4456 Dunn Roads,Meredith,CO,81642,4730ee65f639f2662f818237c4219812,38.436157,-106.084751,0,Low Risk
+Alicia,4430881574719618,2019-05-10 11:21:48,Mraz-Herzog,gas_transport,74.29,4456 Dunn Roads,Meredith,CO,81642,3815e4e8123da25c5bfa96e756ae99a6,40.009994,-105.776067,0,High Risk
+Alicia,676281772837,2019-05-10 14:08:41,Beer-Jast,kids_pets,134.44,222 Freeman Islands,Whigham,GA,39897,d2b7dac83bc65e74fc34415eaa6143c5,31.572856,-85.025382,0,Low Risk
+Alicia,4158008602445,2019-05-10 15:08:15,"Quitzon, Green and Bashirian",shopping_pos,2.33,976 Hubbard Lodge,Randolph,MN,55065,d8bcc5fa22bfd9e1a46230571fe71ca3,45.129652,-92.707463,0,Low Risk
+Alicia,4430881574719618,2019-05-10 16:39:38,Little Ltd,kids_pets,21.31,4456 Dunn Roads,Meredith,CO,81642,1c026fa369fdc87f4cbf19570776c97a,38.985502,-105.919351,0,Low Risk
+Alicia,4430881574719618,2019-05-10 18:54:59,Turner LLC,travel,8.11,4456 Dunn Roads,Meredith,CO,81642,7f1873b34c6cfff7f086f85888517b5f,39.956752,-106.706593,0,Low Risk
+Alicia,4430881574719618,2019-05-10 20:42:08,Fahey Inc,kids_pets,65.54,4456 Dunn Roads,Meredith,CO,81642,68ca46e5815d699a3117d5f1894899eb,39.07893,-106.383996,0,Low Risk
+Alicia,4158008602445,2019-05-10 20:50:23,Kihn-Fritsch,food_dining,3.02,976 Hubbard Lodge,Randolph,MN,55065,23737c938b0974c29af1164b1a5460d9,44.816551,-92.064622,0,Low Risk
+Alicia,676281772837,2019-05-11 00:02:03,Leannon-Ward,food_dining,116.21,222 Freeman Islands,Whigham,GA,39897,04e6fa19b4b876c387d5ce8b029fc720,29.976236,-85.21927600000001,0,Low Risk
+Alicia,4657269323674365,2019-05-11 01:11:03,Kiehn Inc,grocery_pos,92.18,125 Kristen Dale,Grand Ridge,FL,32442,336ba828a36884f84593959a9e091a5b,30.126097,-84.622196,0,Low Risk
+Alicia,4657269323674365,2019-05-11 01:30:37,Hermann and Sons,shopping_pos,1.68,125 Kristen Dale,Grand Ridge,FL,32442,4adeaf3c4de92d0bc496e351ce9c7281,31.568661,-84.73796999999999,0,Low Risk
+Alicia,4657269323674365,2019-05-11 03:10:29,Jast-McDermott,shopping_pos,3.76,125 Kristen Dale,Grand Ridge,FL,32442,e67d6f99442aef9d994bae04c10d3a95,31.040322,-84.58364,0,Low Risk
+Alicia,4430881574719618,2019-05-11 04:39:41,Kutch Group,grocery_net,69.26,4456 Dunn Roads,Meredith,CO,81642,1a93d93ff3d1a0e00173dd69d0b135b1,40.008785,-106.331571,0,Low Risk
+Alicia,4430881574719618,2019-05-11 07:08:14,Rau and Sons,grocery_pos,119.53,4456 Dunn Roads,Meredith,CO,81642,2a29a46b22d525130148535d026501d0,39.99175,-106.796862,0,Low Risk
+Alicia,4657269323674365,2019-05-11 07:10:14,Luettgen PLC,gas_transport,60.33,125 Kristen Dale,Grand Ridge,FL,32442,1cde4e012eb1932f27baf0cc5c8b8914,30.860504,-85.344122,0,High Risk
+Alicia,676281772837,2019-05-11 08:03:22,Bruen-Yost,misc_pos,6.88,222 Freeman Islands,Whigham,GA,39897,229ccd6f9cac975278d820e1af64975f,31.094656,-84.323093,0,High Risk
+Alicia,4430881574719618,2019-05-11 10:09:08,Kuhn LLC,shopping_pos,5.22,4456 Dunn Roads,Meredith,CO,81642,88e47dd4f5d43924b4f43539cee1934e,40.065701,-107.646058,0,Low Risk
+Alicia,676281772837,2019-05-11 11:10:02,"Hoppe, Harris and Bednar",entertainment,8.79,222 Freeman Islands,Whigham,GA,39897,a1a96e11129e58c19dc30434a7e27082,31.447472,-84.980457,0,Low Risk
+Alicia,676281772837,2019-05-11 12:44:08,Collier LLC,home,17.09,222 Freeman Islands,Whigham,GA,39897,1e6fe8523660d75d2a84d3828207bdca,30.407998,-83.998914,0,Low Risk
+Alicia,4657269323674365,2019-05-11 14:50:52,Kessler Group,travel,6.99,125 Kristen Dale,Grand Ridge,FL,32442,159917d1090ef4d5d4ecab09180b5997,30.612817,-84.859675,0,Low Risk
+Alicia,4505383113689,2019-05-11 14:57:33,Berge-Hills,kids_pets,43.64,507 John Overpass Suite 424,Harwood,MD,20776,52da1e042a50839fdfaddfb7f8393f9e,38.1516,-77.44230999999999,0,Low Risk
+Alicia,4505383113689,2019-05-11 19:23:38,Breitenberg-Hermiston,kids_pets,51.37,507 John Overpass Suite 424,Harwood,MD,20776,0ca42fd93ce032fc9c4a3bff61bc87d4,38.487832,-75.724901,0,Low Risk
+Alicia,676281772837,2019-05-11 19:50:05,Medhurst Inc,home,1.7,222 Freeman Islands,Whigham,GA,39897,5311307da709ae5c0b197cffdd181a0b,31.676844,-84.995739,0,Low Risk
+Alicia,4430881574719618,2019-05-11 19:50:06,Rolfson-Kunde,personal_care,5.12,4456 Dunn Roads,Meredith,CO,81642,6bdc6f4c8c8170c751a50b18f6370ee2,39.57535,-106.04897,0,Low Risk
+Alicia,4430881574719618,2019-05-11 20:20:33,Romaguera Ltd,health_fitness,59.83,4456 Dunn Roads,Meredith,CO,81642,4832789a7ed64865384c13b5cbae75cb,40.090369,-105.789304,0,Low Risk
+Alicia,4430881574719618,2019-05-11 20:47:45,"Mante, Luettgen and Hackett",health_fitness,120.34,4456 Dunn Roads,Meredith,CO,81642,6c18204351a4bc517f9c21d0697b5baa,38.914739,-106.46741000000002,0,Low Risk
+Alicia,4657269323674365,2019-05-11 21:57:08,Botsford PLC,home,49.86,125 Kristen Dale,Grand Ridge,FL,32442,03080bb990ca62ae6b60aed685424cb0,31.468412,-85.924176,0,Low Risk
+Alicia,676281772837,2019-05-11 23:11:01,Stark-Koss,home,22.81,222 Freeman Islands,Whigham,GA,39897,abb35c4213b6e662381e7e51c040216d,30.827344,-83.853115,0,Low Risk
+Alicia,4430881574719618,2019-05-12 01:26:58,Lockman Ltd,grocery_pos,165.88,4456 Dunn Roads,Meredith,CO,81642,07f53fe2ea23b883f782ebc3a6b27561,39.802349,-106.001744,0,Low Risk
+Alicia,4158008602445,2019-05-12 03:39:48,Stracke-Lemke,grocery_pos,97.19,976 Hubbard Lodge,Randolph,MN,55065,05b87d15f8880a4fc105f8402282e704,44.677069,-93.162769,0,Low Risk
+Alicia,4505383113689,2019-05-12 09:29:39,Flatley-Durgan,misc_net,21.68,507 John Overpass Suite 424,Harwood,MD,20776,10eced12e9340716652352b4ef59e87b,38.288786,-77.573667,0,Low Risk
+Alicia,4505383113689,2019-05-12 12:58:40,"Ledner, Hartmann and Feest",health_fitness,4.31,507 John Overpass Suite 424,Harwood,MD,20776,e64b95fc3976633da8746ab03714b16f,39.432798,-75.712779,0,Low Risk
+Alicia,4430881574719618,2019-05-12 13:22:37,"Roberts, Daniel and Macejkovic",kids_pets,6.77,4456 Dunn Roads,Meredith,CO,81642,bf73a802bfc5dddeaacdd480b0665fe1,40.198093,-107.522196,0,Low Risk
+Alicia,676281772837,2019-05-12 15:00:31,"Koss, Hansen and Lueilwitz",home,80.33,222 Freeman Islands,Whigham,GA,39897,9c2e5dfcbdd742f842033881214d9e32,30.847998,-84.28211,0,Low Risk
+Alicia,4657269323674365,2019-05-12 18:57:10,Block-Hauck,travel,5.36,125 Kristen Dale,Grand Ridge,FL,32442,3047a3ed9cb8f10550d43bfa2ba108af,31.09117,-85.441076,0,Low Risk
+Alicia,4430881574719618,2019-05-12 19:03:37,Kautzer and Sons,personal_care,5.35,4456 Dunn Roads,Meredith,CO,81642,b2c84871aac07dbeeebe627f20e17b73,40.027721,-107.274754,0,Low Risk
+Alicia,4657269323674365,2019-05-12 19:59:09,Champlin and Sons,home,59.41,125 Kristen Dale,Grand Ridge,FL,32442,501bf9d188a7f0fd821cf65154cf70df,30.103529,-84.89789,0,Low Risk
+Alicia,4657269323674365,2019-05-12 21:55:02,"Becker, Harris and Harvey",personal_care,58.44,125 Kristen Dale,Grand Ridge,FL,32442,9d56442f48d05d7de47173517d583545,31.642035,-84.82423299999999,0,Low Risk
+Alicia,4430881574719618,2019-05-12 23:43:40,Cartwright PLC,kids_pets,9.78,4456 Dunn Roads,Meredith,CO,81642,8fbb882bf24d0c8e0eb05a6f0bde6412,39.981979,-106.095419,0,Low Risk
+Alicia,4657269323674365,2019-05-12 23:50:11,Schiller Ltd,personal_care,18.28,125 Kristen Dale,Grand Ridge,FL,32442,0b9d37a0432faf99af3b47829205508e,31.202448,-85.185906,0,Low Risk
+Alicia,4657269323674365,2019-05-13 00:57:53,Dibbert-Green,entertainment,5.37,125 Kristen Dale,Grand Ridge,FL,32442,04182991442dfe816e094e5a3c2cbb0e,30.798757,-84.321798,0,Low Risk
+Alicia,4505383113689,2019-05-13 06:11:10,"Turcotte, McKenzie and Koss",entertainment,10.9,507 John Overpass Suite 424,Harwood,MD,20776,ef90a8c5949b897273a617e9412dc6f3,39.671792,-76.404303,0,Low Risk
+Alicia,4657269323674365,2019-05-13 06:24:14,Pouros-Conroy,shopping_pos,42.18,125 Kristen Dale,Grand Ridge,FL,32442,1dae7ad331b0bd515dfe925552934f22,30.223523,-85.98621999999999,0,Low Risk
+Alicia,676281772837,2019-05-13 06:57:04,Upton PLC,entertainment,167.58,222 Freeman Islands,Whigham,GA,39897,6f51a0eb559e9dc95fbe104c93b01072,30.883840000000003,-83.864034,0,Low Risk
+Alicia,4657269323674365,2019-05-13 12:34:55,Pollich LLC,home,21.43,125 Kristen Dale,Grand Ridge,FL,32442,953659c26731d71dc003852e34d05ed3,31.248304,-85.237697,0,Low Risk
+Alicia,676281772837,2019-05-13 13:36:02,Marvin-Lind,personal_care,19.0,222 Freeman Islands,Whigham,GA,39897,935887e161158d70b01e12a4c8f99bae,31.350625,-85.262339,0,Low Risk
+Alicia,676281772837,2019-05-13 13:41:44,Powlowski-Weimann,food_dining,30.87,222 Freeman Islands,Whigham,GA,39897,ce48ace25213888ec5ddfd54af423b45,31.573109,-83.951929,0,Low Risk
+Alicia,4505383113689,2019-05-13 18:58:35,"Lang, Towne and Schuppe",kids_pets,73.92,507 John Overpass Suite 424,Harwood,MD,20776,723c3bb4e7115b28ee127c03e423d31f,39.21617,-76.91716600000001,0,Low Risk
+Alicia,4657269323674365,2019-05-13 19:36:50,Schiller Ltd,personal_care,29.29,125 Kristen Dale,Grand Ridge,FL,32442,7f0cc0c612d24034e634846b4c5a191b,30.940782,-85.513846,0,Low Risk
+Alicia,676281772837,2019-05-13 21:24:18,Kutch-Wilderman,home,51.17,222 Freeman Islands,Whigham,GA,39897,ae715177416d9f1bf6bc76ccb421a9cb,31.31512,-84.337988,0,Low Risk
+Alicia,4430881574719618,2019-05-13 23:00:09,Schmeler-Howe,personal_care,136.56,4456 Dunn Roads,Meredith,CO,81642,9fe276ba0bb2809062a3de22cef29dcd,38.829177,-105.99055,0,Low Risk
+Alicia,4158008602445,2019-05-14 00:52:46,"Connelly, Reichert and Fritsch",gas_transport,33.35,976 Hubbard Lodge,Randolph,MN,55065,8fa1501d05bd6153dbad4dc1786e67d5,44.666688,-92.081604,0,High Risk
+Alicia,4505383113689,2019-05-14 02:53:00,"Lockman, West and Runte",grocery_pos,89.15,507 John Overpass Suite 424,Harwood,MD,20776,7cffcfde7a61e2d060bcdd7e0babc4c4,38.19102,-76.007134,0,Low Risk
+Alicia,4430881574719618,2019-05-14 06:59:54,Kerluke PLC,misc_net,2.01,4456 Dunn Roads,Meredith,CO,81642,4bf54c7d384ca0cde2eceee0c5bc943b,39.523527,-106.527644,0,Low Risk
+Alicia,4430881574719618,2019-05-14 10:29:50,McDermott-Rice,misc_pos,16.36,4456 Dunn Roads,Meredith,CO,81642,de739f66db50b27ce41501c010278df8,38.439862,-106.786131,0,High Risk
+Alicia,676281772837,2019-05-15 04:50:16,Koepp-Witting,grocery_pos,98.34,222 Freeman Islands,Whigham,GA,39897,0e03ae4d5a9229809db63a43613d7d5a,31.002008,-83.839221,0,Low Risk
+Alicia,676281772837,2019-05-15 10:44:30,"Goyette, Howell and Collier",shopping_pos,208.56,222 Freeman Islands,Whigham,GA,39897,5d37772fae37df2ab0d1f25cbf755631,31.880954,-83.955964,0,Low Risk
+Alicia,676281772837,2019-05-15 13:54:59,Abbott-Steuber,personal_care,24.41,222 Freeman Islands,Whigham,GA,39897,c385488efb383398c412268ec32ab0cc,30.016653,-84.317903,0,Low Risk
+Alicia,4158008602445,2019-05-15 17:08:36,Fadel Inc,health_fitness,7.35,976 Hubbard Lodge,Randolph,MN,55065,db4a097edf6cc79525a89e12048ab5df,43.584623,-92.405828,0,Low Risk
+Alicia,4430881574719618,2019-05-15 18:15:16,Reichert-Weissnat,travel,5.33,4456 Dunn Roads,Meredith,CO,81642,cdde79331fa8ab0909d46261ceeb21a0,39.393155,-106.477642,0,Low Risk
+Alicia,4158008602445,2019-05-15 23:08:29,Reichert-Weissnat,travel,3.89,976 Hubbard Lodge,Randolph,MN,55065,3cf2333182eb0ec86a311419ebe32e12,44.624792,-92.12505,0,Low Risk
+Alicia,676281772837,2019-05-16 01:46:31,Will Ltd,food_dining,36.12,222 Freeman Islands,Whigham,GA,39897,3e87abefbf665a6d34be939b8c1b8db9,31.148828,-83.61359499999999,0,Low Risk
+Alicia,4430881574719618,2019-05-16 05:04:33,"Raynor, Feest and Miller",gas_transport,62.47,4456 Dunn Roads,Meredith,CO,81642,d6ea103e68bce4a5c5c3f651dc454cb7,40.262666,-106.250966,0,High Risk
+Alicia,4657269323674365,2019-05-16 07:30:53,"Little, Gutmann and Lynch",shopping_net,2.31,125 Kristen Dale,Grand Ridge,FL,32442,9c73499b22d5aab6bca7e027db455f3b,29.77484,-85.505904,0,Low Risk
+Alicia,4158008602445,2019-05-16 14:18:53,Abbott-Steuber,personal_care,12.4,976 Hubbard Lodge,Randolph,MN,55065,7eaf896c24d20b9c7a36dff7cbbf5f0a,43.993777,-92.202791,0,Low Risk
+Alicia,4430881574719618,2019-05-16 14:20:57,Lemke and Sons,travel,8.12,4456 Dunn Roads,Meredith,CO,81642,0aa01a25faaa30cbb1c87943f6fa1dd2,38.351587,-106.11773,0,Low Risk
+Alicia,4430881574719618,2019-05-16 15:14:00,Connelly-Carter,home,15.91,4456 Dunn Roads,Meredith,CO,81642,e8489afc223c17b218966cbf950c1f05,39.587574,-107.543182,0,Low Risk
+Alicia,4505383113689,2019-05-16 22:18:56,Kozey-Kuhlman,personal_care,16.28,507 John Overpass Suite 424,Harwood,MD,20776,f6f605c900a814edebcb2d5d16a7c98a,38.401808,-77.488487,0,Low Risk
+Alicia,676281772837,2019-05-16 22:38:24,Schoen-Quigley,kids_pets,38.63,222 Freeman Islands,Whigham,GA,39897,48a76bf3058cb6431491cc788dab0965,29.95001,-85.01959699999999,0,Low Risk
+Alicia,4430881574719618,2019-05-17 02:23:43,"Bernhard, Grant and Langworth",shopping_pos,4.7,4456 Dunn Roads,Meredith,CO,81642,6326f39215a22b29485cf482a3cf091e,39.150454,-107.19761499999998,0,Low Risk
+Alicia,4657269323674365,2019-05-17 02:38:40,Lebsack and Sons,misc_net,6.46,125 Kristen Dale,Grand Ridge,FL,32442,d47a6fa4637ff6d21f9ad2177063f4b5,30.605822,-84.83084699999999,0,Low Risk
+Alicia,4657269323674365,2019-05-17 03:50:02,"Christiansen, Goyette and Schamberger",gas_transport,66.8,125 Kristen Dale,Grand Ridge,FL,32442,d42d17604cd85c6321d7fd3bca6f4b53,31.203294,-85.60275,0,High Risk
+Alicia,4657269323674365,2019-05-17 06:10:45,"Langworth, Boehm and Gulgowski",shopping_net,3.42,125 Kristen Dale,Grand Ridge,FL,32442,33c5438202271f64b8da14289d330c42,30.1721,-84.70168699999999,0,Low Risk
+Alicia,676281772837,2019-05-17 06:17:00,"Johnson, Runolfsdottir and Mayer",misc_net,4.11,222 Freeman Islands,Whigham,GA,39897,07914244151fd0787a4ac897e423faf6,29.980447,-84.45362800000001,0,Low Risk
+Alicia,4430881574719618,2019-05-17 15:00:32,Barton LLC,kids_pets,9.23,4456 Dunn Roads,Meredith,CO,81642,a2e46a5b687d2b20638ed23b6e70a0b7,39.946832,-106.001369,0,Low Risk
+Alicia,4430881574719618,2019-05-17 18:46:25,Rau-Grant,kids_pets,11.11,4456 Dunn Roads,Meredith,CO,81642,234b97f7c071b57b04908f42e2186392,38.521101,-107.12623899999998,0,Low Risk
+Alicia,4505383113689,2019-05-17 19:33:56,Schoen-Quigley,kids_pets,37.11,507 John Overpass Suite 424,Harwood,MD,20776,a172a0b715a2b4a5c5379ba1f691436e,37.987354,-75.64626700000001,0,Low Risk
+Alicia,4430881574719618,2019-05-17 19:38:23,Hoppe-Parisian,kids_pets,24.65,4456 Dunn Roads,Meredith,CO,81642,0db7100d4f65e407ef8eb71e905cbb35,40.085945,-107.561041,0,Low Risk
+Alicia,676281772837,2019-05-17 23:22:22,Larkin Ltd,kids_pets,64.2,222 Freeman Islands,Whigham,GA,39897,a02d8306cdedea723fd73d1b5d014737,31.823567,-85.27703699999999,0,Low Risk
+Alicia,676281772837,2019-05-18 04:01:09,Auer-West,shopping_net,330.87,222 Freeman Islands,Whigham,GA,39897,644a917ead093e8abd847c57466fbf9b,31.311673,-83.48938299999999,0,Low Risk
+Alicia,676281772837,2019-05-18 04:56:44,Dibbert and Sons,entertainment,4.21,222 Freeman Islands,Whigham,GA,39897,24a7f8e418a843568cc43532a3293e0b,30.380879,-84.155454,0,Low Risk
+Alicia,4430881574719618,2019-05-18 05:57:20,"Olson, Becker and Koch",gas_transport,98.36,4456 Dunn Roads,Meredith,CO,81642,b536db59de4e0e5ea2aa1f96fa34f040,39.461999,-105.679775,0,High Risk
+Alicia,4505383113689,2019-05-18 09:17:34,"Armstrong, Walter and Gottlieb",food_dining,136.93,507 John Overpass Suite 424,Harwood,MD,20776,ab2f029f570cd7a2df7f5032f227e453,38.791184,-77.288207,0,Low Risk
+Alicia,4505383113689,2019-05-18 10:13:28,Botsford Ltd,shopping_pos,6.45,507 John Overpass Suite 424,Harwood,MD,20776,b6e844dac349f308ee5607f039299e17,37.894732,-76.67774399999999,0,Low Risk
+Alicia,4430881574719618,2019-05-18 11:21:10,"Parisian, Schiller and Altenwerth",misc_net,8.26,4456 Dunn Roads,Meredith,CO,81642,e903d2d7594c7f2218865e0e41252db9,38.61377,-107.383146,0,Low Risk
+Alicia,4430881574719618,2019-05-18 18:25:31,Reilly and Sons,health_fitness,8.91,4456 Dunn Roads,Meredith,CO,81642,6e7f116f9f6558df84d90e4351e1a7d7,39.174515,-107.582413,0,Low Risk
+Alicia,4657269323674365,2019-05-18 19:10:51,"Bahringer, Bergnaum and Quitzon",home,38.53,125 Kristen Dale,Grand Ridge,FL,32442,3a95344815114555f054ba1660f1b4e7,30.216374,-84.09579000000001,0,Low Risk
+Alicia,4657269323674365,2019-05-18 20:53:55,Monahan-Morar,personal_care,84.58,125 Kristen Dale,Grand Ridge,FL,32442,9e75cdc4a7cc46f9c637fa1d612e8671,29.739695,-84.31130999999999,0,Low Risk
+Alicia,676281772837,2019-05-18 21:49:25,Beier and Sons,home,58.88,222 Freeman Islands,Whigham,GA,39897,68c86a427d82003818627507573678be,30.322111,-84.226233,0,Low Risk
+Alicia,4657269323674365,2019-05-19 01:22:23,Morar Inc,grocery_net,83.73,125 Kristen Dale,Grand Ridge,FL,32442,1a3071657615f8ffa08c8d2b712aec74,30.489117,-84.04655100000001,0,Low Risk
+Alicia,4657269323674365,2019-05-19 05:04:51,"Ferry, Reichel and DuBuque",grocery_net,75.83,125 Kristen Dale,Grand Ridge,FL,32442,ffeeaed93368fd8ac5bee7c7bc2e2753,30.794116,-85.660614,0,Low Risk
+Alicia,4430881574719618,2019-05-19 05:34:31,Heidenreich PLC,grocery_pos,127.93,4456 Dunn Roads,Meredith,CO,81642,f67a86133b3c84e318b81e8c929696f3,38.880715,-106.433856,0,Low Risk
+Alicia,4430881574719618,2019-05-19 07:06:41,Rempel Inc,shopping_net,8.37,4456 Dunn Roads,Meredith,CO,81642,e565e086ab96affce405118b3761241f,39.461108,-107.619951,0,Low Risk
+Alicia,4657269323674365,2019-05-19 07:12:05,"Tillman, Dickinson and Labadie",gas_transport,83.17,125 Kristen Dale,Grand Ridge,FL,32442,685fa2f63e098f276dc75aa5e93d6660,30.134715000000003,-84.477238,0,High Risk
+Alicia,4430881574719618,2019-05-19 09:24:38,"Zieme, Bode and Dooley",gas_transport,50.78,4456 Dunn Roads,Meredith,CO,81642,ad3eca82b644fd3c1f8a1af819484beb,38.519256,-106.06239,0,High Risk
+Alicia,4505383113689,2019-05-19 09:38:33,Haag-Blanda,food_dining,62.73,507 John Overpass Suite 424,Harwood,MD,20776,1696c26ca15216e373e187715564b929,39.587837,-76.30071099999999,0,Low Risk
+Alicia,4430881574719618,2019-05-19 09:44:21,"Nienow, Ankunding and Collier",misc_pos,3.26,4456 Dunn Roads,Meredith,CO,81642,ec12c3c4854507a11d6a85328bdc8b30,40.218577,-106.256931,0,High Risk
+Alicia,4505383113689,2019-05-19 09:45:54,Barton Inc,grocery_pos,78.26,507 John Overpass Suite 424,Harwood,MD,20776,6516fe615c08143564c12ec0ed2e4183,38.473631,-77.31520400000001,0,Low Risk
+Alicia,676281772837,2019-05-19 09:56:21,Cummings LLC,gas_transport,82.1,222 Freeman Islands,Whigham,GA,39897,ebe5438f66fdf08ba802d855f688bd36,30.900073,-83.50776,0,High Risk
+Alicia,4657269323674365,2019-05-19 12:09:14,Lynch-Wisozk,home,155.65,125 Kristen Dale,Grand Ridge,FL,32442,cc22eccbcb89ab373c7c49da5134c3ce,29.7811,-84.291556,0,Low Risk
+Alicia,676281772837,2019-05-19 12:33:38,Crona and Sons,kids_pets,81.03,222 Freeman Islands,Whigham,GA,39897,1faede75b586f44a72bd38513d3fedc1,31.74382,-84.432029,0,Low Risk
+Alicia,4430881574719618,2019-05-19 14:27:38,Conroy-Emard,food_dining,49.9,4456 Dunn Roads,Meredith,CO,81642,95127dc92eb95a2fa04e20369652c02c,40.221664,-107.101089,0,Low Risk
+Alicia,4430881574719618,2019-05-19 16:05:30,"Conroy, Balistreri and Gorczany",health_fitness,78.1,4456 Dunn Roads,Meredith,CO,81642,94df93358f42f4851945d3d6c34a07d3,39.466828,-107.122343,0,Low Risk
+Alicia,4430881574719618,2019-05-19 19:07:32,"McDermott, Osinski and Morar",home,5.62,4456 Dunn Roads,Meredith,CO,81642,f930192b0b3ecca6e341d74221788495,38.529942,-106.006645,0,Low Risk
+Alicia,4657269323674365,2019-05-20 00:59:13,Boyer PLC,misc_pos,244.27,125 Kristen Dale,Grand Ridge,FL,32442,60712b64340aa0393e384bfe9318b9bd,30.666602,-85.469378,0,High Risk
+Alicia,4505383113689,2019-05-20 03:06:55,Zboncak Ltd,food_dining,8.75,507 John Overpass Suite 424,Harwood,MD,20776,fcdb5d43a721fc32a9c2f638baec8670,38.187694,-75.760739,0,Low Risk
+Alicia,676281772837,2019-05-20 03:52:19,Donnelly LLC,entertainment,20.81,222 Freeman Islands,Whigham,GA,39897,332635865bf0d1240b1c682406cb839b,31.431319,-84.242508,0,Low Risk
+Alicia,4657269323674365,2019-05-20 05:52:56,"Roob, Conn and Tremblay",shopping_pos,49.38,125 Kristen Dale,Grand Ridge,FL,32442,aca8b7db0c4633add54b674354132211,31.249501,-84.75924300000001,0,Low Risk
+Alicia,676281772837,2019-05-20 05:54:43,"Nitzsche, Kessler and Wolff",shopping_pos,9.72,222 Freeman Islands,Whigham,GA,39897,f3d9eb1d0c6dc56fe5309e05eb014b9b,31.292890000000003,-83.53899799999999,0,Low Risk
+Alicia,4657269323674365,2019-05-20 06:01:03,"Douglas, Schneider and Turner",shopping_pos,1.75,125 Kristen Dale,Grand Ridge,FL,32442,9629d703f63f1800bf8c72a8322a1683,29.78656,-84.961731,0,Low Risk
+Alicia,4505383113689,2019-05-20 06:24:58,Block Group,misc_pos,110.68,507 John Overpass Suite 424,Harwood,MD,20776,5c6617c0e0dde6223d406062755726d8,38.127423,-76.812169,0,High Risk
+Alicia,676281772837,2019-05-20 06:55:07,Goldner-Lemke,entertainment,40.97,222 Freeman Islands,Whigham,GA,39897,caae439cb8e518de506a0fd687bb6c3b,31.866617,-84.975858,0,Low Risk
+Alicia,676281772837,2019-05-20 07:26:26,Kiehn-Emmerich,grocery_pos,77.22,222 Freeman Islands,Whigham,GA,39897,2ad105b91824f3c22c2cb7e295af60fc,31.860311,-84.209538,0,Low Risk
+Alicia,676281772837,2019-05-20 07:35:14,"Olson, Becker and Koch",gas_transport,84.71,222 Freeman Islands,Whigham,GA,39897,4c135f8e47672fd1d380205adfb0968c,30.811194,-84.321788,0,High Risk
+Alicia,676281772837,2019-05-20 08:18:44,Luettgen PLC,gas_transport,70.61,222 Freeman Islands,Whigham,GA,39897,dc676d19cb21bd2fdca5542eda69fe2d,31.846199,-84.653635,0,High Risk
+Alicia,4158008602445,2019-05-20 08:20:29,"Robel, Cummerata and Prosacco",gas_transport,43.06,976 Hubbard Lodge,Randolph,MN,55065,67cd53b0c3d32c18e05d2e8d41f88a71,45.317448,-92.520787,0,High Risk
+Alicia,4430881574719618,2019-05-20 08:36:00,Jast Ltd,shopping_net,5.61,4456 Dunn Roads,Meredith,CO,81642,58a0c7e7fac5ec42d996f927cf2189db,39.232341,-107.33577,0,Low Risk
+Alicia,4505383113689,2019-05-20 09:32:24,"Moen, Reinger and Murphy",grocery_pos,78.25,507 John Overpass Suite 424,Harwood,MD,20776,1de8ab7215252b3be26a83914cd60968,39.786444,-75.73947700000001,0,Low Risk
+Alicia,4430881574719618,2019-05-20 12:11:17,Bins-Tillman,entertainment,19.59,4456 Dunn Roads,Meredith,CO,81642,0d5240f2add5c5b1573d5025c3b99fde,38.648582,-107.311117,0,Low Risk
+Alicia,676281772837,2019-05-20 13:31:37,Eichmann-Kilback,home,58.32,222 Freeman Islands,Whigham,GA,39897,96bce1a666f8b046a69c15c790908358,30.680233,-83.57422,0,Low Risk
+Alicia,4657269323674365,2019-05-20 15:57:45,Kris-Kertzmann,travel,6.75,125 Kristen Dale,Grand Ridge,FL,32442,69f69ab0e1e899c0c14c7c518748da2d,31.321954,-84.524535,0,Low Risk
+Alicia,4430881574719618,2019-05-20 16:45:42,"Durgan, Gislason and Spencer",home,89.05,4456 Dunn Roads,Meredith,CO,81642,6a3590d8b0ff03de7710e93d9a439b8c,40.163340000000005,-106.84918799999998,0,Low Risk
+Alicia,4430881574719618,2019-05-20 19:45:24,Kutch-Wilderman,home,136.71,4456 Dunn Roads,Meredith,CO,81642,0d7ad6d39f78f0d04e08d92fcf3ea030,39.719538,-105.72697,0,Low Risk
+Alicia,4430881574719618,2019-05-20 20:29:45,Berge-Hills,kids_pets,7.95,4456 Dunn Roads,Meredith,CO,81642,a59d5ad61ecc358117f8eb6193ca3ac0,39.141043,-106.67788600000002,0,Low Risk
+Alicia,676281772837,2019-05-21 09:55:17,Bogisich Inc,grocery_pos,97.72,222 Freeman Islands,Whigham,GA,39897,19954722e0a8165a77dce3252195f2e0,31.524139,-83.389637,0,Low Risk
+Alicia,4430881574719618,2019-05-21 22:03:07,"Hettinger, McCullough and Fay",home,1.94,4456 Dunn Roads,Meredith,CO,81642,db522fd8ad05c4918c25d8d7e768eb69,39.565476,-105.772351,0,Low Risk
+Alicia,4158008602445,2019-05-22 03:04:47,"Streich, Hansen and Veum",gas_transport,63.65,976 Hubbard Lodge,Randolph,MN,55065,904b5969fcda7cebbedb5a2da922707e,45.256236,-93.436709,0,High Risk
+Alicia,4505383113689,2019-05-22 05:11:23,"Cremin, Hamill and Reichel",misc_pos,5.2,507 John Overpass Suite 424,Harwood,MD,20776,97269c1df092e4352da07b46d65a4dd7,39.846277,-76.827329,0,High Risk
+Alicia,4430881574719618,2019-05-22 06:02:34,Miller-Harris,misc_net,16.72,4456 Dunn Roads,Meredith,CO,81642,e5dbbb190340c987848d6800b6a55687,39.87223,-105.925105,0,Low Risk
+Alicia,4657269323674365,2019-05-22 07:02:29,Morissette PLC,shopping_pos,1.61,125 Kristen Dale,Grand Ridge,FL,32442,4eff0274406dff61313f5c3f71d74f61,31.68044,-85.962367,0,Low Risk
+Alicia,676281772837,2019-05-22 08:01:01,Torphy-Goyette,shopping_pos,8.23,222 Freeman Islands,Whigham,GA,39897,bc7db20ad497412983209b10ed6c903f,31.733331,-84.343171,0,Low Risk
+Alicia,676281772837,2019-05-22 09:12:28,Dooley Inc,shopping_pos,25.35,222 Freeman Islands,Whigham,GA,39897,c8891b108c1bc1c7c04b313416dd36fd,31.206266,-84.102085,0,Low Risk
+Alicia,676281772837,2019-05-22 13:54:15,Schimmel-Olson,kids_pets,27.39,222 Freeman Islands,Whigham,GA,39897,e93586495a95327755ae4b6e924df44b,30.462527,-84.38534200000001,0,Low Risk
+Alicia,4430881574719618,2019-05-22 14:53:35,Pacocha-Weissnat,kids_pets,18.97,4456 Dunn Roads,Meredith,CO,81642,48f9868d81270b40b566fe81386486eb,39.667608,-106.412855,0,Low Risk
+Alicia,4430881574719618,2019-05-22 16:52:01,"Klocko, Runolfsdottir and Breitenberg",health_fitness,40.14,4456 Dunn Roads,Meredith,CO,81642,1fd5c7b87e097b6e90996f84a9fde24e,38.547138,-107.147457,0,Low Risk
+Alicia,4505383113689,2019-05-22 20:51:46,Hills-Boyer,personal_care,28.89,507 John Overpass Suite 424,Harwood,MD,20776,1b8519a012976e6e34c2cba10dac89aa,38.36107,-76.729716,0,Low Risk
+Alicia,676281772837,2019-05-22 20:54:35,Swift PLC,kids_pets,52.96,222 Freeman Islands,Whigham,GA,39897,2e03a9e2ccd7cd655853463682dec55f,30.526446000000004,-83.426468,0,Low Risk
+Alicia,4430881574719618,2019-05-23 00:10:41,Sporer Inc,gas_transport,45.13,4456 Dunn Roads,Meredith,CO,81642,4cc0678867697076b7157dfb70466ec9,38.843231,-107.001128,0,High Risk
+Alicia,4430881574719618,2019-05-23 01:52:53,Berge LLC,gas_transport,70.96,4456 Dunn Roads,Meredith,CO,81642,d17e56a58d106d0c49cc11527ae2c1a7,39.794038,-106.593335,0,High Risk
+Alicia,4505383113689,2019-05-23 03:37:53,Kling Inc,gas_transport,54.45,507 John Overpass Suite 424,Harwood,MD,20776,399bdaa5c39a0116860806a8af8449ad,38.409454,-75.654847,0,High Risk
+Alicia,4430881574719618,2019-05-23 06:40:27,Denesik and Sons,shopping_pos,24.54,4456 Dunn Roads,Meredith,CO,81642,74ac3461f4935027ecb3fc28aa11843e,39.262664,-105.706407,0,Low Risk
+Alicia,4430881574719618,2019-05-23 10:29:36,Schmitt Ltd,misc_net,2.59,4456 Dunn Roads,Meredith,CO,81642,ceb1c79dc6e2ad73f5fc2abbdc9eaaa3,39.411337,-107.294474,0,Low Risk
+Alicia,4430881574719618,2019-05-23 14:37:23,Emmerich-Rau,personal_care,24.55,4456 Dunn Roads,Meredith,CO,81642,442e5e3a68fed72202865f7dd75bcfbd,38.612372,-107.566351,0,Low Risk
+Alicia,4657269323674365,2019-05-23 19:06:00,Berge-Hills,kids_pets,25.66,125 Kristen Dale,Grand Ridge,FL,32442,716e89debdce7400a0f6a68b1d478a02,29.944339000000003,-86.014812,0,Low Risk
+Alicia,4430881574719618,2019-05-23 22:44:16,Friesen-Ortiz,personal_care,13.28,4456 Dunn Roads,Meredith,CO,81642,920d8193bd548201f591558e603fd285,39.18524,-105.822304,0,Low Risk
+Alicia,4430881574719618,2019-05-24 00:40:10,"Boehm, Predovic and Reinger",misc_pos,16.74,4456 Dunn Roads,Meredith,CO,81642,1fab13f4a6bd0da6ac5ec15a562bfa14,38.61142,-105.800215,0,High Risk
+Alicia,4505383113689,2019-05-24 00:57:11,"Daugherty, Pouros and Beahan",shopping_pos,7.05,507 John Overpass Suite 424,Harwood,MD,20776,b3340324893db4ce2fd1f0fbaad50ce1,39.648528000000006,-76.41493100000001,0,Low Risk
+Alicia,676281772837,2019-05-24 02:30:23,Rodriguez Group,gas_transport,72.85,222 Freeman Islands,Whigham,GA,39897,a011a14e842a68f8b4ec80eddd74fa24,30.443323,-84.582957,0,High Risk
+Alicia,676281772837,2019-05-24 07:45:50,"Roob, Conn and Tremblay",shopping_pos,7.85,222 Freeman Islands,Whigham,GA,39897,b78c66a94550624704a1b2901a5f87cc,31.806573,-84.62345400000001,0,Low Risk
+Alicia,676281772837,2019-05-24 07:53:01,Powlowski-Weimann,food_dining,37.72,222 Freeman Islands,Whigham,GA,39897,9a227ced70e93c1d9583dbd765b78f19,30.918075,-84.45715799999999,0,Low Risk
+Alicia,4505383113689,2019-05-24 09:44:39,Pouros-Conroy,shopping_pos,1.37,507 John Overpass Suite 424,Harwood,MD,20776,7084d64d8a553ec65ed0e8bac614bbaa,39.416343,-77.348822,0,Low Risk
+Alicia,4505383113689,2019-05-24 11:35:10,Kilback Group,food_dining,8.94,507 John Overpass Suite 424,Harwood,MD,20776,b43d312d9e4b8333d37fe01fabbd0148,39.339267,-76.445081,0,Low Risk
+Alicia,676281772837,2019-05-24 11:46:56,Koepp-Witting,grocery_pos,58.2,222 Freeman Islands,Whigham,GA,39897,98e8de8232e88984794f2a12f73afe34,30.240772,-85.287995,0,Low Risk
+Alicia,4657269323674365,2019-05-24 13:41:15,"Walter, Hettinger and Kessler",personal_care,34.55,125 Kristen Dale,Grand Ridge,FL,32442,ca911f1c5856e77cacc2aebe68e8d8a5,31.185862,-85.173918,0,Low Risk
+Alicia,676281772837,2019-05-24 15:38:31,Lynch-Mohr,travel,6.36,222 Freeman Islands,Whigham,GA,39897,83ed8cf719d77817edf20a94f6ae1eb6,31.460107,-84.37208000000001,0,Low Risk
+Alicia,4505383113689,2019-05-24 16:00:25,Beer-Jast,kids_pets,49.46,507 John Overpass Suite 424,Harwood,MD,20776,c484877da3342e53ac3a04e6cc8e0055,39.413079,-76.238535,0,Low Risk
+Alicia,4657269323674365,2019-05-24 16:28:46,"Durgan, Gislason and Spencer",home,58.18,125 Kristen Dale,Grand Ridge,FL,32442,7d608a7f53fb1d75cd378f3b5d94fbdf,31.00925,-84.49786999999999,0,Low Risk
+Alicia,4430881574719618,2019-05-24 20:32:32,Heller PLC,health_fitness,81.62,4456 Dunn Roads,Meredith,CO,81642,23006be1f53952158cc68a8d6b41bf90,38.691659,-105.789267,0,Low Risk
+Alicia,4505383113689,2019-05-24 21:04:27,"Hahn, Bahringer and McLaughlin",personal_care,38.68,507 John Overpass Suite 424,Harwood,MD,20776,ad283e98b7f7f237349c052df68f773f,39.021574,-75.820125,0,Low Risk
+Alicia,676281772837,2019-05-25 00:05:44,Lemke-Gutmann,shopping_net,1.13,222 Freeman Islands,Whigham,GA,39897,6c4a355109a21eeafdf35c4afbd9546f,31.208655,-84.991139,0,Low Risk
+Alicia,676281772837,2019-05-25 00:50:26,Kling Inc,gas_transport,76.36,222 Freeman Islands,Whigham,GA,39897,27a0be975fe5ea39ff198fab62602ad0,30.419968,-85.20825699999999,0,High Risk
+Alicia,4505383113689,2019-05-25 01:53:12,"Jenkins, Hauck and Friesen",gas_transport,59.47,507 John Overpass Suite 424,Harwood,MD,20776,25a38edbf77f79c6a9d39d4583ab3b14,38.377426,-77.58725,0,High Risk
+Alicia,4657269323674365,2019-05-25 02:11:02,Cummerata-Hilpert,entertainment,4.77,125 Kristen Dale,Grand Ridge,FL,32442,f07854473e4fdad2b6dcf62528ceb4d1,30.332757,-84.26349599999999,0,Low Risk
+Alicia,4158008602445,2019-05-25 02:49:25,McDermott-Weimann,grocery_pos,100.45,976 Hubbard Lodge,Randolph,MN,55065,57abe761be11e39cd939c42bda32585a,43.86828,-92.795576,0,Low Risk
+Alicia,4505383113689,2019-05-25 03:38:48,"Schuppe, Nolan and Hoeger",shopping_pos,8.7,507 John Overpass Suite 424,Harwood,MD,20776,fee07befd6dbd10fbb472e57825690bd,39.730047,-76.291077,0,Low Risk
+Alicia,676281772837,2019-05-25 08:45:11,Bogisich Inc,grocery_pos,57.89,222 Freeman Islands,Whigham,GA,39897,a4c0216d8b294703fcdce93a88a060f2,30.46726,-84.225876,0,Low Risk
+Alicia,4158008602445,2019-05-25 08:51:25,Huel Ltd,misc_net,3.58,976 Hubbard Lodge,Randolph,MN,55065,58388c30bb1d8224a681008246bb3acf,43.553905,-93.046402,0,Low Risk
+Alicia,4158008602445,2019-05-25 09:20:12,Brekke and Sons,gas_transport,82.88,976 Hubbard Lodge,Randolph,MN,55065,86dd8d30ff9d8a486c19304aabae6328,43.830062,-92.482188,0,High Risk
+Alicia,4430881574719618,2019-05-25 10:21:18,Lesch Ltd,shopping_pos,1.9,4456 Dunn Roads,Meredith,CO,81642,a304f37f75ef39b9243d0910a62a7be7,39.24502,-106.116432,0,Low Risk
+Alicia,4657269323674365,2019-05-25 13:11:21,Lynch-Wisozk,home,119.17,125 Kristen Dale,Grand Ridge,FL,32442,b4f5c128b167af7f5e6170b1d25a2517,30.639817,-84.97399300000001,0,Low Risk
+Alicia,676281772837,2019-05-25 13:49:21,Prosacco LLC,personal_care,24.74,222 Freeman Islands,Whigham,GA,39897,ba2e1c22762b14d90f5adaa8a8229fb6,30.617629,-84.594399,0,Low Risk
+Alicia,676281772837,2019-05-25 21:58:46,Friesen-Ortiz,personal_care,5.92,222 Freeman Islands,Whigham,GA,39897,fe4a439dc46f48ca306cf0c04f166937,30.39131,-84.647088,0,Low Risk
+Alicia,4430881574719618,2019-05-25 23:00:04,"Hettinger, McCullough and Fay",home,3.94,4456 Dunn Roads,Meredith,CO,81642,a32a5dd6522a1a9a35ce285036c685f1,39.051339,-107.323525,0,Low Risk
+Alicia,676281772837,2019-05-25 23:56:02,Kub PLC,personal_care,110.85,222 Freeman Islands,Whigham,GA,39897,15a8fe308751efd823d718b6fd08bda3,30.825236,-85.202545,0,Low Risk
+Alicia,4430881574719618,2019-05-26 05:37:37,Barton Inc,grocery_pos,156.6,4456 Dunn Roads,Meredith,CO,81642,890a6c089093f46f3e510a3f65d101a1,39.498694,-105.683227,0,Low Risk
+Alicia,4430881574719618,2019-05-26 06:08:56,"Zboncak, Rowe and Murazik",shopping_net,34.97,4456 Dunn Roads,Meredith,CO,81642,69403e076c7c74409262f7a72199ebaa,39.16085,-106.885978,0,Low Risk
+Alicia,676281772837,2019-05-26 06:45:24,"Lockman, West and Runte",grocery_pos,94.27,222 Freeman Islands,Whigham,GA,39897,08300c7f8ae5013e11e61b0058ffc8ac,31.848916,-84.634974,0,Low Risk
+Alicia,4158008602445,2019-05-26 08:05:41,"Mosciski, Gislason and Mertz",grocery_pos,67.34,976 Hubbard Lodge,Randolph,MN,55065,bd458df7f837068ae3112c1c8aebff9c,44.33488,-92.734157,0,Low Risk
+Alicia,4657269323674365,2019-05-26 09:24:15,Nienow PLC,entertainment,76.66,125 Kristen Dale,Grand Ridge,FL,32442,ac503f345c68937f2aa24cb152a4ec0c,29.74118,-84.077213,0,Low Risk
+Alicia,4430881574719618,2019-05-26 09:44:41,Stoltenberg-Beatty,shopping_pos,1.8,4456 Dunn Roads,Meredith,CO,81642,99fb5284d7c0443ec2115342c81a52e0,39.080247,-107.005324,0,Low Risk
+Alicia,4430881574719618,2019-05-26 13:23:07,Beier LLC,entertainment,101.33,4456 Dunn Roads,Meredith,CO,81642,effdd5f4d9227ecc98f1f4502843e130,38.718403,-106.60953899999998,0,Low Risk
+Alicia,4430881574719618,2019-05-26 14:40:54,Ruecker-Mayert,kids_pets,100.88,4456 Dunn Roads,Meredith,CO,81642,5ff106a6d61a9444c54fb4822893eade,39.536835,-107.384271,0,Low Risk
+Alicia,4657269323674365,2019-05-26 17:28:03,"Schneider, Hayes and Nikolaus",food_dining,109.47,125 Kristen Dale,Grand Ridge,FL,32442,5d80eff435ade52cf3088f12b27079d0,30.682093,-84.949657,0,Low Risk
+Alicia,4505383113689,2019-05-26 21:23:07,"McLaughlin, Armstrong and Koepp",travel,8.82,507 John Overpass Suite 424,Harwood,MD,20776,35ab647689bb7b2aedefdeb3eed59763,39.379739,-76.50830699999999,0,Low Risk
+Alicia,4505383113689,2019-05-26 21:29:52,"Koss, McLaughlin and Mayer",food_dining,48.97,507 John Overpass Suite 424,Harwood,MD,20776,b8aaf1a811914f6a64b3ca50450789d9,38.023456,-77.474527,0,Low Risk
+Alicia,4657269323674365,2019-05-26 22:22:23,Parker-Kunde,personal_care,8.45,125 Kristen Dale,Grand Ridge,FL,32442,b12f23c1467bb2de328f7b8ebedb016c,31.053615,-84.643653,0,Low Risk
+Alicia,4430881574719618,2019-05-26 23:19:59,Gleason and Sons,kids_pets,20.59,4456 Dunn Roads,Meredith,CO,81642,04fa259bf2daead2aa5f1bfd71aa400c,38.422443,-106.109061,0,Low Risk
+Alicia,4158008602445,2019-05-26 23:46:05,Barrows PLC,shopping_pos,4.23,976 Hubbard Lodge,Randolph,MN,55065,5c34f2d67bbd13e047664b8c62ff32c3,45.067965,-92.437777,0,Low Risk
+Alicia,4657269323674365,2019-05-27 01:19:49,Corwin-Collins,gas_transport,74.37,125 Kristen Dale,Grand Ridge,FL,32442,83781db9890055b3e10356f32bf9331d,29.793041,-84.987147,0,High Risk
+Alicia,4430881574719618,2019-05-27 02:11:25,Kutch and Sons,grocery_pos,129.71,4456 Dunn Roads,Meredith,CO,81642,30a416978f1bf955cfde244bcbf7a2ab,40.172595,-105.949614,0,Low Risk
+Alicia,676281772837,2019-05-27 04:45:00,Heidenreich PLC,grocery_pos,107.61,222 Freeman Islands,Whigham,GA,39897,59f4c2934e73e18780b41087b08308c3,30.539982,-83.41346300000001,0,Low Risk
+Alicia,4657269323674365,2019-05-27 04:51:43,Pagac LLC,shopping_pos,6.61,125 Kristen Dale,Grand Ridge,FL,32442,f43780c11f8308e5c439779c0fb95c11,30.445553000000004,-84.44353199999999,0,Low Risk
+Alicia,4430881574719618,2019-05-27 05:25:45,Bailey-Morar,grocery_pos,99.55,4456 Dunn Roads,Meredith,CO,81642,1fadccc078c6d821c1e3657d1716f98b,40.112615000000005,-105.909233,0,Low Risk
+Alicia,4505383113689,2019-05-27 05:42:41,Berge LLC,gas_transport,78.08,507 John Overpass Suite 424,Harwood,MD,20776,70bd8d6f0ad07fc3ffea68adab42489f,39.654515,-75.976647,0,High Risk
+Alicia,4657269323674365,2019-05-27 05:56:41,Kuhn LLC,shopping_pos,6.11,125 Kristen Dale,Grand Ridge,FL,32442,ca19af160c88760068d44d793db5fdea,30.246403000000004,-84.233006,0,Low Risk
+Alicia,676281772837,2019-05-27 06:11:02,Thiel-Thiel,entertainment,75.46,222 Freeman Islands,Whigham,GA,39897,9e8990935cf7da90bf1c799f7031a8f3,31.778529,-83.99692399999999,0,Low Risk
+Alicia,4657269323674365,2019-05-27 06:50:46,"Daugherty, Pouros and Beahan",shopping_pos,1.79,125 Kristen Dale,Grand Ridge,FL,32442,8c1ceaf4ee768be49ad729e937c7e7c4,30.158687,-84.412176,0,Low Risk
+Alicia,4430881574719618,2019-05-27 07:12:31,Bernhard Inc,gas_transport,79.89,4456 Dunn Roads,Meredith,CO,81642,a23981b854071c71bab9e994ddf28de4,39.525609,-106.930222,0,High Risk
+Alicia,4505383113689,2019-05-27 08:02:09,Pfeffer LLC,grocery_net,115.89,507 John Overpass Suite 424,Harwood,MD,20776,33bb0035e73c5af9053a435311d6a6ae,39.085651,-77.045514,0,Low Risk
+Alicia,4430881574719618,2019-05-27 08:26:14,Mraz-Herzog,gas_transport,57.07,4456 Dunn Roads,Meredith,CO,81642,9339b50c73dfc2c91a74227e8bacd1bc,38.413809,-107.21308700000002,0,High Risk
+Alicia,4657269323674365,2019-05-27 08:27:05,Barrows PLC,shopping_pos,4.95,125 Kristen Dale,Grand Ridge,FL,32442,1831f642ebbf10c703dbcafd7e118942,31.701791,-84.46024799999999,0,Low Risk
+Alicia,676281772837,2019-05-27 08:35:35,Terry-Huel,shopping_net,4.71,222 Freeman Islands,Whigham,GA,39897,0baec9de2d4ba13b4b33f7170eb758d9,31.858334000000003,-85.304615,0,Low Risk
+Alicia,4430881574719618,2019-05-27 09:32:02,"Haley, Jewess and Bechtelar",shopping_pos,2.28,4456 Dunn Roads,Meredith,CO,81642,084d06ab7f9ff57a16a388ef7584f088,38.800592,-107.303925,0,Low Risk
+Alicia,676281772837,2019-05-27 10:59:06,Beier LLC,entertainment,82.51,222 Freeman Islands,Whigham,GA,39897,f658079bbc6a3177388988a411ac51bb,29.946583,-84.323552,0,Low Risk
+Alicia,676281772837,2019-05-27 14:34:01,"O'Reilly, Mohr and Purdy",home,36.26,222 Freeman Islands,Whigham,GA,39897,ef731f82e2b7299580c82d89d978bc72,30.982528,-84.74238000000001,0,Low Risk
+Alicia,676281772837,2019-05-27 17:28:24,Leannon-Nikolaus,travel,6.07,222 Freeman Islands,Whigham,GA,39897,96c72aa95af17facacbf83615f2cef45,31.471814,-83.922682,0,Low Risk
+Alicia,4158008602445,2019-05-27 17:52:53,"O'Connell, Botsford and Hand",home,38.66,976 Hubbard Lodge,Randolph,MN,55065,258119218954422037d7f2dfb05bfeae,45.024922,-93.505385,0,Low Risk
+Alicia,4430881574719618,2019-05-27 18:41:32,Kutch-Ferry,home,83.46,4456 Dunn Roads,Meredith,CO,81642,3af0b72f680603c92e74fc477f130431,39.644455,-107.615628,0,Low Risk
+Alicia,4430881574719618,2019-05-27 20:46:22,Friesen Ltd,health_fitness,26.8,4456 Dunn Roads,Meredith,CO,81642,db18955d9e1ddd95499de8c3a41ed27d,38.841637,-107.558438,0,Low Risk
+Alicia,4657269323674365,2019-05-27 20:48:38,"Metz, Russel and Metz",kids_pets,37.55,125 Kristen Dale,Grand Ridge,FL,32442,9535c828e4749a1797197a4904c3af02,31.097008,-84.10481700000001,0,Low Risk
+Alicia,676281772837,2019-05-27 22:06:29,"Hartmann, Rowe and Hermann",travel,3.77,222 Freeman Islands,Whigham,GA,39897,abab7b9eda136c97e220d375260c48de,31.231312,-83.652776,0,Low Risk
+Alicia,4505383113689,2019-05-27 22:14:56,Fadel Inc,health_fitness,101.76,507 John Overpass Suite 424,Harwood,MD,20776,c87f6e1f57e0af05e413d9acd3e30081,38.106525,-76.590687,0,Low Risk
+Alicia,4657269323674365,2019-05-27 22:57:31,Hammes-Beatty,kids_pets,51.29,125 Kristen Dale,Grand Ridge,FL,32442,7da8de095944235dd0bd4b0637bb4659,30.186512,-85.111385,0,Low Risk
+Alicia,4657269323674365,2019-05-27 23:16:43,Ernser-Feest,home,9.57,125 Kristen Dale,Grand Ridge,FL,32442,96af712f71c27ae37e1dfe15326ab5b7,29.883986,-84.914822,0,Low Risk
+Alicia,4430881574719618,2019-05-27 23:37:58,Ziemann-Waters,health_fitness,23.35,4456 Dunn Roads,Meredith,CO,81642,dbe9a4edda992236f91129283463e9d4,38.778511,-105.90792,0,Low Risk
+Alicia,4505383113689,2019-05-28 03:47:41,"Rippin, Kub and Mann",misc_net,41.09,507 John Overpass Suite 424,Harwood,MD,20776,1c126107c32a412a785121ef7a50b4f9,38.694748,-77.102654,0,Low Risk
+Alicia,676281772837,2019-05-28 08:08:20,"Christiansen, Goyette and Schamberger",gas_transport,36.99,222 Freeman Islands,Whigham,GA,39897,beb10958b346a12da1b2da9092eb84a1,31.18487,-85.141136,0,High Risk
+Alicia,4505383113689,2019-05-28 10:19:40,"Schoen, Kuphal and Nitzsche",grocery_pos,110.81,507 John Overpass Suite 424,Harwood,MD,20776,92da15844cd0c5e24f202a16b3eb506a,39.321861,-76.623272,0,Low Risk
+Alicia,676281772837,2019-05-28 11:43:56,Parisian and Sons,gas_transport,76.02,222 Freeman Islands,Whigham,GA,39897,2c84f96a99ca0536e187123f345cb7f7,30.493695,-84.852189,0,High Risk
+Alicia,4430881574719618,2019-05-28 12:55:04,"Lakin, Ferry and Beatty",food_dining,25.41,4456 Dunn Roads,Meredith,CO,81642,591b5acaf22e8894feca898a1586a8c1,39.620404,-107.386164,0,Low Risk
+Alicia,676281772837,2019-05-28 17:26:35,"Koss, Hansen and Lueilwitz",home,80.34,222 Freeman Islands,Whigham,GA,39897,1a06542045ea5e2bb1904c7c213f8c6d,30.554279,-84.086035,0,Low Risk
+Alicia,4430881574719618,2019-05-28 18:43:35,"Konopelski, Schneider and Hartmann",food_dining,28.35,4456 Dunn Roads,Meredith,CO,81642,0adbab51d428e0f368a2692f532e60f6,38.709708,-106.928381,0,Low Risk
+Alicia,676281772837,2019-05-28 23:13:35,Leffler-Goldner,personal_care,189.26,222 Freeman Islands,Whigham,GA,39897,e97dd4a3f575002d65d5a4b625733082,29.981340000000003,-83.78854399999999,0,Low Risk
+Alicia,4430881574719618,2019-05-28 23:16:46,Thompson-Gleason,health_fitness,33.1,4456 Dunn Roads,Meredith,CO,81642,1e08b6dfa58f2631a94171c30bcad18d,39.761251,-105.765072,0,Low Risk
+Alicia,4505383113689,2019-05-28 23:58:24,"Zemlak, Tillman and Cremin",personal_care,27.12,507 John Overpass Suite 424,Harwood,MD,20776,d24d711ca04b75ec8d768a2756965f5c,38.617118,-76.530564,0,Low Risk
+Alicia,676281772837,2019-05-29 04:04:02,Torphy-Goyette,shopping_pos,8.66,222 Freeman Islands,Whigham,GA,39897,4145456c83adf91b5bdec2638035716d,29.904949,-85.22708399999999,0,Low Risk
+Alicia,676281772837,2019-05-29 08:43:51,Torp-Lemke,misc_pos,156.23,222 Freeman Islands,Whigham,GA,39897,d27eec17aefd1ff6365d200138f1ab2b,31.437047,-83.415291,0,High Risk
+Alicia,4657269323674365,2019-05-29 08:56:10,Schmeler Inc,misc_pos,19.18,125 Kristen Dale,Grand Ridge,FL,32442,906c358db40edea1eb901d8bfcd13ac5,30.487007,-85.571187,0,High Risk
+Alicia,676281772837,2019-05-29 11:49:00,"Moen, Reinger and Murphy",grocery_pos,160.57,222 Freeman Islands,Whigham,GA,39897,dcc5cf734d3acebe87437da67e3f78f5,31.843946000000003,-83.818682,0,Low Risk
+Alicia,4505383113689,2019-05-29 12:08:47,Bartoletti and Sons,personal_care,30.26,507 John Overpass Suite 424,Harwood,MD,20776,f0f66260dc6f759af084787fc19948f5,38.107739,-75.993114,0,Low Risk
+Alicia,4657269323674365,2019-05-29 13:06:40,Barton LLC,kids_pets,66.8,125 Kristen Dale,Grand Ridge,FL,32442,3537b7f06a99aafa74dcbca5e0fab60a,31.206327,-85.375814,0,Low Risk
+Alicia,4158008602445,2019-05-29 17:30:28,"Schneider, Hayes and Nikolaus",food_dining,1.51,976 Hubbard Lodge,Randolph,MN,55065,04a95e61a6fcf37299d44090d5541c72,45.471959000000005,-93.191406,0,Low Risk
+Alicia,4657269323674365,2019-05-29 19:26:05,Reilly LLC,home,11.76,125 Kristen Dale,Grand Ridge,FL,32442,d0f5ecb86f43acd3fed4585a1993dd16,30.654945,-84.853708,0,Low Risk
+Alicia,4657269323674365,2019-05-30 04:35:06,Mraz-Herzog,gas_transport,69.41,125 Kristen Dale,Grand Ridge,FL,32442,3c65bf9d7c3da213bb306e3ac1f8d14b,31.221943,-84.374448,0,High Risk
+Alicia,4505383113689,2019-05-30 07:59:50,Funk Group,grocery_net,86.12,507 John Overpass Suite 424,Harwood,MD,20776,50a7911c3ede1df985ed81379771f8e1,39.387101,-77.36763,0,Low Risk
+Alicia,4505383113689,2019-05-30 10:13:13,"Cormier, Stracke and Thiel",entertainment,44.55,507 John Overpass Suite 424,Harwood,MD,20776,911409e29a118b38ac45c7883246d6ad,39.696111,-76.356465,0,Low Risk
+Alicia,4657269323674365,2019-05-30 10:17:00,"Quitzon, Green and Bashirian",shopping_pos,5.1,125 Kristen Dale,Grand Ridge,FL,32442,655830e1cdcbc4c25f9d24bcd436e3ae,31.546823,-84.911034,0,Low Risk
+Alicia,4505383113689,2019-05-30 20:12:08,Osinski Inc,personal_care,3.36,507 John Overpass Suite 424,Harwood,MD,20776,af13bb382f844521e35a6467c8be3cef,39.79741,-77.119536,0,Low Risk
+Alicia,4505383113689,2019-05-30 22:58:39,Morissette-Schaefer,personal_care,5.44,507 John Overpass Suite 424,Harwood,MD,20776,6a988192a206e56cc40c3f977d452fe2,38.039544,-75.921573,0,Low Risk
+Alicia,676281772837,2019-05-31 00:23:45,"Lockman, West and Runte",grocery_pos,68.92,222 Freeman Islands,Whigham,GA,39897,8283347eb224bd5f2e8d392bb89fc1e6,30.600652,-83.840114,0,Low Risk
+Alicia,4430881574719618,2019-05-31 01:19:18,Block-Parisian,misc_net,34.72,4456 Dunn Roads,Meredith,CO,81642,d87599f37f06df06dc0c9713a786e82d,38.957472,-106.785223,0,Low Risk
+Alicia,676281772837,2019-05-31 02:59:40,Harris Inc,gas_transport,49.91,222 Freeman Islands,Whigham,GA,39897,cfd499ecf53974fd0b535fb1b4a0fc3a,30.603415,-85.197688,0,High Risk
+Alicia,4505383113689,2019-05-31 05:43:25,Brekke and Sons,gas_transport,69.77,507 John Overpass Suite 424,Harwood,MD,20776,84e1054bfcd256510d2726170d617e94,38.675855,-76.415596,0,High Risk
+Alicia,4657269323674365,2019-05-31 07:32:45,Morissette PLC,shopping_pos,2.35,125 Kristen Dale,Grand Ridge,FL,32442,690a213264ae39e46018c6668c02ed6e,31.121585,-85.621123,0,Low Risk
+Alicia,4158008602445,2019-05-31 08:26:38,Nader-Heller,misc_net,4.65,976 Hubbard Lodge,Randolph,MN,55065,a98dc14a57a863180a99ea5f7aa7ed29,43.911635,-93.407873,0,Low Risk
+Alicia,4430881574719618,2019-05-31 08:49:53,Harris Inc,gas_transport,35.81,4456 Dunn Roads,Meredith,CO,81642,07856c725c7a27b1b402af67be200180,38.589132,-107.647555,0,High Risk
+Alicia,4430881574719618,2019-05-31 11:34:14,Durgan-Auer,misc_net,58.57,4456 Dunn Roads,Meredith,CO,81642,a200b444463c2d63f38bf5ebf7584dc0,38.644815,-106.145335,0,Low Risk
+Alicia,4505383113689,2019-05-31 12:14:21,"Weber, Thiel and Hammes",kids_pets,33.75,507 John Overpass Suite 424,Harwood,MD,20776,75c94fc13ad2ef8976a77239e711f359,38.642452,-76.290763,0,Low Risk
+Alicia,4430881574719618,2019-05-31 16:32:20,Johnston-Casper,travel,1.06,4456 Dunn Roads,Meredith,CO,81642,67ae941925c8b5ce8356ff696af06cf8,39.731888,-106.666168,0,Low Risk
+Alicia,4505383113689,2019-05-31 18:23:07,Champlin-Casper,home,67.86,507 John Overpass Suite 424,Harwood,MD,20776,62e39bc34df56bc42726209fe2ec961c,38.806227,-75.851114,0,Low Risk
+Alicia,4158008602445,2019-05-31 22:11:16,"Dare, Casper and Bartoletti",kids_pets,5.81,976 Hubbard Lodge,Randolph,MN,55065,b11a2628e42934c20aec2e9c8fc2ef62,44.28651,-92.352882,0,Low Risk
+Alicia,4430881574719618,2019-05-31 22:17:23,Berge-Hills,kids_pets,11.71,4456 Dunn Roads,Meredith,CO,81642,92ed5fb82041709d7b8a4c6f9552fb52,39.086014,-106.755903,0,Low Risk
+Alicia,676281772837,2019-05-31 23:54:27,Schimmel-Olson,kids_pets,112.53,222 Freeman Islands,Whigham,GA,39897,8be94b7c45e4a0c759bd5f99f77b3307,31.723085,-84.566631,0,Low Risk
+Alicia,676281772837,2019-06-01 00:34:38,"Stroman, Hudson and Erdman",gas_transport,65.55,222 Freeman Islands,Whigham,GA,39897,0468627924d335e56fe19cdcaa1d8ff3,30.047599,-84.39405699999999,0,High Risk
+Alicia,676281772837,2019-06-01 01:49:19,Jast-McDermott,shopping_pos,2.09,222 Freeman Islands,Whigham,GA,39897,1bd373a554b743fc92db42f57ff8d0b7,31.717323,-84.929563,0,Low Risk
+Alicia,4657269323674365,2019-06-01 02:06:58,"Turcotte, McKenzie and Koss",entertainment,21.07,125 Kristen Dale,Grand Ridge,FL,32442,1c6bc535fe6a6e7b00407fe56fadc479,30.377862,-85.15815,0,Low Risk
+Alicia,4657269323674365,2019-06-01 04:15:02,Doyle Ltd,grocery_pos,67.83,125 Kristen Dale,Grand Ridge,FL,32442,914732466166ff179f847555852a54d0,30.50689,-84.57003399999999,0,Low Risk
+Alicia,4505383113689,2019-06-01 04:28:56,Lockman Ltd,grocery_pos,67.57,507 John Overpass Suite 424,Harwood,MD,20776,447bd4b876243ff84438b0fec06929a9,38.224368,-76.826394,0,Low Risk
+Alicia,4505383113689,2019-06-01 05:37:42,Wolf Inc,grocery_pos,87.36,507 John Overpass Suite 424,Harwood,MD,20776,93a800dbfe4011aff7bb674aea86ee2a,39.558535,-75.70079399999999,0,Low Risk
+Alicia,4430881574719618,2019-06-01 06:02:34,"Okuneva, Schneider and Rau",shopping_pos,71.8,4456 Dunn Roads,Meredith,CO,81642,0274cbddbf0457479de3012364ad2447,39.231313,-106.221333,0,Low Risk
+Alicia,4657269323674365,2019-06-01 06:21:34,"Connelly, Reichert and Fritsch",gas_transport,68.42,125 Kristen Dale,Grand Ridge,FL,32442,806122897184b40bdd0656e47c9794a1,30.463132,-85.19552900000001,0,High Risk
+Alicia,4430881574719618,2019-06-01 10:36:39,"Parisian, Schiller and Altenwerth",misc_net,12.95,4456 Dunn Roads,Meredith,CO,81642,440d98d39d7ae1c19fa228ccc14aeba0,39.870894,-106.817112,0,Low Risk
+Alicia,4657269323674365,2019-06-01 11:42:14,Pacocha-O'Reilly,grocery_pos,108.21,125 Kristen Dale,Grand Ridge,FL,32442,6e156936f97aa8b2396c26584716dff9,31.565672,-85.19118399999999,0,Low Risk
+Alicia,4430881574719618,2019-06-01 11:47:47,"Weimann, Kuhic and Beahan",shopping_pos,29.47,4456 Dunn Roads,Meredith,CO,81642,774f07a49450c423cc864e6f42bf1d43,38.60396,-107.072845,0,Low Risk
+Alicia,4505383113689,2019-06-01 11:52:55,"Okuneva, Schneider and Rau",shopping_pos,9.1,507 John Overpass Suite 424,Harwood,MD,20776,b2b00b80d162a2c4252cb561993e90a7,38.566818,-76.564633,0,Low Risk
+Alicia,4158008602445,2019-06-01 12:47:32,Dooley Inc,shopping_pos,4.97,976 Hubbard Lodge,Randolph,MN,55065,01072ad866b706ff39a5714bec6e5df9,44.355223,-92.073669,0,Low Risk
+Alicia,4430881574719618,2019-06-01 14:36:19,Breitenberg-Hermiston,kids_pets,227.79,4456 Dunn Roads,Meredith,CO,81642,6efe11b871913758d2bb88eb4e44e735,39.282224,-106.270016,0,Low Risk
+Alicia,4505383113689,2019-06-01 15:57:27,"Denesik, Powlowski and Pouros",home,155.05,507 John Overpass Suite 424,Harwood,MD,20776,fab7552a625dcb8284618bfa1506f28f,38.89104,-77.55270300000001,0,Low Risk
+Alicia,4657269323674365,2019-06-01 18:41:19,Cormier LLC,health_fitness,8.89,125 Kristen Dale,Grand Ridge,FL,32442,012a05e743f64cfa880602dab649b12e,30.874558,-84.14055,0,Low Risk
+Alicia,4430881574719618,2019-06-01 19:17:22,Larson-Moen,entertainment,6.51,4456 Dunn Roads,Meredith,CO,81642,833e110b347c342e6723aae14aff3945,39.415768,-106.999968,0,Low Risk
+Alicia,4430881574719618,2019-06-01 20:25:53,Friesen-Ortiz,personal_care,106.65,4456 Dunn Roads,Meredith,CO,81642,b6d635a3cbcdf983db66e95f82971d68,38.944434,-107.35335,0,Low Risk
+Alicia,4430881574719618,2019-06-01 21:34:43,Greenholt Ltd,health_fitness,9.85,4456 Dunn Roads,Meredith,CO,81642,616a7b497d23d21e64da78e709bcfdf6,39.763239,-107.431711,0,Low Risk
+Alicia,676281772837,2019-06-01 23:49:35,Reilly and Sons,health_fitness,5.28,222 Freeman Islands,Whigham,GA,39897,73ce17575b47fe8e888b14512ef12a54,31.527928000000003,-84.13618000000001,0,Low Risk
+Alicia,4657269323674365,2019-06-02 00:05:41,"Schaefer, Fay and Hilll",entertainment,3.04,125 Kristen Dale,Grand Ridge,FL,32442,ddcf7b656dce04e294b8d8b9b5a2cd96,30.039399,-84.87696700000001,0,Low Risk
+Alicia,4430881574719618,2019-06-02 03:13:43,"Quitzon, Green and Bashirian",shopping_pos,8.47,4456 Dunn Roads,Meredith,CO,81642,2b0e849356de18915f7c193f5f5eec70,40.249863,-106.242989,0,Low Risk
+Alicia,4430881574719618,2019-06-02 04:12:12,Huels-Hahn,gas_transport,67.04,4456 Dunn Roads,Meredith,CO,81642,aef4aaec1df9f1b58b11be49d858511c,39.157918,-106.978378,0,High Risk
+Alicia,4430881574719618,2019-06-02 05:22:37,Kling Inc,gas_transport,44.61,4456 Dunn Roads,Meredith,CO,81642,780741cbc212364a44bc20273cdeeee6,38.320979,-106.256241,0,High Risk
+Alicia,4430881574719618,2019-06-02 05:48:35,Kutch LLC,gas_transport,78.36,4456 Dunn Roads,Meredith,CO,81642,a58b34a1bd3f90c0643bfbb623f7e299,39.253805,-106.059789,0,High Risk
+Alicia,4430881574719618,2019-06-02 08:20:34,Kiehn Inc,grocery_pos,163.25,4456 Dunn Roads,Meredith,CO,81642,aa02738fb5fe3eb77304212d921aa7a4,38.338686,-106.18336,0,Low Risk
+Alicia,4158008602445,2019-06-02 09:14:19,Lockman Ltd,grocery_pos,59.02,976 Hubbard Lodge,Randolph,MN,55065,3d642e058463297010a72394251140b3,45.096472,-93.592843,0,Low Risk
+Alicia,4430881574719618,2019-06-02 11:27:13,Bartoletti-Wunsch,gas_transport,71.41,4456 Dunn Roads,Meredith,CO,81642,9f4cc67056aa2995b602498dbe3ba4ba,39.401128,-106.885083,0,High Risk
+Alicia,4430881574719618,2019-06-02 13:34:53,"Konopelski, Schneider and Hartmann",food_dining,7.55,4456 Dunn Roads,Meredith,CO,81642,e01f3d40bcbd3f58ce89f0b9908eab6b,38.746583,-106.945112,0,Low Risk
+Alicia,4505383113689,2019-06-02 17:44:05,Friesen Ltd,health_fitness,2.35,507 John Overpass Suite 424,Harwood,MD,20776,1951faf7cbc3fff5f6fed61dad52ef35,38.343217,-75.982555,0,Low Risk
+Alicia,676281772837,2019-06-02 18:09:45,"Walter, Hettinger and Kessler",personal_care,14.26,222 Freeman Islands,Whigham,GA,39897,aeec23dde3e2652f7968363e91b1e024,31.341499,-83.513532,0,Low Risk
+Alicia,4505383113689,2019-06-02 18:17:41,"Hettinger, McCullough and Fay",home,34.07,507 John Overpass Suite 424,Harwood,MD,20776,ce7f7466687905f0af262969d14a1dc8,39.310072,-76.089232,0,Low Risk
+Alicia,4657269323674365,2019-06-02 19:34:09,"Medhurst, Cartwright and Ebert",personal_care,37.99,125 Kristen Dale,Grand Ridge,FL,32442,7eb1b9b3963a090b0de8b18556da04df,30.644754,-84.041297,0,Low Risk
+Alicia,4505383113689,2019-06-02 20:49:03,Ullrich Ltd,kids_pets,50.31,507 John Overpass Suite 424,Harwood,MD,20776,b7aac00dcf03214c1c01aa9618222e53,39.685693,-75.903243,0,Low Risk
+Alicia,4657269323674365,2019-06-02 23:54:19,Labadie LLC,personal_care,164.29,125 Kristen Dale,Grand Ridge,FL,32442,4a4f301a03c9808ae0f2efb87611a013,31.66183,-85.89553199999999,0,Low Risk
+Alicia,676281772837,2019-06-03 00:57:12,"Rowe, Batz and Goodwin",grocery_pos,87.82,222 Freeman Islands,Whigham,GA,39897,588b4ee82fea5cf3ac25292e5c758f45,30.22104,-84.106814,0,Low Risk
+Alicia,4430881574719618,2019-06-03 03:18:32,"Moen, Reinger and Murphy",grocery_pos,122.58,4456 Dunn Roads,Meredith,CO,81642,716994447bbc572b313b16518d910c17,38.812028000000005,-105.87653799999998,0,Low Risk
+Alicia,676281772837,2019-06-03 03:28:56,Stracke-Lemke,grocery_pos,82.79,222 Freeman Islands,Whigham,GA,39897,f6ad74fefedb08e7b0ab83ff84bb0183,30.235718,-83.73384300000001,0,Low Risk
+Alicia,676281772837,2019-06-03 04:30:03,Cormier LLC,shopping_net,35.27,222 Freeman Islands,Whigham,GA,39897,1660f15150170c8a88bc08f6e111c0ac,30.349034000000003,-83.460396,0,Low Risk
+Alicia,676281772837,2019-06-03 04:30:17,Mohr Inc,shopping_pos,9.01,222 Freeman Islands,Whigham,GA,39897,f84caafd53fa2adb3a023f61c96a0728,29.969301,-83.581967,0,Low Risk
+Alicia,4430881574719618,2019-06-03 05:16:32,Welch Inc,misc_net,7.74,4456 Dunn Roads,Meredith,CO,81642,9ea148b447a25bbafd45180776762f66,39.17862,-106.161567,0,Low Risk
+Alicia,4657269323674365,2019-06-03 05:58:16,"Lockman, West and Runte",grocery_pos,107.75,125 Kristen Dale,Grand Ridge,FL,32442,b396954c084f895f24256d24fa01949f,30.671553000000003,-85.610302,0,Low Risk
+Alicia,4430881574719618,2019-06-03 06:33:09,Wiza LLC,misc_pos,33.12,4456 Dunn Roads,Meredith,CO,81642,e6b66ed25b832e5dcb008fbf9551d999,39.753311,-106.311461,0,High Risk
+Alicia,4430881574719618,2019-06-03 09:41:30,"Heathcote, Yost and Kertzmann",shopping_net,145.59,4456 Dunn Roads,Meredith,CO,81642,b034242242ae760b8642058263c2701c,38.77261,-105.879563,0,Low Risk
+Alicia,4430881574719618,2019-06-03 11:16:41,Schamberger-O'Keefe,grocery_pos,143.21,4456 Dunn Roads,Meredith,CO,81642,9ae6faed9be790e3f0060d7523a6a5ca,39.295569,-105.947021,0,Low Risk
+Alicia,4430881574719618,2019-06-03 12:13:36,Kuphal-Toy,food_dining,6.67,4456 Dunn Roads,Meredith,CO,81642,83297c98f86568e0ed99df30bce87b18,39.646311,-106.90545,0,Low Risk
+Alicia,4430881574719618,2019-06-03 15:42:00,Kulas Group,health_fitness,25.74,4456 Dunn Roads,Meredith,CO,81642,d836de19cf4e01c2e5faf2d67ca4f53b,40.098456,-105.700605,0,Low Risk
+Alicia,4657269323674365,2019-06-03 17:16:35,Hammes-Beatty,kids_pets,36.57,125 Kristen Dale,Grand Ridge,FL,32442,ac71f62b21fc4b6de3aba38f5fdfa648,30.998473,-84.08606,0,Low Risk
+Alicia,4430881574719618,2019-06-03 18:05:17,Baumbach Ltd,personal_care,11.16,4456 Dunn Roads,Meredith,CO,81642,3cde93b9aca2fdbd40cb5ccf3a4d404a,39.49743,-106.78707,0,Low Risk
+Alicia,4430881574719618,2019-06-03 18:22:05,Quitzon-Goyette,home,69.59,4456 Dunn Roads,Meredith,CO,81642,fe0d462ad47a075143b70bdf222f08c2,38.349654,-106.862625,0,Low Risk
+Alicia,676281772837,2019-06-03 18:57:33,Shanahan-Lehner,personal_care,74.62,222 Freeman Islands,Whigham,GA,39897,94e2ced220fd717b05a5b28a1fdbc18a,31.781728,-83.55733199999999,0,Low Risk
+Alicia,676281772837,2019-06-03 20:51:08,Kutch-Ferry,home,57.27,222 Freeman Islands,Whigham,GA,39897,c5a5f973405368ee5b77c60cfa6c59d8,30.601206,-84.907131,0,Low Risk
+Alicia,4430881574719618,2019-06-03 20:51:09,Gislason Group,travel,4.3,4456 Dunn Roads,Meredith,CO,81642,d72c2d6725898985fc13392c5888e778,39.348959,-106.081626,0,Low Risk
+Alicia,676281772837,2019-06-04 01:59:50,Dooley Inc,shopping_pos,1.56,222 Freeman Islands,Whigham,GA,39897,3129e530e1e827810cd90834c0079367,30.539759000000004,-83.930187,0,Low Risk
+Alicia,4657269323674365,2019-06-04 03:23:01,Kunze Inc,grocery_pos,80.59,125 Kristen Dale,Grand Ridge,FL,32442,d08eb7a622316bbd4c31cbebe2d8ea00,30.419674,-85.283587,0,Low Risk
+Alicia,4430881574719618,2019-06-04 04:50:47,"Olson, Becker and Koch",gas_transport,52.73,4456 Dunn Roads,Meredith,CO,81642,e489ef516223553a787b5e43d98b04bf,39.005462,-107.58698,0,High Risk
+Alicia,4430881574719618,2019-06-04 09:21:06,"Wiza, Schaden and Stark",misc_pos,7.66,4456 Dunn Roads,Meredith,CO,81642,a4d515a0b126cc4de8cc23c7e26cf7ea,40.309542,-106.163534,0,High Risk
+Alicia,676281772837,2019-06-04 10:22:21,Cartwright-Harris,grocery_pos,89.66,222 Freeman Islands,Whigham,GA,39897,99ec8b18fe236e07085341ebb1e7abab,31.551553,-83.801106,0,Low Risk
+Alicia,4430881574719618,2019-06-04 17:59:33,"Kihn, Brakus and Goyette",personal_care,83.54,4456 Dunn Roads,Meredith,CO,81642,9c2e915b1cf007b73c38e471ea845c98,38.445418,-107.139009,0,Low Risk
+Alicia,676281772837,2019-06-04 18:56:12,Schiller Ltd,personal_care,74.85,222 Freeman Islands,Whigham,GA,39897,2f5859a7fa0f7e6dd57a3a16475aa46f,31.493057,-83.553885,0,Low Risk
+Alicia,676281772837,2019-06-05 06:11:03,Bogisich-Homenick,misc_net,29.62,222 Freeman Islands,Whigham,GA,39897,8e72043b4ea90c5851c8a07dadff7f8d,30.566329,-84.129663,0,Low Risk
+Alicia,4657269323674365,2019-06-05 08:50:37,Thiel-Thiel,entertainment,37.45,125 Kristen Dale,Grand Ridge,FL,32442,32be415932adf98e64b979b47a66dc8d,30.03548,-84.210587,0,Low Risk
+Alicia,4430881574719618,2019-06-05 11:07:12,Fisher-Schowalter,shopping_net,67.74,4456 Dunn Roads,Meredith,CO,81642,696fcfe953faf4fc1c071f0c9d13b535,39.276475,-106.48176399999998,0,Low Risk
+Alicia,676281772837,2019-06-05 15:05:47,Crona and Sons,kids_pets,71.24,222 Freeman Islands,Whigham,GA,39897,365558d03d849909f9363f3fd910649b,30.376785,-84.638926,0,Low Risk
+Alicia,4430881574719618,2019-06-05 16:14:28,"Bahringer, Bergnaum and Quitzon",home,50.59,4456 Dunn Roads,Meredith,CO,81642,858dab16f926917e6930b7b1aff9abf1,39.069031,-106.655569,0,Low Risk
+Alicia,4430881574719618,2019-06-06 00:57:59,"Jones, Sawayn and Romaguera",misc_net,6.11,4456 Dunn Roads,Meredith,CO,81642,2c70823f9cca67e92187a8372bc564ee,40.238038,-106.897728,0,Low Risk
+Alicia,4430881574719618,2019-06-06 01:22:54,Ruecker Group,misc_net,16.69,4456 Dunn Roads,Meredith,CO,81642,6ce8228d6b3e2bb552d1982eb1f1a11e,38.865102,-106.261904,0,Low Risk
+Alicia,4505383113689,2019-06-06 02:03:04,Padberg-Welch,grocery_pos,99.37,507 John Overpass Suite 424,Harwood,MD,20776,4835d6b6a2704d1894f8e9629be21eac,38.832603000000006,-76.69668399999999,0,Low Risk
+Alicia,676281772837,2019-06-06 05:13:33,"Lind, Huel and McClure",gas_transport,73.68,222 Freeman Islands,Whigham,GA,39897,8976d3e06618b42fd960921c624b8c47,31.443285,-83.65538199999999,0,High Risk
+Alicia,4505383113689,2019-06-06 05:44:10,Kassulke PLC,shopping_net,2.53,507 John Overpass Suite 424,Harwood,MD,20776,2b98fa5cf197d255d6b8e7fde6993b3d,37.888264,-77.552161,0,Low Risk
+Alicia,676281772837,2019-06-06 14:02:58,Padberg-Sauer,home,61.35,222 Freeman Islands,Whigham,GA,39897,2e3556c0b1849bf1c20eb689cab2fcae,29.989476,-84.970814,0,Low Risk
+Alicia,4430881574719618,2019-06-06 15:10:53,Kilback Group,food_dining,24.56,4456 Dunn Roads,Meredith,CO,81642,8a5229ad23cc23572bdeef6720e2e791,38.688254,-107.580151,0,Low Risk
+Alicia,4430881574719618,2019-06-06 15:41:44,Johns Inc,entertainment,7.14,4456 Dunn Roads,Meredith,CO,81642,3aece8eba175757dcf79862cc9ed2b58,40.30837,-105.969718,0,Low Risk
+Alicia,676281772837,2019-06-06 21:12:18,Erdman-Ebert,personal_care,88.46,222 Freeman Islands,Whigham,GA,39897,b53a162d57571299d58228761036f810,31.067174,-85.041939,0,Low Risk
+Alicia,4430881574719618,2019-06-06 22:08:42,Bernier and Sons,kids_pets,45.5,4456 Dunn Roads,Meredith,CO,81642,ff2861751fc909bcb9b2e88eb1498d53,40.065425,-105.77647,0,Low Risk
+Alicia,4657269323674365,2019-06-06 22:15:03,"Roberts, Ryan and Smith",personal_care,7.0,125 Kristen Dale,Grand Ridge,FL,32442,26ab5d4a4b76cbb9857b4b6b881e0699,31.438205,-84.052575,0,Low Risk
+Alicia,676281772837,2019-06-07 04:04:37,Barrows PLC,shopping_pos,6.44,222 Freeman Islands,Whigham,GA,39897,3efe923acfa9e43be4a670d0b4e04942,31.815224,-84.849164,0,Low Risk
+Alicia,676281772837,2019-06-07 05:05:20,Schulist Ltd,food_dining,48.23,222 Freeman Islands,Whigham,GA,39897,624db713ddec0166db2b0a7d8873ce26,30.026545,-84.071235,0,Low Risk
+Alicia,4430881574719618,2019-06-07 05:12:58,"Connelly, Reichert and Fritsch",gas_transport,65.22,4456 Dunn Roads,Meredith,CO,81642,fb4da51fbf0f2e0fe428f889c30a09a4,40.108995,-107.079777,0,High Risk
+Alicia,676281772837,2019-06-07 06:33:43,"Huel, Hammes and Witting",grocery_pos,84.56,222 Freeman Islands,Whigham,GA,39897,ed84413f00e50fe778d1ce88d8d31734,31.44673,-84.502138,0,Low Risk
+Alicia,676281772837,2019-06-07 09:34:57,Bins-Tillman,entertainment,2.25,222 Freeman Islands,Whigham,GA,39897,4e4511595f411346891d229f45d10993,31.491965000000004,-84.883099,0,Low Risk
+Alicia,4505383113689,2019-06-07 10:32:05,Cruickshank-Mills,entertainment,3.83,507 John Overpass Suite 424,Harwood,MD,20776,7ad7586eea7b48d1bbf30d9c063668eb,38.639367,-75.847177,0,Low Risk
+Alicia,4505383113689,2019-06-07 16:18:39,Weimann-Lockman,kids_pets,55.49,507 John Overpass Suite 424,Harwood,MD,20776,847a7e0cb7c135a4066d04853e6d9835,39.760682,-75.907842,0,Low Risk
+Alicia,4158008602445,2019-06-07 19:22:00,"Cole, Hills and Jewess",home,68.12,976 Hubbard Lodge,Randolph,MN,55065,5b70233f9c431359c8a369cd912a8a20,44.784069,-93.918815,0,Low Risk
+Alicia,4505383113689,2019-06-07 22:14:25,Hamill-D'Amore,health_fitness,10.44,507 John Overpass Suite 424,Harwood,MD,20776,b62c912b546d63ae8bfa3afe2eb7abac,38.67764,-75.910325,0,Low Risk
+Alicia,4430881574719618,2019-06-08 00:49:37,"Heller, Gutmann and Zieme",grocery_pos,123.09,4456 Dunn Roads,Meredith,CO,81642,1aca7e1ac065c392862504b1dce1d4be,40.004619,-107.55603700000002,0,Low Risk
+Alicia,4657269323674365,2019-06-08 00:59:55,"Yost, Block and Koepp",misc_pos,6.26,125 Kristen Dale,Grand Ridge,FL,32442,5f6ba0aaa01f20b19be08641110d9784,31.385289,-85.915707,0,High Risk
+Alicia,4657269323674365,2019-06-08 02:33:27,Harris Inc,gas_transport,47.2,125 Kristen Dale,Grand Ridge,FL,32442,3c554cdfb1d671f2a81de8b92fe884b6,30.290453000000003,-85.757756,0,High Risk
+Alicia,4158008602445,2019-06-08 02:57:07,Kling Inc,gas_transport,47.78,976 Hubbard Lodge,Randolph,MN,55065,4dcfd785f8581a810a5652e6b10abd22,43.595777000000005,-92.300546,0,High Risk
+Alicia,4430881574719618,2019-06-08 03:56:02,"Haley, Jewess and Bechtelar",shopping_pos,5.39,4456 Dunn Roads,Meredith,CO,81642,2be886f12579f06a6fed55b43f695ec2,38.786665,-106.15739,0,Low Risk
+Alicia,4657269323674365,2019-06-08 04:20:41,"Kutch, Steuber and Gerhold",food_dining,30.1,125 Kristen Dale,Grand Ridge,FL,32442,755bb08ff4c33ecea86df05e20bdeb47,31.051708,-84.478916,0,Low Risk
+Alicia,4430881574719618,2019-06-08 14:25:02,"Roberts, Daniel and Macejkovic",kids_pets,6.46,4456 Dunn Roads,Meredith,CO,81642,1ed5495c2d9021f9ace3a3165adea0c5,39.350975,-105.86711,0,Low Risk
+Alicia,4505383113689,2019-06-08 16:07:33,"Denesik, Powlowski and Pouros",home,69.69,507 John Overpass Suite 424,Harwood,MD,20776,7319408b4f390f2ba12db39ebb3f6259,38.73029,-76.27246099999999,0,Low Risk
+Alicia,4430881574719618,2019-06-08 16:16:29,Terry Ltd,home,34.08,4456 Dunn Roads,Meredith,CO,81642,7eca4fee965d48d28215eac4eba7f5e5,38.549847,-107.463718,0,Low Risk
+Alicia,4657269323674365,2019-06-08 16:45:49,White and Sons,home,75.14,125 Kristen Dale,Grand Ridge,FL,32442,69081aaf8a0d59bf8d50d82e2b4ca091,29.817084,-84.667056,0,Low Risk
+Alicia,4430881574719618,2019-06-08 17:38:26,"Larkin, Stracke and Greenfelder",entertainment,17.93,4456 Dunn Roads,Meredith,CO,81642,0189441891244a06e805a01e6c1bd0bd,38.337186,-107.051734,0,Low Risk
+Alicia,676281772837,2019-06-08 18:13:53,Gerhold LLC,home,5.73,222 Freeman Islands,Whigham,GA,39897,1ade151df61f81539fb1f5ac1ad814f4,30.762165000000003,-85.202864,0,Low Risk
+Alicia,4158008602445,2019-06-08 20:34:46,"Hettinger, McCullough and Fay",home,20.23,976 Hubbard Lodge,Randolph,MN,55065,6bff411ca8d8f810806c7c925157b7da,45.405577,-93.284482,0,Low Risk
+Alicia,676281772837,2019-06-08 21:39:34,Satterfield-Lowe,travel,1.29,222 Freeman Islands,Whigham,GA,39897,7e91e76eda5274bd57c896d00092f396,30.555724,-83.53554100000001,0,Low Risk
+Alicia,4430881574719618,2019-06-08 21:52:11,Eichmann-Kilback,home,69.01,4456 Dunn Roads,Meredith,CO,81642,36058f589b6611d6ba2d435c1a0cae56,39.966392,-107.48568799999998,0,Low Risk
+Alicia,676281772837,2019-06-08 23:58:15,Cormier LLC,health_fitness,13.28,222 Freeman Islands,Whigham,GA,39897,88e69f31212671f2eee0088f40cde815,30.718301,-84.024547,0,Low Risk
+Alicia,4657269323674365,2019-06-09 00:58:13,Gutmann-Upton,misc_pos,9.02,125 Kristen Dale,Grand Ridge,FL,32442,ea45f8937755bd0627b8bd9ba06d3f1f,30.898403,-85.46681,0,High Risk
+Alicia,4657269323674365,2019-06-09 03:09:15,Zboncak Ltd,food_dining,32.5,125 Kristen Dale,Grand Ridge,FL,32442,af21be9eee04662e18d21fa50f4ca7e8,30.870489000000003,-84.12060100000001,0,Low Risk
+Alicia,4430881574719618,2019-06-09 05:21:38,Wolf Inc,grocery_pos,110.13,4456 Dunn Roads,Meredith,CO,81642,b84f39020be795d5f51ac1e70c61926f,40.026078000000005,-106.943622,0,Low Risk
+Alicia,676281772837,2019-06-09 06:16:43,Cummerata-Jones,gas_transport,80.8,222 Freeman Islands,Whigham,GA,39897,60ae6e93ddd44c35db895fe73bfb7f00,31.062069,-84.369421,0,High Risk
+Alicia,4657269323674365,2019-06-09 08:28:09,Bogisich-Homenick,misc_net,9.14,125 Kristen Dale,Grand Ridge,FL,32442,fd3edc3bb1c375af4b5f3284a626384a,30.180911,-85.960964,0,Low Risk
+Alicia,4430881574719618,2019-06-09 08:51:04,"Connelly, Reichert and Fritsch",gas_transport,51.37,4456 Dunn Roads,Meredith,CO,81642,9e019ec458b9f6c06b7765eca97225cd,40.263191,-105.894856,0,High Risk
+Alicia,4505383113689,2019-06-09 09:42:41,Denesik and Sons,shopping_pos,3.04,507 John Overpass Suite 424,Harwood,MD,20776,0a106818a4164c29a3a625f11346dad4,39.503064,-77.411045,0,Low Risk
+Alicia,4158008602445,2019-06-09 09:50:37,"Moore, Dibbert and Koepp",misc_net,7.89,976 Hubbard Lodge,Randolph,MN,55065,5be4eabd7eba867b773cc8b6ce20085e,44.672048,-93.988912,0,Low Risk
+Alicia,4430881574719618,2019-06-09 10:16:43,"Osinski, Ledner and Leuschke",grocery_pos,156.41,4456 Dunn Roads,Meredith,CO,81642,7fc1908ec34fbf99bd93703b39fd20df,39.439929,-106.525975,0,Low Risk
+Alicia,4430881574719618,2019-06-09 12:17:10,Ratke and Sons,health_fitness,42.8,4456 Dunn Roads,Meredith,CO,81642,879183d60b3ab5857ad7ec54e8646403,39.007569,-106.187428,0,Low Risk
+Alicia,676281772837,2019-06-09 13:07:34,"Klocko, Runolfsdottir and Breitenberg",health_fitness,132.96,222 Freeman Islands,Whigham,GA,39897,39029d35b5fa578f4927fb414d396b9c,31.397118,-83.871521,0,Low Risk
+Alicia,4430881574719618,2019-06-09 14:24:25,Rau-Robel,kids_pets,8.8,4456 Dunn Roads,Meredith,CO,81642,cdc9f112df4c3cf5526b83f332b45f54,38.874507,-106.057582,0,Low Risk
+Alicia,4158008602445,2019-06-09 16:44:49,"Gottlieb, Considine and Schultz",shopping_net,7.53,976 Hubbard Lodge,Randolph,MN,55065,929d968eaabf1f9b06c346c188cf78fa,44.554303,-93.198925,0,Low Risk
+Alicia,676281772837,2019-06-09 16:53:53,Emmerich-Rau,personal_care,5.07,222 Freeman Islands,Whigham,GA,39897,6ae80f36ee682f0f2784f7150f78d235,31.82974,-85.197517,0,Low Risk
+Alicia,4158008602445,2019-06-09 17:11:07,Rau-Grant,kids_pets,15.67,976 Hubbard Lodge,Randolph,MN,55065,7ca1044cbf56e93ebb6a2733fb9e5117,45.09244,-93.484224,0,Low Risk
+Alicia,4505383113689,2019-06-09 19:36:17,Friesen-Ortiz,personal_care,41.34,507 John Overpass Suite 424,Harwood,MD,20776,eabcae5e24b064671386e3728ac890b3,38.50255,-76.282505,0,Low Risk
+Alicia,4158008602445,2019-06-09 19:46:23,"Lakin, Ferry and Beatty",food_dining,11.63,976 Hubbard Lodge,Randolph,MN,55065,911d10e89154fb9ad0aafbfddaf1f0a5,45.356979,-92.676484,0,Low Risk
+Alicia,4430881574719618,2019-06-09 21:52:52,Wilkinson Ltd,entertainment,15.53,4456 Dunn Roads,Meredith,CO,81642,d74088fd0125b10a2245ca60946141d4,38.762551,-107.414876,0,Low Risk
+Alicia,4430881574719618,2019-06-09 23:33:04,Greenholt Ltd,health_fitness,35.73,4456 Dunn Roads,Meredith,CO,81642,f195ba7e3bd1a8d76e654f927dc3350f,40.2811,-107.634571,0,Low Risk
+Alicia,4430881574719618,2019-06-10 01:30:12,"Rippin, Kub and Mann",misc_net,1.57,4456 Dunn Roads,Meredith,CO,81642,8c16138c39519aebacae520c49ad9fc0,38.856612,-106.610082,0,Low Risk
+Alicia,676281772837,2019-06-10 05:52:21,"Labadie, Treutel and Bode",shopping_net,7.44,222 Freeman Islands,Whigham,GA,39897,34f10d0d357e2be098dbfed2e026063c,31.393952,-85.100645,0,Low Risk
+Alicia,4657269323674365,2019-06-10 07:00:03,DuBuque LLC,grocery_pos,138.23,125 Kristen Dale,Grand Ridge,FL,32442,fbcc7d274ff1763765eb5e710141c22e,29.792934,-85.843057,0,Low Risk
+Alicia,4430881574719618,2019-06-10 07:05:14,Cummerata-Jones,gas_transport,96.25,4456 Dunn Roads,Meredith,CO,81642,e2921b64391242a00a01ab179c76682c,38.568148,-107.013077,0,High Risk
+Alicia,676281772837,2019-06-10 07:51:15,"Moen, Reinger and Murphy",grocery_pos,90.72,222 Freeman Islands,Whigham,GA,39897,baae15802cda000141c7b63e9a69bb51,30.025317,-85.235963,0,Low Risk
+Alicia,4430881574719618,2019-06-10 08:37:49,Bogisich-Homenick,misc_net,733.19,4456 Dunn Roads,Meredith,CO,81642,bf105cfd8a3f943662d8bd9fa52b7bcf,40.147473,-106.871797,0,Low Risk
+Alicia,4505383113689,2019-06-10 10:04:56,Lockman Ltd,grocery_pos,106.96,507 John Overpass Suite 424,Harwood,MD,20776,18e740674ec0946d6e8550beb4e0c4a9,39.392562,-77.579998,0,Low Risk
+Alicia,4430881574719618,2019-06-10 11:15:57,"Wintheiser, Dietrich and Schimmel",misc_pos,4.09,4456 Dunn Roads,Meredith,CO,81642,1eae6462dfe0f72875fa94e20e409898,39.862579,-106.36506599999998,0,High Risk
+Alicia,676281772837,2019-06-10 14:26:42,"Champlin, Rolfson and Connelly",travel,8.76,222 Freeman Islands,Whigham,GA,39897,04faec95e88526d2547b8797efdf15db,29.938777,-85.12633199999999,0,Low Risk
+Alicia,4657269323674365,2019-06-10 17:28:57,Kessler Inc,travel,8.57,125 Kristen Dale,Grand Ridge,FL,32442,fb04b6a635ef2d14836affad74b83b96,31.086976,-85.68964100000001,0,Low Risk
+Alicia,676281772837,2019-06-10 18:21:42,"Hodkiewicz, Prohaska and Paucek",travel,1.01,222 Freeman Islands,Whigham,GA,39897,0e0c1de932b1d62892dd86335456012f,31.245694,-83.791761,0,Low Risk
+Alicia,4657269323674365,2019-06-10 19:09:26,Satterfield-Lowe,travel,8.83,125 Kristen Dale,Grand Ridge,FL,32442,fd3d93e985e33f2fc878ad72aa4887cc,29.897761,-85.353001,0,Low Risk
+Alicia,676281772837,2019-06-10 22:14:23,Wilkinson PLC,kids_pets,67.13,222 Freeman Islands,Whigham,GA,39897,687e0e49489314d583d346d9eb7ad22a,31.118949,-84.302586,0,Low Risk
+Alicia,4158008602445,2019-06-10 23:39:18,Botsford Ltd,shopping_pos,129.48,976 Hubbard Lodge,Randolph,MN,55065,1e4dfed0f00882605b1ec55ea56dff29,44.30713,-92.804256,0,Low Risk
+Alicia,4430881574719618,2019-06-11 01:33:36,Stoltenberg-Beatty,shopping_pos,8.11,4456 Dunn Roads,Meredith,CO,81642,87261c39bfd98b58fafe0b3358bda196,40.251574,-107.415275,0,Low Risk
+Alicia,4505383113689,2019-06-11 02:26:30,Bradtke PLC,grocery_pos,63.01,507 John Overpass Suite 424,Harwood,MD,20776,d2e1a55a919ed1e8d0a71c14ba1611e8,39.00642,-76.210965,0,Low Risk
+Alicia,676281772837,2019-06-11 02:26:30,Heller-Abshire,grocery_net,104.83,222 Freeman Islands,Whigham,GA,39897,56a6cfcdfc619821d5ba047b1c226a95,31.683662,-83.853501,0,Low Risk
+Alicia,4430881574719618,2019-06-11 05:06:28,"Kihn, Abernathy and Douglas",shopping_net,9.11,4456 Dunn Roads,Meredith,CO,81642,3d2e5a6f6bd624a6e8d1249e31e6d31a,38.738225,-105.791311,0,Low Risk
+Alicia,676281772837,2019-06-11 06:13:55,"Roob, Conn and Tremblay",shopping_pos,106.5,222 Freeman Islands,Whigham,GA,39897,d030ae44869c03bb3151bae5c19d05bf,29.906579,-83.44330699999999,0,Low Risk
+Alicia,676281772837,2019-06-11 06:35:03,Erdman-Kertzmann,gas_transport,76.64,222 Freeman Islands,Whigham,GA,39897,d3f6e4fb273e7fa314b5e52f5250c26a,29.908033000000003,-84.26926999999999,0,High Risk
+Alicia,4657269323674365,2019-06-11 08:30:22,Beier-Hyatt,shopping_pos,4.48,125 Kristen Dale,Grand Ridge,FL,32442,12f66b11e2b3c6cf95a0d9a13f355ee3,30.741781,-85.909643,0,Low Risk
+Alicia,4430881574719618,2019-06-11 09:56:42,"Lind, Huel and McClure",gas_transport,47.42,4456 Dunn Roads,Meredith,CO,81642,64dc23a5dea787bf01570e09133ae08c,39.195294,-107.632504,0,High Risk
+Alicia,676281772837,2019-06-11 12:58:54,Reichert-Weissnat,travel,3.7,222 Freeman Islands,Whigham,GA,39897,f1eeb4b80df0973e90c6bb3e8c87a94a,30.858357,-85.13506600000001,0,Low Risk
+Alicia,4505383113689,2019-06-11 15:12:39,Jerde-Hermann,travel,6.64,507 John Overpass Suite 424,Harwood,MD,20776,80f11dd6eacbc6191b61f6f7474d459d,38.715195,-76.78323499999999,0,Low Risk
+Alicia,4158008602445,2019-06-11 16:00:03,Erdman-Durgan,health_fitness,85.75,976 Hubbard Lodge,Randolph,MN,55065,04927668175416346b77b9aab2fec7d4,44.817547,-92.07506,0,Low Risk
+Alicia,4657269323674365,2019-06-11 21:51:34,Bahringer Group,health_fitness,73.38,125 Kristen Dale,Grand Ridge,FL,32442,1bc846556c83d1f0024fd8603a6175df,31.595039,-85.972192,0,Low Risk
+Alicia,4158008602445,2019-06-12 02:00:18,Cummerata-Jones,gas_transport,62.97,976 Hubbard Lodge,Randolph,MN,55065,f2700c2ffdb596884688977753475cf6,45.113308,-92.675605,0,High Risk
+Alicia,4430881574719618,2019-06-12 03:42:23,Prohaska-Murray,gas_transport,65.85,4456 Dunn Roads,Meredith,CO,81642,11a3f85a8d949adc3fd7e59662408054,40.272831,-106.669362,0,High Risk
+Alicia,4430881574719618,2019-06-12 07:44:31,Kerluke Inc,misc_net,1.53,4456 Dunn Roads,Meredith,CO,81642,0f2a1fcabbaddb782a1d0a5dae569a37,39.183097,-106.463474,0,Low Risk
+Alicia,4158008602445,2019-06-12 13:20:23,Wuckert-Goldner,home,235.03,976 Hubbard Lodge,Randolph,MN,55065,00a41f917ac1673529ccbeb561a523d2,43.730768,-93.048938,0,Low Risk
+Alicia,676281772837,2019-06-12 17:04:03,Auer LLC,personal_care,20.34,222 Freeman Islands,Whigham,GA,39897,c048cf0110be989586bdd6f5ae69a442,30.916665,-84.410759,0,Low Risk
+Alicia,4505383113689,2019-06-12 17:20:23,Streich Ltd,home,32.99,507 John Overpass Suite 424,Harwood,MD,20776,ef753fd14cef2b72da400c657ec49887,38.47551,-76.176539,0,Low Risk
+Alicia,676281772837,2019-06-12 17:48:24,Kutch-Wilderman,home,50.73,222 Freeman Islands,Whigham,GA,39897,8578b657f46b0cd8616a2217d88f55f8,31.822196,-85.231449,0,Low Risk
+Alicia,4430881574719618,2019-06-12 17:59:11,Kihn-Schuster,food_dining,80.36,4456 Dunn Roads,Meredith,CO,81642,b451020c1376f0d37f93af2871b05fe5,39.863099,-107.05762,0,Low Risk
+Alicia,4430881574719618,2019-06-12 20:09:30,Goldner-Lemke,entertainment,25.55,4456 Dunn Roads,Meredith,CO,81642,be6a7cbf54b53aa2af16423f73862774,39.142384,-107.495001,0,Low Risk
+Alicia,4657269323674365,2019-06-12 21:22:16,Lubowitz-Walter,kids_pets,43.75,125 Kristen Dale,Grand Ridge,FL,32442,823c3ea886f0d21a1c13d08ee9ec5c59,30.706508000000003,-84.636377,0,Low Risk
+Alicia,4505383113689,2019-06-12 21:47:27,"Bahringer, Bergnaum and Quitzon",home,111.16,507 John Overpass Suite 424,Harwood,MD,20776,2591b6efd8fa14154261d76183b37262,39.525462,-76.80796,0,Low Risk
+Alicia,4430881574719618,2019-06-13 03:24:07,Howe Ltd,misc_pos,2.53,4456 Dunn Roads,Meredith,CO,81642,d432b39f586e470a702d23d189eeecf4,40.022166,-106.240583,0,High Risk
+Alicia,4657269323674365,2019-06-13 08:10:17,"Schaefer, McGlynn and Bosco",gas_transport,60.04,125 Kristen Dale,Grand Ridge,FL,32442,1f48662dbd0eeae68b398b170ed1b60b,31.390334000000003,-84.83340600000001,0,High Risk
+Alicia,4430881574719618,2019-06-13 10:23:04,Wilkinson Ltd,entertainment,33.37,4456 Dunn Roads,Meredith,CO,81642,799984043022cc6e0e26279513729e86,38.770303000000006,-106.694148,0,Low Risk
+Alicia,4430881574719618,2019-06-13 11:26:15,Huels-Hahn,gas_transport,84.88,4456 Dunn Roads,Meredith,CO,81642,1db7ab4ea26f79689d016c82926e208f,39.194496,-107.305983,0,High Risk
+Alicia,4158008602445,2019-06-13 16:07:03,Terry-Huel,shopping_net,8.07,976 Hubbard Lodge,Randolph,MN,55065,463d4d7339e064b4168b3f334dbf2d05,43.773938,-93.666425,0,Low Risk
+Alicia,676281772837,2019-06-13 17:16:59,Bahringer Group,health_fitness,9.42,222 Freeman Islands,Whigham,GA,39897,75c7daad6a14a2ef9ff8a7852e6cdfad,31.867898,-84.475923,0,Low Risk
+Alicia,4657269323674365,2019-06-13 23:51:20,"Hettinger, McCullough and Fay",home,9.27,125 Kristen Dale,Grand Ridge,FL,32442,977ca919c51ac985137e537c5afe9315,30.75383,-85.708925,0,Low Risk
+Alicia,4657269323674365,2019-06-14 01:43:51,Friesen-D'Amore,gas_transport,75.39,125 Kristen Dale,Grand Ridge,FL,32442,bb6bd9a601283dd9de3f644de55c3b3a,30.690909,-84.572514,0,High Risk
+Alicia,4657269323674365,2019-06-14 03:44:39,Wiza LLC,misc_pos,3.61,125 Kristen Dale,Grand Ridge,FL,32442,cd88d08fc855f103a57365914217bdb8,30.076031,-84.45822700000001,0,High Risk
+Alicia,676281772837,2019-06-14 11:35:47,Harris Group,food_dining,73.36,222 Freeman Islands,Whigham,GA,39897,49e70e37d3b0f6489b8fc3476a81ad27,31.011614,-85.049757,0,Low Risk
+Alicia,4657269323674365,2019-06-14 14:56:49,Kutch-Wilderman,home,35.39,125 Kristen Dale,Grand Ridge,FL,32442,1925a126112bdb42f8563635483d74d2,29.915337,-84.482949,0,Low Risk
+Alicia,4430881574719618,2019-06-14 16:42:20,"Walter, Hettinger and Kessler",personal_care,9.53,4456 Dunn Roads,Meredith,CO,81642,3b610323a4306c431c7993a84d60274c,39.861276,-105.99806,0,Low Risk
+Alicia,4430881574719618,2019-06-14 17:12:49,Zboncak Ltd,food_dining,45.38,4456 Dunn Roads,Meredith,CO,81642,8b139e1736f03c68329842a06cddb450,39.71289,-107.65265,0,Low Risk
+Alicia,4657269323674365,2019-06-14 17:48:36,Terry Ltd,home,13.42,125 Kristen Dale,Grand Ridge,FL,32442,7aac07e7a06af247dfab799f6f4e21ba,31.54539,-84.033288,0,Low Risk
+Alicia,4430881574719618,2019-06-14 20:28:39,"Schoen, Nienow and Bauch",personal_care,58.95,4456 Dunn Roads,Meredith,CO,81642,0bd3dbb6cd7d89b4f7023edff88fa339,40.077396,-106.385818,0,Low Risk
+Alicia,4158008602445,2019-06-14 23:06:21,Weimann-Lockman,kids_pets,21.81,976 Hubbard Lodge,Randolph,MN,55065,44df9d66af0a5851a62494cf98f540f1,44.679807,-92.363607,0,Low Risk
+Alicia,4657269323674365,2019-06-15 00:38:05,Lemke-Gutmann,shopping_net,7.1,125 Kristen Dale,Grand Ridge,FL,32442,2d800cb84f47af6ee26be8960ba87bc2,30.715971000000003,-84.29794100000001,0,Low Risk
+Alicia,4505383113689,2019-06-15 01:23:51,"Hagenes, Kohler and Hoppe",food_dining,52.51,507 John Overpass Suite 424,Harwood,MD,20776,8e8f8bc42571cc10ea76751fe3349be4,39.635106,-75.672031,0,Low Risk
+Alicia,4657269323674365,2019-06-15 03:46:59,"Nitzsche, Kessler and Wolff",shopping_pos,4.17,125 Kristen Dale,Grand Ridge,FL,32442,97cc72f494811cae67269871a3046335,30.71305,-85.579864,0,Low Risk
+Alicia,4657269323674365,2019-06-15 04:24:19,Bechtelar-Rippin,food_dining,22.19,125 Kristen Dale,Grand Ridge,FL,32442,b37b2f742fc684a44d394e5f094f0969,30.790312,-84.627778,0,Low Risk
+Alicia,4430881574719618,2019-06-15 06:06:44,Hickle Group,shopping_pos,5.25,4456 Dunn Roads,Meredith,CO,81642,69cfe05f2cf219aa6f71e098e750841b,38.430181,-105.771888,0,Low Risk
+Alicia,4505383113689,2019-06-15 06:43:51,Pouros-Conroy,shopping_pos,82.79,507 John Overpass Suite 424,Harwood,MD,20776,74c9b7d9b2de42c8cf2085c243783abc,38.198962,-77.426666,0,Low Risk
+Alicia,4657269323674365,2019-06-15 07:28:30,Fisher-Schowalter,shopping_net,8.89,125 Kristen Dale,Grand Ridge,FL,32442,f75bca3cbc6a024c5258bbf08d3ac34e,30.483123,-84.076323,0,Low Risk
+Alicia,4430881574719618,2019-06-15 07:50:33,Huels-Nolan,gas_transport,84.67,4456 Dunn Roads,Meredith,CO,81642,b4ce08fda39416b8e6d7573ffbcdfa0a,39.456892,-105.739691,0,High Risk
+Alicia,676281772837,2019-06-15 08:14:03,Upton PLC,entertainment,1.03,222 Freeman Islands,Whigham,GA,39897,e7a6ac80e7488d2be390655eb813ffb6,30.419717,-84.849812,0,Low Risk
+Alicia,4505383113689,2019-06-15 10:53:23,Conroy Ltd,shopping_pos,5.18,507 John Overpass Suite 424,Harwood,MD,20776,7afd9358bd04808c2bd031dca501e912,38.126146000000006,-76.72863199999999,0,Low Risk
+Alicia,4430881574719618,2019-06-15 11:10:29,Bauch-Raynor,grocery_pos,125.46,4456 Dunn Roads,Meredith,CO,81642,30220bc4bdfb376c562e67b65dc98ca4,39.704112,-106.627484,0,Low Risk
+Alicia,4430881574719618,2019-06-15 11:23:52,Mante Group,misc_net,1.18,4456 Dunn Roads,Meredith,CO,81642,49765f8b674e511f164784d841d885c0,38.335631,-107.541798,0,Low Risk
+Alicia,4657269323674365,2019-06-15 11:58:36,Padberg-Welch,grocery_pos,84.14,125 Kristen Dale,Grand Ridge,FL,32442,c17094b60cd0260757c2dffa69620f5b,30.870312,-84.339316,0,Low Risk
+Alicia,676281772837,2019-06-15 12:51:29,Hoppe-Parisian,kids_pets,98.29,222 Freeman Islands,Whigham,GA,39897,40b75271c2a66ea7eba826644940bdda,30.97029,-83.69917099999999,0,Low Risk
+Alicia,4430881574719618,2019-06-15 17:02:13,Spencer PLC,entertainment,9.48,4456 Dunn Roads,Meredith,CO,81642,0668f0bd5453de8af3d94986e4093274,40.089375,-106.369081,0,Low Risk
+Alicia,676281772837,2019-06-15 21:52:05,Fritsch and Sons,health_fitness,24.97,222 Freeman Islands,Whigham,GA,39897,137ecbf186180ad94d0d20e1e68ee800,31.251075,-85.026957,0,Low Risk
+Alicia,4430881574719618,2019-06-15 23:05:21,"McCullough, Hudson and Schuster",food_dining,3.63,4456 Dunn Roads,Meredith,CO,81642,c9da29860ad3f26de911bd39c7e62389,39.460077000000005,-105.76017,0,Low Risk
+Alicia,4430881574719618,2019-06-15 23:37:04,Bins-Tillman,entertainment,3.07,4456 Dunn Roads,Meredith,CO,81642,084dbc00d23ef0995419d3947e8d64cf,40.060954,-106.530852,0,Low Risk
+Alicia,4505383113689,2019-06-15 23:44:40,"Zemlak, Tillman and Cremin",personal_care,13.04,507 John Overpass Suite 424,Harwood,MD,20776,cad7c3a03d6389a9586cbb99a1cd3c23,39.73137,-77.488132,0,Low Risk
+Alicia,676281772837,2019-06-16 02:34:18,Huel-Langworth,misc_net,9.62,222 Freeman Islands,Whigham,GA,39897,cbc1c32a788d93ffc12680321d9498bf,30.786543,-84.25826500000001,0,Low Risk
+Alicia,4657269323674365,2019-06-16 02:47:51,Nader-Heller,misc_net,27.7,125 Kristen Dale,Grand Ridge,FL,32442,f0f702b48b3986893980758990f10ed4,30.695953000000003,-84.854179,0,Low Risk
+Alicia,676281772837,2019-06-16 02:59:19,"Goyette, Howell and Collier",shopping_pos,1.22,222 Freeman Islands,Whigham,GA,39897,9e9331e24d6c09f00144c4cda61c1c5b,30.113185,-83.91533000000001,0,Low Risk
+Alicia,4657269323674365,2019-06-16 04:20:55,Kuphal-Predovic,misc_net,2.62,125 Kristen Dale,Grand Ridge,FL,32442,0cec2a11f7fe12afb9cfc2714316e7f2,30.276887,-85.992386,0,Low Risk
+Alicia,4657269323674365,2019-06-16 05:37:31,"Raynor, Feest and Miller",gas_transport,48.81,125 Kristen Dale,Grand Ridge,FL,32442,44c2a8502a95ff72449adb26640ef4f4,31.427223,-85.459878,0,High Risk
+Alicia,4430881574719618,2019-06-16 06:41:49,"Tillman, Dickinson and Labadie",gas_transport,50.45,4456 Dunn Roads,Meredith,CO,81642,4834ede1ec5575c3c918df509f1faf7a,39.424658,-107.244477,0,High Risk
+Alicia,4430881574719618,2019-06-16 08:33:20,Kuvalis Ltd,gas_transport,51.79,4456 Dunn Roads,Meredith,CO,81642,d2dcddeb1d98a1f58e9e9ed93c4f649e,39.09693,-106.662391,0,High Risk
+Alicia,676281772837,2019-06-16 09:53:55,Cummerata-Hilpert,entertainment,79.62,222 Freeman Islands,Whigham,GA,39897,73bf41948de778c21ac00355c615129a,30.928625,-83.547034,0,Low Risk
+Alicia,4430881574719618,2019-06-16 10:38:12,Stracke-Lemke,grocery_pos,111.92,4456 Dunn Roads,Meredith,CO,81642,ab62ca54ec98552c670bab21a9e82976,38.89755,-107.468093,0,Low Risk
+Alicia,676281772837,2019-06-16 10:40:38,Roberts-Beahan,misc_pos,377.27,222 Freeman Islands,Whigham,GA,39897,b94f7de0925713ec4ddb462d229b06b0,30.824805,-84.083977,0,High Risk
+Alicia,4505383113689,2019-06-16 11:45:22,Doyle Ltd,grocery_pos,81.53,507 John Overpass Suite 424,Harwood,MD,20776,a412b5fa41d0c8c250ab66072577e1a7,38.221964,-77.341026,0,Low Risk
+Alicia,676281772837,2019-06-16 12:00:21,"Kling, Howe and Schneider",home,172.18,222 Freeman Islands,Whigham,GA,39897,35df3cd86e0f20eaa34a29318906a040,30.700476,-83.940302,0,Low Risk
+Alicia,4430881574719618,2019-06-16 13:49:36,Beer-Jast,kids_pets,40.99,4456 Dunn Roads,Meredith,CO,81642,02408e3963480ce5b19cb147f98faef7,39.268392,-105.714161,0,Low Risk
+Alicia,4158008602445,2019-06-16 16:57:16,Nader-Maggio,personal_care,6.65,976 Hubbard Lodge,Randolph,MN,55065,e4ffe39fa444092780a3c015c0804720,45.277143,-92.393443,0,Low Risk
+Alicia,4657269323674365,2019-06-16 17:28:04,Auer LLC,personal_care,30.5,125 Kristen Dale,Grand Ridge,FL,32442,96f4f9eed27eb3c5a9d690f516e05782,30.99622,-84.559015,0,Low Risk
+Alicia,676281772837,2019-06-16 19:23:45,Hammes-Beatty,kids_pets,72.86,222 Freeman Islands,Whigham,GA,39897,2169fdc3ad3722634b77de47b72fbb20,30.697431,-85.045854,0,Low Risk
+Alicia,4430881574719618,2019-06-16 20:28:16,Collier LLC,home,47.48,4456 Dunn Roads,Meredith,CO,81642,2d9b6344a44fbc223171ce96527f38c3,39.322056,-105.796563,0,Low Risk
+Alicia,4430881574719618,2019-06-16 21:06:27,Abbott-Steuber,personal_care,162.56,4456 Dunn Roads,Meredith,CO,81642,7201d91d5762908652c3a0286f010f98,40.009524,-106.954972,0,Low Risk
+Alicia,4505383113689,2019-06-16 21:11:05,"Berge, Kautzer and Harris",personal_care,62.06,507 John Overpass Suite 424,Harwood,MD,20776,74791268cf0f297ce9da395bd1ef072f,39.435508,-77.608704,0,Low Risk
+Alicia,4505383113689,2019-06-16 21:18:07,"O'Connell, Botsford and Hand",home,145.52,507 John Overpass Suite 424,Harwood,MD,20776,c7bcce3da52a073865cfadee939a740d,38.175789,-76.888137,0,Low Risk
+Alicia,676281772837,2019-06-16 21:53:53,"Hagenes, Hermann and Stroman",travel,3616.47,222 Freeman Islands,Whigham,GA,39897,1c3f68ca39897ba88ade21000a31ff92,31.502999,-84.399462,0,Low Risk
+Alicia,4657269323674365,2019-06-17 00:24:16,Conroy-Emard,food_dining,84.91,125 Kristen Dale,Grand Ridge,FL,32442,5723395840be57f543715adbe94fa44b,31.45977,-85.981863,0,Low Risk
+Alicia,4430881574719618,2019-06-17 00:33:59,Smitham-Boehm,grocery_net,65.76,4456 Dunn Roads,Meredith,CO,81642,2a90a8636c145612fecb189df662156d,39.788509000000005,-106.448147,0,Low Risk
+Alicia,676281772837,2019-06-17 02:36:51,Howe PLC,entertainment,2.94,222 Freeman Islands,Whigham,GA,39897,eebfdf1ad17b34f9fbef004e30f9761c,30.293192,-84.941524,0,Low Risk
+Alicia,4657269323674365,2019-06-17 03:26:31,Barrows PLC,shopping_pos,4.62,125 Kristen Dale,Grand Ridge,FL,32442,6093717a8643a1e51cb543cd45204af5,30.634825,-85.881103,0,Low Risk
+Alicia,676281772837,2019-06-17 04:00:57,Kiehn Inc,grocery_pos,113.85,222 Freeman Islands,Whigham,GA,39897,478e7750bcdef49ef10896236cb45160,30.95557,-85.171939,0,Low Risk
+Alicia,4657269323674365,2019-06-17 05:07:31,"Moore, Dibbert and Koepp",misc_net,13.0,125 Kristen Dale,Grand Ridge,FL,32442,5ef12b9fe2c0c497737c3e65eab7cafd,31.458641,-85.42031999999999,0,Low Risk
+Alicia,676281772837,2019-06-17 05:16:54,Prohaska-Murray,gas_transport,69.55,222 Freeman Islands,Whigham,GA,39897,df4dc0c44d09367515e9117f11514d73,30.590413,-83.741336,0,High Risk
+Alicia,676281772837,2019-06-17 05:46:17,Mante Group,misc_net,286.27,222 Freeman Islands,Whigham,GA,39897,b81daf73404d8e90f2b40b8d39a3be34,31.325326,-83.93085500000001,0,Low Risk
+Alicia,4505383113689,2019-06-17 06:21:33,"Schultz, Simonis and Little",grocery_pos,74.13,507 John Overpass Suite 424,Harwood,MD,20776,a8a2eeb22c2c5c7165343ebf1e397057,39.4056,-75.794575,0,Low Risk
+Alicia,4505383113689,2019-06-17 06:40:45,Schamberger-O'Keefe,grocery_pos,94.18,507 John Overpass Suite 424,Harwood,MD,20776,0993656183710250c6b56fb0569b2ce5,38.836877,-77.33619499999999,0,Low Risk
+Alicia,4430881574719618,2019-06-17 06:50:49,Kuvalis Ltd,gas_transport,75.1,4456 Dunn Roads,Meredith,CO,81642,2b9288f06db48690250a097b33943659,38.919595,-107.021679,0,High Risk
+Alicia,4505383113689,2019-06-17 07:43:28,Fisher-Schowalter,shopping_net,41.11,507 John Overpass Suite 424,Harwood,MD,20776,718a200849a0ca09fdd20a1cd1b6e1f1,38.076665000000006,-77.027326,0,Low Risk
+Alicia,4505383113689,2019-06-17 10:29:40,"Stanton, Jakubowski and Baumbach",shopping_net,2.81,507 John Overpass Suite 424,Harwood,MD,20776,97aaf54de873000981c826b6e3e81f41,39.838236,-75.84705100000001,0,Low Risk
+Alicia,676281772837,2019-06-17 12:50:01,"Yost, Schamberger and Windler",kids_pets,71.27,222 Freeman Islands,Whigham,GA,39897,72ce143bc551923b3d58df560bbf8923,31.856828000000004,-84.332417,0,Low Risk
+Alicia,4657269323674365,2019-06-17 15:59:40,Thompson-Gleason,health_fitness,6.56,125 Kristen Dale,Grand Ridge,FL,32442,35cb63db1b722a27152b3b93bee785d0,30.595807,-85.080213,0,Low Risk
+Alicia,4430881574719618,2019-06-17 16:23:53,Windler LLC,kids_pets,4.88,4456 Dunn Roads,Meredith,CO,81642,c3d5889354bea1fa625a432b7bdc24be,39.986503000000006,-105.835753,0,Low Risk
+Alicia,4430881574719618,2019-06-17 16:23:57,Shanahan-Lehner,personal_care,112.7,4456 Dunn Roads,Meredith,CO,81642,76449ee8366a7d3f87d5d2024eb3a5c4,40.12922,-106.056198,0,Low Risk
+Alicia,4158008602445,2019-06-17 16:47:06,"Schiller, Blanda and Johnson",home,13.83,976 Hubbard Lodge,Randolph,MN,55065,2883bd538dfd2478d05ef3afadb13f33,45.453948,-93.77077,0,Low Risk
+Alicia,4430881574719618,2019-06-17 17:15:45,Reichel LLC,personal_care,55.72,4456 Dunn Roads,Meredith,CO,81642,7ca017c5778f14183716bfb1cd294dc7,38.966563,-105.905685,0,Low Risk
+Alicia,4657269323674365,2019-06-17 17:33:32,Watsica LLC,personal_care,3.63,125 Kristen Dale,Grand Ridge,FL,32442,5f3d3af2c3d0e2023c06e8ec7fe7d9db,29.837452000000003,-85.54816600000001,0,Low Risk
+Alicia,4430881574719618,2019-06-17 22:06:38,"Bahringer, Osinski and Block",food_dining,8.95,4456 Dunn Roads,Meredith,CO,81642,a9407f93c5bcbb207b3cb8fa5b88d76f,38.335177,-105.69701,0,Low Risk
+Alicia,4505383113689,2019-06-18 00:21:45,Stiedemann Ltd,food_dining,84.47,507 John Overpass Suite 424,Harwood,MD,20776,adbbadc37e97a846eee150bf31ea53d7,38.982053,-76.79086600000001,0,Low Risk
+Alicia,676281772837,2019-06-18 07:36:55,"Goyette, Howell and Collier",shopping_pos,1.58,222 Freeman Islands,Whigham,GA,39897,5b2fe191fa24ed25755615aed82c136d,30.937323,-84.115041,0,Low Risk
+Alicia,4430881574719618,2019-06-18 07:53:15,Metz-Boehm,shopping_pos,172.29,4456 Dunn Roads,Meredith,CO,81642,16ec66b7ae4a47940afdb2865b3473ee,38.820204,-107.432822,0,Low Risk
+Alicia,4430881574719618,2019-06-18 08:31:18,Pacocha-Bauch,shopping_pos,339.85,4456 Dunn Roads,Meredith,CO,81642,076ec65161ab8afa6c49ece0036aefd3,39.510626,-107.193861,0,Low Risk
+Alicia,4505383113689,2019-06-18 09:21:07,Ernser-Lynch,food_dining,73.27,507 John Overpass Suite 424,Harwood,MD,20776,4d86c9c8c5e4463ccde83d6e9b2662b6,38.955241,-76.54167199999999,0,Low Risk
+Alicia,676281772837,2019-06-18 10:58:49,Volkman Ltd,misc_net,1.99,222 Freeman Islands,Whigham,GA,39897,b53ad17ceb22c8bfd77c3f383cb40018,30.622748,-84.31139399999999,0,Low Risk
+Alicia,4430881574719618,2019-06-18 16:55:54,Graham and Sons,health_fitness,48.06,4456 Dunn Roads,Meredith,CO,81642,5de1fc9b198a177a4fa57d9200b484b9,38.520645,-107.098582,0,Low Risk
+Alicia,676281772837,2019-06-19 01:18:42,Erdman-Kertzmann,gas_transport,48.72,222 Freeman Islands,Whigham,GA,39897,4e2f695f7d732689eacb202f847ee50b,30.975074,-84.5786,0,High Risk
+Alicia,4430881574719618,2019-06-19 04:04:11,Jast Ltd,shopping_net,1.8,4456 Dunn Roads,Meredith,CO,81642,85c824d32d84bd7a45560ce36f5dab52,38.998353,-107.567073,0,Low Risk
+Alicia,4430881574719618,2019-06-19 05:26:33,Parisian and Sons,gas_transport,44.56,4456 Dunn Roads,Meredith,CO,81642,3a87487b34b1e4d011995b7249883bbf,39.47963,-107.510274,0,High Risk
+Alicia,4430881574719618,2019-06-19 08:41:47,"Baumbach, Hodkiewicz and Walsh",shopping_pos,1.94,4456 Dunn Roads,Meredith,CO,81642,0e4975a1e96feda744586844aab12ade,38.742467,-107.619967,0,Low Risk
+Alicia,4430881574719618,2019-06-19 09:12:46,Heller-Langosh,gas_transport,45.15,4456 Dunn Roads,Meredith,CO,81642,d4f877b6e59d3c46fee45d263f1b732c,39.223704,-106.008972,0,High Risk
+Alicia,4657269323674365,2019-06-19 10:24:22,Keeling-Crist,misc_pos,1.76,125 Kristen Dale,Grand Ridge,FL,32442,ea0c4c6309686e506fd77944c0a9fd68,30.818911,-85.15932,0,High Risk
+Alicia,676281772837,2019-06-19 12:49:10,Rolfson-Kunde,personal_care,12.42,222 Freeman Islands,Whigham,GA,39897,5d97b40c454e0dd54be73b8340b85ad9,30.736577,-84.439667,0,Low Risk
+Alicia,4430881574719618,2019-06-19 17:46:02,Reilly LLC,home,57.29,4456 Dunn Roads,Meredith,CO,81642,66ce35962fbffc2286d3f504cd5a21a0,39.979764,-107.276194,0,Low Risk
+Alicia,4505383113689,2019-06-19 18:16:16,Gerhold LLC,home,84.07,507 John Overpass Suite 424,Harwood,MD,20776,1f041fd6c3ff906c9f452e150cd67119,38.180307,-77.55248,0,Low Risk
+Alicia,4158008602445,2019-06-19 18:56:02,Dooley Inc,shopping_pos,7.89,976 Hubbard Lodge,Randolph,MN,55065,9bee2c5b1277104cf0419fc7b262e158,44.493215,-92.528344,0,Low Risk
+Alicia,676281772837,2019-06-19 21:07:48,"O'Connell, Botsford and Hand",home,100.61,222 Freeman Islands,Whigham,GA,39897,37bb56adc75b29dacbcc3b90061e4118,31.406581,-84.39461800000001,0,Low Risk
+Alicia,676281772837,2019-06-20 03:31:10,Barrows PLC,shopping_pos,6.76,222 Freeman Islands,Whigham,GA,39897,d47a5dbc513c5729ebc02bea25f841c6,30.023223,-84.25773199999999,0,Low Risk
+Alicia,676281772837,2019-06-20 05:36:46,"Stroman, Hudson and Erdman",gas_transport,61.79,222 Freeman Islands,Whigham,GA,39897,53af02523e83f9a63b67654127fb50ce,31.151407,-84.467066,0,High Risk
+Alicia,4505383113689,2019-06-20 07:58:36,Bartoletti-Wunsch,gas_transport,50.73,507 John Overpass Suite 424,Harwood,MD,20776,6bf64baf71cfc93f82cf97725210d85d,39.365242,-76.44740300000001,0,High Risk
+Alicia,676281772837,2019-06-20 08:01:59,Kilback LLC,grocery_pos,133.78,222 Freeman Islands,Whigham,GA,39897,c2ffeeacb7fb36dbe83ac92b7fcfa865,30.833122,-84.55959399999999,0,Low Risk
+Alicia,676281772837,2019-06-20 08:03:49,Metz-Boehm,shopping_pos,5.18,222 Freeman Islands,Whigham,GA,39897,ede7d1fb4e56d6f31f6af6b6fd3aa44e,30.717052,-83.32503100000001,0,Low Risk
+Alicia,4505383113689,2019-06-20 08:31:14,"Kovacek, Dibbert and Ondricka",grocery_pos,91.81,507 John Overpass Suite 424,Harwood,MD,20776,63221e7d31c436bc86cd7ac4a0d881ed,39.079807,-77.28116700000001,0,Low Risk
+Alicia,4430881574719618,2019-06-20 08:36:59,Bradtke PLC,grocery_pos,137.98,4456 Dunn Roads,Meredith,CO,81642,3ef2cb970b15cb9a52cfbfbea393a96a,39.466553000000005,-106.950932,0,Low Risk
+Alicia,4505383113689,2019-06-20 15:13:18,Pacocha-Weissnat,kids_pets,104.62,507 John Overpass Suite 424,Harwood,MD,20776,a8fb8dc0c77ba0ea1394b9741f64cc1a,39.551922,-76.237894,0,Low Risk
+Alicia,676281772837,2019-06-20 15:49:52,"Berge, Kautzer and Harris",personal_care,7.99,222 Freeman Islands,Whigham,GA,39897,2f4b18637dba49ec6c2607d9213adef3,30.939785,-84.264443,0,Low Risk
+Alicia,676281772837,2019-06-20 16:12:13,"Mante, Luettgen and Hackett",health_fitness,246.6,222 Freeman Islands,Whigham,GA,39897,9b06222bc8d3c02119cb07f9a3065b3d,30.111815000000004,-83.841179,0,Low Risk
+Alicia,4430881574719618,2019-06-20 17:20:04,"Moore, Williamson and Emmerich",home,28.84,4456 Dunn Roads,Meredith,CO,81642,5c49e324446b446866c386a615b0d0d7,38.678273,-106.748607,0,Low Risk
+Alicia,4430881574719618,2019-06-20 19:10:33,Connelly PLC,food_dining,182.7,4456 Dunn Roads,Meredith,CO,81642,bf6a1471c8873addc2bd41c16b31b6c0,38.726977000000005,-107.493285,0,Low Risk
+Alicia,4505383113689,2019-06-21 05:28:22,Will Ltd,food_dining,209.64,507 John Overpass Suite 424,Harwood,MD,20776,96f17445281216c64c4d169567cab9e8,38.029996,-76.98219499999999,0,Low Risk
+Alicia,676281772837,2019-06-21 06:23:55,Barrows PLC,shopping_pos,1.11,222 Freeman Islands,Whigham,GA,39897,c65c03a1dfc508b8b7b9873b5a450109,31.051226,-84.96756500000001,0,Low Risk
+Alicia,676281772837,2019-06-21 06:34:19,"Moen, Reinger and Murphy",grocery_pos,110.5,222 Freeman Islands,Whigham,GA,39897,0725245f36a9ff8ae3c0d8ef04498d03,30.227224,-83.501664,0,Low Risk
+Alicia,4505383113689,2019-06-21 07:07:22,"Yost, Block and Koepp",misc_pos,2.12,507 John Overpass Suite 424,Harwood,MD,20776,44f955264034cfcf97c808132bd5481a,38.415933,-76.40742,0,High Risk
+Alicia,4430881574719618,2019-06-21 08:27:52,"Swaniawski, Lowe and Robel",shopping_pos,5.95,4456 Dunn Roads,Meredith,CO,81642,093d3a6faa1f12488d2108d2610878ae,39.389682,-106.591924,0,Low Risk
+Alicia,4430881574719618,2019-06-21 08:39:37,Kuphal-Predovic,misc_net,15.45,4456 Dunn Roads,Meredith,CO,81642,8cf87d6ff4095f135301f4e9cecb33b9,40.150955,-107.199653,0,Low Risk
+Alicia,4430881574719618,2019-06-21 09:55:47,Spencer-Runolfsson,misc_pos,39.56,4456 Dunn Roads,Meredith,CO,81642,7d956e069b1032dff5a9720c7ddcc8c2,39.656857,-106.779834,0,High Risk
+Alicia,4657269323674365,2019-06-21 10:35:43,"Olson, Becker and Koch",gas_transport,72.16,125 Kristen Dale,Grand Ridge,FL,32442,95dc59a861af402b081eb6b86413c5f6,30.494627,-84.571541,0,High Risk
+Alicia,4657269323674365,2019-06-21 11:00:26,Lockman Ltd,grocery_pos,160.94,125 Kristen Dale,Grand Ridge,FL,32442,5b0bcf24214b8c92824f446e1e4295b6,30.92512,-85.566007,0,Low Risk
+Alicia,4430881574719618,2019-06-21 11:27:39,"Casper, Hand and Zulauf",grocery_pos,111.3,4456 Dunn Roads,Meredith,CO,81642,3adb84b3ea524c7775499cf39265bc07,39.080666,-107.544414,0,Low Risk
+Alicia,4505383113689,2019-06-21 13:27:46,Auer LLC,personal_care,19.1,507 John Overpass Suite 424,Harwood,MD,20776,8c021ed3f1f4d04c794e2f942e4fc89a,38.626011,-76.11315,0,Low Risk
+Alicia,4505383113689,2019-06-21 14:04:32,Gulgowski LLC,home,63.56,507 John Overpass Suite 424,Harwood,MD,20776,56d9c37fdbd2a0ecb2fafd1343981817,39.777174,-77.447296,0,Low Risk
+Alicia,4430881574719618,2019-06-21 14:06:45,Adams-Barrows,health_fitness,94.83,4456 Dunn Roads,Meredith,CO,81642,f74bb2171f926ce5cc6e476ca4880185,39.368858,-106.765,0,Low Risk
+Alicia,4430881574719618,2019-06-21 18:55:45,Quitzon-Goyette,home,11.26,4456 Dunn Roads,Meredith,CO,81642,8c0be55ffd5f3076275e471ef7318586,39.822743,-107.080768,0,Low Risk
+Alicia,4430881574719618,2019-06-21 20:28:42,Beier and Sons,home,25.6,4456 Dunn Roads,Meredith,CO,81642,ee62b3766dbbc0674d7f2e3f0040720f,39.014129,-106.341456,0,Low Risk
+Alicia,4657269323674365,2019-06-21 21:47:30,Schmidt-Larkin,home,56.85,125 Kristen Dale,Grand Ridge,FL,32442,3c455c3d758d46468314ab7dd34f0a6d,31.217348,-85.23175,0,Low Risk
+Alicia,4430881574719618,2019-06-22 01:15:16,"Schaefer, McGlynn and Bosco",gas_transport,47.55,4456 Dunn Roads,Meredith,CO,81642,88910436985dfdb335154e75875a9d64,39.082753,-107.408953,0,High Risk
+Alicia,4158008602445,2019-06-22 01:25:52,"Streich, Hansen and Veum",gas_transport,87.19,976 Hubbard Lodge,Randolph,MN,55065,6dfbb36fc2fca7c251bbed4946b801f5,44.947014,-92.414086,0,High Risk
+Alicia,4505383113689,2019-06-22 05:12:44,Conroy Ltd,shopping_pos,5.88,507 John Overpass Suite 424,Harwood,MD,20776,f04a073277443cf31fe246678412a4a9,39.293854,-76.2247,0,Low Risk
+Alicia,4430881574719618,2019-06-22 06:10:32,Hickle Group,shopping_pos,4.68,4456 Dunn Roads,Meredith,CO,81642,a7a560d9e02e0356160a4db8b6af916d,38.379319,-107.086748,0,Low Risk
+Alicia,4657269323674365,2019-06-22 07:41:18,"Haley, Jewess and Bechtelar",shopping_pos,50.33,125 Kristen Dale,Grand Ridge,FL,32442,4393f24bd0c8b3f255a9c1555ac712c6,30.445727,-84.88995600000001,0,Low Risk
+Alicia,4430881574719618,2019-06-22 11:10:08,"Hayes, Marquardt and Dibbert",misc_net,4.95,4456 Dunn Roads,Meredith,CO,81642,b9e1607ee14df4f8571159182f28d732,39.237328000000005,-107.114377,0,Low Risk
+Alicia,4158008602445,2019-06-22 12:11:39,Gaylord-Powlowski,home,120.68,976 Hubbard Lodge,Randolph,MN,55065,91c1246cb8236e95437809185e49c7e6,44.309296,-92.782497,0,Low Risk
+Alicia,4430881574719618,2019-06-22 13:33:00,Connelly PLC,food_dining,17.16,4456 Dunn Roads,Meredith,CO,81642,1c7b79ed83ebc7573d0a5cf4d405e9f4,39.791232,-106.837959,0,Low Risk
+Alicia,4430881574719618,2019-06-22 19:02:35,Waters-Cruickshank,health_fitness,168.59,4456 Dunn Roads,Meredith,CO,81642,f75a77c03e03cfae2cdb0ad8dbf693eb,38.875196,-105.679934,0,Low Risk
+Alicia,4505383113689,2019-06-22 19:11:14,"Lesch, D'Amore and Brown",food_dining,23.09,507 John Overpass Suite 424,Harwood,MD,20776,adc56abdeabc97d4be7df053664d3211,38.525584,-75.697632,0,Low Risk
+Alicia,676281772837,2019-06-23 00:15:12,Barrows PLC,shopping_pos,42.98,222 Freeman Islands,Whigham,GA,39897,bc0f23d44f36213912a69dce39befcc7,30.778864,-84.10386,0,Low Risk
+Alicia,4430881574719618,2019-06-23 00:25:56,Strosin-Cruickshank,grocery_pos,150.66,4456 Dunn Roads,Meredith,CO,81642,65519c7ccdaba39faea338aa386203b0,39.992451,-106.626968,0,Low Risk
+Alicia,676281772837,2019-06-23 02:16:24,"Schoen, Kuphal and Nitzsche",grocery_pos,105.22,222 Freeman Islands,Whigham,GA,39897,ad046e51af2cef1fb15bd178839c090f,31.126851,-84.104519,0,Low Risk
+Alicia,676281772837,2019-06-23 02:27:39,Wilkinson Ltd,entertainment,51.12,222 Freeman Islands,Whigham,GA,39897,c9b0ee6df8ebc8bce4ab88743d11c7fb,30.365009000000004,-84.076181,0,Low Risk
+Alicia,4430881574719618,2019-06-23 03:58:21,Koss and Sons,gas_transport,41.56,4456 Dunn Roads,Meredith,CO,81642,d898a2c80bf979418ba198fe73c7b76a,39.939878,-107.554318,0,High Risk
+Alicia,676281772837,2019-06-23 04:28:41,Morar Inc,grocery_net,137.17,222 Freeman Islands,Whigham,GA,39897,b9793688fa99d0d9cabbdad75f850ab1,31.499169,-84.383279,0,Low Risk
+Alicia,676281772837,2019-06-23 06:00:20,Lynch Ltd,shopping_pos,1.57,222 Freeman Islands,Whigham,GA,39897,9cb27295092dfe054844ee6ee6bf20f8,31.203567,-84.252652,0,Low Risk
+Alicia,4505383113689,2019-06-23 06:22:59,"Kihn, Abernathy and Douglas",shopping_net,8.59,507 John Overpass Suite 424,Harwood,MD,20776,1374ccdbefe5e15f55af6fbc2d810603,38.198794,-75.873424,0,Low Risk
+Alicia,4430881574719618,2019-06-23 07:44:48,"Kutch, Hermiston and Farrell",gas_transport,68.52,4456 Dunn Roads,Meredith,CO,81642,0b10c2821858214ebf36724b74a1551c,39.610576,-106.559494,0,High Risk
+Alicia,676281772837,2019-06-23 07:50:39,"Hoppe, Harris and Bednar",entertainment,4.31,222 Freeman Islands,Whigham,GA,39897,74668dd7de9fafa579d2a6bed0e1501e,31.474616,-84.101376,0,Low Risk
+Alicia,4657269323674365,2019-06-23 11:06:38,Kihn-Fritsch,food_dining,90.15,125 Kristen Dale,Grand Ridge,FL,32442,55237c0daabc853c820928d5c7c53f30,31.631935,-84.819766,0,Low Risk
+Alicia,4430881574719618,2019-06-23 16:56:40,Upton PLC,entertainment,1.08,4456 Dunn Roads,Meredith,CO,81642,03b56da1edcb32d0ff63df627da9af6c,39.463396,-106.201324,0,Low Risk
+Alicia,4657269323674365,2019-06-23 20:36:32,"Hartmann, Rowe and Hermann",travel,6.27,125 Kristen Dale,Grand Ridge,FL,32442,c6c64ca080257016f6ae83de41b22427,30.819167,-84.512644,0,Low Risk
+Alicia,4430881574719618,2019-06-23 21:02:56,"Dare, Fritsch and Zboncak",health_fitness,17.24,4456 Dunn Roads,Meredith,CO,81642,dfea45f57aa59fbbe17871ec85acdcf1,38.728168,-106.540133,0,Low Risk
+Alicia,4505383113689,2019-06-23 21:17:40,Watsica LLC,personal_care,25.25,507 John Overpass Suite 424,Harwood,MD,20776,a9895f4bcd39d0a7d41bdae3c5c59045,38.488937,-77.24740200000001,0,Low Risk
+Alicia,676281772837,2019-06-23 21:29:05,Waelchi-Wolf,kids_pets,75.7,222 Freeman Islands,Whigham,GA,39897,48d4e228c768146f1acd6481824fb9a9,29.951358000000003,-85.025863,0,Low Risk
+Alicia,4430881574719618,2019-06-23 22:08:26,Medhurst Inc,home,12.69,4456 Dunn Roads,Meredith,CO,81642,5e981139b467c67dd0d5a11fb3adde1e,39.608852,-106.751039,0,Low Risk
+Alicia,676281772837,2019-06-23 22:30:18,Schaefer Ltd,kids_pets,33.22,222 Freeman Islands,Whigham,GA,39897,c4085c8b6ff71c7a4db8e572c2cb6ebd,31.08486,-84.262688,0,Low Risk
+Alicia,4657269323674365,2019-06-23 23:08:05,"Hills, Hegmann and Schaefer",health_fitness,24.29,125 Kristen Dale,Grand Ridge,FL,32442,41e4a49f1b9b4aa23191c6d66700057c,30.62465,-84.399804,0,Low Risk
+Alicia,4430881574719618,2019-06-23 23:18:56,Klein Group,entertainment,53.93,4456 Dunn Roads,Meredith,CO,81642,c3aad753a0ae712c67ce53b6809c8c09,39.415634,-106.89373,0,Low Risk
+Alicia,4657269323674365,2019-06-24 00:30:07,Stark-Batz,entertainment,39.84,125 Kristen Dale,Grand Ridge,FL,32442,a45b53dbbbbe9b4def912ffcc2359f27,29.737227,-85.462565,0,Low Risk
+Alicia,676281772837,2019-06-24 01:27:02,Vandervort-Funk,grocery_pos,82.48,222 Freeman Islands,Whigham,GA,39897,207c76357c3dafa1015753e2365c132e,30.907156,-85.022487,0,Low Risk
+Alicia,4158008602445,2019-06-24 02:35:07,"Jenkins, Hauck and Friesen",gas_transport,57.05,976 Hubbard Lodge,Randolph,MN,55065,55b24196e70f2be3d2371089d4dbc556,43.749008,-93.257134,0,High Risk
+Alicia,4430881574719618,2019-06-24 05:06:36,Torp-Labadie,gas_transport,79.25,4456 Dunn Roads,Meredith,CO,81642,c680289b64e11bade9ac0eb4947dfca6,39.779772,-107.653252,0,High Risk
+Alicia,4657269323674365,2019-06-24 05:09:37,Boyer PLC,misc_pos,22.12,125 Kristen Dale,Grand Ridge,FL,32442,35486b5f09f00c3a728163fe4d8b7245,31.308968,-84.124611,0,High Risk
+Alicia,4505383113689,2019-06-24 05:38:11,Bednar Group,misc_net,5.04,507 John Overpass Suite 424,Harwood,MD,20776,b857ac2128861502ad7bfd71ea55ccb8,38.960482,-76.46054699999999,0,Low Risk
+Alicia,4657269323674365,2019-06-24 05:56:22,Medhurst PLC,shopping_net,2.77,125 Kristen Dale,Grand Ridge,FL,32442,d7f54c8202b60cceaac878db85eebfb8,30.370603000000003,-84.482807,0,Low Risk
+Alicia,4430881574719618,2019-06-24 05:56:30,Conroy-Cruickshank,gas_transport,40.99,4456 Dunn Roads,Meredith,CO,81642,b4581988ac98bdcc41654cde1340774b,38.821194,-107.592803,0,High Risk
+Alicia,4505383113689,2019-06-24 06:24:34,"Raynor, Reinger and Hagenes",gas_transport,76.28,507 John Overpass Suite 424,Harwood,MD,20776,ae6cf91bfc8475c7152b4a180f48ed1e,39.515143,-75.88456500000001,0,High Risk
+Alicia,4505383113689,2019-06-24 06:35:26,"Moen, Reinger and Murphy",grocery_pos,85.09,507 John Overpass Suite 424,Harwood,MD,20776,6fc06d89d7c0c733fd7e02085e30cc45,38.451494,-76.17046500000001,0,Low Risk
+Alicia,4430881574719618,2019-06-24 06:46:11,Roberts-Beahan,misc_pos,8.44,4456 Dunn Roads,Meredith,CO,81642,e8563ec46b91a2e99db3bd5b3e4da8d1,38.74978,-107.594827,0,High Risk
+Alicia,4657269323674365,2019-06-24 07:22:55,"Rippin, Kub and Mann",misc_net,4.74,125 Kristen Dale,Grand Ridge,FL,32442,7d199a0d3afa487e46db70220a4df6a7,31.031706,-85.83448800000001,0,Low Risk
+Alicia,4505383113689,2019-06-24 08:29:15,Spencer-Runolfsson,misc_pos,4.31,507 John Overpass Suite 424,Harwood,MD,20776,0c500a7b91ad27a9345d4f91c7bec00c,39.788692,-76.046529,0,High Risk
+Alicia,676281772837,2019-06-24 09:00:02,Kihn-Fritsch,food_dining,53.84,222 Freeman Islands,Whigham,GA,39897,c5ea5c46cfdf0817a89b0278a306db49,31.31827,-84.22155,0,Low Risk
+Alicia,4505383113689,2019-06-24 12:05:50,"Nienow, Barrows and Romaguera",personal_care,7.72,507 John Overpass Suite 424,Harwood,MD,20776,4edf3a94380a37073b438dedf6a5ddb8,39.74334,-75.615474,0,Low Risk
+Alicia,4430881574719618,2019-06-24 12:24:42,Jakubowski Group,food_dining,150.4,4456 Dunn Roads,Meredith,CO,81642,94f556589275bcb51006af5a3d94ca9b,39.105996000000005,-106.903198,0,Low Risk
+Alicia,676281772837,2019-06-24 16:05:19,Ebert-Daugherty,travel,3.1,222 Freeman Islands,Whigham,GA,39897,042c60ab02a33bca79488467de608516,31.323278,-83.831174,0,Low Risk
+Alicia,676281772837,2019-06-24 16:12:49,"Yost, Schamberger and Windler",kids_pets,133.43,222 Freeman Islands,Whigham,GA,39897,bd54374de9d942f207079c3c5eb07c2e,30.755236,-84.28576899999999,0,Low Risk
+Alicia,676281772837,2019-06-24 17:19:47,Dietrich-Fadel,health_fitness,30.81,222 Freeman Islands,Whigham,GA,39897,5d757472297dca94a5f153ef8ed30e60,30.760956,-84.045806,0,Low Risk
+Alicia,4505383113689,2019-06-24 17:52:51,Ankunding-Carroll,travel,5.67,507 John Overpass Suite 424,Harwood,MD,20776,4800885ee114da4d26bb0d299a8cf2db,39.78781,-76.686035,0,Low Risk
+Alicia,4505383113689,2019-06-24 18:36:08,Johnston-Casper,travel,6.68,507 John Overpass Suite 424,Harwood,MD,20776,44c82979c29b667d23db135885c975a3,39.469085,-76.144305,0,Low Risk
+Alicia,676281772837,2019-06-24 19:03:50,Langworth LLC,personal_care,40.52,222 Freeman Islands,Whigham,GA,39897,22b9d7ddd4de62ace6237d252b025ddf,30.997037,-84.846151,0,Low Risk
+Alicia,4430881574719618,2019-06-24 20:40:51,Gaylord-Powlowski,home,47.8,4456 Dunn Roads,Meredith,CO,81642,edabc44bd2909a6156bafce253f675d7,40.164045,-107.217913,0,Low Risk
+Alicia,676281772837,2019-06-24 21:21:23,Gerhold LLC,home,3.4,222 Freeman Islands,Whigham,GA,39897,98ba0019a15be7200d07071148624f1b,31.273364,-85.174836,0,Low Risk
+Alicia,4505383113689,2019-06-24 21:54:15,Kilback Group,food_dining,124.78,507 John Overpass Suite 424,Harwood,MD,20776,c9c5e26edbe2bfc82a2fec573a4e1354,39.245211,-75.924536,0,Low Risk
+Alicia,4505383113689,2019-06-25 00:24:34,Terry-Huel,shopping_net,9.57,507 John Overpass Suite 424,Harwood,MD,20776,6aa8bf48f4a2322f7a94a56b940b2e2e,38.536315,-76.925467,0,Low Risk
+Alicia,4505383113689,2019-06-25 00:39:10,"Romaguera, Cruickshank and Greenholt",shopping_net,1.27,507 John Overpass Suite 424,Harwood,MD,20776,da4d27ebb658a74a60a682ab77f2d92c,38.943835,-76.060772,0,Low Risk
+Alicia,4430881574719618,2019-06-25 04:02:32,Sporer Inc,gas_transport,70.88,4456 Dunn Roads,Meredith,CO,81642,87a42d4b1102d5feacbfc85e95834319,38.35152,-106.249818,0,High Risk
+Alicia,4505383113689,2019-06-25 04:24:30,Schuppe LLC,entertainment,5.81,507 John Overpass Suite 424,Harwood,MD,20776,287b9b4692723c22cd7b9aa32badaacb,38.666902,-76.552074,0,Low Risk
+Alicia,4430881574719618,2019-06-25 04:47:08,Strosin-Cruickshank,grocery_pos,121.37,4456 Dunn Roads,Meredith,CO,81642,3f27fe437c2a8bb80daba17419dde6af,38.565942,-106.107533,0,Low Risk
+Alicia,4657269323674365,2019-06-25 06:22:01,Jewess LLC,shopping_pos,807.76,125 Kristen Dale,Grand Ridge,FL,32442,a4956851eb766bb6b938b7a45372a3dc,30.348225,-85.870722,0,Low Risk
+Alicia,676281772837,2019-06-25 12:46:19,"Hettinger, McCullough and Fay",home,187.05,222 Freeman Islands,Whigham,GA,39897,eaad9393896d884e8c0adb0cecef0e71,29.914142,-85.149823,0,Low Risk
+Alicia,4430881574719618,2019-06-25 14:10:06,Kling-Ernser,entertainment,76.55,4456 Dunn Roads,Meredith,CO,81642,a1e1de868e36564d9530728dafe2edf5,39.406933,-107.459385,0,Low Risk
+Alicia,676281772837,2019-06-25 14:25:00,Larkin Ltd,kids_pets,56.92,222 Freeman Islands,Whigham,GA,39897,ce8e69af2a803f032c7346fea69c15d7,31.109082,-83.833861,0,Low Risk
+Alicia,4430881574719618,2019-06-25 16:47:56,Goyette-Gerhold,kids_pets,64.86,4456 Dunn Roads,Meredith,CO,81642,3c65d929fc3e8207b6b85585894714a7,39.675608,-106.10456299999998,0,Low Risk
+Alicia,4430881574719618,2019-06-25 18:10:06,Watsica LLC,personal_care,60.93,4456 Dunn Roads,Meredith,CO,81642,6bb1a321642089e966388be09620509c,40.254947,-106.577401,0,Low Risk
+Alicia,4430881574719618,2019-06-25 23:29:39,Hackett Group,travel,7.49,4456 Dunn Roads,Meredith,CO,81642,7234bb9f8f0af9d03cb983a54d884fb0,39.68785,-106.084556,0,Low Risk
+Alicia,4657269323674365,2019-06-26 01:56:06,"Turner, Ziemann and Lehner",food_dining,64.12,125 Kristen Dale,Grand Ridge,FL,32442,c8b37990362d5b4fb77922cfe213c40a,30.948231,-85.962921,0,Low Risk
+Alicia,4505383113689,2019-06-26 05:33:24,"Zieme, Bode and Dooley",gas_transport,62.42,507 John Overpass Suite 424,Harwood,MD,20776,98ecb7b303d23d3d0c96c31ccbc84f33,38.757558,-76.778113,0,High Risk
+Alicia,4505383113689,2019-06-26 07:36:59,Haley Group,misc_pos,9.33,507 John Overpass Suite 424,Harwood,MD,20776,d9791ac8a87b5f9dd8b3425a0aae5d25,38.818856,-77.23229599999999,0,High Risk
+Alicia,4505383113689,2019-06-26 08:48:34,Spencer-Runolfsson,misc_pos,2.67,507 John Overpass Suite 424,Harwood,MD,20776,fb533c42e27c7216afc78b98fbc29f88,39.379182,-75.693149,0,High Risk
+Alicia,676281772837,2019-06-26 10:08:39,Johns-Hoeger,entertainment,23.57,222 Freeman Islands,Whigham,GA,39897,ebe856ae8b2c8388fbcbe6b7ca080558,30.866065000000003,-85.058134,0,Low Risk
+Alicia,4430881574719618,2019-06-26 21:04:39,Bednar Inc,travel,2.61,4456 Dunn Roads,Meredith,CO,81642,883f3558628b7f2934c3002b6be53f57,38.372287,-106.531512,0,Low Risk
+Alicia,4505383113689,2019-06-27 01:55:03,Cummings LLC,gas_transport,79.08,507 John Overpass Suite 424,Harwood,MD,20776,2824ad2b9110f8b69793d36cfcda9637,39.222214,-75.865898,0,High Risk
+Alicia,4430881574719618,2019-06-27 02:16:50,"Altenwerth, Cartwright and Koss",shopping_net,7.88,4456 Dunn Roads,Meredith,CO,81642,eef86d3b089c6dc97f0481aaf8fd1876,39.13527,-106.046761,0,Low Risk
+Alicia,676281772837,2019-06-27 02:33:21,Gerlach Inc,shopping_net,138.94,222 Freeman Islands,Whigham,GA,39897,ed50be665e3c9d285f1b94daf937d0f2,30.565879,-84.44075699999999,0,Low Risk
+Alicia,4505383113689,2019-06-27 04:35:45,Marks Inc,gas_transport,80.06,507 John Overpass Suite 424,Harwood,MD,20776,6f4315b55f0c99845c0b051b8616e0ad,39.586898,-77.227536,0,High Risk
+Alicia,676281772837,2019-06-27 06:42:41,"Stokes, Christiansen and Sipes",grocery_net,110.86,222 Freeman Islands,Whigham,GA,39897,012f427053c095c2ff1ea272f288f176,30.601285,-84.359148,0,Low Risk
+Alicia,676281772837,2019-06-27 07:03:43,"McCullough, Hudson and Schuster",food_dining,37.71,222 Freeman Islands,Whigham,GA,39897,37363f2892f1871785e912e0c229baca,30.094929,-85.19887,0,Low Risk
+Alicia,676281772837,2019-06-27 12:53:43,"Kihn, Brakus and Goyette",personal_care,1.02,222 Freeman Islands,Whigham,GA,39897,bfbccccb15ee6a4e590457f307945fdc,30.752159,-84.315038,0,Low Risk
+Alicia,4505383113689,2019-06-27 13:11:01,Nader-Maggio,personal_care,31.5,507 John Overpass Suite 424,Harwood,MD,20776,3c435b694e2ec7e0b9c0cbc3e7414888,38.025614,-76.054502,0,Low Risk
+Alicia,4430881574719618,2019-06-27 13:20:49,McKenzie-Huels,food_dining,139.49,4456 Dunn Roads,Meredith,CO,81642,32a65755d35d173aa38d83b5cfb2d1bb,40.220174,-107.329802,0,Low Risk
+Alicia,4505383113689,2019-06-27 14:33:30,Monahan-Morar,personal_care,80.97,507 John Overpass Suite 424,Harwood,MD,20776,434ccc54effb07f68737e352f54b6ced,37.859644,-76.38752099999999,0,Low Risk
+Alicia,4158008602445,2019-06-27 15:14:39,Ankunding LLC,shopping_net,2.1,976 Hubbard Lodge,Randolph,MN,55065,33d8d9c9989fa4a03ec0d73cd9ee9c06,44.428657,-92.110905,0,Low Risk
+Alicia,4505383113689,2019-06-27 17:35:13,Daugherty LLC,kids_pets,76.94,507 John Overpass Suite 424,Harwood,MD,20776,e9e18fa94673ffa32c75bd4fb15c1248,38.655567,-76.807266,0,Low Risk
+Alicia,4505383113689,2019-06-27 18:58:04,"Swaniawski, Nitzsche and Welch",health_fitness,171.25,507 John Overpass Suite 424,Harwood,MD,20776,6987157a7181511a11a23ebc79726c1e,39.589313,-76.278646,0,Low Risk
+Alicia,4430881574719618,2019-06-28 00:03:46,Strosin-Cruickshank,grocery_pos,116.39,4456 Dunn Roads,Meredith,CO,81642,bfe34d1453d3baa375c4246790543795,40.222147,-105.711653,0,Low Risk
+Alicia,4657269323674365,2019-06-28 00:50:52,Kerluke PLC,misc_net,215.08,125 Kristen Dale,Grand Ridge,FL,32442,d994535bf1e5e4e76c64e0df185ee6cd,29.737225,-84.90955,0,Low Risk
+Alicia,4430881574719618,2019-06-28 02:52:49,Kuhn LLC,shopping_pos,1.73,4456 Dunn Roads,Meredith,CO,81642,73c4bda7c25d2c33d1530d2d9519484f,39.205107,-107.297383,0,Low Risk
+Alicia,4430881574719618,2019-06-28 08:32:24,Kling Inc,gas_transport,36.49,4456 Dunn Roads,Meredith,CO,81642,fb638cb250f501bec74bbbfc924c178e,38.593075,-107.519137,0,High Risk
+Alicia,4657269323674365,2019-06-28 11:27:31,Kiehn Inc,grocery_pos,62.17,125 Kristen Dale,Grand Ridge,FL,32442,9bc4595da83226e5649c5bee2be87d89,30.905813,-85.609977,0,Low Risk
+Alicia,4505383113689,2019-06-28 15:52:42,Skiles LLC,home,11.47,507 John Overpass Suite 424,Harwood,MD,20776,037854e7e34dafa1db7403f8fa712205,38.175067,-77.402007,0,Low Risk
+Alicia,4158008602445,2019-06-28 16:45:55,McGlynn-Heathcote,misc_net,2.68,976 Hubbard Lodge,Randolph,MN,55065,8c48dc323799cdcbd4e26a8da3f456aa,43.959832,-93.410625,0,Low Risk

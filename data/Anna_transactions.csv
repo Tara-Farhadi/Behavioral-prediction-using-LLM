@@ -1,0 +1,451 @@
+first,cc_num,trans_date_trans_time,merchant,category,amt,street,city,state,zip,trans_num,merch_lat,merch_long,fraud_history,merchant_risk_category
+Anna,38052002992326,2019-04-01 13:24:11,"Weber, Thiel and Hammes",kids_pets,18.37,3522 Park Wells Suite 528,Cleveland,TX,77327,eeb26ab707c3a38266f44604b866272b,29.689054,-94.26021,0,Low Risk
+Anna,38052002992326,2019-04-01 13:34:23,"Rowe, Batz and Goodwin",grocery_pos,70.62,3522 Park Wells Suite 528,Cleveland,TX,77327,af7e955bb1aab1e2a506ba1f629ba99b,30.022956,-95.493909,0,Low Risk
+Anna,38052002992326,2019-04-01 17:11:52,Brown-Greenholt,entertainment,76.81,3522 Park Wells Suite 528,Cleveland,TX,77327,01d18649c9c908c1709d4b44d25dbb7b,31.17726,-94.21871,0,Low Risk
+Anna,38052002992326,2019-04-01 21:31:08,Kuhic Inc,grocery_pos,59.94,3522 Park Wells Suite 528,Cleveland,TX,77327,0cc8c7de49e493afafdaf00a6cd57663,29.998094,-94.234462,0,Low Risk
+Anna,38052002992326,2019-04-02 09:52:30,Kuvalis Ltd,gas_transport,36.47,3522 Park Wells Suite 528,Cleveland,TX,77327,aad7ffb0ec55198435f829756b18f157,30.553934,-95.922185,0,High Risk
+Anna,38052002992326,2019-04-02 10:12:17,"Olson, Becker and Koch",gas_transport,58.92,3522 Park Wells Suite 528,Cleveland,TX,77327,5d4e2392bdab73d811cad969b875145d,30.460235,-94.681445,0,High Risk
+Anna,38052002992326,2019-04-03 05:05:24,Cassin-Harvey,grocery_net,8.8,3522 Park Wells Suite 528,Cleveland,TX,77327,1ec73348ee255029dd0b39b964a603c0,29.703013,-95.510149,0,Low Risk
+Anna,38052002992326,2019-04-03 16:56:38,Metz-Boehm,shopping_pos,9.55,3522 Park Wells Suite 528,Cleveland,TX,77327,a93264903bbd0e4cb2066aa10bec54d0,30.51095,-94.578522,0,Low Risk
+Anna,38052002992326,2019-04-04 16:38:15,Kris-Weimann,misc_net,22.36,3522 Park Wells Suite 528,Cleveland,TX,77327,cbc818b9d31b958db3262fcce37c0a4e,29.923093,-94.334942,0,Low Risk
+Anna,38052002992326,2019-04-04 18:19:58,Thiel-Thiel,entertainment,72.6,3522 Park Wells Suite 528,Cleveland,TX,77327,aa9ba62f85baf700b6257c900239394a,29.971201,-95.990033,0,Low Risk
+Anna,38052002992326,2019-04-04 18:34:20,"Klocko, Runolfsdottir and Breitenberg",health_fitness,5.42,3522 Park Wells Suite 528,Cleveland,TX,77327,34d6d778b15fdf47533e3ac47eba0551,30.553605,-95.454322,0,Low Risk
+Anna,38052002992326,2019-04-05 09:56:28,Conroy-Cruickshank,gas_transport,67.17,3522 Park Wells Suite 528,Cleveland,TX,77327,8887e2a98c8afc2988f4a7c72b314b17,30.078407,-94.990469,0,High Risk
+Anna,38052002992326,2019-04-05 17:37:21,Gislason Group,misc_pos,130.58,3522 Park Wells Suite 528,Cleveland,TX,77327,8fd132562b2707b4f833c5270b78a442,30.276782,-95.534035,0,High Risk
+Anna,38052002992326,2019-04-05 22:50:46,"Runolfsdottir, Mueller and Hand",entertainment,10.14,3522 Park Wells Suite 528,Cleveland,TX,77327,d97f4a61636ba9514ff35720ac2e7f29,30.298289,-95.618367,0,Low Risk
+Anna,38052002992326,2019-04-06 05:54:25,Kling Inc,gas_transport,88.87,3522 Park Wells Suite 528,Cleveland,TX,77327,fa17650487142024d946be9f5e92b2c8,31.216637,-94.241836,0,High Risk
+Anna,38052002992326,2019-04-06 11:55:53,Huels-Hahn,gas_transport,49.7,3522 Park Wells Suite 528,Cleveland,TX,77327,347d20376232fe3f56260e52f013d89c,29.83905,-95.651085,0,High Risk
+Anna,38052002992326,2019-04-06 19:09:52,"Ruecker, Beer and Collier",shopping_net,6.92,3522 Park Wells Suite 528,Cleveland,TX,77327,d9dfa4cda7e88d69ed877778f6e38cc2,29.982267,-95.928122,0,Low Risk
+Anna,38052002992326,2019-04-06 19:16:34,Mante Group,misc_net,1.27,3522 Park Wells Suite 528,Cleveland,TX,77327,c29ff622d1ff4bc093f847a3ee366758,31.220014000000003,-94.556384,0,Low Risk
+Anna,38052002992326,2019-04-06 19:47:28,Jewess LLC,shopping_pos,9.31,3522 Park Wells Suite 528,Cleveland,TX,77327,c49204d38763738aa0386849714c05ec,29.595688,-95.722252,0,Low Risk
+Anna,38052002992326,2019-04-06 20:31:49,Larson-Moen,entertainment,24.63,3522 Park Wells Suite 528,Cleveland,TX,77327,6a1a6d08819009674fde9e2e5d75006a,30.884096000000003,-94.649577,0,Low Risk
+Anna,38052002992326,2019-04-06 21:10:50,Schroeder Group,health_fitness,29.03,3522 Park Wells Suite 528,Cleveland,TX,77327,ed7240972f6b9e4d3187246a24085383,31.021542,-94.88506,0,Low Risk
+Anna,38052002992326,2019-04-06 21:39:02,Douglas-White,entertainment,7.33,3522 Park Wells Suite 528,Cleveland,TX,77327,b571900281dd98cf6e84f4be201da23e,29.916141,-95.36559,0,Low Risk
+Anna,38052002992326,2019-04-07 04:24:00,"Greenholt, Jacobi and Gleason",gas_transport,64.07,3522 Park Wells Suite 528,Cleveland,TX,77327,25871b4f64d555a58ba922d8a06e9d89,30.590358,-95.676706,0,High Risk
+Anna,38052002992326,2019-04-07 08:06:43,Rutherford-Mertz,grocery_pos,87.23,3522 Park Wells Suite 528,Cleveland,TX,77327,fc166cb80e4dfbb26e8c352a0b0c5eea,30.667048,-95.684008,0,Low Risk
+Anna,38052002992326,2019-04-07 10:07:19,"Lind, Huel and McClure",gas_transport,29.11,3522 Park Wells Suite 528,Cleveland,TX,77327,ff280041cff8c6b480127ec6e14cadc4,30.754387,-95.449911,0,High Risk
+Anna,38052002992326,2019-04-07 12:09:39,Kassulke Inc,entertainment,24.16,3522 Park Wells Suite 528,Cleveland,TX,77327,31d67b55ed1867bb31803c1df93a316b,30.590956,-94.259369,0,Low Risk
+Anna,38052002992326,2019-04-07 15:21:20,Fritsch and Sons,health_fitness,40.32,3522 Park Wells Suite 528,Cleveland,TX,77327,1985ef88b4eeff0b08977f4a976d906f,30.204666,-94.32371,0,Low Risk
+Anna,38052002992326,2019-04-07 16:22:49,Harris Group,food_dining,148.02,3522 Park Wells Suite 528,Cleveland,TX,77327,7f99adf0c11f82264c6f97194fe9cd0a,31.201216,-95.329582,0,Low Risk
+Anna,38052002992326,2019-04-07 19:03:34,"Boehm, Predovic and Reinger",misc_pos,4.39,3522 Park Wells Suite 528,Cleveland,TX,77327,7d89dd06ee2aa6ab850f0deb4abd55c0,30.917813,-95.229122,0,High Risk
+Anna,38052002992326,2019-04-07 20:17:21,"Lowe, Dietrich and Erdman",kids_pets,17.18,3522 Park Wells Suite 528,Cleveland,TX,77327,6e103900835383bbaeb0309436a7be44,29.479376,-94.240693,0,Low Risk
+Anna,38052002992326,2019-04-08 02:56:40,Kutch LLC,gas_transport,35.38,3522 Park Wells Suite 528,Cleveland,TX,77327,ebe5e3842bf96c65f481de1fd38b2aca,29.734657,-94.506481,0,High Risk
+Anna,38052002992326,2019-04-08 06:54:25,"Schoen, Kuphal and Nitzsche",grocery_pos,63.43,3522 Park Wells Suite 528,Cleveland,TX,77327,e27c14c6d9af1ac821160906bc945c08,30.283919,-94.611287,0,Low Risk
+Anna,38052002992326,2019-04-08 17:07:36,"Moore, Williamson and Emmerich",home,87.07,3522 Park Wells Suite 528,Cleveland,TX,77327,f3e441a76d8e9fd955a079571c78ff0f,29.715496,-95.795593,0,Low Risk
+Anna,38052002992326,2019-04-08 20:34:11,Dietrich-Fadel,health_fitness,33.44,3522 Park Wells Suite 528,Cleveland,TX,77327,28c2deb1db31c4bf19aad8761de26812,29.526573,-94.475181,0,Low Risk
+Anna,38052002992326,2019-04-09 09:42:11,"Streich, Hansen and Veum",gas_transport,80.57,3522 Park Wells Suite 528,Cleveland,TX,77327,296faf128eb05ed682bcda7ae72b53e1,30.745797,-95.862952,0,High Risk
+Anna,38052002992326,2019-04-09 10:23:10,Heller-Abshire,grocery_net,18.27,3522 Park Wells Suite 528,Cleveland,TX,77327,79767d449b6879487b6c4caf0e89093a,30.475221,-95.586796,0,Low Risk
+Anna,38052002992326,2019-04-10 00:32:14,Kiehn-Emmerich,grocery_pos,91.42,3522 Park Wells Suite 528,Cleveland,TX,77327,ff6b588c2268d386e70f4554a0e98ccf,30.644058,-94.815872,0,Low Risk
+Anna,38052002992326,2019-04-10 07:42:19,Torp-Labadie,gas_transport,54.72,3522 Park Wells Suite 528,Cleveland,TX,77327,6fa11cbe1b977716caccb9f3a84afe9a,31.25965,-95.630924,0,High Risk
+Anna,38052002992326,2019-04-10 18:06:31,Vandervort-Funk,grocery_pos,77.41,3522 Park Wells Suite 528,Cleveland,TX,77327,43bdf0e351b17a93a86cf9315c74072f,30.599870000000003,-94.602289,0,Low Risk
+Anna,38052002992326,2019-04-11 00:14:17,Cartwright-Harris,grocery_pos,70.56,3522 Park Wells Suite 528,Cleveland,TX,77327,70e5afa3fc5e4b438ffc47b9328a30d6,31.153658,-94.069975,0,Low Risk
+Anna,38052002992326,2019-04-11 04:27:10,"Zieme, Bode and Dooley",gas_transport,49.22,3522 Park Wells Suite 528,Cleveland,TX,77327,461d020157c6ebed956ba53a8aefe7df,29.370376,-95.978728,0,High Risk
+Anna,38052002992326,2019-04-11 10:22:46,"Casper, Hand and Zulauf",grocery_pos,75.25,3522 Park Wells Suite 528,Cleveland,TX,77327,7871a7c82552dc918eae84a2ce374995,30.061889,-96.017877,0,Low Risk
+Anna,38052002992326,2019-04-11 15:26:15,Nolan-Williamson,kids_pets,27.67,3522 Park Wells Suite 528,Cleveland,TX,77327,9b1279e09348ac6aa7a4cb7905b497f6,30.985807,-94.771436,0,Low Risk
+Anna,38052002992326,2019-04-11 15:59:04,Terry-Huel,shopping_net,1.45,3522 Park Wells Suite 528,Cleveland,TX,77327,3e4281c3844419a1576543bca9975c8c,30.256077,-94.813198,0,Low Risk
+Anna,38052002992326,2019-04-11 17:07:50,Bernhard-Lesch,food_dining,69.78,3522 Park Wells Suite 528,Cleveland,TX,77327,f0dda2c029f31bb4c724429b9f371302,30.965093,-94.57237,0,Low Risk
+Anna,38052002992326,2019-04-11 21:32:42,"Dare, Fritsch and Zboncak",health_fitness,131.72,3522 Park Wells Suite 528,Cleveland,TX,77327,f720f97407b7689a4a837ea74f8e95bd,30.818796000000003,-94.797945,0,Low Risk
+Anna,38052002992326,2019-04-12 04:01:11,"Raynor, Feest and Miller",gas_transport,108.53,3522 Park Wells Suite 528,Cleveland,TX,77327,04c99c943e9399b4531a24195ab9c3ae,29.898047,-94.666686,0,High Risk
+Anna,38052002992326,2019-04-12 06:03:13,Smitham-Schiller,grocery_net,42.13,3522 Park Wells Suite 528,Cleveland,TX,77327,2d14ecfd67ce0d5fe29ca9d8c51230f0,29.631168,-94.665911,0,Low Risk
+Anna,38052002992326,2019-04-12 12:38:54,Harris Group,food_dining,1.12,3522 Park Wells Suite 528,Cleveland,TX,77327,a737f9b57ab947064fc73131135adf70,30.435771000000003,-95.611233,0,Low Risk
+Anna,38052002992326,2019-04-12 17:02:32,"Turner, Ruecker and Parisian",misc_pos,9.79,3522 Park Wells Suite 528,Cleveland,TX,77327,0432c97a5c9b3103cd1f790ef01fe231,30.510995,-95.569949,0,High Risk
+Anna,38052002992326,2019-04-12 18:51:10,Hoppe-Parisian,kids_pets,31.22,3522 Park Wells Suite 528,Cleveland,TX,77327,bc4065dd7f94d8c25f442f6c89a059fe,30.895962,-95.761121,0,Low Risk
+Anna,38052002992326,2019-04-13 05:28:46,"Greenholt, Jacobi and Gleason",gas_transport,64.47,3522 Park Wells Suite 528,Cleveland,TX,77327,13b8b514f925a3f626babc5f9f1d84f1,29.732581,-94.835039,0,High Risk
+Anna,38052002992326,2019-04-13 10:49:37,Berge LLC,gas_transport,54.07,3522 Park Wells Suite 528,Cleveland,TX,77327,30ec9507e948c281f18b99c06ad5720f,30.444131,-94.623436,0,High Risk
+Anna,38052002992326,2019-04-13 12:27:52,"Hettinger, McCullough and Fay",home,34.61,3522 Park Wells Suite 528,Cleveland,TX,77327,018d11a87406723730f7a57c8e56a232,30.959625,-94.248814,0,Low Risk
+Anna,38052002992326,2019-04-13 13:39:15,Auer LLC,personal_care,77.04,3522 Park Wells Suite 528,Cleveland,TX,77327,464a94e349a8f044a32d8e6ea2437819,29.63615,-95.639792,0,Low Risk
+Anna,38052002992326,2019-04-13 20:04:57,Pouros-Haag,shopping_pos,209.08,3522 Park Wells Suite 528,Cleveland,TX,77327,06da971ae5addbb71602ddd2e4b3ab8b,30.328096,-94.772981,0,Low Risk
+Anna,38052002992326,2019-04-13 20:39:19,Schmeler Inc,misc_pos,1.22,3522 Park Wells Suite 528,Cleveland,TX,77327,057fe5cbf485dadfbe30f90f35843794,30.179812,-95.006024,0,High Risk
+Anna,38052002992326,2019-04-13 21:00:06,Gibson-Deckow,entertainment,1.73,3522 Park Wells Suite 528,Cleveland,TX,77327,991cf9d49347b8415072e62c7c4ed7ea,30.178597,-95.237638,0,Low Risk
+Anna,38052002992326,2019-04-13 22:20:13,Zemlak Group,misc_net,10.54,3522 Park Wells Suite 528,Cleveland,TX,77327,d695c93cb2e53a35b073e12ee37899cc,30.940196000000004,-95.221729,0,Low Risk
+Anna,38052002992326,2019-04-14 03:13:28,Conroy-Cruickshank,gas_transport,82.72,3522 Park Wells Suite 528,Cleveland,TX,77327,ed69c50bb230d819c6de52e04db77c40,30.167847,-94.630988,0,High Risk
+Anna,38052002992326,2019-04-14 04:09:58,Berge LLC,gas_transport,52.08,3522 Park Wells Suite 528,Cleveland,TX,77327,4481512f1c606f00ad10b939baa5ac6a,30.256829,-94.192363,0,High Risk
+Anna,38052002992326,2019-04-14 06:39:11,Brekke and Sons,gas_transport,66.57,3522 Park Wells Suite 528,Cleveland,TX,77327,49d477e27c7f7b0133e9a1a2f03a5c6a,30.171939,-94.982478,0,High Risk
+Anna,38052002992326,2019-04-14 08:33:40,Friesen-Stamm,gas_transport,50.03,3522 Park Wells Suite 528,Cleveland,TX,77327,94e55a94739c594b0d8a55782e62bb7b,31.19457,-94.624809,0,High Risk
+Anna,38052002992326,2019-04-14 11:17:51,Funk Group,grocery_net,73.52,3522 Park Wells Suite 528,Cleveland,TX,77327,6f7df3295504b945a37b402eabed5706,29.707048,-94.322997,0,Low Risk
+Anna,38052002992326,2019-04-14 11:28:29,Harber Inc,gas_transport,56.99,3522 Park Wells Suite 528,Cleveland,TX,77327,6d86b6e5655f10de4145ac80fce1c3ca,30.086928000000004,-94.907234,0,High Risk
+Anna,38052002992326,2019-04-14 11:44:39,"Morissette, Weber and Wiegand",grocery_net,14.74,3522 Park Wells Suite 528,Cleveland,TX,77327,05337370eb7225fda2ce0cde38081c5d,30.425956,-95.044978,0,Low Risk
+Anna,38052002992326,2019-04-14 12:39:06,"Rippin, Kub and Mann",misc_net,8.9,3522 Park Wells Suite 528,Cleveland,TX,77327,401e2346fa55ab696f479f7d3b4345be,31.092251,-95.989215,0,Low Risk
+Anna,38052002992326,2019-04-14 12:45:39,Conroy Ltd,shopping_pos,6.78,3522 Park Wells Suite 528,Cleveland,TX,77327,ebfe6c3c5e1620a7d84d2ff27c2441bb,30.497649,-95.394297,0,Low Risk
+Anna,38052002992326,2019-04-14 12:57:59,Waelchi Inc,kids_pets,42.97,3522 Park Wells Suite 528,Cleveland,TX,77327,9e454938bcf5f8d7e495de528c026f91,29.767427,-95.371263,0,Low Risk
+Anna,38052002992326,2019-04-14 16:02:52,Harris Group,food_dining,6.1,3522 Park Wells Suite 528,Cleveland,TX,77327,23aa4e317de2d7ab11963ff0c2ca4d9e,31.27311,-94.646138,0,Low Risk
+Anna,38052002992326,2019-04-14 18:21:29,Kuhic LLC,shopping_net,595.5,3522 Park Wells Suite 528,Cleveland,TX,77327,e853e638b3132adcdda9179742f0b2f0,29.705956,-94.579867,0,Low Risk
+Anna,38052002992326,2019-04-14 19:36:06,Macejkovic-Lesch,shopping_pos,1.05,3522 Park Wells Suite 528,Cleveland,TX,77327,a23691c63182c3f3c2271bf5a54ac2b0,29.641825,-94.640935,0,Low Risk
+Anna,38052002992326,2019-04-14 20:08:47,"Runte, Green and Emard",health_fitness,143.71,3522 Park Wells Suite 528,Cleveland,TX,77327,57252a12a738b1d23e25751f24350fd0,30.7656,-94.338464,0,Low Risk
+Anna,38052002992326,2019-04-14 22:45:18,Torphy-Kertzmann,health_fitness,11.32,3522 Park Wells Suite 528,Cleveland,TX,77327,7899058e901b51764e278af68b80f32f,30.665249,-95.977516,0,Low Risk
+Anna,38052002992326,2019-04-14 23:33:32,"Yost, Block and Koepp",misc_pos,140.67,3522 Park Wells Suite 528,Cleveland,TX,77327,c77200e1d8c40b54ba338b0bd7b9c345,29.806653000000004,-94.493011,0,High Risk
+Anna,38052002992326,2019-04-14 23:59:52,Leannon-Nikolaus,travel,4.18,3522 Park Wells Suite 528,Cleveland,TX,77327,b52c69de9209d55f994807bf0b4ff994,30.734240000000003,-95.526406,0,Low Risk
+Anna,38052002992326,2019-04-15 14:04:20,Fahey Inc,kids_pets,2.3,3522 Park Wells Suite 528,Cleveland,TX,77327,30ea424390efb4c7044c52bffd3c95f7,29.588057,-94.831906,0,Low Risk
+Anna,38052002992326,2019-04-15 14:37:54,Champlin and Sons,home,109.48,3522 Park Wells Suite 528,Cleveland,TX,77327,5d3b1c30fa39c399a405cf4ada171e86,30.645565,-94.390329,0,Low Risk
+Anna,38052002992326,2019-04-15 21:15:19,"Hills, Hegmann and Schaefer",health_fitness,6.46,3522 Park Wells Suite 528,Cleveland,TX,77327,66e46dd50661c4fa99e70177a2ddcaa9,30.389842,-94.859516,0,Low Risk
+Anna,38052002992326,2019-04-16 15:44:15,"Runte, Green and Emard",health_fitness,23.25,3522 Park Wells Suite 528,Cleveland,TX,77327,acd062914ab0a8cc8102e23c034ebf07,30.796521,-94.508058,0,Low Risk
+Anna,38052002992326,2019-04-16 20:21:04,Labadie LLC,personal_care,39.35,3522 Park Wells Suite 528,Cleveland,TX,77327,4bde68bc723af3820360495d1fb6db83,30.083658000000003,-94.53795,0,Low Risk
+Anna,38052002992326,2019-04-17 15:19:57,Langworth LLC,personal_care,13.83,3522 Park Wells Suite 528,Cleveland,TX,77327,bb45357d4b2f524315ca306434c45664,29.674338,-95.035262,0,Low Risk
+Anna,38052002992326,2019-04-17 15:45:56,Barton LLC,kids_pets,48.02,3522 Park Wells Suite 528,Cleveland,TX,77327,c48eeb52a36a453d499ea03dd96242be,30.618937,-95.910924,0,Low Risk
+Anna,38052002992326,2019-04-17 23:35:10,"Nicolas, Hills and McGlynn",entertainment,2.29,3522 Park Wells Suite 528,Cleveland,TX,77327,5fc28511945c2970bd6bf17f0433b44a,31.149381,-94.390957,0,Low Risk
+Anna,38052002992326,2019-04-18 03:51:01,Schmitt Inc,gas_transport,97.38,3522 Park Wells Suite 528,Cleveland,TX,77327,67eb4215b5776a8752ab58dd34212934,29.662942,-94.400618,0,High Risk
+Anna,38052002992326,2019-04-19 09:35:53,"Robel, Cummerata and Prosacco",gas_transport,60.02,3522 Park Wells Suite 528,Cleveland,TX,77327,3ded671a8f7095f770746318b7f8fea2,30.602253,-95.718911,0,High Risk
+Anna,38052002992326,2019-04-19 13:28:04,Torphy-Goyette,shopping_pos,8.18,3522 Park Wells Suite 528,Cleveland,TX,77327,77d3b6f814c6f0507ed8406973b4f23b,30.507361,-94.543975,0,Low Risk
+Anna,38052002992326,2019-04-19 16:41:10,"Boehm, Predovic and Reinger",misc_pos,24.76,3522 Park Wells Suite 528,Cleveland,TX,77327,616b83d076616de5ca402e51e7c4a43b,30.153505,-94.174416,0,High Risk
+Anna,38052002992326,2019-04-19 17:12:09,"Mueller, Gerhold and Mueller",health_fitness,34.26,3522 Park Wells Suite 528,Cleveland,TX,77327,f5bb750d13ea325cce8bac8886491e33,30.534098,-95.543514,0,Low Risk
+Anna,38052002992326,2019-04-19 22:27:53,Kunze Inc,grocery_pos,82.78,3522 Park Wells Suite 528,Cleveland,TX,77327,7e28f4e8b1f96d47df66ec2b0c617822,29.942575,-95.702223,0,Low Risk
+Anna,38052002992326,2019-04-19 23:00:04,"Reichert, Rowe and Mraz",shopping_net,2.91,3522 Park Wells Suite 528,Cleveland,TX,77327,75fb294917ed526289ce0948cda3540d,30.848638,-95.723465,0,Low Risk
+Anna,38052002992326,2019-04-20 12:19:46,Price Inc,shopping_net,33.36,3522 Park Wells Suite 528,Cleveland,TX,77327,8173803771c769dbcb0de81ddd46ba81,30.981834000000003,-94.660259,0,Low Risk
+Anna,38052002992326,2019-04-20 17:23:12,Padberg-Rogahn,entertainment,6.8,3522 Park Wells Suite 528,Cleveland,TX,77327,72077a75ad94c42ab8616018f3419c86,31.122429,-95.812933,0,Low Risk
+Anna,38052002992326,2019-04-20 18:00:46,Morissette-Schaefer,personal_care,1.86,3522 Park Wells Suite 528,Cleveland,TX,77327,d77a2ee8daa04969f1fdc67b4cf9b330,30.76193,-95.542042,0,Low Risk
+Anna,38052002992326,2019-04-20 19:46:08,Kerluke-Abshire,shopping_net,2198.82,3522 Park Wells Suite 528,Cleveland,TX,77327,49e2d96b6db21bfc4e02c14d46201f70,30.297604,-94.146773,0,Low Risk
+Anna,38052002992326,2019-04-20 20:33:12,Thiel-Thiel,entertainment,164.48,3522 Park Wells Suite 528,Cleveland,TX,77327,c98c729705b0aae66c6e89c30357535c,30.64071,-94.820332,0,Low Risk
+Anna,38052002992326,2019-04-20 20:47:10,Howe Ltd,misc_pos,31.41,3522 Park Wells Suite 528,Cleveland,TX,77327,5830034b715a173faf39b769a1f68fe0,30.895524,-95.605792,0,High Risk
+Anna,38052002992326,2019-04-21 10:18:08,"Lind, Huel and McClure",gas_transport,72.17,3522 Park Wells Suite 528,Cleveland,TX,77327,4312907318eafd63d546350f6dbe3086,30.242066,-95.298144,0,High Risk
+Anna,38052002992326,2019-04-21 14:50:27,Stoltenberg-Beatty,shopping_pos,4.11,3522 Park Wells Suite 528,Cleveland,TX,77327,bdeadb59b2bce2cec04b9f88ca0ca116,29.432382,-95.638528,0,Low Risk
+Anna,38052002992326,2019-04-21 19:30:10,Spencer-Runolfsson,misc_pos,6.24,3522 Park Wells Suite 528,Cleveland,TX,77327,55ffa4fd96a975e4e6c7eda8652f3390,29.664862,-95.241933,0,High Risk
+Anna,38052002992326,2019-04-21 20:05:49,"Haley, Batz and Auer",health_fitness,14.82,3522 Park Wells Suite 528,Cleveland,TX,77327,2c3f7f7337f2b4f8924b37fbf1c56b03,30.046602000000004,-94.860259,0,Low Risk
+Anna,38052002992326,2019-04-21 21:33:15,"Ruecker, Beer and Collier",shopping_net,2.19,3522 Park Wells Suite 528,Cleveland,TX,77327,9f8d81be250c8d27baaf347836531d35,30.020251,-94.852869,0,Low Risk
+Anna,38052002992326,2019-04-21 23:37:00,"Wiza, Schaden and Stark",misc_pos,4.09,3522 Park Wells Suite 528,Cleveland,TX,77327,617cdb265ebc8d32acea5a4ef18c7749,30.804325,-94.553364,0,High Risk
+Anna,38052002992326,2019-04-22 04:46:19,"Kutch, Hermiston and Farrell",gas_transport,42.32,3522 Park Wells Suite 528,Cleveland,TX,77327,f5fa8a7df21318d5f09c70eb3a1eb86d,29.768607,-95.485335,0,High Risk
+Anna,38052002992326,2019-04-22 12:08:34,Eichmann-Kilback,home,95.13,3522 Park Wells Suite 528,Cleveland,TX,77327,d0b49a396b027c32772882229721b3af,29.625556,-95.17356,0,Low Risk
+Anna,38052002992326,2019-04-22 14:17:51,Treutel-King,travel,1.65,3522 Park Wells Suite 528,Cleveland,TX,77327,2c19ace58edb5449e8b1eb8090d5f41e,29.641319,-94.467133,0,Low Risk
+Anna,38052002992326,2019-04-22 17:34:09,"Kutch, Steuber and Gerhold",food_dining,27.12,3522 Park Wells Suite 528,Cleveland,TX,77327,dfeb6c18eb31660de9008f2bd7c893f4,30.940041,-94.234351,0,Low Risk
+Anna,38052002992326,2019-04-22 18:53:27,Haag-Blanda,food_dining,3.31,3522 Park Wells Suite 528,Cleveland,TX,77327,9b72e198acaf796b7a3b02922f6e65ea,29.748690000000003,-94.717456,0,Low Risk
+Anna,38052002992326,2019-04-22 22:30:36,Reynolds-Schinner,misc_pos,9.95,3522 Park Wells Suite 528,Cleveland,TX,77327,fc741cd9fa689a2e685457fab4467593,31.123694,-94.158616,0,High Risk
+Anna,38052002992326,2019-04-23 23:04:36,"Feil, Hilpert and Koss",food_dining,93.99,3522 Park Wells Suite 528,Cleveland,TX,77327,5ce6a1c1f04861c5de2207f8264884d4,29.4791,-94.544104,0,Low Risk
+Anna,38052002992326,2019-04-23 23:59:22,"Streich, Rolfson and Wilderman",kids_pets,5.67,3522 Park Wells Suite 528,Cleveland,TX,77327,c7c600dbacadd5bf6cc1c26524517738,29.99958,-94.639083,0,Low Risk
+Anna,38052002992326,2019-04-24 00:39:57,Harber Inc,gas_transport,78.52,3522 Park Wells Suite 528,Cleveland,TX,77327,790babca31900ff95540c1d1d6908d81,29.659673,-95.759169,0,High Risk
+Anna,38052002992326,2019-04-24 04:54:25,Bartoletti-Wunsch,gas_transport,80.93,3522 Park Wells Suite 528,Cleveland,TX,77327,cf339b34447ae5be14d5b546ab54eea9,30.281787,-95.021861,0,High Risk
+Anna,38052002992326,2019-04-24 14:47:41,"Brown, Homenick and Lesch",health_fitness,62.28,3522 Park Wells Suite 528,Cleveland,TX,77327,2d299eb6edb5f487f491b474d0578c7d,29.400376,-95.119366,0,Low Risk
+Anna,38052002992326,2019-04-24 15:43:19,Kuhn LLC,shopping_pos,8.69,3522 Park Wells Suite 528,Cleveland,TX,77327,4b8cbddbb62b80c2632e268331c3f4a6,29.365743,-94.494101,0,Low Risk
+Anna,38052002992326,2019-04-25 15:07:34,"Schroeder, Hauck and Treutel",entertainment,13.19,3522 Park Wells Suite 528,Cleveland,TX,77327,47b98ef96f4434505117f6756cc03c8c,29.360389,-95.413565,0,Low Risk
+Anna,38052002992326,2019-04-25 23:25:37,Friesen-Ortiz,personal_care,39.13,3522 Park Wells Suite 528,Cleveland,TX,77327,c46b858b09ca2e462087478ea02cec77,30.592831,-94.836942,0,Low Risk
+Anna,38052002992326,2019-04-26 07:27:21,Smitham-Boehm,grocery_net,31.71,3522 Park Wells Suite 528,Cleveland,TX,77327,917cf0517af7b128b8f3aa179e87e46d,30.007349,-94.19082,0,Low Risk
+Anna,38052002992326,2019-04-26 10:27:55,Berge LLC,gas_transport,42.05,3522 Park Wells Suite 528,Cleveland,TX,77327,89e09e2f9859408df514156b5979c7aa,30.725472,-95.235104,0,High Risk
+Anna,38052002992326,2019-04-26 15:07:08,Heathcote LLC,shopping_net,4.28,3522 Park Wells Suite 528,Cleveland,TX,77327,c35e828684cbbb7fefefa7ea20d82a2c,30.831972,-94.992326,0,Low Risk
+Anna,38052002992326,2019-04-26 17:54:53,"Mueller, Gerhold and Mueller",health_fitness,63.66,3522 Park Wells Suite 528,Cleveland,TX,77327,1aab71f6d6563d158881e4c6e40e1fa6,29.846234000000003,-94.979368,0,Low Risk
+Anna,38052002992326,2019-04-27 07:34:33,Friesen-D'Amore,gas_transport,47.35,3522 Park Wells Suite 528,Cleveland,TX,77327,7aafc93bca572983f4b9091c5dfb7526,29.748332,-95.646094,0,High Risk
+Anna,38052002992326,2019-04-27 08:12:10,Kuvalis Ltd,gas_transport,58.51,3522 Park Wells Suite 528,Cleveland,TX,77327,63f2cac1b56fb1e62c748f2b60323966,30.549745,-95.063533,0,High Risk
+Anna,38052002992326,2019-04-27 08:30:00,Spinka Inc,grocery_net,77.43,3522 Park Wells Suite 528,Cleveland,TX,77327,e59c11bcf7dd910ce83eae34d294fc3e,30.693755,-94.840799,0,Low Risk
+Anna,38052002992326,2019-04-27 12:07:13,"Nienow, Barrows and Romaguera",personal_care,15.19,3522 Park Wells Suite 528,Cleveland,TX,77327,cbddfbe01c3ca31cdef2ca84d3f81c49,29.665042,-94.568422,0,Low Risk
+Anna,38052002992326,2019-04-27 13:21:11,Weber and Sons,food_dining,136.37,3522 Park Wells Suite 528,Cleveland,TX,77327,534a37e51e3fed5ce223ba5bd3d1e485,31.187301,-95.662371,0,Low Risk
+Anna,38052002992326,2019-04-27 16:45:16,"Nienow, Ankunding and Collier",misc_pos,1.6,3522 Park Wells Suite 528,Cleveland,TX,77327,f1a5f5d344cb0a7b3a0be8089e7de7fe,31.257795,-94.681571,0,High Risk
+Anna,38052002992326,2019-04-28 10:50:41,"Olson, Becker and Koch",gas_transport,71.58,3522 Park Wells Suite 528,Cleveland,TX,77327,730dddca619be7ab6bdd41d4f9d6a1b8,29.828114000000003,-94.260554,0,High Risk
+Anna,38052002992326,2019-04-28 14:18:14,"Windler, Goodwin and Kovacek",home,99.9,3522 Park Wells Suite 528,Cleveland,TX,77327,78055b7816ea42a2b4606b898939994d,30.412952,-95.48935,0,Low Risk
+Anna,38052002992326,2019-04-28 18:21:28,Medhurst PLC,shopping_net,635.82,3522 Park Wells Suite 528,Cleveland,TX,77327,0389ab97739feb0ccb3e205638100947,29.972335,-94.282838,0,Low Risk
+Anna,38052002992326,2019-04-28 18:32:50,Bernier and Sons,kids_pets,41.72,3522 Park Wells Suite 528,Cleveland,TX,77327,aaffa5bf065c6a3d902aa05d9b9025aa,30.464042,-95.072984,0,Low Risk
+Anna,38052002992326,2019-04-28 18:56:30,Brown-Greenholt,entertainment,117.38,3522 Park Wells Suite 528,Cleveland,TX,77327,779c495db403b2d2feb2b964b78d494a,30.537145,-94.864227,0,Low Risk
+Anna,38052002992326,2019-04-28 23:21:01,Kris-Weimann,misc_net,28.85,3522 Park Wells Suite 528,Cleveland,TX,77327,2262e54cab1507f2aec243cf34ef5f96,31.249807,-94.486085,0,Low Risk
+Anna,38052002992326,2019-04-29 08:20:45,Bailey-Morar,grocery_pos,38.35,3522 Park Wells Suite 528,Cleveland,TX,77327,ec9600c38d24b20813451eb6ba13835e,30.103706,-94.126693,0,Low Risk
+Anna,38052002992326,2019-04-29 10:34:10,Kutch LLC,gas_transport,55.79,3522 Park Wells Suite 528,Cleveland,TX,77327,de5bef38329add550d5e0304c33505ab,31.296182,-95.479394,0,High Risk
+Anna,38052002992326,2019-04-29 15:41:16,Kirlin and Sons,personal_care,63.37,3522 Park Wells Suite 528,Cleveland,TX,77327,d62f3c3a927b2a72692150ce43a9c26c,30.367943,-95.600439,0,Low Risk
+Anna,38052002992326,2019-04-29 21:22:45,"Cremin, Hamill and Reichel",misc_pos,7.02,3522 Park Wells Suite 528,Cleveland,TX,77327,f39f7c94a02182dc934246aea3931994,31.025325,-94.800737,0,High Risk
+Anna,38052002992326,2019-04-30 00:59:26,Ledner-Pfannerstill,gas_transport,59.67,3522 Park Wells Suite 528,Cleveland,TX,77327,b56f2762bc37544b86ffc78bcb497f79,30.570996,-94.352902,0,High Risk
+Anna,38052002992326,2019-04-30 15:07:39,Botsford Ltd,shopping_pos,6.39,3522 Park Wells Suite 528,Cleveland,TX,77327,3b0926d4f4f85462cd33cf9ea5ba2bd9,30.843120000000003,-95.578637,0,Low Risk
+Anna,38052002992326,2019-04-30 15:24:22,"Stanton, Jakubowski and Baumbach",shopping_net,10.03,3522 Park Wells Suite 528,Cleveland,TX,77327,45480e737873e85a7aa2ba47556e7f96,30.383245,-94.099966,0,Low Risk
+Anna,38052002992326,2019-04-30 16:42:23,Grimes LLC,entertainment,104.8,3522 Park Wells Suite 528,Cleveland,TX,77327,999f4cdbf3928783d1a61279c2f451dc,29.47013,-94.864718,0,Low Risk
+Anna,38052002992326,2019-05-01 01:38:15,O'Keefe-Hudson,grocery_pos,41.85,3522 Park Wells Suite 528,Cleveland,TX,77327,cfb9044b570682e3a139513d886c85af,31.24078,-94.201071,0,Low Risk
+Anna,38052002992326,2019-05-01 03:42:42,Ledner-Pfannerstill,gas_transport,74.44,3522 Park Wells Suite 528,Cleveland,TX,77327,f93402cf93389bb47d53776810b5514d,30.733844,-95.254367,0,High Risk
+Anna,38052002992326,2019-05-02 05:11:28,"Connelly, Reichert and Fritsch",gas_transport,100.74,3522 Park Wells Suite 528,Cleveland,TX,77327,4834be50687ca731f3c79966f6bbbf28,31.195528000000003,-95.946546,0,High Risk
+Anna,38052002992326,2019-05-02 07:33:52,"Raynor, Reinger and Hagenes",gas_transport,62.72,3522 Park Wells Suite 528,Cleveland,TX,77327,c58f4a1d327b46ffbd64960b1576af81,30.567448,-95.640158,0,High Risk
+Anna,38052002992326,2019-05-02 13:04:36,"Romaguera, Wehner and Tromp",kids_pets,7.5,3522 Park Wells Suite 528,Cleveland,TX,77327,cc8eb8e88f654d1b10e89a789fcb5a4c,31.121603000000004,-94.46059,0,Low Risk
+Anna,38052002992326,2019-05-02 18:57:52,Lynch Ltd,shopping_pos,4.68,3522 Park Wells Suite 528,Cleveland,TX,77327,24341c1db31b14654d56c7606cc99b4c,29.698915000000003,-95.844316,0,Low Risk
+Anna,38052002992326,2019-05-02 20:42:16,"Schaefer, Fay and Hilll",entertainment,18.4,3522 Park Wells Suite 528,Cleveland,TX,77327,35d97d61b65264b043315641dc0b3349,29.840241,-94.84354,0,Low Risk
+Anna,38052002992326,2019-05-02 21:27:49,Volkman PLC,food_dining,65.72,3522 Park Wells Suite 528,Cleveland,TX,77327,55165e3e1496ef59815f414d3d702aca,30.712516,-95.22146,0,Low Risk
+Anna,38052002992326,2019-05-02 21:53:09,Flatley-Durgan,misc_net,6.88,3522 Park Wells Suite 528,Cleveland,TX,77327,6d2a7428907a0728a7278314cd4116b1,30.226465,-95.594775,0,Low Risk
+Anna,38052002992326,2019-05-02 22:41:13,"McDermott, Osinski and Morar",home,3.34,3522 Park Wells Suite 528,Cleveland,TX,77327,8d410ac3b50ab64c0d2beca42cef6ee4,30.075392,-94.792118,0,Low Risk
+Anna,38052002992326,2019-05-03 02:51:22,Bins-Rice,gas_transport,52.41,3522 Park Wells Suite 528,Cleveland,TX,77327,a173167663b35e114dd46c847ad7772f,30.910613,-95.94603,0,High Risk
+Anna,38052002992326,2019-05-03 13:17:18,Ratke and Sons,health_fitness,121.03,3522 Park Wells Suite 528,Cleveland,TX,77327,40b0f8f18f10cf73b743727f4734c9ce,30.558517,-95.126025,0,Low Risk
+Anna,38052002992326,2019-05-03 17:28:49,"Hayes, Marquardt and Dibbert",misc_net,33.62,3522 Park Wells Suite 528,Cleveland,TX,77327,98e9abfe4ca39edca5ad39995f075437,31.13076,-95.795685,0,Low Risk
+Anna,38052002992326,2019-05-03 17:30:04,Padberg-Rogahn,entertainment,27.37,3522 Park Wells Suite 528,Cleveland,TX,77327,76004e1660b74dc00f83dc3ffd63fa41,29.414877,-95.930313,0,Low Risk
+Anna,38052002992326,2019-05-03 20:41:31,"Tillman, Fritsch and Schmitt",misc_net,822.15,3522 Park Wells Suite 528,Cleveland,TX,77327,b6b8642f0ad87673e8133eaca3029be3,31.133727,-94.634943,0,Low Risk
+Anna,38052002992326,2019-05-04 02:51:20,Mraz-Herzog,gas_transport,71.68,3522 Park Wells Suite 528,Cleveland,TX,77327,a4b1dea48735cd1ed85790fe1272c0a6,30.896519,-95.030725,0,High Risk
+Anna,38052002992326,2019-05-04 13:12:22,"Hills, Hegmann and Schaefer",health_fitness,138.77,3522 Park Wells Suite 528,Cleveland,TX,77327,256e6111659fd9ba092d7be3d0f22922,30.969683000000003,-95.553772,0,Low Risk
+Anna,38052002992326,2019-05-04 14:40:43,Jast and Sons,food_dining,9.06,3522 Park Wells Suite 528,Cleveland,TX,77327,88073a745d5640f0ebb0222ccde026e9,30.460774,-95.377788,0,Low Risk
+Anna,38052002992326,2019-05-04 14:52:16,Auer LLC,personal_care,3.77,3522 Park Wells Suite 528,Cleveland,TX,77327,0c653cfcf260d6b175689eda5dfe6b3f,29.883148,-95.090055,0,Low Risk
+Anna,38052002992326,2019-05-05 12:34:14,"Herman, Treutel and Dickens",misc_net,4.33,3522 Park Wells Suite 528,Cleveland,TX,77327,bb145f4079acee2319ab76d0d78b7241,30.685293,-94.724562,0,Low Risk
+Anna,38052002992326,2019-05-05 14:51:26,"Nitzsche, Kessler and Wolff",shopping_pos,1.68,3522 Park Wells Suite 528,Cleveland,TX,77327,1bbc928521f0e5bcd85ab326fada9c38,29.628985,-95.902718,0,Low Risk
+Anna,38052002992326,2019-05-05 14:56:23,Bins-Tillman,entertainment,25.44,3522 Park Wells Suite 528,Cleveland,TX,77327,0667158e4e006dd669a0fc94499afb43,30.263751,-94.076522,0,Low Risk
+Anna,38052002992326,2019-05-05 15:18:49,Gaylord-Powlowski,home,62.42,3522 Park Wells Suite 528,Cleveland,TX,77327,60b0af9071af37aa784168a77572da44,29.852528000000003,-95.748831,0,Low Risk
+Anna,38052002992326,2019-05-05 19:39:23,"Rohan, White and Aufderhar",misc_net,4.25,3522 Park Wells Suite 528,Cleveland,TX,77327,6790616d80371b1b6f5ab1fa6437c54b,31.046247,-94.998674,0,Low Risk
+Anna,38052002992326,2019-05-05 19:51:04,Bogisich-Homenick,misc_net,10.93,3522 Park Wells Suite 528,Cleveland,TX,77327,68b16f6aa41e75261f8539e7812f4171,30.449976,-94.427319,0,Low Risk
+Anna,38052002992326,2019-05-05 22:51:14,Fahey Inc,kids_pets,95.77,3522 Park Wells Suite 528,Cleveland,TX,77327,a87f7218a921f2cc199bcc64985a84ab,30.663783,-94.918237,0,Low Risk
+Anna,38052002992326,2019-05-06 01:55:41,Rodriguez Group,gas_transport,75.31,3522 Park Wells Suite 528,Cleveland,TX,77327,7fe80692c981919cefbd4402f56d5bb7,31.116575,-95.464615,0,High Risk
+Anna,38052002992326,2019-05-06 03:06:15,"Raynor, Reinger and Hagenes",gas_transport,65.57,3522 Park Wells Suite 528,Cleveland,TX,77327,107cc34ba17f21d9227cdaafecf6a8f5,29.470221,-95.187359,0,High Risk
+Anna,38052002992326,2019-05-06 12:44:31,Kris-Padberg,shopping_pos,3.03,3522 Park Wells Suite 528,Cleveland,TX,77327,2929a217f27613b410a57d7530c9ba60,31.267899,-95.982976,0,Low Risk
+Anna,38052002992326,2019-05-06 15:21:52,Kihn-Schuster,food_dining,6.8,3522 Park Wells Suite 528,Cleveland,TX,77327,b06ac98f1464f1af52a4ac716bf075a4,29.5155,-94.526568,0,Low Risk
+Anna,38052002992326,2019-05-06 19:21:51,"Kling, Howe and Schneider",home,5.12,3522 Park Wells Suite 528,Cleveland,TX,77327,6e1448b5fabe823c67ba7a3cc35108a0,29.623492,-94.736599,0,Low Risk
+Anna,38052002992326,2019-05-06 21:15:19,"Goldner, Kovacek and Abbott",grocery_pos,54.71,3522 Park Wells Suite 528,Cleveland,TX,77327,d92c1de8eef4a60c75fbc7cf3f35bb32,30.169442,-94.172228,0,Low Risk
+Anna,38052002992326,2019-05-06 21:25:58,"Klocko, Runolfsdottir and Breitenberg",health_fitness,114.15,3522 Park Wells Suite 528,Cleveland,TX,77327,32c3728ade75527df5fd66cefc63c1cf,30.909882,-95.048758,0,Low Risk
+Anna,38052002992326,2019-05-07 18:14:37,"Yost, Schamberger and Windler",kids_pets,94.82,3522 Park Wells Suite 528,Cleveland,TX,77327,30f63e955c2b7bd11f0a526f8f704ad9,30.443364000000003,-95.823002,0,Low Risk
+Anna,38052002992326,2019-05-07 23:18:54,Waelchi Inc,kids_pets,129.2,3522 Park Wells Suite 528,Cleveland,TX,77327,37ddfec39881a1e152ced6fdbe3b6cd5,31.082556,-95.019902,0,Low Risk
+Anna,38052002992326,2019-05-08 01:29:18,Luettgen PLC,gas_transport,57.64,3522 Park Wells Suite 528,Cleveland,TX,77327,37a0dec9ae8344d9b7691ec21a791808,31.131759,-95.980596,0,High Risk
+Anna,38052002992326,2019-05-08 16:12:36,"Zboncak, Rowe and Murazik",shopping_net,3.14,3522 Park Wells Suite 528,Cleveland,TX,77327,4ac7cc1f83ba9217f587e2d8838b28d5,30.96738,-94.312318,0,Low Risk
+Anna,38052002992326,2019-05-08 21:06:36,Mohr-Bayer,shopping_net,3.8,3522 Park Wells Suite 528,Cleveland,TX,77327,58913367f6fb18448587c0b68a54e387,30.511206,-95.437938,0,Low Risk
+Anna,38052002992326,2019-05-09 11:12:25,Kling Inc,gas_transport,56.63,3522 Park Wells Suite 528,Cleveland,TX,77327,d294d250787663ad9ff802f5066c2853,30.874282,-95.272731,0,High Risk
+Anna,38052002992326,2019-05-09 23:22:08,"Nienow, Ankunding and Collier",misc_pos,9.16,3522 Park Wells Suite 528,Cleveland,TX,77327,0f60edacf8b282beb6c83ccfd2846669,31.102017,-94.243856,0,High Risk
+Anna,38052002992326,2019-05-10 03:45:13,Kutch LLC,gas_transport,63.94,3522 Park Wells Suite 528,Cleveland,TX,77327,5e117bf0c73670bedfcccfb979c7b39c,31.143142,-95.979094,0,High Risk
+Anna,38052002992326,2019-05-10 09:58:14,Huels-Hahn,gas_transport,41.19,3522 Park Wells Suite 528,Cleveland,TX,77327,44d4a73f60c83d0788784c67795b4e48,30.061356,-94.678869,0,High Risk
+Anna,38052002992326,2019-05-10 12:39:25,White and Sons,home,17.25,3522 Park Wells Suite 528,Cleveland,TX,77327,b46fca13cf6abd59c48eaa460ae0f1ce,30.618045,-94.484032,0,Low Risk
+Anna,38052002992326,2019-05-10 12:58:04,"Turner, Ruecker and Parisian",misc_pos,9.96,3522 Park Wells Suite 528,Cleveland,TX,77327,6a7146de502628aac3ab9f06050f9062,31.237694,-94.47788,0,High Risk
+Anna,38052002992326,2019-05-10 13:24:55,Wuckert-Goldner,home,21.97,3522 Park Wells Suite 528,Cleveland,TX,77327,686867f448f1b1bda51233cacc830643,30.261382,-94.483933,0,Low Risk
+Anna,38052002992326,2019-05-10 15:04:34,Feil-Morar,health_fitness,98.22,3522 Park Wells Suite 528,Cleveland,TX,77327,e9803222ef8466cf8852b09af66e7620,30.117891,-95.476649,0,Low Risk
+Anna,38052002992326,2019-05-10 17:45:38,Pouros-Conroy,shopping_pos,7.52,3522 Park Wells Suite 528,Cleveland,TX,77327,653adeb92158b0f12609b704919e4293,30.910903,-95.688436,0,Low Risk
+Anna,38052002992326,2019-05-10 22:23:21,"Armstrong, Walter and Gottlieb",food_dining,7.15,3522 Park Wells Suite 528,Cleveland,TX,77327,befe7998a1821a54d7588f9d5b497f8f,31.155914000000003,-95.661823,0,Low Risk
+Anna,38052002992326,2019-05-10 23:15:33,Klein Group,entertainment,79.38,3522 Park Wells Suite 528,Cleveland,TX,77327,2ce8adcde50b8bf8e361ecc60eca1f75,30.008540000000004,-94.06754,0,Low Risk
+Anna,38052002992326,2019-05-11 12:24:56,"Denesik, Powlowski and Pouros",home,21.13,3522 Park Wells Suite 528,Cleveland,TX,77327,9c222437bc0add1e8c63b5f32a19ac6f,29.406087,-95.272357,0,Low Risk
+Anna,38052002992326,2019-05-11 14:19:48,Haag-Blanda,food_dining,1.83,3522 Park Wells Suite 528,Cleveland,TX,77327,db85a796b2780aea0e3eb850c9c61864,30.460036,-94.151673,0,Low Risk
+Anna,38052002992326,2019-05-11 16:13:07,Stamm-Witting,shopping_net,1.17,3522 Park Wells Suite 528,Cleveland,TX,77327,2f17a4ce0af9b136fc6ca02184ab4f2c,30.210469,-94.694615,0,Low Risk
+Anna,38052002992326,2019-05-11 16:17:09,Daugherty-Thompson,food_dining,10.35,3522 Park Wells Suite 528,Cleveland,TX,77327,538c17ecd887b19a4abcce2a82521dbf,30.223828,-94.795857,0,Low Risk
+Anna,38052002992326,2019-05-11 17:08:45,Zemlak Group,misc_net,3.55,3522 Park Wells Suite 528,Cleveland,TX,77327,80d9a06dd07bc8165befaf5ef412c417,30.487997,-95.429934,0,Low Risk
+Anna,38052002992326,2019-05-11 18:31:45,"Runolfsdottir, Mueller and Hand",entertainment,5.1,3522 Park Wells Suite 528,Cleveland,TX,77327,7cf65264c161bc306327913cbfd75508,29.622376000000003,-95.640252,0,Low Risk
+Anna,38052002992326,2019-05-11 18:54:35,Renner Ltd,home,15.85,3522 Park Wells Suite 528,Cleveland,TX,77327,b1323153344afa561047388117830e33,30.747024,-94.207478,0,Low Risk
+Anna,38052002992326,2019-05-12 09:51:47,VonRueden Group,grocery_net,43.21,3522 Park Wells Suite 528,Cleveland,TX,77327,8396032dd53e6f6da17a0ac6bfcca153,29.753583000000003,-95.432834,0,Low Risk
+Anna,38052002992326,2019-05-12 14:25:48,"Effertz, Welch and Schowalter",entertainment,99.56,3522 Park Wells Suite 528,Cleveland,TX,77327,b6d3e330a5342cf2e5bdf24f1e8ca296,29.747175,-95.040088,0,Low Risk
+Anna,38052002992326,2019-05-12 14:31:29,Botsford PLC,home,43.68,3522 Park Wells Suite 528,Cleveland,TX,77327,1a02f4db384a46b9ad390dddd8c4d36b,30.280864,-95.032623,0,Low Risk
+Anna,38052002992326,2019-05-12 16:02:54,Klein Group,entertainment,66.0,3522 Park Wells Suite 528,Cleveland,TX,77327,9762bf37cee596c3345d021fb80fc253,31.203053000000004,-94.92308,0,Low Risk
+Anna,38052002992326,2019-05-12 16:56:27,Prosacco LLC,personal_care,29.06,3522 Park Wells Suite 528,Cleveland,TX,77327,31b356982897fcdbf43931d841c1e8e4,30.400362,-95.477073,0,Low Risk
+Anna,38052002992326,2019-05-12 21:24:00,Boyer PLC,shopping_net,6.81,3522 Park Wells Suite 528,Cleveland,TX,77327,41627da87e563fdafab018f22d6f9a52,30.975755,-94.173298,0,Low Risk
+Anna,38052002992326,2019-05-12 21:35:21,Kautzer and Sons,personal_care,1.36,3522 Park Wells Suite 528,Cleveland,TX,77327,8acb52671cb410ae15ebb197d4b8c8ec,31.079135,-94.491455,0,Low Risk
+Anna,38052002992326,2019-05-12 22:21:13,Gottlieb-Hansen,personal_care,2.21,3522 Park Wells Suite 528,Cleveland,TX,77327,e49addd776e351cf6b46621d59050fe8,30.299053000000004,-95.566995,0,Low Risk
+Anna,38052002992326,2019-05-13 05:08:19,Emmerich-Luettgen,grocery_net,27.98,3522 Park Wells Suite 528,Cleveland,TX,77327,49722d95da9cde05f3855b225e06151e,30.238361,-94.829729,0,Low Risk
+Anna,38052002992326,2019-05-13 06:07:48,Torp-Labadie,gas_transport,71.83,3522 Park Wells Suite 528,Cleveland,TX,77327,99d1a97303df202be3c0cc7421bf70fe,29.804294,-94.498035,0,High Risk
+Anna,38052002992326,2019-05-13 08:02:27,"Raynor, Feest and Miller",gas_transport,93.67,3522 Park Wells Suite 528,Cleveland,TX,77327,89f155c7acc81d552cbd3c64b9dd14ec,29.669809000000004,-95.147027,0,High Risk
+Anna,38052002992326,2019-05-13 09:01:55,"Tromp, Kerluke and Glover",grocery_net,33.71,3522 Park Wells Suite 528,Cleveland,TX,77327,b70ace5cd446d7a3231357c936783b7c,30.784146000000003,-95.477015,0,Low Risk
+Anna,38052002992326,2019-05-13 11:37:18,"Eichmann, Bogan and Rodriguez",gas_transport,81.43,3522 Park Wells Suite 528,Cleveland,TX,77327,305713b02c4820ebb8f04907ed28eba2,30.131374,-94.703964,0,High Risk
+Anna,38052002992326,2019-05-13 14:13:53,Little-Gleichner,travel,7.32,3522 Park Wells Suite 528,Cleveland,TX,77327,ec2c073d2d2cd9915b2b06e2b1a9884c,29.444044,-94.273623,0,Low Risk
+Anna,38052002992326,2019-05-13 15:33:45,Gibson-Deckow,entertainment,8.31,3522 Park Wells Suite 528,Cleveland,TX,77327,31226989167b6b5a9ad17d56152dd8e9,29.730666,-95.605697,0,Low Risk
+Anna,38052002992326,2019-05-13 17:14:32,Friesen Ltd,health_fitness,35.47,3522 Park Wells Suite 528,Cleveland,TX,77327,9c61bbc1fc7b3bc30c72ec9ce6f465cd,30.237474,-95.465806,0,Low Risk
+Anna,38052002992326,2019-05-13 19:31:12,Leannon-Ward,food_dining,9.49,3522 Park Wells Suite 528,Cleveland,TX,77327,125536cab52c437612ac152a5806d474,30.233141,-94.315442,0,Low Risk
+Anna,38052002992326,2019-05-13 21:29:28,"Altenwerth, Cartwright and Koss",shopping_net,3.27,3522 Park Wells Suite 528,Cleveland,TX,77327,42df65d436b14c1014b657d158168be4,29.894816,-94.760873,0,Low Risk
+Anna,38052002992326,2019-05-14 16:53:02,"Hahn, Douglas and Schowalter",travel,1.63,3522 Park Wells Suite 528,Cleveland,TX,77327,56addaa5c18875b40940c598beb3849f,29.613039,-95.126198,0,Low Risk
+Anna,38052002992326,2019-05-14 23:06:20,"Bahringer, Osinski and Block",food_dining,6.08,3522 Park Wells Suite 528,Cleveland,TX,77327,ceefe77ef56ba1c22dea23b082c67958,30.816873,-94.465116,0,Low Risk
+Anna,38052002992326,2019-05-16 05:44:12,Luettgen PLC,gas_transport,60.71,3522 Park Wells Suite 528,Cleveland,TX,77327,816c24bcd491700bcc49ac1e604b8561,29.831441,-94.138567,0,High Risk
+Anna,38052002992326,2019-05-16 07:02:39,Kling-Grant,grocery_net,39.4,3522 Park Wells Suite 528,Cleveland,TX,77327,d1e3fb95d4b1fb3ebb004c4c0a4538fc,30.097886,-94.447218,0,Low Risk
+Anna,38052002992326,2019-05-16 13:00:59,"Towne, Greenholt and Koepp",shopping_net,5.27,3522 Park Wells Suite 528,Cleveland,TX,77327,b20af0ca7dd63735db39701dc870f3a7,30.001354,-94.588925,0,Low Risk
+Anna,38052002992326,2019-05-16 20:55:39,Padberg-Sauer,home,8.1,3522 Park Wells Suite 528,Cleveland,TX,77327,5a4ac3729653baa534721ad4ff7111e2,31.146728000000003,-94.736327,0,Low Risk
+Anna,38052002992326,2019-05-17 05:47:23,Heller-Langosh,gas_transport,54.3,3522 Park Wells Suite 528,Cleveland,TX,77327,53e65da36092020a31f9fb9c2d240055,29.576689,-94.791511,0,High Risk
+Anna,38052002992326,2019-05-17 12:04:48,Dickinson Ltd,personal_care,4.06,3522 Park Wells Suite 528,Cleveland,TX,77327,2456e5dd43a603cd79e31e8661c35e06,30.390175,-94.264652,0,Low Risk
+Anna,38052002992326,2019-05-17 12:36:12,Vandervort-Funk,grocery_pos,59.96,3522 Park Wells Suite 528,Cleveland,TX,77327,af0ab7af40e9c22564e7c5691c1a9080,29.781090000000003,-94.757325,0,Low Risk
+Anna,38052002992326,2019-05-17 15:58:07,Goodwin-Nitzsche,grocery_pos,43.94,3522 Park Wells Suite 528,Cleveland,TX,77327,4fa1f77ae5765e0e7c29da10a9205229,30.704946000000003,-94.062867,0,Low Risk
+Anna,38052002992326,2019-05-17 17:39:39,O'Hara-Wilderman,food_dining,7.3,3522 Park Wells Suite 528,Cleveland,TX,77327,52ab2e902a67bbee86c40cb6b4fe5dd4,29.547986,-94.266247,0,Low Risk
+Anna,38052002992326,2019-05-18 03:18:22,"Morissette, Weber and Wiegand",grocery_net,33.74,3522 Park Wells Suite 528,Cleveland,TX,77327,71ca76d98bd11dad0e808f97fda3e2d6,31.153557,-94.876506,0,Low Risk
+Anna,38052002992326,2019-05-18 08:27:18,Dicki Ltd,grocery_net,34.46,3522 Park Wells Suite 528,Cleveland,TX,77327,af77a9f0c81800f9192042c892c49e45,30.67796,-95.181587,0,Low Risk
+Anna,38052002992326,2019-05-18 12:10:04,"Greenfelder, Bartoletti and Davis",misc_net,6.85,3522 Park Wells Suite 528,Cleveland,TX,77327,c3d4c068f11ce453e3340dc5f4090d14,30.862705,-94.703919,0,Low Risk
+Anna,38052002992326,2019-05-18 15:29:24,"Haley, Jewess and Bechtelar",shopping_pos,1.52,3522 Park Wells Suite 528,Cleveland,TX,77327,b443564b33f61d41a580bfbbf914166e,30.803891,-94.661801,0,Low Risk
+Anna,38052002992326,2019-05-18 16:09:27,Ruecker-Mayert,kids_pets,9.97,3522 Park Wells Suite 528,Cleveland,TX,77327,ca6e3726efb386d2e4e46c0d5dca9678,30.640337,-94.454384,0,Low Risk
+Anna,38052002992326,2019-05-18 16:23:29,Friesen Inc,shopping_pos,4.19,3522 Park Wells Suite 528,Cleveland,TX,77327,f81ba618421290cd7587356b1aeaf2df,29.889986,-95.527764,0,Low Risk
+Anna,38052002992326,2019-05-18 16:33:18,"O'Reilly, Mohr and Purdy",home,80.59,3522 Park Wells Suite 528,Cleveland,TX,77327,ad4e485c8377c547c7ffd50dc9f42584,30.817618,-95.980716,0,Low Risk
+Anna,38052002992326,2019-05-18 17:28:33,"Lehner, Mosciski and King",misc_net,8.11,3522 Park Wells Suite 528,Cleveland,TX,77327,978632ecdc8e7a0f2c9260fe8ff6d085,29.574722,-95.867601,0,Low Risk
+Anna,38052002992326,2019-05-18 19:08:09,"Hauck, Dietrich and Funk",kids_pets,12.9,3522 Park Wells Suite 528,Cleveland,TX,77327,2d1c67e02e3e7aaac374097981e2b5e6,29.498409,-95.440357,0,Low Risk
+Anna,38052002992326,2019-05-18 20:58:42,Hammes-Beatty,kids_pets,23.87,3522 Park Wells Suite 528,Cleveland,TX,77327,cad92a9803c780b7f44d5281423ca8da,29.335158000000003,-94.971451,0,Low Risk
+Anna,38052002992326,2019-05-19 02:09:05,Luettgen PLC,gas_transport,55.76,3522 Park Wells Suite 528,Cleveland,TX,77327,b64b4dd5085da97bf13863dcdfe7218e,30.843077,-94.573235,0,High Risk
+Anna,38052002992326,2019-05-19 12:05:29,Botsford and Sons,home,71.05,3522 Park Wells Suite 528,Cleveland,TX,77327,dab4e8197ee16085f81950e8befec5ac,30.308436,-95.651562,0,Low Risk
+Anna,38052002992326,2019-05-19 17:09:53,"Zemlak, Tillman and Cremin",personal_care,77.21,3522 Park Wells Suite 528,Cleveland,TX,77327,44232adfc6b685d5a9419b51aa4bea95,29.636778000000003,-94.081202,0,Low Risk
+Anna,38052002992326,2019-05-19 20:11:40,Zboncak LLC,food_dining,49.37,3522 Park Wells Suite 528,Cleveland,TX,77327,df90ae99180812fd632e9dd41a46b9d0,29.997328000000003,-94.505869,0,Low Risk
+Anna,38052002992326,2019-05-20 10:40:29,Emard Inc,gas_transport,46.97,3522 Park Wells Suite 528,Cleveland,TX,77327,7eb7f6853e5f723719add9b71ca0ecb8,30.765657,-95.221034,0,High Risk
+Anna,38052002992326,2019-05-20 13:21:36,Kassulke Inc,entertainment,10.98,3522 Park Wells Suite 528,Cleveland,TX,77327,59f145fc66bac073bae6b1e842d2c547,29.660004,-94.157369,0,Low Risk
+Anna,38052002992326,2019-05-20 17:50:24,Shields-Wunsch,health_fitness,3.33,3522 Park Wells Suite 528,Cleveland,TX,77327,5bf34627aa3960eeadd319fed438918f,30.362197,-94.116842,0,Low Risk
+Anna,38052002992326,2019-05-20 19:19:26,Tromp Group,travel,9.38,3522 Park Wells Suite 528,Cleveland,TX,77327,e96013b0ece088d3262fbe235bfdde4b,31.175618,-95.143305,0,Low Risk
+Anna,38052002992326,2019-05-20 19:59:43,"Bahringer, Osinski and Block",food_dining,41.61,3522 Park Wells Suite 528,Cleveland,TX,77327,894d8d01f11fc5093e5c621fd986c1c1,30.744843,-95.556263,0,Low Risk
+Anna,38052002992326,2019-05-20 22:00:50,Schoen Ltd,kids_pets,117.36,3522 Park Wells Suite 528,Cleveland,TX,77327,78c26864ffd8b74c087e70566943f03f,30.250538,-94.889649,0,Low Risk
+Anna,38052002992326,2019-05-21 15:36:08,"Greenfelder, Bartoletti and Davis",misc_net,8.81,3522 Park Wells Suite 528,Cleveland,TX,77327,6149c56d0feacdd90ac1763527fa2f07,31.245893,-94.798469,0,Low Risk
+Anna,38052002992326,2019-05-21 23:59:43,"Ferry, Lynch and Kautzer",misc_net,23.43,3522 Park Wells Suite 528,Cleveland,TX,77327,68978949271b132004ec1a99213ea4c3,31.21768,-94.726577,0,Low Risk
+Anna,38052002992326,2019-05-22 12:31:35,"Bernhard, Grant and Langworth",shopping_pos,2.85,3522 Park Wells Suite 528,Cleveland,TX,77327,66fe204e6d3f206cf548521b3d3a23ad,30.735732,-96.010339,0,Low Risk
+Anna,38052002992326,2019-05-23 13:09:26,Balistreri-Nader,misc_pos,6.44,3522 Park Wells Suite 528,Cleveland,TX,77327,7678a620b525e4407b7210904c330dd3,29.703978000000003,-95.942857,0,High Risk
+Anna,38052002992326,2019-05-23 21:00:38,Zulauf LLC,personal_care,2.38,3522 Park Wells Suite 528,Cleveland,TX,77327,3c1aa775baa621fec3f9c11621ac9923,30.523993,-95.554043,0,Low Risk
+Anna,38052002992326,2019-05-23 22:10:21,"Dare, Fritsch and Zboncak",health_fitness,23.76,3522 Park Wells Suite 528,Cleveland,TX,77327,b97112473ef296342d17898b3b68293f,29.967659,-95.470562,0,Low Risk
+Anna,38052002992326,2019-05-24 12:05:47,Runte-Mohr,food_dining,124.43,3522 Park Wells Suite 528,Cleveland,TX,77327,808118a753ee9bf095e146f24709dab1,30.924299,-94.343358,0,Low Risk
+Anna,38052002992326,2019-05-24 13:33:25,"Yost, Schamberger and Windler",kids_pets,44.89,3522 Park Wells Suite 528,Cleveland,TX,77327,c852a746184628def41595ba60094227,29.905297,-95.353126,0,Low Risk
+Anna,38052002992326,2019-05-24 15:34:57,Schmeler Inc,misc_pos,2.09,3522 Park Wells Suite 528,Cleveland,TX,77327,9ad78d7de22fd22f7f7c770c918eadec,29.422431,-94.204692,0,High Risk
+Anna,38052002992326,2019-05-24 15:37:37,Watsica LLC,personal_care,1.14,3522 Park Wells Suite 528,Cleveland,TX,77327,2cc247f4229d32e855887d059c8975bb,30.034659,-96.019475,0,Low Risk
+Anna,38052002992326,2019-05-24 17:56:52,"Klocko, Runolfsdottir and Breitenberg",health_fitness,46.29,3522 Park Wells Suite 528,Cleveland,TX,77327,a4e6594a744d23543f98d0a64d6aee2e,29.551411,-94.910261,0,Low Risk
+Anna,38052002992326,2019-05-24 23:59:11,Bashirian Group,shopping_net,2.46,3522 Park Wells Suite 528,Cleveland,TX,77327,6a4dd2248165cdcaaf016740cb42deb0,31.144284000000003,-94.349409,0,Low Risk
+Anna,38052002992326,2019-05-25 05:02:02,Friesen-Stamm,gas_transport,58.66,3522 Park Wells Suite 528,Cleveland,TX,77327,ba4d678b7807f0767d42e3e52ce47cbd,31.320463,-95.026725,0,High Risk
+Anna,38052002992326,2019-05-25 12:46:35,Erdman-Schaden,personal_care,26.84,3522 Park Wells Suite 528,Cleveland,TX,77327,66a92cf5bc48bd5f13861bdbcc617b98,30.226335,-95.236787,0,Low Risk
+Anna,38052002992326,2019-05-25 14:05:30,Gislason Group,travel,12.07,3522 Park Wells Suite 528,Cleveland,TX,77327,b4a71493546399545ed7be437cac4f90,29.477752,-95.617584,0,Low Risk
+Anna,38052002992326,2019-05-25 15:26:53,Schuppe-Schuppe,food_dining,8.15,3522 Park Wells Suite 528,Cleveland,TX,77327,c959a4073c7c3bbc650d3435883cd913,29.771287,-94.986498,0,Low Risk
+Anna,38052002992326,2019-05-25 16:58:45,Lemke and Sons,travel,5.91,3522 Park Wells Suite 528,Cleveland,TX,77327,a58c6e931c8f004567a8651a3783f0d5,29.820433,-94.186771,0,Low Risk
+Anna,38052002992326,2019-05-25 17:55:33,Nolan-Williamson,kids_pets,4.76,3522 Park Wells Suite 528,Cleveland,TX,77327,880261224bae1b67ffe47b8555f44e0a,30.34873,-94.526024,0,Low Risk
+Anna,38052002992326,2019-05-25 21:53:17,Rippin-VonRueden,health_fitness,35.79,3522 Park Wells Suite 528,Cleveland,TX,77327,6d779ffb71ab40bc58aa4da4b3ffa45a,30.366643,-95.367282,0,Low Risk
+Anna,38052002992326,2019-05-25 23:44:18,"Stanton, Jakubowski and Baumbach",shopping_net,9.12,3522 Park Wells Suite 528,Cleveland,TX,77327,736b9c7b80e018334565839b8326a205,29.487537,-95.22256,0,Low Risk
+Anna,38052002992326,2019-05-26 16:26:25,"Casper, Hand and Zulauf",grocery_pos,58.66,3522 Park Wells Suite 528,Cleveland,TX,77327,ba306bc71ca477eca693e08261cd3391,31.265639,-95.85102,0,Low Risk
+Anna,38052002992326,2019-05-26 16:27:00,Kassulke PLC,shopping_net,9.69,3522 Park Wells Suite 528,Cleveland,TX,77327,31c3ebc3fb5f9e100abae3d04f1ffb8a,30.561626,-95.940017,0,Low Risk
+Anna,38052002992326,2019-05-26 20:17:33,"Lehner, Reichert and Mills",misc_pos,7.85,3522 Park Wells Suite 528,Cleveland,TX,77327,b35c4aceffee6f83e51e28526a5168e7,31.269695,-94.656876,0,High Risk
+Anna,38052002992326,2019-05-26 23:33:04,"Goyette, Howell and Collier",shopping_pos,3.04,3522 Park Wells Suite 528,Cleveland,TX,77327,a2cc088ff8f4972789ebe16a2b9ed7df,30.407369,-95.872061,0,Low Risk
+Anna,38052002992326,2019-05-26 23:41:39,"Nitzsche, Kessler and Wolff",shopping_pos,5.69,3522 Park Wells Suite 528,Cleveland,TX,77327,9e5746227d74cb7fcf9f4715aed4aee9,29.790061,-94.71949,0,Low Risk
+Anna,38052002992326,2019-05-27 00:44:18,Kutch LLC,gas_transport,66.0,3522 Park Wells Suite 528,Cleveland,TX,77327,79d3a537c81a59c016104c32fa8dd6f6,29.726008,-94.748552,0,High Risk
+Anna,38052002992326,2019-05-27 08:59:35,"Schaefer, McGlynn and Bosco",gas_transport,36.76,3522 Park Wells Suite 528,Cleveland,TX,77327,3e66c9eb1e50baaf2b78d8ec1c3573ea,30.815319,-95.468692,0,High Risk
+Anna,38052002992326,2019-05-27 14:08:03,"McCullough, Hudson and Schuster",food_dining,34.39,3522 Park Wells Suite 528,Cleveland,TX,77327,c82125218178c315fea4ae0a312b8ef5,29.693752000000003,-94.818963,0,Low Risk
+Anna,38052002992326,2019-05-27 15:15:15,Bashirian Group,shopping_net,6.02,3522 Park Wells Suite 528,Cleveland,TX,77327,5c75b4595e716cd17d407b7f94155f41,30.225773,-95.684772,0,Low Risk
+Anna,38052002992326,2019-05-27 16:21:50,Grimes LLC,entertainment,13.98,3522 Park Wells Suite 528,Cleveland,TX,77327,670c83f06fde929b142792d55a199243,31.089454,-95.79132,0,Low Risk
+Anna,38052002992326,2019-05-27 19:57:24,Botsford Ltd,shopping_pos,1.57,3522 Park Wells Suite 528,Cleveland,TX,77327,afa3814c8db06da96bc08dd0bcb637b2,29.59101,-94.781575,0,Low Risk
+Anna,38052002992326,2019-05-27 20:21:49,"McCullough, Hudson and Schuster",food_dining,46.04,3522 Park Wells Suite 528,Cleveland,TX,77327,abcfa2d8fd3e2439aac443c886b78f39,31.19745,-95.489819,0,Low Risk
+Anna,38052002992326,2019-05-27 23:06:08,Cole PLC,grocery_pos,75.29,3522 Park Wells Suite 528,Cleveland,TX,77327,793693c533b205aae578dae6721268f9,30.014705,-95.066782,0,Low Risk
+Anna,38052002992326,2019-05-28 16:12:01,Waelchi Inc,kids_pets,40.12,3522 Park Wells Suite 528,Cleveland,TX,77327,cf65ddc80af82899824cb8ffe624b812,29.515739,-94.826828,0,Low Risk
+Anna,38052002992326,2019-05-28 17:49:43,Wolf Inc,grocery_pos,38.26,3522 Park Wells Suite 528,Cleveland,TX,77327,ddce2bdc11e586d01db470c3b518c975,31.221222,-95.218562,0,Low Risk
+Anna,38052002992326,2019-05-29 16:02:25,"Herman, Treutel and Dickens",misc_net,2.24,3522 Park Wells Suite 528,Cleveland,TX,77327,aec5ff7b577158d477bc15f263331ae7,29.81123,-94.820398,0,Low Risk
+Anna,38052002992326,2019-05-29 18:14:25,McGlynn-Jaskolski,misc_pos,81.36,3522 Park Wells Suite 528,Cleveland,TX,77327,329d3aa70c639c046c9d9913a55bab5f,30.224565,-94.109615,0,High Risk
+Anna,38052002992326,2019-05-29 19:57:31,Waters-Cruickshank,health_fitness,91.33,3522 Park Wells Suite 528,Cleveland,TX,77327,6b918b52faf2ea5a1a0841f2b8525c52,29.382326000000003,-95.175709,0,Low Risk
+Anna,38052002992326,2019-05-29 21:02:31,Denesik and Sons,shopping_pos,9.68,3522 Park Wells Suite 528,Cleveland,TX,77327,4d3441453ca6aa7125d467361d2d62c0,29.636149,-95.36717,0,Low Risk
+Anna,38052002992326,2019-05-29 21:58:16,"Hahn, Douglas and Schowalter",travel,4.51,3522 Park Wells Suite 528,Cleveland,TX,77327,5bf8e8c2f2b8cb30f877cada7b2001cb,30.886623,-94.047796,0,Low Risk
+Anna,38052002992326,2019-05-29 22:09:26,Stamm-Witting,shopping_net,1.43,3522 Park Wells Suite 528,Cleveland,TX,77327,2013da38347ebd14e233c2bd109a9fb5,30.479329,-95.198558,0,Low Risk
+Anna,38052002992326,2019-05-30 19:08:19,Ziemann-Waters,health_fitness,78.86,3522 Park Wells Suite 528,Cleveland,TX,77327,c23e134e7dd14bec035f8d5762e6159c,30.510184,-95.142248,0,Low Risk
+Anna,38052002992326,2019-05-30 21:48:59,"Heathcote, Yost and Kertzmann",shopping_net,4.71,3522 Park Wells Suite 528,Cleveland,TX,77327,3208edd7f58a4570fbf6871f6bb04582,30.535163,-95.905258,0,Low Risk
+Anna,38052002992326,2019-05-31 14:49:33,Schroeder Group,health_fitness,29.0,3522 Park Wells Suite 528,Cleveland,TX,77327,251dde7e24c588ad0404e2cc55e4f3d6,30.623623,-95.997199,0,Low Risk
+Anna,38052002992326,2019-05-31 15:43:39,Connelly-Carter,home,9.58,3522 Park Wells Suite 528,Cleveland,TX,77327,b51d3adb47f1c520240eb918cc654351,29.785922,-95.134765,0,Low Risk
+Anna,38052002992326,2019-05-31 21:19:20,Connelly PLC,food_dining,119.1,3522 Park Wells Suite 528,Cleveland,TX,77327,5eb067c75072a8ce15dc5424f5766cef,30.355451,-95.618245,0,Low Risk
+Anna,38052002992326,2019-05-31 21:26:39,Haley Group,misc_pos,3.04,3522 Park Wells Suite 528,Cleveland,TX,77327,6f4f70ee69b3fab6016fba98f9d37539,30.111854,-95.780704,0,High Risk
+Anna,38052002992326,2019-05-31 23:53:10,"Nicolas, Hills and McGlynn",entertainment,18.95,3522 Park Wells Suite 528,Cleveland,TX,77327,0adae7954e2848fcf870b6f92afc9d43,30.091488,-94.704538,0,Low Risk
+Anna,38052002992326,2019-06-01 00:56:37,Berge LLC,gas_transport,64.94,3522 Park Wells Suite 528,Cleveland,TX,77327,2525d19f272131229780163896635572,31.107721,-94.197535,0,High Risk
+Anna,38052002992326,2019-06-01 06:17:45,Huels-Nolan,gas_transport,67.38,3522 Park Wells Suite 528,Cleveland,TX,77327,54d9022580d58a422d12e74262c0db90,30.872785,-94.93807,0,High Risk
+Anna,38052002992326,2019-06-01 14:00:28,Dickinson Ltd,misc_pos,3.92,3522 Park Wells Suite 528,Cleveland,TX,77327,d43df84ba379afda4725d239cf00093c,29.643812,-95.208192,0,High Risk
+Anna,38052002992326,2019-06-01 14:30:50,Pacocha-Bauch,shopping_pos,4.83,3522 Park Wells Suite 528,Cleveland,TX,77327,81e584a73cac3a95bbe21a4c7149387a,30.437971,-95.645514,0,Low Risk
+Anna,38052002992326,2019-06-01 15:00:08,Schoen-Quigley,kids_pets,30.71,3522 Park Wells Suite 528,Cleveland,TX,77327,6c6a1d023d4b031cd08576d93bc479f4,30.501626,-95.134941,0,Low Risk
+Anna,38052002992326,2019-06-01 18:05:35,Bauch-Blanda,entertainment,44.03,3522 Park Wells Suite 528,Cleveland,TX,77327,bc4853daa5862de87828f579baa1f288,29.509841,-94.468354,0,Low Risk
+Anna,38052002992326,2019-06-01 19:10:21,Goldner-Lemke,entertainment,180.35,3522 Park Wells Suite 528,Cleveland,TX,77327,7a36e1f599bb24224452db81b755991b,29.846924,-94.062595,0,Low Risk
+Anna,38052002992326,2019-06-01 19:36:01,Ullrich Ltd,kids_pets,38.34,3522 Park Wells Suite 528,Cleveland,TX,77327,5644d3ce61cd425dad8bff0b2f70f9e9,29.755627,-95.541431,0,Low Risk
+Anna,38052002992326,2019-06-01 19:43:55,Stiedemann Ltd,food_dining,2.1,3522 Park Wells Suite 528,Cleveland,TX,77327,cf05822f488b91965b566b5740893b20,30.762709,-94.632372,0,Low Risk
+Anna,38052002992326,2019-06-01 23:10:28,"Runte, Green and Emard",health_fitness,121.04,3522 Park Wells Suite 528,Cleveland,TX,77327,09f59868a1f98419c3435730681bb7d2,31.250451,-94.937238,0,Low Risk
+Anna,38052002992326,2019-06-02 04:59:34,Heller-Abshire,grocery_net,12.11,3522 Park Wells Suite 528,Cleveland,TX,77327,fb572bacefbe68061fad40ec94c59fe8,30.272181,-94.027065,0,Low Risk
+Anna,38052002992326,2019-06-02 05:56:54,Friesen-D'Amore,gas_transport,77.42,3522 Park Wells Suite 528,Cleveland,TX,77327,08a0d8a3ef78f1e1f9f705a4fc75b5ac,30.091501,-94.04396,0,High Risk
+Anna,38052002992326,2019-06-02 10:40:53,Ledner-Pfannerstill,gas_transport,35.64,3522 Park Wells Suite 528,Cleveland,TX,77327,6a7e5b4f007ee69d0c134e590778fda2,30.547143,-94.286396,0,High Risk
+Anna,38052002992326,2019-06-02 14:07:01,"Nienow, Barrows and Romaguera",personal_care,2.17,3522 Park Wells Suite 528,Cleveland,TX,77327,0d65cf8f6f24297bf20e90bb6cff8464,30.611109000000003,-95.700811,0,Low Risk
+Anna,38052002992326,2019-06-02 14:48:42,Romaguera Ltd,health_fitness,81.09,3522 Park Wells Suite 528,Cleveland,TX,77327,87a42d48257e8bbe3b2d8973319f1554,30.809799,-95.495518,0,Low Risk
+Anna,38052002992326,2019-06-02 16:36:59,"Baumbach, Feeney and Morar",shopping_net,1.5,3522 Park Wells Suite 528,Cleveland,TX,77327,a7fb5546ade63d158dbe4940c13e2bc9,30.119756,-95.963306,0,Low Risk
+Anna,38052002992326,2019-06-02 16:56:20,Graham and Sons,health_fitness,19.28,3522 Park Wells Suite 528,Cleveland,TX,77327,45dade99941d957e422ee3ef8e75b9b1,31.205159,-95.243366,0,Low Risk
+Anna,38052002992326,2019-06-02 18:18:14,"Dare, Fritsch and Zboncak",health_fitness,44.71,3522 Park Wells Suite 528,Cleveland,TX,77327,4c845748cd50d0b9a13e76cf02d8c658,29.959558,-94.687342,0,Low Risk
+Anna,38052002992326,2019-06-02 19:43:55,"Okuneva, Schneider and Rau",shopping_pos,5.84,3522 Park Wells Suite 528,Cleveland,TX,77327,d51ed9fa4c654030b6c96b522895f561,29.527088,-95.201103,0,Low Risk
+Anna,38052002992326,2019-06-02 21:30:01,Schulist Ltd,food_dining,6.01,3522 Park Wells Suite 528,Cleveland,TX,77327,1af23ac36e73793e3752660002cd5c2d,30.073626,-94.415932,0,Low Risk
+Anna,38052002992326,2019-06-02 22:50:26,"Swaniawski, Lowe and Robel",shopping_pos,5.84,3522 Park Wells Suite 528,Cleveland,TX,77327,fcf687af033ac87c88ab0cf1518d6186,29.921328000000003,-95.664988,0,Low Risk
+Anna,38052002992326,2019-06-02 23:27:21,Kerluke PLC,misc_net,2.45,3522 Park Wells Suite 528,Cleveland,TX,77327,39d0617ad98bbc5be230e66e1e322102,30.303981,-95.916477,0,Low Risk
+Anna,38052002992326,2019-06-03 02:14:46,"Ferry, Reichel and DuBuque",grocery_net,31.18,3522 Park Wells Suite 528,Cleveland,TX,77327,e9f9bde52f4efab7851f643c641d47c1,30.279504,-94.484994,0,Low Risk
+Anna,38052002992326,2019-06-03 04:36:36,Hintz-Bruen,grocery_net,29.05,3522 Park Wells Suite 528,Cleveland,TX,77327,cae7108264aac51953778329d4b09724,29.670518,-95.872176,0,Low Risk
+Anna,38052002992326,2019-06-03 05:29:48,Bins-Rice,gas_transport,49.99,3522 Park Wells Suite 528,Cleveland,TX,77327,3e18e398a20ee563c31efb9c9eaf76e4,30.250684000000003,-94.683414,0,High Risk
+Anna,38052002992326,2019-06-03 07:27:13,Erdman-Kertzmann,gas_transport,32.48,3522 Park Wells Suite 528,Cleveland,TX,77327,f8318dcb73b9b9a961a5e7fa1f5d6998,31.10309,-94.443731,0,High Risk
+Anna,38052002992326,2019-06-03 16:05:01,Kuhn Group,food_dining,76.53,3522 Park Wells Suite 528,Cleveland,TX,77327,9891addcfef51f58184877d31d4094f3,30.633398,-95.564872,0,Low Risk
+Anna,38052002992326,2019-06-03 19:18:32,"Stanton, Jakubowski and Baumbach",shopping_net,4.84,3522 Park Wells Suite 528,Cleveland,TX,77327,16add978c54231a0a55fba9bbeea883e,30.748096000000004,-94.735307,0,Low Risk
+Anna,38052002992326,2019-06-05 17:29:49,"Reinger, Weissnat and Strosin",food_dining,7.03,3522 Park Wells Suite 528,Cleveland,TX,77327,bacf77a866ed2b56530eb61d56020350,30.759667,-94.43828,0,Low Risk
+Anna,38052002992326,2019-06-06 13:11:51,Stiedemann Ltd,food_dining,7.93,3522 Park Wells Suite 528,Cleveland,TX,77327,d3d40faf2c997d94c54a38a81502f777,31.277589000000003,-95.343679,0,Low Risk
+Anna,38052002992326,2019-06-07 02:34:19,"Stroman, Hudson and Erdman",gas_transport,49.79,3522 Park Wells Suite 528,Cleveland,TX,77327,886c2e2a5d7ee5d143641aa7bdf64ad8,29.726525,-95.149209,0,High Risk
+Anna,38052002992326,2019-06-07 03:19:53,"Stroman, Hudson and Erdman",gas_transport,78.86,3522 Park Wells Suite 528,Cleveland,TX,77327,cd2bcb419c99d67207d8d59241278e70,29.89615,-94.053245,0,High Risk
+Anna,38052002992326,2019-06-07 21:59:06,"Schmeler, Bashirian and Price",shopping_net,3.67,3522 Park Wells Suite 528,Cleveland,TX,77327,70fc74be9b574644ddf10c039e5b2805,30.114121,-94.416034,0,Low Risk
+Anna,38052002992326,2019-06-07 22:23:10,"Schuppe, Nolan and Hoeger",shopping_pos,4.23,3522 Park Wells Suite 528,Cleveland,TX,77327,17f35b31a17948b8f2e2d7acce842370,29.976316,-94.499189,0,Low Risk
+Anna,38052002992326,2019-06-08 13:18:33,"Baumbach, Hodkiewicz and Walsh",shopping_pos,2.89,3522 Park Wells Suite 528,Cleveland,TX,77327,f4af3817c82954284218fe33dc27a385,30.78093,-95.07252,0,Low Risk
+Anna,38052002992326,2019-06-08 16:26:52,"Koss, McLaughlin and Mayer",food_dining,32.81,3522 Park Wells Suite 528,Cleveland,TX,77327,249a11247a677c64d7e720ec94f54c89,31.010204,-94.245867,0,Low Risk
+Anna,38052002992326,2019-06-08 17:11:14,Kuphal-Toy,food_dining,27.42,3522 Park Wells Suite 528,Cleveland,TX,77327,3b7f03161eb6b736c27e994594827100,29.452163,-95.478712,0,Low Risk
+Anna,38052002992326,2019-06-08 18:08:18,Deckow-O'Conner,grocery_pos,74.97,3522 Park Wells Suite 528,Cleveland,TX,77327,773cb31719c13577d53611fd9212159f,30.769434000000004,-94.362207,0,Low Risk
+Anna,38052002992326,2019-06-08 19:54:03,Bednar Group,misc_net,6.73,3522 Park Wells Suite 528,Cleveland,TX,77327,04506a011e95e5789e0293c6627de27e,29.981231,-95.370486,0,Low Risk
+Anna,38052002992326,2019-06-08 23:48:00,"Monahan, Hermann and Johns",travel,4.32,3522 Park Wells Suite 528,Cleveland,TX,77327,6ef487d1c395201eb48dc5718f44f4bf,29.627523,-94.732244,0,Low Risk
+Anna,38052002992326,2019-06-09 01:31:35,"Schaefer, McGlynn and Bosco",gas_transport,59.48,3522 Park Wells Suite 528,Cleveland,TX,77327,36623bc819ad5eab35be51ab546e6ccb,30.236137,-95.171897,0,High Risk
+Anna,38052002992326,2019-06-09 12:37:22,Thiel-Thiel,entertainment,35.18,3522 Park Wells Suite 528,Cleveland,TX,77327,5b7ca0fc960e720e43e66b08c4e61258,29.903029,-95.294189,0,Low Risk
+Anna,38052002992326,2019-06-09 13:00:14,Erdman-Durgan,health_fitness,8.05,3522 Park Wells Suite 528,Cleveland,TX,77327,a7c7fd3f8c095b7aeda4a1b8bd26cf47,30.601776,-95.76475,0,Low Risk
+Anna,38052002992326,2019-06-09 13:20:17,Howe PLC,entertainment,79.87,3522 Park Wells Suite 528,Cleveland,TX,77327,50d5dcd69d3fc4ec79d3d9a75f866433,30.410239,-95.221124,0,Low Risk
+Anna,38052002992326,2019-06-09 13:55:03,Abshire PLC,entertainment,9.07,3522 Park Wells Suite 528,Cleveland,TX,77327,b6ec372cef0cf073b97d739b868b5e7d,29.494099,-95.900984,0,Low Risk
+Anna,38052002992326,2019-06-09 14:58:41,"Cole, Hills and Jewess",home,113.01,3522 Park Wells Suite 528,Cleveland,TX,77327,2372dc9c18b31eb6ccf3ed61f727baa1,31.130537,-94.804597,0,Low Risk
+Anna,38052002992326,2019-06-09 15:57:23,Hilpert-Conroy,kids_pets,66.07,3522 Park Wells Suite 528,Cleveland,TX,77327,aadc913c1b84a21ab54adda07626e0ee,30.62265,-94.455502,0,Low Risk
+Anna,38052002992326,2019-06-09 19:31:57,Reynolds-Schinner,misc_pos,9.86,3522 Park Wells Suite 528,Cleveland,TX,77327,b64e6b3dec4256df2fb5ed8efc1cec61,30.143909000000004,-95.189308,0,High Risk
+Anna,38052002992326,2019-06-09 20:01:04,Block-Parisian,misc_net,5.53,3522 Park Wells Suite 528,Cleveland,TX,77327,b003bfa056fd58738b5aad897d275088,31.269608,-95.513235,0,Low Risk
+Anna,38052002992326,2019-06-09 22:28:41,Murray-Smitham,grocery_pos,89.73,3522 Park Wells Suite 528,Cleveland,TX,77327,5da2476f4d3e9c4b50bbbb19219aa9fd,30.055042,-95.522715,0,Low Risk
+Anna,38052002992326,2019-06-09 23:05:46,Douglas-White,entertainment,87.96,3522 Park Wells Suite 528,Cleveland,TX,77327,8d9a4bbc7c5af4f53b1d8bee4c7270a8,29.352698,-95.409467,0,Low Risk
+Anna,38052002992326,2019-06-09 23:09:00,Dibbert-Green,entertainment,129.66,3522 Park Wells Suite 528,Cleveland,TX,77327,5062474821795456166b98ab718e8517,30.825733000000003,-95.702782,0,Low Risk
+Anna,38052002992326,2019-06-09 23:46:32,Torphy-Goyette,shopping_pos,5.08,3522 Park Wells Suite 528,Cleveland,TX,77327,a83dc9f5c2d516345a189a657f79ebff,30.845073,-95.447579,0,Low Risk
+Anna,38052002992326,2019-06-10 00:48:18,Torp-Labadie,gas_transport,67.88,3522 Park Wells Suite 528,Cleveland,TX,77327,a610704a3f1d9f6890542421681cdf3f,30.194101,-94.606201,0,High Risk
+Anna,38052002992326,2019-06-10 03:07:12,Kutch-Hegmann,grocery_net,40.42,3522 Park Wells Suite 528,Cleveland,TX,77327,b1e46d7732d1f301cc2326e518f9293d,30.084036,-94.53237,0,Low Risk
+Anna,38052002992326,2019-06-10 08:35:15,Huels-Hahn,gas_transport,52.95,3522 Park Wells Suite 528,Cleveland,TX,77327,657eea723b904da462896036a3cabe83,31.110231,-94.657374,0,High Risk
+Anna,38052002992326,2019-06-10 16:13:32,"Wiza, Schaden and Stark",misc_pos,3.64,3522 Park Wells Suite 528,Cleveland,TX,77327,f67ad313b1bce520737f7f1fae0e1b5b,30.028016,-94.531386,0,High Risk
+Anna,38052002992326,2019-06-10 20:55:07,Terry-Huel,shopping_net,9.15,3522 Park Wells Suite 528,Cleveland,TX,77327,8844766eba933c5fb8b9aae4214266b1,29.870886,-95.888771,0,Low Risk
+Anna,38052002992326,2019-06-10 23:33:41,Christiansen-Gusikowski,misc_pos,3.35,3522 Park Wells Suite 528,Cleveland,TX,77327,44f422212bae98135b354c4d39a01a89,29.921322,-94.782115,0,High Risk
+Anna,38052002992326,2019-06-10 23:47:35,"Watsica, Haag and Considine",shopping_pos,7.86,3522 Park Wells Suite 528,Cleveland,TX,77327,7239178fd3ffd7765f2fe2e899502512,29.712307,-95.483686,0,Low Risk
+Anna,38052002992326,2019-06-11 21:28:27,Veum-Koelpin,travel,5.0,3522 Park Wells Suite 528,Cleveland,TX,77327,8f4c2e755223e798658c283809316be8,30.880985,-95.188407,0,Low Risk
+Anna,38052002992326,2019-06-11 23:02:20,"Baumbach, Strosin and Nicolas",shopping_pos,9.68,3522 Park Wells Suite 528,Cleveland,TX,77327,8215634bb72f3d2e7758ac79a373c341,30.897475,-95.766339,0,Low Risk
+Anna,38052002992326,2019-06-12 16:08:00,Altenwerth-Kilback,home,23.09,3522 Park Wells Suite 528,Cleveland,TX,77327,12c93989cd8cf5232476aa83ee6fad6a,29.694554,-94.378629,0,Low Risk
+Anna,38052002992326,2019-06-12 21:14:47,"Bradtke, Torp and Bahringer",personal_care,184.47,3522 Park Wells Suite 528,Cleveland,TX,77327,8664c97ca070a34de246f4c34aa9cdc2,31.251367,-94.156185,0,Low Risk
+Anna,38052002992326,2019-06-13 09:35:42,"Robel, Cummerata and Prosacco",gas_transport,63.98,3522 Park Wells Suite 528,Cleveland,TX,77327,d0804b6b86053853cc011d9c0ba89605,30.255149,-95.591924,0,High Risk
+Anna,38052002992326,2019-06-13 14:09:21,Romaguera and Sons,travel,9.56,3522 Park Wells Suite 528,Cleveland,TX,77327,c9c87eb9bd404d78642432a96eb6cd2f,29.432822,-94.921772,0,Low Risk
+Anna,38052002992326,2019-06-13 20:04:47,"Greenfelder, Bartoletti and Davis",misc_net,176.07,3522 Park Wells Suite 528,Cleveland,TX,77327,8365fb6eb0b6acd9d280c8f2496875c7,30.334674,-94.555425,0,Low Risk
+Anna,38052002992326,2019-06-13 21:07:57,Zboncak LLC,food_dining,6.76,3522 Park Wells Suite 528,Cleveland,TX,77327,303516cfb62cb72c0e36618a99f1eb5f,30.340805,-95.95109,0,Low Risk
+Anna,38052002992326,2019-06-13 23:00:11,Schroeder Group,health_fitness,2.31,3522 Park Wells Suite 528,Cleveland,TX,77327,61420faac3fea3543413dd06fa9b8234,29.788091,-94.63182,0,Low Risk
+Anna,38052002992326,2019-06-13 23:26:22,Pfeffer and Sons,shopping_pos,9.19,3522 Park Wells Suite 528,Cleveland,TX,77327,8b0871ded66c372e795e3ad58d92b068,30.670875,-94.064539,0,Low Risk
+Anna,38052002992326,2019-06-13 23:51:06,Brown-Greenholt,entertainment,56.46,3522 Park Wells Suite 528,Cleveland,TX,77327,20b96c6c94463fc2f3c968b2d23c6212,30.289514,-94.184925,0,Low Risk
+Anna,38052002992326,2019-06-14 03:39:42,Bradtke PLC,grocery_pos,61.4,3522 Park Wells Suite 528,Cleveland,TX,77327,1c9ce220aa7eef735ecf49fe3c3aa207,29.70176,-95.537657,0,Low Risk
+Anna,38052002992326,2019-06-14 07:32:52,"Jenkins, Hauck and Friesen",gas_transport,71.35,3522 Park Wells Suite 528,Cleveland,TX,77327,df60b9c64f4d88de715ab1344743fd4e,30.00144,-94.278177,0,High Risk
+Anna,38052002992326,2019-06-14 12:14:51,Marvin-Lind,personal_care,17.0,3522 Park Wells Suite 528,Cleveland,TX,77327,4b663b534f28cc65422792b4bbc7f8b6,29.567547,-94.463979,0,Low Risk
+Anna,38052002992326,2019-06-14 13:08:28,"Kihn, Abernathy and Douglas",shopping_net,8.58,3522 Park Wells Suite 528,Cleveland,TX,77327,113f6c79657fac0b6d77acb068c8b9ae,29.889241,-94.391316,0,Low Risk
+Anna,38052002992326,2019-06-14 15:20:03,Pacocha-Bauch,shopping_pos,9.26,3522 Park Wells Suite 528,Cleveland,TX,77327,3b9f44a98b16e52ad16d5cd7fd4fd35a,31.047299,-95.290224,0,Low Risk
+Anna,38052002992326,2019-06-14 16:44:59,Volkman-Predovic,shopping_net,9.08,3522 Park Wells Suite 528,Cleveland,TX,77327,a08fb2051c63c83ad22db2fca226fb4b,30.315906,-95.993829,0,Low Risk
+Anna,38052002992326,2019-06-14 18:56:13,"Reichert, Shanahan and Hayes",shopping_net,8.5,3522 Park Wells Suite 528,Cleveland,TX,77327,e17d927e08a27a01768e3b2dcf666c87,30.446104,-94.893166,0,Low Risk
+Anna,38052002992326,2019-06-14 22:33:18,"Ritchie, Oberbrunner and Cremin",travel,4.46,3522 Park Wells Suite 528,Cleveland,TX,77327,0128dba50918b2296e06339b585eaac5,30.959746000000003,-94.872976,0,Low Risk
+Anna,38052002992326,2019-06-15 01:24:10,Koss and Sons,gas_transport,23.87,3522 Park Wells Suite 528,Cleveland,TX,77327,7b3d2df014696f40f51a2cdaaab4bf23,31.300454,-94.115881,0,High Risk
+Anna,38052002992326,2019-06-15 10:16:38,"Reilly, Heaney and Cole",gas_transport,62.92,3522 Park Wells Suite 528,Cleveland,TX,77327,a1b439a4f86707f026b0f9ab9ca0eb21,30.872066,-94.671199,0,High Risk
+Anna,38052002992326,2019-06-15 14:22:27,Huel-Langworth,misc_net,3.38,3522 Park Wells Suite 528,Cleveland,TX,77327,577d24e066f46b2d493f339b0e16a872,30.611482,-94.948962,0,Low Risk
+Anna,38052002992326,2019-06-15 18:01:24,Fahey Inc,kids_pets,29.61,3522 Park Wells Suite 528,Cleveland,TX,77327,6252d5a9d2747f336506c1fc06058626,29.659161,-95.285678,0,Low Risk
+Anna,38052002992326,2019-06-15 22:53:07,"Nitzsche, Kessler and Wolff",shopping_pos,3.41,3522 Park Wells Suite 528,Cleveland,TX,77327,82932753c7e02eeccf2a71a337ba3539,29.885484,-95.845379,0,Low Risk
+Anna,38052002992326,2019-06-15 23:10:59,"Turcotte, McKenzie and Koss",entertainment,32.27,3522 Park Wells Suite 528,Cleveland,TX,77327,2ea2d8abfe2a20a686a885d785a52dca,30.617407,-95.382166,0,Low Risk
+Anna,38052002992326,2019-06-15 23:12:34,Upton PLC,entertainment,21.51,3522 Park Wells Suite 528,Cleveland,TX,77327,56444f4f42e8d32282589d9f74d2cc95,31.015776,-95.688549,0,Low Risk
+Anna,38052002992326,2019-06-15 23:21:11,Donnelly LLC,entertainment,86.01,3522 Park Wells Suite 528,Cleveland,TX,77327,6d5f6f6268a511c7e8d26f7eab47ab8b,31.061851,-94.936713,0,Low Risk
+Anna,38052002992326,2019-06-15 23:58:10,Kris-Padberg,shopping_pos,307.66,3522 Park Wells Suite 528,Cleveland,TX,77327,b8d779c286eeeaf2f4dae72dcafe5e09,31.113691,-94.127417,0,Low Risk
+Anna,38052002992326,2019-06-16 12:11:17,Abshire PLC,entertainment,74.63,3522 Park Wells Suite 528,Cleveland,TX,77327,1ac403718eacbd45ecaa80f8736663c0,31.329366,-95.169341,0,Low Risk
+Anna,38052002992326,2019-06-16 12:27:01,Medhurst PLC,shopping_net,4.05,3522 Park Wells Suite 528,Cleveland,TX,77327,524de27f0283cec80d57fdce68a339ed,30.146446,-94.587599,0,Low Risk
+Anna,38052002992326,2019-06-16 12:51:59,"Zboncak, Rowe and Murazik",shopping_net,693.47,3522 Park Wells Suite 528,Cleveland,TX,77327,6aa407066c01df6f7c40a2bc9ec9e67b,30.872303,-94.596596,0,Low Risk
+Anna,38052002992326,2019-06-16 17:49:07,Windler LLC,kids_pets,132.38,3522 Park Wells Suite 528,Cleveland,TX,77327,e2911697abbfb1b91dffa553147d7604,31.232044,-95.52794,0,Low Risk
+Anna,38052002992326,2019-06-16 18:20:25,Jast-McDermott,shopping_pos,4.09,3522 Park Wells Suite 528,Cleveland,TX,77327,35ba9a38c44cc0092b5ef1da422359bd,30.333188,-95.693622,0,Low Risk
+Anna,38052002992326,2019-06-16 18:58:21,Kub PLC,personal_care,5.0,3522 Park Wells Suite 528,Cleveland,TX,77327,8d472b9ceef22c37dc940fb9665bb8fd,30.480627,-94.754482,0,Low Risk
+Anna,38052002992326,2019-06-16 22:44:04,Vandervort-Funk,grocery_pos,76.57,3522 Park Wells Suite 528,Cleveland,TX,77327,ae5e28e67fe3256f4c7b11d82f9e5e23,30.382244,-94.507736,0,Low Risk
+Anna,38052002992326,2019-06-16 22:47:34,Erdman-Ebert,personal_care,162.94,3522 Park Wells Suite 528,Cleveland,TX,77327,2ff6c2a32468f1ccb0266c3dcb8a2970,31.271654,-94.087449,0,Low Risk
+Anna,38052002992326,2019-06-16 23:57:54,Hudson-Grady,shopping_pos,1.38,3522 Park Wells Suite 528,Cleveland,TX,77327,dceccfbeb917101848517908908790ef,31.16845,-94.986564,0,Low Risk
+Anna,38052002992326,2019-06-17 00:30:55,Koss and Sons,gas_transport,60.95,3522 Park Wells Suite 528,Cleveland,TX,77327,d69fd7c74106a7ef2981caf488c4521c,30.390424,-95.899116,0,High Risk
+Anna,38052002992326,2019-06-17 01:57:40,Spinka Inc,grocery_net,20.72,3522 Park Wells Suite 528,Cleveland,TX,77327,758519c575cbc1f5b292515bb7972043,30.234453,-94.745277,0,Low Risk
+Anna,38052002992326,2019-06-17 21:47:59,Reichel LLC,personal_care,14.01,3522 Park Wells Suite 528,Cleveland,TX,77327,ffcefc8ba06846de379ac0235b3960d8,31.190164000000003,-94.772925,0,Low Risk
+Anna,38052002992326,2019-06-17 23:21:46,"Bradtke, Torp and Bahringer",personal_care,6.7,3522 Park Wells Suite 528,Cleveland,TX,77327,78fc1e48a760a2a50e4bc4ed125882ef,30.881932,-95.961202,0,Low Risk
+Anna,38052002992326,2019-06-18 08:35:39,Pfeffer LLC,grocery_net,48.29,3522 Park Wells Suite 528,Cleveland,TX,77327,8cae08ca2df22702b115a29176f97db4,30.704067,-94.793566,0,Low Risk
+Anna,38052002992326,2019-06-18 18:05:20,"Bahringer, Schoen and Corkery",shopping_pos,15.91,3522 Park Wells Suite 528,Cleveland,TX,77327,f6fdfdf8c45ee7c9b9567f81b0b6c726,30.258101,-94.591953,0,Low Risk
+Anna,38052002992326,2019-06-18 23:28:14,Lind-Buckridge,entertainment,9.7,3522 Park Wells Suite 528,Cleveland,TX,77327,bc3d3958b4600f34e72c64373e12b7c3,30.083883,-94.596218,0,Low Risk
+Anna,38052002992326,2019-06-19 13:12:46,Morissette PLC,shopping_pos,7.95,3522 Park Wells Suite 528,Cleveland,TX,77327,6d869c3a63967e4df971d160fd25bf0f,30.080466,-94.096339,0,Low Risk
+Anna,38052002992326,2019-06-19 19:49:13,Pollich LLC,home,20.77,3522 Park Wells Suite 528,Cleveland,TX,77327,5b87028e06e499a46fa66b30757e4aff,29.664154,-95.678343,0,Low Risk
+Anna,38052002992326,2019-06-21 12:28:38,Heaney-Marquardt,entertainment,5.16,3522 Park Wells Suite 528,Cleveland,TX,77327,193e43d80ae9040c10d0822442374fb1,30.984061,-94.356858,0,Low Risk
+Anna,38052002992326,2019-06-21 12:48:21,Wilkinson Ltd,entertainment,46.66,3522 Park Wells Suite 528,Cleveland,TX,77327,6be1a72b859352da8acac489915f86c8,30.841377,-95.957023,0,Low Risk
+Anna,38052002992326,2019-06-21 13:06:18,"Lehner, Reichert and Mills",misc_pos,1518.93,3522 Park Wells Suite 528,Cleveland,TX,77327,aa552ec65ba76cf59b84e1c628dda79e,29.781126,-95.403254,0,High Risk
+Anna,38052002992326,2019-06-21 14:08:11,Breitenberg LLC,travel,4.16,3522 Park Wells Suite 528,Cleveland,TX,77327,df6d06813a5b55abfb34f3befcd4f14f,29.844604,-95.510429,0,Low Risk
+Anna,38052002992326,2019-06-21 16:43:22,Wilkinson LLC,personal_care,23.87,3522 Park Wells Suite 528,Cleveland,TX,77327,9709a0c79aa2d9153dba09f1237c58fc,30.199987,-94.48169,0,Low Risk
+Anna,38052002992326,2019-06-21 20:38:45,Howe Ltd,misc_pos,1.56,3522 Park Wells Suite 528,Cleveland,TX,77327,9a026769ca84d17a64114ca846a44c1d,30.74705,-95.080477,0,High Risk
+Anna,38052002992326,2019-06-22 05:53:29,"Rowe, Batz and Goodwin",grocery_pos,91.67,3522 Park Wells Suite 528,Cleveland,TX,77327,2fa902ddff273ca702e0cfd0d6619234,30.480023,-95.967844,0,Low Risk
+Anna,38052002992326,2019-06-22 13:26:18,Reichel Inc,entertainment,32.28,3522 Park Wells Suite 528,Cleveland,TX,77327,945ab7aef65eb569188df0882d89482a,29.985987,-94.752982,0,Low Risk
+Anna,38052002992326,2019-06-22 13:29:07,Brown PLC,misc_net,2.33,3522 Park Wells Suite 528,Cleveland,TX,77327,3f3a828665857545016535d6f14c09f0,29.835276,-95.085214,0,Low Risk
+Anna,38052002992326,2019-06-22 16:52:35,"Daugherty, Pouros and Beahan",shopping_pos,5.72,3522 Park Wells Suite 528,Cleveland,TX,77327,6353f65c6a8782934999978b1333e2e8,31.084917,-95.338036,0,Low Risk
+Anna,38052002992326,2019-06-22 17:00:22,McCullough LLC,misc_pos,9.48,3522 Park Wells Suite 528,Cleveland,TX,77327,ea72ba9b429eae725ef3a66824d0febe,29.525096,-95.450365,0,High Risk
+Anna,38052002992326,2019-06-22 18:34:12,"Bahringer, Osinski and Block",food_dining,134.38,3522 Park Wells Suite 528,Cleveland,TX,77327,395ecd761835bcd94155f7ea8b115cbf,30.717437,-95.25608,0,Low Risk
+Anna,38052002992326,2019-06-22 20:05:39,"Wintheiser, Dietrich and Schimmel",misc_pos,9.93,3522 Park Wells Suite 528,Cleveland,TX,77327,b57ae7085e664d2e961b13dac1bc3062,31.274537,-95.49193,0,High Risk
+Anna,38052002992326,2019-06-22 20:10:47,Kuhn LLC,shopping_pos,9.23,3522 Park Wells Suite 528,Cleveland,TX,77327,b366f33d15692c9a1932e4c1eda5cbe1,29.717801,-94.394028,0,Low Risk
+Anna,38052002992326,2019-06-22 21:37:50,Baumbach Ltd,personal_care,7.6,3522 Park Wells Suite 528,Cleveland,TX,77327,60ddc4746c3912cbf56883c1e4e3a632,30.099344,-94.197628,0,Low Risk
+Anna,38052002992326,2019-06-22 23:45:00,Breitenberg-Hermiston,kids_pets,27.89,3522 Park Wells Suite 528,Cleveland,TX,77327,474c774c1e2119d76157425c8a27e175,29.856291,-95.062785,0,Low Risk
+Anna,38052002992326,2019-06-23 07:04:19,Corwin-Collins,gas_transport,61.42,3522 Park Wells Suite 528,Cleveland,TX,77327,2d318de2b2a00e9e17bfc2ca7e16f305,31.111859000000003,-94.911891,0,High Risk
+Anna,38052002992326,2019-06-23 07:54:11,"Schaefer, McGlynn and Bosco",gas_transport,52.94,3522 Park Wells Suite 528,Cleveland,TX,77327,b6db2c9912093eefafb11a5fc8705059,29.896075,-95.367594,0,High Risk
+Anna,38052002992326,2019-06-23 13:11:44,"Kihn, Abernathy and Douglas",shopping_net,8.68,3522 Park Wells Suite 528,Cleveland,TX,77327,a7fb5841acc67f39f8fbcaac360104d9,30.881687,-95.759649,0,Low Risk
+Anna,38052002992326,2019-06-23 13:55:55,Turner LLC,travel,7.25,3522 Park Wells Suite 528,Cleveland,TX,77327,5c242c3bc5f9e07364397b2706423034,31.136992,-95.24301,0,Low Risk
+Anna,38052002992326,2019-06-23 15:35:07,Hermann-Gaylord,misc_pos,4.5,3522 Park Wells Suite 528,Cleveland,TX,77327,9642801d6d07192b34602a08406eb0c7,30.993251,-94.72726,0,High Risk
+Anna,38052002992326,2019-06-23 17:33:34,Kris-Weimann,misc_net,4.6,3522 Park Wells Suite 528,Cleveland,TX,77327,500d46bf378a4703aea29b2dda8a53f6,29.346840000000004,-95.193511,0,Low Risk
+Anna,38052002992326,2019-06-23 17:54:54,"Bahringer, Bergnaum and Quitzon",home,89.37,3522 Park Wells Suite 528,Cleveland,TX,77327,81d20d38893bca0b954e4b3b4d090798,31.146442,-95.425674,0,Low Risk
+Anna,38052002992326,2019-06-23 18:03:56,Quitzon-Goyette,home,18.68,3522 Park Wells Suite 528,Cleveland,TX,77327,393eaf88aad2e3ea8da6c5914b752317,30.305791,-94.772797,0,Low Risk
+Anna,38052002992326,2019-06-23 19:33:13,Smith-Stokes,misc_pos,7.64,3522 Park Wells Suite 528,Cleveland,TX,77327,daec6fa9cff9e2edf736362288b35b78,29.515474,-94.37896,0,High Risk
+Anna,38052002992326,2019-06-23 21:13:40,"Hahn, Douglas and Schowalter",travel,2.1,3522 Park Wells Suite 528,Cleveland,TX,77327,88c99e76a8a43e97159272e2c7189920,30.833167,-95.412492,0,Low Risk
+Anna,38052002992326,2019-06-23 21:16:14,Stark-Batz,entertainment,32.38,3522 Park Wells Suite 528,Cleveland,TX,77327,51023bb599125df597431acbf0020f92,30.601017,-94.599732,0,Low Risk
+Anna,38052002992326,2019-06-23 22:13:49,"Altenwerth, Cartwright and Koss",shopping_net,6.91,3522 Park Wells Suite 528,Cleveland,TX,77327,fb49521b18192c872234dce71399d4cb,30.03997,-95.973978,0,Low Risk
+Anna,38052002992326,2019-06-23 22:38:15,Cummerata-Hilpert,entertainment,13.33,3522 Park Wells Suite 528,Cleveland,TX,77327,8cae77b6c831b4bf6da583a34d422da5,30.398067,-95.680638,0,Low Risk
+Anna,38052002992326,2019-06-23 22:47:33,"Fadel, Mertz and Rippin",entertainment,98.36,3522 Park Wells Suite 528,Cleveland,TX,77327,789caa0f220aaaca391ae771c5ac91c6,29.56894,-94.380218,0,Low Risk
+Anna,38052002992326,2019-06-23 23:23:15,"Boehm, Block and Jakubowski",misc_pos,51.11,3522 Park Wells Suite 528,Cleveland,TX,77327,5e15ac996ffc62c20bd4122f47ac1d4b,29.743002,-94.865608,0,High Risk
+Anna,38052002992326,2019-06-24 01:32:20,Corwin-Collins,gas_transport,34.55,3522 Park Wells Suite 528,Cleveland,TX,77327,e4fbf748a24a8edbf593f2a66b320c92,30.450826,-95.025648,0,High Risk
+Anna,38052002992326,2019-06-24 01:51:54,"Zieme, Bode and Dooley",gas_transport,71.81,3522 Park Wells Suite 528,Cleveland,TX,77327,481127281aec71e79947dd6cb2baf2f0,31.113134,-95.38698,0,High Risk
+Anna,38052002992326,2019-06-24 04:44:39,Huels-Hahn,gas_transport,46.14,3522 Park Wells Suite 528,Cleveland,TX,77327,8cd0cec7ee8b5188e26bbd63b19f2801,30.424102,-94.964997,0,High Risk
+Anna,38052002992326,2019-06-24 12:00:19,Hackett Group,travel,6.19,3522 Park Wells Suite 528,Cleveland,TX,77327,bdbc928e7523bdd6ef69e8fd078b059c,29.522977,-94.884361,0,Low Risk
+Anna,38052002992326,2019-06-24 15:14:23,"Metz, Russel and Metz",kids_pets,15.96,3522 Park Wells Suite 528,Cleveland,TX,77327,1310a07154982acf8acf8ec9677f6483,29.789690000000004,-95.099169,0,Low Risk
+Anna,38052002992326,2019-06-24 16:51:43,Block Group,misc_pos,1.91,3522 Park Wells Suite 528,Cleveland,TX,77327,f61995ab2fa49a8b833e4d80963d4fa6,29.558479,-94.184898,0,High Risk
+Anna,38052002992326,2019-06-24 20:05:33,Kessler Group,travel,8.28,3522 Park Wells Suite 528,Cleveland,TX,77327,4a0b7a73f479b9d6647ba3d24a2f1129,29.879427000000003,-94.862136,0,Low Risk
+Anna,38052002992326,2019-06-24 22:14:38,"Runte, Green and Emard",health_fitness,13.95,3522 Park Wells Suite 528,Cleveland,TX,77327,230541a64fa641a1f3646a809433e670,29.864386,-96.005143,0,Low Risk
+Anna,38052002992326,2019-06-24 23:57:44,Maggio-Fahey,misc_pos,234.78,3522 Park Wells Suite 528,Cleveland,TX,77327,959a5689416d8a2120d136e65d3dc28f,30.202308,-94.440611,0,High Risk
+Anna,38052002992326,2019-06-25 15:58:27,Botsford and Sons,home,76.28,3522 Park Wells Suite 528,Cleveland,TX,77327,4d2549c4ea8d6739596a73cebe9463bb,29.959433,-95.644776,0,Low Risk
+Anna,38052002992326,2019-06-25 19:33:15,"Schuppe, Nolan and Hoeger",shopping_pos,3.36,3522 Park Wells Suite 528,Cleveland,TX,77327,286ddaf295612e2709d7ca6f86f1689f,29.518255,-95.026282,0,Low Risk
+Anna,38052002992326,2019-06-26 16:38:15,Medhurst PLC,shopping_net,1.63,3522 Park Wells Suite 528,Cleveland,TX,77327,06b7be0e909ac9812116d27f7f4a38ee,29.758498,-95.10321,0,Low Risk
+Anna,38052002992326,2019-06-27 13:35:38,Schaefer Ltd,kids_pets,211.27,3522 Park Wells Suite 528,Cleveland,TX,77327,c8f141720ea86f80ad668162f5fb7528,29.668139,-95.252601,0,Low Risk
+Anna,38052002992326,2019-06-27 13:51:00,Kuhn Group,food_dining,34.72,3522 Park Wells Suite 528,Cleveland,TX,77327,be17819d63908ddcd200d7ef178b9200,29.617899,-94.267526,0,Low Risk
+Anna,38052002992326,2019-06-27 17:19:11,Pouros-Conroy,shopping_pos,5.73,3522 Park Wells Suite 528,Cleveland,TX,77327,dc1b4fa159c4b1a2a263aada1f7b99f1,31.144479,-95.423475,0,Low Risk
+Anna,38052002992326,2019-06-27 23:33:35,"Ritchie, Bradtke and Stiedemann",travel,8.19,3522 Park Wells Suite 528,Cleveland,TX,77327,a01b87b2d5b68927a7c4671910cb7ebf,30.620198,-95.529776,0,Low Risk
+Anna,38052002992326,2019-06-27 23:42:35,Torphy-Goyette,shopping_pos,1.53,3522 Park Wells Suite 528,Cleveland,TX,77327,e782fef9afbc072bba1b32ea4c2650df,30.433228000000003,-95.691111,0,Low Risk
+Anna,38052002992326,2019-06-28 13:06:47,Schmidt-Larkin,home,96.67,3522 Park Wells Suite 528,Cleveland,TX,77327,797550c998de265f9cd66a85872d6235,30.89023,-95.310497,0,Low Risk
+Anna,38052002992326,2019-06-28 18:07:51,Kris-Padberg,shopping_pos,5.96,3522 Park Wells Suite 528,Cleveland,TX,77327,811f03a410f995a21f4bdc7df5becfc3,31.135629,-95.409284,0,Low Risk

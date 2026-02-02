@@ -1,0 +1,991 @@
+first,cc_num,trans_date_trans_time,merchant,category,amt,street,city,state,zip,trans_num,merch_lat,merch_long,fraud_history,merchant_risk_category
+Ana,36913587729122,2019-04-01 01:51:07,"Stehr, Jewess and Schimmel",misc_net,175.81,4503 Patricia Route,Meridian,ID,83646,389ef8b13c2f0ec39a5feb3464fd793b,43.442351,-117.28494,0,Low Risk
+Ana,213112402583773,2019-04-01 08:58:17,Hudson-Ratke,grocery_pos,122.21,4664 Sanchez Common Suite 930,Bradley,SC,29819,84b68c89d976918d4c6dc86f3fc12c65,34.246694,-82.205221,0,Low Risk
+Ana,213112402583773,2019-04-01 10:00:23,Nader-Heller,misc_net,3.38,4664 Sanchez Common Suite 930,Bradley,SC,29819,f5e2d39ded084c48fc447aa7ec6046fd,34.61221,-82.75786,0,Low Risk
+Ana,36913587729122,2019-04-01 10:52:23,"Johnston, Nikolaus and Maggio",grocery_net,59.56,4503 Patricia Route,Meridian,ID,83646,2c93006177f311220705047c931c7e63,43.592414,-115.859148,0,Low Risk
+Ana,36913587729122,2019-04-01 13:29:12,Jakubowski Inc,home,15.21,4503 Patricia Route,Meridian,ID,83646,c8fcdb6a5519b46825c139019124047a,43.302048,-115.44718799999998,0,Low Risk
+Ana,213112402583773,2019-04-01 13:43:17,Kris-Padberg,shopping_pos,3.94,4664 Sanchez Common Suite 930,Bradley,SC,29819,73d1a5c0052af855d979211f9cd0481f,34.171737,-82.747155,0,Low Risk
+Ana,213112402583773,2019-04-01 15:45:33,Skiles LLC,home,15.12,4664 Sanchez Common Suite 930,Bradley,SC,29819,eeba15ab7c29a21dfce8dd1eb88d1292,33.208313000000004,-82.608143,0,Low Risk
+Ana,213112402583773,2019-04-01 16:05:00,Carroll PLC,health_fitness,14.96,4664 Sanchez Common Suite 930,Bradley,SC,29819,e66548fc6adb87274762de74af558b4b,33.504334,-81.765381,0,Low Risk
+Ana,36913587729122,2019-04-01 19:51:47,Wuckert-Goldner,home,16.58,4503 Patricia Route,Meridian,ID,83646,6b79f8d81248ecc8853f65d17f835b27,43.982095,-117.184051,0,Low Risk
+Ana,36913587729122,2019-04-01 21:46:36,Kirlin and Sons,personal_care,22.59,4503 Patricia Route,Meridian,ID,83646,13c46af5ba375be7fc11a2787a2bf905,42.738781,-116.379447,0,Low Risk
+Ana,36913587729122,2019-04-01 22:52:19,"Nienow, Barrows and Romaguera",personal_care,147.34,4503 Patricia Route,Meridian,ID,83646,cbf816e7953780dcdc31907348d6c64e,44.564145,-116.131305,0,Low Risk
+Ana,36913587729122,2019-04-01 23:12:35,"Hartmann, Rowe and Hermann",travel,1.5,4503 Patricia Route,Meridian,ID,83646,484e552d0c25e07ca180c0a3eeade807,43.002999,-116.82478600000002,0,Low Risk
+Ana,36913587729122,2019-04-01 23:23:44,"Hahn, Bahringer and McLaughlin",personal_care,54.15,4503 Patricia Route,Meridian,ID,83646,d74f5afbdc04452300c34619390a11a5,43.871315,-115.612724,0,Low Risk
+Ana,213112402583773,2019-04-01 23:26:13,Dibbert-Green,entertainment,5.25,4664 Sanchez Common Suite 930,Bradley,SC,29819,9e4d5c2cf17190ff9b1ded1f3aecedce,33.941628,-81.533527,0,Low Risk
+Ana,213112402583773,2019-04-02 04:55:31,"Raynor, Feest and Miller",gas_transport,57.72,4664 Sanchez Common Suite 930,Bradley,SC,29819,ccfaed7bb3d3dfb9b17c1a10ac3c71aa,34.44372,-81.78456800000001,0,High Risk
+Ana,36913587729122,2019-04-02 06:15:51,Pacocha-O'Reilly,grocery_pos,192.7,4503 Patricia Route,Meridian,ID,83646,654389e8a7d1aae07ac204173a8c50d9,43.087605,-116.051497,0,Low Risk
+Ana,213112402583773,2019-04-02 12:09:54,Dietrich-Fadel,health_fitness,135.41,4664 Sanchez Common Suite 930,Bradley,SC,29819,636ac8d83541bfd13174b791c214064d,33.929023,-82.44260600000001,0,Low Risk
+Ana,36913587729122,2019-04-02 12:18:09,Barrows PLC,shopping_pos,6.06,4503 Patricia Route,Meridian,ID,83646,b30b0d5cc67c34bc251dfa7ab9159c68,43.932639,-116.014381,0,Low Risk
+Ana,213112402583773,2019-04-02 12:51:40,Reichel LLC,personal_care,15.33,4664 Sanchez Common Suite 930,Bradley,SC,29819,d6220a6d6c2b698643327119f4900123,33.334691,-81.809462,0,Low Risk
+Ana,213112402583773,2019-04-02 12:57:35,Shanahan-Lehner,personal_care,36.47,4664 Sanchez Common Suite 930,Bradley,SC,29819,f9d04d52e79c98758133affe2b48def3,33.049896999999994,-82.367513,0,Low Risk
+Ana,36913587729122,2019-04-02 13:08:45,"Greenholt, O'Hara and Balistreri",shopping_net,26.44,4503 Patricia Route,Meridian,ID,83646,478736650288a26a55e8b80195ce7aa1,43.526951,-115.550515,0,Low Risk
+Ana,36913587729122,2019-04-02 15:59:13,"Zboncak, Rowe and Murazik",shopping_net,2.7,4503 Patricia Route,Meridian,ID,83646,a16bec03243950759bda5aafccd16c96,42.945385,-116.816393,0,Low Risk
+Ana,36913587729122,2019-04-02 18:26:48,"Romaguera, Wehner and Tromp",kids_pets,30.2,4503 Patricia Route,Meridian,ID,83646,0d89f7b53b0c459e587b74566b4afa70,44.075559000000005,-117.24611000000002,0,Low Risk
+Ana,213112402583773,2019-04-03 00:16:24,"Reilly, Heaney and Cole",gas_transport,82.93,4664 Sanchez Common Suite 930,Bradley,SC,29819,f8ebfa15e1457e8200e051b58606ed71,33.773379,-82.753536,0,High Risk
+Ana,213112402583773,2019-04-03 00:54:58,"Eichmann, Bogan and Rodriguez",gas_transport,55.8,4664 Sanchez Common Suite 930,Bradley,SC,29819,24ec247005635c1332ef15a16effbb44,34.226637,-82.76520500000001,0,High Risk
+Ana,213112402583773,2019-04-03 03:29:36,Bradtke PLC,grocery_pos,110.81,4664 Sanchez Common Suite 930,Bradley,SC,29819,f6197827cca62e250938aa39bd529384,34.338123,-81.786383,0,Low Risk
+Ana,36913587729122,2019-04-03 04:12:21,Smitham-Boehm,grocery_net,64.49,4503 Patricia Route,Meridian,ID,83646,9d4c89c0ce68d0f8a825e3e4a06dd9db,43.035724,-117.207559,0,Low Risk
+Ana,213112402583773,2019-04-03 05:34:54,Luettgen PLC,gas_transport,62.99,4664 Sanchez Common Suite 930,Bradley,SC,29819,b1e52d30a52521fec23b8d379883257b,33.248338000000004,-81.56501800000001,0,High Risk
+Ana,213112402583773,2019-04-03 06:01:27,Bradtke PLC,grocery_pos,128.54,4664 Sanchez Common Suite 930,Bradley,SC,29819,12314a52849b59ac9fbd6ff9ee5c0a36,33.804133,-81.969734,0,Low Risk
+Ana,213112402583773,2019-04-03 12:26:52,"Swaniawski, Nitzsche and Welch",health_fitness,9.53,4664 Sanchez Common Suite 930,Bradley,SC,29819,e284449274c6af28d7d91b7c74cf4f93,34.430926,-82.872742,0,Low Risk
+Ana,213112402583773,2019-04-03 13:59:51,"Pouros, Walker and Spencer",kids_pets,57.81,4664 Sanchez Common Suite 930,Bradley,SC,29819,c9da62ca554be03536ba66961fad1b7c,34.600243,-82.383268,0,Low Risk
+Ana,213112402583773,2019-04-03 14:39:59,Kertzmann LLC,health_fitness,31.7,4664 Sanchez Common Suite 930,Bradley,SC,29819,ce60b365e643f07049217284d1c50c2f,33.839058,-82.091397,0,Low Risk
+Ana,213112402583773,2019-04-03 15:15:30,Breitenberg-Hermiston,kids_pets,3.56,4664 Sanchez Common Suite 930,Bradley,SC,29819,722bf89570a8a12a8c375e51d59d8c19,35.029804,-82.528711,0,Low Risk
+Ana,213112402583773,2019-04-03 19:18:36,"Lehner, Reichert and Mills",misc_pos,2.69,4664 Sanchez Common Suite 930,Bradley,SC,29819,1c7f8b7aaa5f81f4607c4a3b0b8bbdca,34.608086,-82.15673000000001,0,High Risk
+Ana,213112402583773,2019-04-04 03:01:18,"Raynor, Feest and Miller",gas_transport,74.3,4664 Sanchez Common Suite 930,Bradley,SC,29819,df9bdeb28f98c8a71eab07d9b5c85c86,33.723551,-81.607374,0,High Risk
+Ana,36913587729122,2019-04-04 06:53:16,Herzog Ltd,misc_pos,56.39,4503 Patricia Route,Meridian,ID,83646,85244ed6560c1a8d3a0d622feab49ec4,43.326093,-115.723176,0,High Risk
+Ana,213112402583773,2019-04-04 08:14:44,Torp-Labadie,gas_transport,54.29,4664 Sanchez Common Suite 930,Bradley,SC,29819,a4bca3bc4641b3d6670cff7b6ce97831,34.677307,-81.653734,0,High Risk
+Ana,36913587729122,2019-04-04 09:50:09,"Casper, Hand and Zulauf",grocery_pos,198.11,4503 Patricia Route,Meridian,ID,83646,c4a9926e158f969f49a109bac8860246,43.542715,-115.598093,0,Low Risk
+Ana,213112402583773,2019-04-04 12:36:32,Breitenberg-Hermiston,kids_pets,76.67,4664 Sanchez Common Suite 930,Bradley,SC,29819,daccbc28ac409c6b658e8babd78f9263,33.285509999999995,-83.170447,0,Low Risk
+Ana,36913587729122,2019-04-04 19:07:21,Friesen Inc,shopping_pos,3.65,4503 Patricia Route,Meridian,ID,83646,e1e2c3a5c7f285d71dd4eee4116ac063,42.676522,-115.642288,0,Low Risk
+Ana,213112402583773,2019-04-04 20:30:43,Ernser-Feest,home,29.88,4664 Sanchez Common Suite 930,Bradley,SC,29819,a9636ce5afb0169820db85b82784f4dd,34.374623,-81.839874,0,Low Risk
+Ana,36913587729122,2019-04-04 21:11:46,Kessler Inc,travel,5.39,4503 Patricia Route,Meridian,ID,83646,edac907b8c22f54a120fb9725617dec9,44.075953000000005,-115.833523,0,Low Risk
+Ana,36913587729122,2019-04-04 21:53:24,White and Sons,home,11.92,4503 Patricia Route,Meridian,ID,83646,62eaf75b77a71a16e366af0083b0400a,43.713307,-116.317642,0,Low Risk
+Ana,213112402583773,2019-04-04 22:03:52,"Cormier, Stracke and Thiel",entertainment,21.8,4664 Sanchez Common Suite 930,Bradley,SC,29819,9f8403ce27b4cc2e99431c998683b5f7,35.005393,-82.49967600000001,0,Low Risk
+Ana,213112402583773,2019-04-04 22:15:11,Howe Ltd,misc_pos,5.42,4664 Sanchez Common Suite 930,Bradley,SC,29819,b78225fac69cda3f26378f3e164e7728,34.407325,-82.564874,0,High Risk
+Ana,36913587729122,2019-04-05 02:34:42,McDermott-Rice,misc_pos,7.1,4503 Patricia Route,Meridian,ID,83646,fe794fbe0def262aa67dd9e8677bd68d,43.236827000000005,-116.678255,0,High Risk
+Ana,213112402583773,2019-04-05 06:44:16,Koss and Sons,gas_transport,91.6,4664 Sanchez Common Suite 930,Bradley,SC,29819,a5744c7d77c4003d8df9017b1266c1c0,34.066023,-82.912876,0,High Risk
+Ana,213112402583773,2019-04-05 09:13:10,Klocko LLC,misc_net,50.88,4664 Sanchez Common Suite 930,Bradley,SC,29819,31eb2d8dc7281de5fe853e017a66bc41,34.462783,-82.357001,0,Low Risk
+Ana,213112402583773,2019-04-05 12:48:59,Flatley-Durgan,misc_net,5.6,4664 Sanchez Common Suite 930,Bradley,SC,29819,54b15234e8c5c61ae7c7d10a6f5f6dab,33.436029,-81.833907,0,Low Risk
+Ana,36913587729122,2019-04-05 12:52:44,"Bins, Balistreri and Beatty",shopping_pos,5.82,4503 Patricia Route,Meridian,ID,83646,721f5726f063621cf48ca674b76b29ff,43.347312,-116.784612,0,Low Risk
+Ana,213112402583773,2019-04-05 12:58:43,Kozey-Kuhlman,personal_care,84.49,4664 Sanchez Common Suite 930,Bradley,SC,29819,fc646384641f9ceb679f4b0b9befdae7,33.357504,-82.500225,0,Low Risk
+Ana,213112402583773,2019-04-05 17:06:42,Shields-Wunsch,health_fitness,13.68,4664 Sanchez Common Suite 930,Bradley,SC,29819,aa2d8ed7ee085073b6cf67e8c085a585,34.237964,-82.735558,0,Low Risk
+Ana,36913587729122,2019-04-05 17:13:30,Crooks and Sons,personal_care,159.08,4503 Patricia Route,Meridian,ID,83646,8a49fff16f24b684461ffdf6515f3a10,43.323406,-117.355393,0,Low Risk
+Ana,36913587729122,2019-04-05 21:19:03,Jast-McDermott,shopping_pos,9.17,4503 Patricia Route,Meridian,ID,83646,ef03bd7638bcf95dc61782dcd2177302,43.913323,-116.642546,0,Low Risk
+Ana,213112402583773,2019-04-05 21:36:27,Simonis-Prohaska,misc_pos,2.7,4664 Sanchez Common Suite 930,Bradley,SC,29819,73ac2ee5f70e4c387e954fa77392f0df,34.264114,-82.13543100000001,0,High Risk
+Ana,36913587729122,2019-04-05 22:12:58,"Greenholt, O'Hara and Balistreri",shopping_net,9.49,4503 Patricia Route,Meridian,ID,83646,0f88fbfb20b7b38b60fb9d444ed9c546,44.127094,-116.193992,0,Low Risk
+Ana,213112402583773,2019-04-05 22:47:55,Jast-McDermott,shopping_pos,9.96,4664 Sanchez Common Suite 930,Bradley,SC,29819,061f16e4e164356390121537a441fa8e,33.773977,-81.503547,0,Low Risk
+Ana,36913587729122,2019-04-05 23:42:23,Dibbert-Green,entertainment,291.03,4503 Patricia Route,Meridian,ID,83646,048a593ffbfca04eb3f1e1115e8ca55b,44.023643,-117.09479,0,Low Risk
+Ana,36913587729122,2019-04-06 04:52:06,Zemlak Group,misc_net,14.34,4503 Patricia Route,Meridian,ID,83646,b2c0c497e5c5646d0de3871fda4692df,43.765731,-117.335101,0,Low Risk
+Ana,36913587729122,2019-04-06 07:02:40,Smitham-Schiller,grocery_net,54.88,4503 Patricia Route,Meridian,ID,83646,99b771e21ed743ae006fd7d28d7753b0,43.93594,-116.102792,0,Low Risk
+Ana,213112402583773,2019-04-06 07:43:55,Bailey-Morar,grocery_pos,104.65,4664 Sanchez Common Suite 930,Bradley,SC,29819,d0aea67a463fef02363b7715dcd4cbb1,33.347706,-83.08502800000001,0,Low Risk
+Ana,213112402583773,2019-04-06 11:30:55,Padberg-Welch,grocery_pos,63.92,4664 Sanchez Common Suite 930,Bradley,SC,29819,bb59d1bd53aed94690275904b4c57a27,33.291752,-82.174437,0,Low Risk
+Ana,213112402583773,2019-04-06 13:50:21,Schmidt-Larkin,home,20.95,4664 Sanchez Common Suite 930,Bradley,SC,29819,e45eed204edcd77b91f2eef4f4d5eaa4,34.579966,-81.894032,0,Low Risk
+Ana,213112402583773,2019-04-06 14:31:08,Metz-Boehm,shopping_pos,3.08,4664 Sanchez Common Suite 930,Bradley,SC,29819,84f26918006aadf1e28896f75c183329,34.788501000000004,-83.010755,0,Low Risk
+Ana,36913587729122,2019-04-06 14:44:16,Bashirian Group,shopping_net,4.01,4503 Patricia Route,Meridian,ID,83646,c7c3a88433ba96cc9005e6c84a46e8fd,42.904945,-115.772507,0,Low Risk
+Ana,213112402583773,2019-04-06 15:06:52,"Turcotte, McKenzie and Koss",entertainment,47.83,4664 Sanchez Common Suite 930,Bradley,SC,29819,583d1f494b6dd4eb99f042a790ac45d4,34.069133,-81.596103,0,Low Risk
+Ana,213112402583773,2019-04-06 18:33:06,"Koss, McLaughlin and Mayer",food_dining,7.09,4664 Sanchez Common Suite 930,Bradley,SC,29819,f38c8ced3c7a7afa6d005dea36658a13,34.404778,-82.211687,0,Low Risk
+Ana,36913587729122,2019-04-06 18:33:34,"Little, Gutmann and Lynch",shopping_net,12.13,4503 Patricia Route,Meridian,ID,83646,a8aed18659867fc5b4e6e1e32f45973d,44.161991,-116.075518,0,Low Risk
+Ana,36913587729122,2019-04-06 18:43:48,Friesen Ltd,health_fitness,36.0,4503 Patricia Route,Meridian,ID,83646,e2c5f1026b88fe0c40b8ac853afaa33f,42.712178,-116.289673,0,Low Risk
+Ana,36913587729122,2019-04-06 19:00:59,Weber and Sons,food_dining,105.86,4503 Patricia Route,Meridian,ID,83646,fadab4836963abd08d44c4934c283423,44.245114,-116.602457,0,Low Risk
+Ana,36913587729122,2019-04-07 01:03:19,Kris-Weimann,misc_net,25.8,4503 Patricia Route,Meridian,ID,83646,3f6277b6b9df6326f3b17c1dc0adde22,43.78075,-116.605864,0,Low Risk
+Ana,213112402583773,2019-04-07 12:39:59,Spencer PLC,entertainment,18.46,4664 Sanchez Common Suite 930,Bradley,SC,29819,212d2f75e2bbbfcd469408c34f1a039e,33.60331,-82.742467,0,Low Risk
+Ana,36913587729122,2019-04-07 13:17:02,Shields-Wunsch,health_fitness,3.68,4503 Patricia Route,Meridian,ID,83646,8f76cc828811d91d29e711051fdbc172,43.162151,-117.012454,0,Low Risk
+Ana,36913587729122,2019-04-07 14:06:01,Gottlieb Group,kids_pets,76.35,4503 Patricia Route,Meridian,ID,83646,2ebc69860c3b85c872a7c145c6ce7600,43.954013,-116.073608,0,Low Risk
+Ana,36913587729122,2019-04-07 15:40:55,Quitzon-Goyette,home,62.36,4503 Patricia Route,Meridian,ID,83646,c33428162e32c6f7417735a564d51af0,43.392892,-116.47758799999998,0,Low Risk
+Ana,213112402583773,2019-04-07 17:03:45,"Weber, Thiel and Hammes",kids_pets,105.91,4664 Sanchez Common Suite 930,Bradley,SC,29819,1a9e7e889e487275b6aa034dd80f8dbf,33.15894,-82.375333,0,Low Risk
+Ana,213112402583773,2019-04-07 17:10:12,Ziemann-Waters,health_fitness,70.19,4664 Sanchez Common Suite 930,Bradley,SC,29819,1f2533ac5e1c2fff48ecf2502d9784c6,34.153569,-82.05258,0,Low Risk
+Ana,213112402583773,2019-04-07 18:13:11,Labadie LLC,personal_care,74.26,4664 Sanchez Common Suite 930,Bradley,SC,29819,4bd3b5c77b7667fd408eea8500e522b9,34.155762,-82.773421,0,Low Risk
+Ana,36913587729122,2019-04-07 21:06:48,"Runolfsdottir, Mueller and Hand",entertainment,51.7,4503 Patricia Route,Meridian,ID,83646,72384d3b35af17444636ea01c5fe47c7,44.505442,-116.047515,0,Low Risk
+Ana,213112402583773,2019-04-07 22:01:25,"Welch, Rath and Koepp",entertainment,151.01,4664 Sanchez Common Suite 930,Bradley,SC,29819,210193edc7b022c86abb8bb91d7ab73c,33.364136,-81.69052099999999,0,Low Risk
+Ana,213112402583773,2019-04-08 01:05:53,"Schumm, Bauch and Ondricka",grocery_pos,60.94,4664 Sanchez Common Suite 930,Bradley,SC,29819,824b908f955e1c6b9259571f8853ac57,33.408821,-81.298548,0,Low Risk
+Ana,213112402583773,2019-04-08 07:11:31,Kunze Inc,grocery_pos,114.63,4664 Sanchez Common Suite 930,Bradley,SC,29819,f63cefccd7bd9798a8aa6af1800fcbd7,33.215121,-82.267012,0,Low Risk
+Ana,36913587729122,2019-04-08 11:21:51,Kiehn-Emmerich,grocery_pos,200.28,4503 Patricia Route,Meridian,ID,83646,c43305b436b46a076aa2466cb8e35849,43.818121000000005,-116.664711,0,Low Risk
+Ana,213112402583773,2019-04-08 12:09:33,Schroeder Group,health_fitness,12.58,4664 Sanchez Common Suite 930,Bradley,SC,29819,61b633cb4593257d0ebe8895d283372d,33.607419,-81.31280699999999,0,Low Risk
+Ana,213112402583773,2019-04-08 12:40:35,Hirthe-Beier,health_fitness,6.91,4664 Sanchez Common Suite 930,Bradley,SC,29819,77c6357e8278300b54d35b67045902a9,34.442592,-83.126409,0,Low Risk
+Ana,36913587729122,2019-04-08 14:10:34,Jakubowski Inc,home,35.37,4503 Patricia Route,Meridian,ID,83646,85eb8dc1205ba65da74bcb9ee516d283,43.630966,-115.875052,0,Low Risk
+Ana,36913587729122,2019-04-08 14:43:43,Pouros-Conroy,shopping_pos,1.44,4503 Patricia Route,Meridian,ID,83646,0372dfa9abb3599c9d7a43292f151e75,44.455194,-116.973209,0,Low Risk
+Ana,213112402583773,2019-04-08 17:05:00,"Cormier, Stracke and Thiel",entertainment,34.65,4664 Sanchez Common Suite 930,Bradley,SC,29819,9c41061c14c44c7915a9528085b2ec4d,33.450567,-81.83884499999999,0,Low Risk
+Ana,36913587729122,2019-04-08 20:12:11,Yost-Rogahn,personal_care,11.52,4503 Patricia Route,Meridian,ID,83646,fc70aa1f8396d4c0f5f22f8057f8f718,44.057631,-117.412982,0,Low Risk
+Ana,213112402583773,2019-04-08 20:50:32,McGlynn-Jaskolski,misc_pos,9.54,4664 Sanchez Common Suite 930,Bradley,SC,29819,3195922dbabcbccdfa9c883647663398,34.569359000000006,-81.521449,0,High Risk
+Ana,213112402583773,2019-04-08 23:50:00,Goyette-Gerhold,kids_pets,83.17,4664 Sanchez Common Suite 930,Bradley,SC,29819,1270a64347b713099e8eead6d91dde84,33.979637,-81.42058,0,Low Risk
+Ana,36913587729122,2019-04-08 23:57:05,Bode-Rempel,kids_pets,39.15,4503 Patricia Route,Meridian,ID,83646,f91363f40252589050115a75e60905ef,42.757055,-115.643122,0,Low Risk
+Ana,36913587729122,2019-04-09 12:54:15,Mayert Group,shopping_pos,14.31,4503 Patricia Route,Meridian,ID,83646,371856f4ecb052bdbc45b06f4f46432d,42.739148,-116.364875,0,Low Risk
+Ana,213112402583773,2019-04-09 13:42:57,Feil-Morar,health_fitness,7.88,4664 Sanchez Common Suite 930,Bradley,SC,29819,bc54c02ca28fd6a3d03f20bee723df6a,33.905552,-81.64717399999999,0,Low Risk
+Ana,213112402583773,2019-04-09 16:18:05,Nader-Maggio,personal_care,11.48,4664 Sanchez Common Suite 930,Bradley,SC,29819,291272f745fade97c9d70c072cd29dc3,34.964275,-82.52713100000001,0,Low Risk
+Ana,36913587729122,2019-04-09 21:29:58,Thiel-Thiel,entertainment,95.6,4503 Patricia Route,Meridian,ID,83646,770d4d18208520b056be334f5d09a1b7,42.78907,-115.934006,0,Low Risk
+Ana,36913587729122,2019-04-10 00:46:00,Dach-Borer,grocery_net,27.7,4503 Patricia Route,Meridian,ID,83646,c8f7bdc3d9f6bc0d2e2a504c01f7bb9f,42.838878,-117.100702,0,Low Risk
+Ana,36913587729122,2019-04-10 05:38:22,Herzog Ltd,misc_pos,47.39,4503 Patricia Route,Meridian,ID,83646,c335274c5c410bfad53240d972d87a30,43.636708,-116.49289,0,High Risk
+Ana,36913587729122,2019-04-10 09:38:49,Bogisich-Homenick,misc_net,6.82,4503 Patricia Route,Meridian,ID,83646,951d39e37c841d77025a568677ed07c8,44.417649,-115.780575,0,Low Risk
+Ana,36913587729122,2019-04-10 19:55:26,Klein Group,entertainment,250.03,4503 Patricia Route,Meridian,ID,83646,c800e3ab8970530be031be8e441b3d56,43.738935,-116.789692,0,Low Risk
+Ana,213112402583773,2019-04-11 16:42:33,Adams-Barrows,health_fitness,6.82,4664 Sanchez Common Suite 930,Bradley,SC,29819,14aa49ff6d3d4378a13042eb42580136,34.789577,-81.402936,0,Low Risk
+Ana,36913587729122,2019-04-11 16:56:57,Friesen Inc,shopping_pos,2.29,4503 Patricia Route,Meridian,ID,83646,43c126b924a241d974d7fb1b9caac2b7,43.547719,-115.943042,0,Low Risk
+Ana,213112402583773,2019-04-11 18:15:36,Tromp Group,travel,3.42,4664 Sanchez Common Suite 930,Bradley,SC,29819,5ef53f2540e688482ab8c662098943d8,33.546478,-81.485919,0,Low Risk
+Ana,36913587729122,2019-04-11 19:18:27,"Romaguera, Cruickshank and Greenholt",shopping_net,656.58,4503 Patricia Route,Meridian,ID,83646,6f4bbcadaf31901cb0fe61e2695867b5,44.504183000000005,-115.861481,0,Low Risk
+Ana,213112402583773,2019-04-11 22:25:52,Gleason and Sons,kids_pets,107.09,4664 Sanchez Common Suite 930,Bradley,SC,29819,dbbeb211ed5f6324037f23ba21661b8f,34.920576000000004,-81.399024,0,Low Risk
+Ana,36913587729122,2019-04-11 23:19:27,Pacocha-Weissnat,kids_pets,4.81,4503 Patricia Route,Meridian,ID,83646,f9a35ec6f6b615166b5b75836ed6d4a1,43.810947,-116.705194,0,Low Risk
+Ana,213112402583773,2019-04-11 23:41:52,Halvorson Group,misc_pos,3.35,4664 Sanchez Common Suite 930,Bradley,SC,29819,311f048daf4f112aefa1adc5fecdb9d1,34.681861,-82.740661,0,High Risk
+Ana,213112402583773,2019-04-12 05:21:37,Bauch-Raynor,grocery_pos,104.55,4664 Sanchez Common Suite 930,Bradley,SC,29819,1505902ff32a340c6d10d355c1066b35,33.309939,-82.378722,0,Low Risk
+Ana,213112402583773,2019-04-12 05:47:57,"Raynor, Feest and Miller",gas_transport,51.15,4664 Sanchez Common Suite 930,Bradley,SC,29819,6b57b2f225c217a927f94ca5243ae731,34.628553000000004,-82.81101600000001,0,High Risk
+Ana,36913587729122,2019-04-12 13:26:46,Dare-Gibson,health_fitness,43.4,4503 Patricia Route,Meridian,ID,83646,1fc10ab53646f5af59caac7d27e9ded9,43.056195,-117.296285,0,Low Risk
+Ana,213112402583773,2019-04-12 18:16:14,"Medhurst, Labadie and Gottlieb",travel,1.54,4664 Sanchez Common Suite 930,Bradley,SC,29819,b8306a5c0ddf59aa3a078463d47e33d1,33.929514000000005,-82.930861,0,Low Risk
+Ana,36913587729122,2019-04-12 18:38:59,"O'Connell, Botsford and Hand",home,6.78,4503 Patricia Route,Meridian,ID,83646,c092e8336f64da444891dabc2606b94d,43.859425,-116.731863,0,Low Risk
+Ana,213112402583773,2019-04-12 19:40:32,Beer-Jast,kids_pets,24.16,4664 Sanchez Common Suite 930,Bradley,SC,29819,5a987bd81e7d5720c8e9db81d9c1bf93,33.246695,-81.66528100000001,0,Low Risk
+Ana,36913587729122,2019-04-12 20:07:08,Sporer-Keebler,personal_care,52.79,4503 Patricia Route,Meridian,ID,83646,42043f9d02a059ab9123d92bd80431bd,43.003885,-116.882552,0,Low Risk
+Ana,213112402583773,2019-04-12 21:01:57,Baumbach Ltd,personal_care,3.33,4664 Sanchez Common Suite 930,Bradley,SC,29819,6a8a690b206f60e716e90ee6ca375572,34.553352000000004,-82.171599,0,Low Risk
+Ana,213112402583773,2019-04-13 02:12:20,"Zieme, Bode and Dooley",gas_transport,52.84,4664 Sanchez Common Suite 930,Bradley,SC,29819,b3b03d9ff5471382a61a414f9bae9964,33.629304,-81.995486,0,High Risk
+Ana,36913587729122,2019-04-13 04:59:04,Skiles-Ankunding,grocery_net,50.31,4503 Patricia Route,Meridian,ID,83646,850e8b59db71c4fed7be1bc14e026e2e,42.86125,-115.45255,0,Low Risk
+Ana,213112402583773,2019-04-13 11:36:48,"Jenkins, Hauck and Friesen",gas_transport,47.99,4664 Sanchez Common Suite 930,Bradley,SC,29819,656b7bffc1dfc37e00c48e046733ffc5,34.698648,-82.48415899999999,0,High Risk
+Ana,213112402583773,2019-04-13 13:33:53,Predovic Inc,shopping_net,3.67,4664 Sanchez Common Suite 930,Bradley,SC,29819,3134ee739aceb440faee3079651647fc,33.793613,-81.708543,0,Low Risk
+Ana,36913587729122,2019-04-13 14:24:09,Gislason Group,travel,4.14,4503 Patricia Route,Meridian,ID,83646,ed4f6087642619ad0b7bfabe098b3bbf,42.747655,-116.665926,0,Low Risk
+Ana,36913587729122,2019-04-13 14:52:50,Stoltenberg-Beatty,shopping_pos,1.87,4503 Patricia Route,Meridian,ID,83646,2313164b84db3c4034b751acaee64742,44.233836,-116.064678,0,Low Risk
+Ana,213112402583773,2019-04-13 15:31:59,Douglas-White,entertainment,55.08,4664 Sanchez Common Suite 930,Bradley,SC,29819,a0820bde76ed90842d5d7132cf9b17b5,34.245624,-81.652641,0,Low Risk
+Ana,213112402583773,2019-04-13 18:36:28,Kris-Padberg,shopping_pos,7.74,4664 Sanchez Common Suite 930,Bradley,SC,29819,01efa2e78fc95bba74bf38145bb1de86,34.23748,-81.416569,0,Low Risk
+Ana,213112402583773,2019-04-13 18:47:38,"Nienow, Barrows and Romaguera",personal_care,13.67,4664 Sanchez Common Suite 930,Bradley,SC,29819,bd1a764d7a535a267b90759e0ee8866e,34.787769,-83.066968,0,Low Risk
+Ana,36913587729122,2019-04-13 23:13:47,Ruecker-Mayert,kids_pets,4.86,4503 Patricia Route,Meridian,ID,83646,c551dd3451b8e1b9483fb49610c691de,44.41316,-116.301072,0,Low Risk
+Ana,213112402583773,2019-04-14 06:20:06,"Robel, Cummerata and Prosacco",gas_transport,47.96,4664 Sanchez Common Suite 930,Bradley,SC,29819,ae51829191e131a26671d0c8b5a6db65,34.484825,-82.876769,0,High Risk
+Ana,36913587729122,2019-04-14 06:34:26,Miller-Harris,misc_net,64.56,4503 Patricia Route,Meridian,ID,83646,be2c9eb7d64011b1f26578b0ee516fe1,44.496096,-116.743203,0,Low Risk
+Ana,213112402583773,2019-04-14 08:27:18,Kutch LLC,gas_transport,58.22,4664 Sanchez Common Suite 930,Bradley,SC,29819,61f3fd1ddd97bedd9900f74982471ff6,33.972155,-82.55805699999999,0,High Risk
+Ana,213112402583773,2019-04-14 08:42:09,Luettgen PLC,gas_transport,49.48,4664 Sanchez Common Suite 930,Bradley,SC,29819,dcd9912162596a7ba3310d439b98bd08,34.106154,-82.850697,0,High Risk
+Ana,213112402583773,2019-04-14 13:23:41,Zboncak Ltd,food_dining,1.62,4664 Sanchez Common Suite 930,Bradley,SC,29819,9800200a14f0d21c2d1817966c189dfe,33.367164,-81.794393,0,Low Risk
+Ana,36913587729122,2019-04-14 13:52:41,Schmeler-Howe,personal_care,47.68,4503 Patricia Route,Meridian,ID,83646,9aabebc7520a5e505eb155a9bca90d28,44.052205,-116.527057,0,Low Risk
+Ana,213112402583773,2019-04-14 14:13:37,Wilkinson Ltd,entertainment,45.29,4664 Sanchez Common Suite 930,Bradley,SC,29819,3c052504393707297dfde7d98b5b9b09,33.540693,-83.165424,0,Low Risk
+Ana,213112402583773,2019-04-14 14:15:34,Smith-Stokes,misc_pos,1.44,4664 Sanchez Common Suite 930,Bradley,SC,29819,012715d35e528029fc66cfb66838501b,33.099084000000005,-81.20529599999999,0,High Risk
+Ana,213112402583773,2019-04-14 15:06:08,"Moore, Williamson and Emmerich",home,50.79,4664 Sanchez Common Suite 930,Bradley,SC,29819,d176f83938c3eb2ce5815cbe40880652,34.545232,-81.323087,0,Low Risk
+Ana,213112402583773,2019-04-14 17:09:55,Kub PLC,personal_care,74.31,4664 Sanchez Common Suite 930,Bradley,SC,29819,06d66135b68a40a02c9dafd482421b19,34.869748,-83.109379,0,Low Risk
+Ana,36913587729122,2019-04-14 18:17:49,Boyer PLC,shopping_net,5.92,4503 Patricia Route,Meridian,ID,83646,83cdfcf926533670dc1205000da824d8,43.804402,-117.280713,0,Low Risk
+Ana,213112402583773,2019-04-14 20:55:23,Torphy-Goyette,shopping_pos,9.55,4664 Sanchez Common Suite 930,Bradley,SC,29819,1e4276c7e81f1c524fee92285348c844,34.178904,-82.369128,0,Low Risk
+Ana,213112402583773,2019-04-14 21:16:26,"Gottlieb, Considine and Schultz",shopping_net,3.0,4664 Sanchez Common Suite 930,Bradley,SC,29819,792a614599c69daf3b848c4478e2c0c5,34.107996,-82.519172,0,Low Risk
+Ana,213112402583773,2019-04-14 21:48:37,Daugherty LLC,kids_pets,100.84,4664 Sanchez Common Suite 930,Bradley,SC,29819,68411344a532daedf9922037beb36787,33.269859000000004,-82.728811,0,Low Risk
+Ana,213112402583773,2019-04-14 21:55:33,"Feil, Hilpert and Koss",food_dining,7.31,4664 Sanchez Common Suite 930,Bradley,SC,29819,ba345a80f9b6fd7bcc81495fbe0b751a,34.419665,-81.795124,0,Low Risk
+Ana,213112402583773,2019-04-14 22:14:49,Schmidt-Larkin,home,109.84,4664 Sanchez Common Suite 930,Bradley,SC,29819,92f5585c4c3caf122b304fe63b296575,34.80177,-82.294205,0,Low Risk
+Ana,36913587729122,2019-04-14 22:51:48,Rolfson-Kunde,personal_care,34.61,4503 Patricia Route,Meridian,ID,83646,6bd95f8952cbbb3cc38e42d124569782,42.98283,-115.980993,0,Low Risk
+Ana,36913587729122,2019-04-14 22:54:49,"Zboncak, Rowe and Murazik",shopping_net,27.75,4503 Patricia Route,Meridian,ID,83646,8083336d50e2495fcd4c216b43bab440,43.857026,-117.128712,0,Low Risk
+Ana,213112402583773,2019-04-15 02:43:40,"Rippin, Kub and Mann",misc_net,7.8,4664 Sanchez Common Suite 930,Bradley,SC,29819,c04dcc0db571b56ac05290d8cd8319fc,33.788967,-82.54765,0,Low Risk
+Ana,36913587729122,2019-04-15 08:09:18,Dach-Nader,misc_net,232.88,4503 Patricia Route,Meridian,ID,83646,64809444f59545d83ba75bc094c905d4,44.49892,-116.11606,0,Low Risk
+Ana,213112402583773,2019-04-15 12:10:38,Prosacco LLC,personal_care,32.49,4664 Sanchez Common Suite 930,Bradley,SC,29819,fb4d8d85f09556d09774aba27402e6c1,34.72593,-81.216605,0,Low Risk
+Ana,36913587729122,2019-04-15 12:31:06,Medhurst Inc,home,56.85,4503 Patricia Route,Meridian,ID,83646,859d1ebb41efc34446593a805fbb9f4d,43.504757,-116.788003,0,Low Risk
+Ana,213112402583773,2019-04-15 12:45:32,Botsford PLC,home,39.24,4664 Sanchez Common Suite 930,Bradley,SC,29819,5e60212042bdc9cfeaaed2ac1bfd2593,34.560347,-82.645157,0,Low Risk
+Ana,36913587729122,2019-04-15 13:44:14,Stiedemann Ltd,food_dining,50.15,4503 Patricia Route,Meridian,ID,83646,e6e67da95512c4ad5ca4d236e9d4deab,43.178776,-115.815522,0,Low Risk
+Ana,213112402583773,2019-04-15 13:44:33,Rolfson-Kunde,personal_care,29.89,4664 Sanchez Common Suite 930,Bradley,SC,29819,e2da3990bddffc198ccef3d28d42feca,33.181462,-81.377153,0,Low Risk
+Ana,213112402583773,2019-04-15 15:52:23,"Lubowitz, Terry and Stracke",personal_care,59.59,4664 Sanchez Common Suite 930,Bradley,SC,29819,79fe0897aee25ca4e9121fd9d251feb0,34.794436,-81.496128,0,Low Risk
+Ana,213112402583773,2019-04-15 16:24:59,Waelchi-Wolf,kids_pets,78.52,4664 Sanchez Common Suite 930,Bradley,SC,29819,3076f94aecdc13423cf41d2433e2415d,33.132121999999995,-81.945006,0,Low Risk
+Ana,213112402583773,2019-04-15 17:37:12,"Graham, Hegmann and Hammes",food_dining,35.67,4664 Sanchez Common Suite 930,Bradley,SC,29819,125b9a0a9c8f7cdc4ca30ecca6993e2a,33.39841,-82.697429,0,Low Risk
+Ana,36913587729122,2019-04-15 19:27:39,Jakubowski Inc,home,66.94,4503 Patricia Route,Meridian,ID,83646,800e099219a19a56fccca14f68ffbebc,44.508861,-117.213862,0,Low Risk
+Ana,36913587729122,2019-04-15 20:52:43,Schuppe-Schuppe,food_dining,16.78,4503 Patricia Route,Meridian,ID,83646,1c440d1266c487685e95d5cf126d95de,44.04586,-117.269625,0,Low Risk
+Ana,36913587729122,2019-04-15 23:19:40,Hilpert-Conroy,kids_pets,74.53,4503 Patricia Route,Meridian,ID,83646,53da0f6bd38a5b7f86e0a6da82819166,43.887582,-115.51613799999998,0,Low Risk
+Ana,36913587729122,2019-04-16 03:01:48,"Rodriguez, Yost and Jenkins",misc_net,123.39,4503 Patricia Route,Meridian,ID,83646,a1d36a2493805dd86e8fdc049d92fb9c,43.101429,-117.008739,0,Low Risk
+Ana,36913587729122,2019-04-16 08:12:24,Murray Ltd,grocery_net,64.97,4503 Patricia Route,Meridian,ID,83646,fa9828b1825bf290b5531eb3c3695885,43.9432,-117.33931499999998,0,Low Risk
+Ana,36913587729122,2019-04-16 10:47:24,Smitham-Schiller,grocery_net,49.8,4503 Patricia Route,Meridian,ID,83646,dc7b575ad4d07d4f5006cb0d090df8d0,44.074039,-117.278565,0,Low Risk
+Ana,36913587729122,2019-04-16 13:58:07,"Pouros, Walker and Spencer",kids_pets,7.05,4503 Patricia Route,Meridian,ID,83646,af819f0f78b8db8e8c8ead7e50587ca1,42.740818,-115.474533,0,Low Risk
+Ana,36913587729122,2019-04-16 14:39:28,Haag-Blanda,food_dining,30.86,4503 Patricia Route,Meridian,ID,83646,603b2a9f6de769fa3ce9f08925438ced,42.673783,-115.756402,0,Low Risk
+Ana,36913587729122,2019-04-17 02:32:56,Heidenreich PLC,grocery_pos,196.75,4503 Patricia Route,Meridian,ID,83646,dc9139fd85eb43f8e65fa09b4144019d,44.023849,-116.432329,0,Low Risk
+Ana,213112402583773,2019-04-17 14:01:01,Botsford Ltd,shopping_pos,5.16,4664 Sanchez Common Suite 930,Bradley,SC,29819,5dae6b29eb476fc7ec9790177fbc5e71,33.184111,-81.45614,0,Low Risk
+Ana,213112402583773,2019-04-17 14:36:30,"Klocko, Runolfsdottir and Breitenberg",health_fitness,100.17,4664 Sanchez Common Suite 930,Bradley,SC,29819,ded3e609400d446b62f10f45cc06ce55,34.105940000000004,-81.849067,0,Low Risk
+Ana,36913587729122,2019-04-17 18:02:57,Bartoletti and Sons,personal_care,32.22,4503 Patricia Route,Meridian,ID,83646,e5f37c075783f00fe1cb3f3e2ae769f3,43.84003,-116.544021,0,Low Risk
+Ana,213112402583773,2019-04-17 21:13:10,Beier-Hyatt,shopping_pos,9.77,4664 Sanchez Common Suite 930,Bradley,SC,29819,8dd847273af1ccf9b787d745acc2525f,34.322851,-82.981974,0,Low Risk
+Ana,36913587729122,2019-04-17 21:44:18,"Lang, Towne and Schuppe",kids_pets,81.52,4503 Patricia Route,Meridian,ID,83646,98a5a3d7e4f5eadabf5d9fb03a0012ae,44.520814,-116.894179,0,Low Risk
+Ana,213112402583773,2019-04-17 22:32:46,"Little, Gutmann and Lynch",shopping_net,4.29,4664 Sanchez Common Suite 930,Bradley,SC,29819,7a1fc53eb80af47103a26706901d8d3b,34.172098,-82.817458,0,Low Risk
+Ana,213112402583773,2019-04-17 23:14:26,Effertz LLC,entertainment,78.04,4664 Sanchez Common Suite 930,Bradley,SC,29819,eaf99622f5272c2cbe6d55c5ac7715fe,33.978253,-83.14155,0,Low Risk
+Ana,213112402583773,2019-04-18 00:09:31,Collier Inc,grocery_net,45.6,4664 Sanchez Common Suite 930,Bradley,SC,29819,99b81c66094b6d766e0d1d66e10fe7b2,33.225916999999995,-81.97816800000001,0,Low Risk
+Ana,213112402583773,2019-04-18 03:07:29,"Jenkins, Hauck and Friesen",gas_transport,50.53,4664 Sanchez Common Suite 930,Bradley,SC,29819,55311bd41c3c332b0598fd6edc05d9d6,33.177432,-81.801422,0,High Risk
+Ana,213112402583773,2019-04-18 05:58:57,Rau and Sons,grocery_pos,170.03,4664 Sanchez Common Suite 930,Bradley,SC,29819,27776a0d3b3461ec45ed12c3f0e4a770,34.072613,-82.11255600000001,0,Low Risk
+Ana,213112402583773,2019-04-18 14:43:07,Hamill-D'Amore,health_fitness,6.41,4664 Sanchez Common Suite 930,Bradley,SC,29819,edcf70c1239efeeaf2f58fe8b510c2ec,33.958897,-81.506649,0,Low Risk
+Ana,213112402583773,2019-04-18 14:59:26,Morissette-Schaefer,personal_care,62.73,4664 Sanchez Common Suite 930,Bradley,SC,29819,b2c2e31d32c9bc2858c7962987ac7cc0,34.268503,-82.018789,0,Low Risk
+Ana,213112402583773,2019-04-18 15:27:15,"Baumbach, Hodkiewicz and Walsh",shopping_pos,1.48,4664 Sanchez Common Suite 930,Bradley,SC,29819,00329cacfbed0ab5c10ba49fe882ce9a,33.08919,-81.46373299999999,0,Low Risk
+Ana,213112402583773,2019-04-18 16:37:56,Turcotte-Halvorson,misc_pos,1.87,4664 Sanchez Common Suite 930,Bradley,SC,29819,50b764fdf4a520220afaa9e2c0210aad,34.572153,-82.550903,0,High Risk
+Ana,36913587729122,2019-04-18 22:00:36,Reichel LLC,personal_care,37.05,4503 Patricia Route,Meridian,ID,83646,e10d64c5c449574cab8578607e150aa0,44.258911,-116.472375,0,Low Risk
+Ana,36913587729122,2019-04-19 04:10:06,Miller-Harris,misc_net,35.0,4503 Patricia Route,Meridian,ID,83646,65de4ce9b336f030c0e7555c8173907f,42.856405,-116.260782,0,Low Risk
+Ana,213112402583773,2019-04-19 04:58:19,Doyle Ltd,grocery_pos,88.76,4664 Sanchez Common Suite 930,Bradley,SC,29819,e11cc3a46b8b93c20a30f91c90910af8,34.914353000000006,-81.370151,0,Low Risk
+Ana,36913587729122,2019-04-19 08:56:30,Goodwin-Nitzsche,grocery_pos,184.16,4503 Patricia Route,Meridian,ID,83646,ffee3ebfa00933315f3f4675f7373a60,42.901386,-116.039247,0,Low Risk
+Ana,36913587729122,2019-04-19 16:01:30,Fritsch and Sons,health_fitness,30.97,4503 Patricia Route,Meridian,ID,83646,e8c101181ad535a246d2a1713f53b0a6,44.46778,-116.198024,0,Low Risk
+Ana,213112402583773,2019-04-19 17:18:04,Torp-Lemke,misc_pos,72.83,4664 Sanchez Common Suite 930,Bradley,SC,29819,b005f6a8776218099ff18eeb7f01f183,34.692285,-82.48501,0,High Risk
+Ana,213112402583773,2019-04-19 19:22:39,Simonis-Prohaska,misc_pos,8.43,4664 Sanchez Common Suite 930,Bradley,SC,29819,40bb7aa322b42f3f4e4e49bef10de7df,33.640021999999995,-83.170087,0,High Risk
+Ana,36913587729122,2019-04-19 20:56:32,Hermann and Sons,shopping_pos,98.2,4503 Patricia Route,Meridian,ID,83646,823336d14589d3cb8b411efc9e9b6530,43.754819,-117.416754,0,Low Risk
+Ana,36913587729122,2019-04-19 21:28:30,"Mante, Luettgen and Hackett",health_fitness,11.06,4503 Patricia Route,Meridian,ID,83646,1aadf8f00942f9cf580c1f3778fe46c8,44.162127000000005,-115.79191000000002,0,Low Risk
+Ana,213112402583773,2019-04-19 22:38:34,Bahringer Group,health_fitness,6.47,4664 Sanchez Common Suite 930,Bradley,SC,29819,54f82eb2e911531481c2debf1a982674,35.016229,-81.489519,0,Low Risk
+Ana,36913587729122,2019-04-19 22:44:05,Cormier LLC,shopping_net,16.91,4503 Patricia Route,Meridian,ID,83646,a08f180a9af42e279508103059b023a7,43.558435,-117.257314,0,Low Risk
+Ana,213112402583773,2019-04-20 02:05:03,Ledner-Pfannerstill,gas_transport,31.33,4664 Sanchez Common Suite 930,Bradley,SC,29819,96d302421daab2ea69196e62e2065de4,34.794418,-81.666172,0,High Risk
+Ana,213112402583773,2019-04-20 03:38:55,Cummerata-Jones,gas_transport,87.51,4664 Sanchez Common Suite 930,Bradley,SC,29819,9b05087b1eb8cb6ae4e1e31388cb9150,34.934818,-81.92821500000001,0,High Risk
+Ana,213112402583773,2019-04-20 04:08:24,"Rohan, White and Aufderhar",misc_net,1.05,4664 Sanchez Common Suite 930,Bradley,SC,29819,5b69ba429de5667a5d8cc5f9ea97a3ca,34.957881,-82.100848,0,Low Risk
+Ana,213112402583773,2019-04-20 08:05:04,Strosin-Cruickshank,grocery_pos,98.1,4664 Sanchez Common Suite 930,Bradley,SC,29819,ecab47125ecea36772dfdf4480d76bc3,34.199937,-82.026785,0,Low Risk
+Ana,213112402583773,2019-04-20 08:19:57,Doyle Ltd,grocery_pos,109.47,4664 Sanchez Common Suite 930,Bradley,SC,29819,c5ffb30ae23241b3c0de237d9ce06bea,33.566539,-82.02960999999999,0,Low Risk
+Ana,213112402583773,2019-04-20 09:43:26,"Raynor, Reinger and Hagenes",gas_transport,57.28,4664 Sanchez Common Suite 930,Bradley,SC,29819,1b7d8d9a7452a0c70bac7d2ac6417ce0,34.902026,-81.39851800000001,0,High Risk
+Ana,36913587729122,2019-04-20 10:18:16,"Lehner, Reichert and Mills",misc_pos,136.51,4503 Patricia Route,Meridian,ID,83646,5a3dce0d9fb8ec041724046e31636d88,42.75359,-115.709055,0,High Risk
+Ana,36913587729122,2019-04-20 11:28:43,Parisian and Sons,gas_transport,84.08,4503 Patricia Route,Meridian,ID,83646,178aaa6606bd45ef80e8bdad035d4ae1,44.057994,-117.022902,0,High Risk
+Ana,36913587729122,2019-04-20 13:28:16,"Little, Gutmann and Lynch",shopping_net,2.77,4503 Patricia Route,Meridian,ID,83646,d29613b7c4b62cff02c50eb5979c0e74,43.859873,-116.822557,0,Low Risk
+Ana,213112402583773,2019-04-20 16:35:44,"Larkin, Stracke and Greenfelder",entertainment,21.36,4664 Sanchez Common Suite 930,Bradley,SC,29819,39be8ab16e077e8b5a3ea2affec32493,34.987906,-81.376508,0,Low Risk
+Ana,36913587729122,2019-04-20 20:21:09,Lynch Ltd,shopping_pos,7.7,4503 Patricia Route,Meridian,ID,83646,fc9d21eaeb8b502f07ba17c8014e6dcb,44.199405,-115.641171,0,Low Risk
+Ana,36913587729122,2019-04-20 21:48:53,Morissette-Schaefer,personal_care,92.84,4503 Patricia Route,Meridian,ID,83646,c4117044aa0447ab53f099467a22096e,43.365474,-116.552586,0,Low Risk
+Ana,213112402583773,2019-04-20 22:06:07,Auer LLC,personal_care,14.22,4664 Sanchez Common Suite 930,Bradley,SC,29819,8e2c6409f0a32ffdd669fef98588e118,34.676334999999995,-82.295425,0,Low Risk
+Ana,36913587729122,2019-04-21 01:41:17,Vandervort-Funk,grocery_pos,221.44,4503 Patricia Route,Meridian,ID,83646,09a70d93bbe1853747ebcf95a0f2cf63,43.274677,-117.05396,0,Low Risk
+Ana,36913587729122,2019-04-21 04:09:57,Jaskolski-Dibbert,grocery_net,75.29,4503 Patricia Route,Meridian,ID,83646,db39e13ab95775c361658f3ca09f2622,43.604934,-115.50581499999998,0,Low Risk
+Ana,36913587729122,2019-04-21 04:43:53,Block Group,misc_pos,1.32,4503 Patricia Route,Meridian,ID,83646,e7369ad91dbf715c8667ff0135eebd31,44.475361,-116.992824,0,High Risk
+Ana,36913587729122,2019-04-21 05:37:26,Hackett-Lueilwitz,grocery_pos,170.2,4503 Patricia Route,Meridian,ID,83646,82bdeb10c8522e371a83493093ffb4bb,44.236413,-115.586445,0,Low Risk
+Ana,213112402583773,2019-04-21 06:11:43,"Kohler, Lindgren and Koelpin",grocery_net,58.43,4664 Sanchez Common Suite 930,Bradley,SC,29819,76021f324cee5ab52664dbb1a1d75949,34.677541,-82.813429,0,Low Risk
+Ana,213112402583773,2019-04-21 06:35:49,Cartwright-Harris,grocery_pos,82.25,4664 Sanchez Common Suite 930,Bradley,SC,29819,d47ac56716f7a19b0aa09f76a720bb17,33.90879,-82.286887,0,Low Risk
+Ana,213112402583773,2019-04-21 07:23:21,Cummerata-Jones,gas_transport,54.6,4664 Sanchez Common Suite 930,Bradley,SC,29819,c18c8be2d1e1ee630722f939f9c2fa00,33.478495,-81.499978,0,High Risk
+Ana,36913587729122,2019-04-21 11:06:24,"Reilly, Heaney and Cole",gas_transport,82.02,4503 Patricia Route,Meridian,ID,83646,9f297256a90afc807fb23d7b214fcaa5,44.338833,-116.519548,0,High Risk
+Ana,36913587729122,2019-04-21 11:12:29,Hackett-Lueilwitz,grocery_pos,204.9,4503 Patricia Route,Meridian,ID,83646,b04d4f4f02b97145d4622e99b599108f,43.919627,-116.417454,0,Low Risk
+Ana,36913587729122,2019-04-21 11:26:01,Bartoletti-Wunsch,gas_transport,101.22,4503 Patricia Route,Meridian,ID,83646,78aaed6429f3d68ede98bb5ae329421a,42.791234,-116.72723899999998,0,High Risk
+Ana,36913587729122,2019-04-21 12:27:28,Jast Ltd,shopping_net,60.42,4503 Patricia Route,Meridian,ID,83646,a50b4b98b1789cda401543b15e5d2edf,43.388362,-116.573655,0,Low Risk
+Ana,36913587729122,2019-04-21 14:25:13,Kub PLC,personal_care,28.86,4503 Patricia Route,Meridian,ID,83646,cca297bcd6c7cf7caefbc02bd9862e67,43.268267,-116.784962,0,Low Risk
+Ana,36913587729122,2019-04-21 15:35:49,Prosacco LLC,personal_care,57.47,4503 Patricia Route,Meridian,ID,83646,7a0ade193e8dfa5becf1911c3ffce323,43.220666,-117.308172,0,Low Risk
+Ana,213112402583773,2019-04-21 17:04:50,Shanahan-Lehner,personal_care,10.69,4664 Sanchez Common Suite 930,Bradley,SC,29819,a67891e05116cb4bdf61639c35302352,34.813868,-82.702184,0,Low Risk
+Ana,213112402583773,2019-04-21 17:29:41,Abbott-Rogahn,entertainment,11.52,4664 Sanchez Common Suite 930,Bradley,SC,29819,ec5825ee67aab7861feee2eec6f02f84,34.477361,-81.656834,0,Low Risk
+Ana,213112402583773,2019-04-22 03:50:18,Kuphal-Bartoletti,misc_net,3.12,4664 Sanchez Common Suite 930,Bradley,SC,29819,852c1933d790abde44e40909c0b2bf7b,33.886598,-81.628823,0,Low Risk
+Ana,36913587729122,2019-04-22 05:15:36,Pacocha-O'Reilly,grocery_pos,188.14,4503 Patricia Route,Meridian,ID,83646,d382ba232946c5f0fe0463be86d93f3e,43.8832,-115.870391,0,Low Risk
+Ana,213112402583773,2019-04-22 05:23:14,Rodriguez Group,gas_transport,68.62,4664 Sanchez Common Suite 930,Bradley,SC,29819,d453674b1933b260b7ee6f4257ae8691,33.07151,-82.680773,0,High Risk
+Ana,36913587729122,2019-04-22 11:27:11,"Connelly, Reichert and Fritsch",gas_transport,46.37,4503 Patricia Route,Meridian,ID,83646,75a333223865b8dce05516a85ec31db0,43.600562,-116.939356,0,High Risk
+Ana,36913587729122,2019-04-22 12:07:00,Prosacco LLC,personal_care,2.06,4503 Patricia Route,Meridian,ID,83646,617eca0dd8d1c4301ceb3d3566cb7f57,43.714433,-116.903315,0,Low Risk
+Ana,36913587729122,2019-04-22 17:03:14,Streich Ltd,home,4.23,4503 Patricia Route,Meridian,ID,83646,972bc1189bc594e4170a970c8559d445,43.987926,-115.869051,0,Low Risk
+Ana,213112402583773,2019-04-22 17:15:29,"Roberts, Daniel and Macejkovic",kids_pets,10.68,4664 Sanchez Common Suite 930,Bradley,SC,29819,2d908d9948d39b66bf82ac1be2e0cceb,33.847359999999995,-81.599489,0,Low Risk
+Ana,213112402583773,2019-04-22 17:23:04,Kilback LLC,food_dining,5.53,4664 Sanchez Common Suite 930,Bradley,SC,29819,095801256624264d4bf3dcfdabf692a6,33.690899,-82.518486,0,Low Risk
+Ana,213112402583773,2019-04-22 18:38:31,Hickle Group,shopping_pos,4.06,4664 Sanchez Common Suite 930,Bradley,SC,29819,ec3f9f325cc4117ecf1f0c0c848d146b,34.175933,-82.42750500000001,0,Low Risk
+Ana,36913587729122,2019-04-22 20:24:39,"Streich, Dietrich and Barton",shopping_net,411.27,4503 Patricia Route,Meridian,ID,83646,fe73809aa9b38b0a5735118a12c87e61,43.313843,-116.693609,0,Low Risk
+Ana,36913587729122,2019-04-22 20:49:28,Connelly-Carter,home,51.82,4503 Patricia Route,Meridian,ID,83646,0aef63384074b742455f7b9a9ffc7591,43.5042,-116.301663,0,Low Risk
+Ana,213112402583773,2019-04-22 21:23:15,"Becker, Harris and Harvey",personal_care,9.2,4664 Sanchez Common Suite 930,Bradley,SC,29819,8876e397c7ab7c00581addc06a2259a6,35.015575,-82.636785,0,Low Risk
+Ana,213112402583773,2019-04-23 11:40:55,Hills-Olson,grocery_net,114.97,4664 Sanchez Common Suite 930,Bradley,SC,29819,ead7927e38c875b1ae331f6d241c4661,34.386522,-82.924339,0,Low Risk
+Ana,36913587729122,2019-04-23 12:12:27,"Schneider, Hayes and Nikolaus",food_dining,99.63,4503 Patricia Route,Meridian,ID,83646,abb51408bfe4770d5f550ee9be637c00,43.571231,-116.140422,0,Low Risk
+Ana,213112402583773,2019-04-23 15:14:34,Morissette LLC,entertainment,44.63,4664 Sanchez Common Suite 930,Bradley,SC,29819,4384622d8675346c9fe0eb50e2adadac,33.105305,-82.628642,0,Low Risk
+Ana,36913587729122,2019-04-23 20:04:22,"Schmeler, Bashirian and Price",shopping_net,60.67,4503 Patricia Route,Meridian,ID,83646,8c367ce02cc792f858088b1bf08af7a6,43.22662,-116.68325,0,Low Risk
+Ana,213112402583773,2019-04-23 21:18:35,"Crist, Jakubowski and Littel",home,6.5,4664 Sanchez Common Suite 930,Bradley,SC,29819,7c6dd54243eed5342b41e9cd462a8ee9,33.208853999999995,-82.701809,0,Low Risk
+Ana,213112402583773,2019-04-23 22:34:10,Goyette Inc,shopping_net,2.15,4664 Sanchez Common Suite 930,Bradley,SC,29819,f37e3a84fd4ca6de807a8ddd2145e30e,34.890389,-82.521454,0,Low Risk
+Ana,213112402583773,2019-04-24 13:00:20,Gerhold LLC,home,112.55,4664 Sanchez Common Suite 930,Bradley,SC,29819,eb7dc0fae3496d53c9b28632ee0c8167,34.453615,-82.152878,0,Low Risk
+Ana,213112402583773,2019-04-24 16:12:47,Beier LLC,entertainment,8.55,4664 Sanchez Common Suite 930,Bradley,SC,29819,1008efc6816a0931c264f1ce2ea361bd,33.888346000000006,-82.238844,0,Low Risk
+Ana,213112402583773,2019-04-24 18:04:19,Hills-Witting,shopping_net,9.7,4664 Sanchez Common Suite 930,Bradley,SC,29819,aab7bc4844c08d3fc44acd198df98afa,34.838691,-82.054805,0,Low Risk
+Ana,36913587729122,2019-04-24 19:11:41,Jast and Sons,food_dining,144.17,4503 Patricia Route,Meridian,ID,83646,eb657858eb4393e3f07b99f6e93a2586,42.765163,-117.341267,0,Low Risk
+Ana,213112402583773,2019-04-25 08:30:52,Emard Inc,gas_transport,54.87,4664 Sanchez Common Suite 930,Bradley,SC,29819,6b6456dee208a2c4c980459948dca9f9,34.184994,-82.46509300000001,0,High Risk
+Ana,36913587729122,2019-04-25 09:29:48,"Raynor, Reinger and Hagenes",gas_transport,96.79,4503 Patricia Route,Meridian,ID,83646,b7d8c35999fb9db9df8cf7ed846362d2,43.141937,-116.231722,0,High Risk
+Ana,213112402583773,2019-04-25 12:29:30,Marvin-Lind,personal_care,62.53,4664 Sanchez Common Suite 930,Bradley,SC,29819,b079e46d4a71341a82e72eba2c76a66e,33.290233,-81.630834,0,Low Risk
+Ana,36913587729122,2019-04-25 16:58:51,"Streich, Dietrich and Barton",shopping_net,79.19,4503 Patricia Route,Meridian,ID,83646,9c7d1498b3926c0afb01ea2957140b90,43.2753,-116.621169,0,Low Risk
+Ana,213112402583773,2019-04-25 17:22:57,Prosacco LLC,personal_care,33.07,4664 Sanchez Common Suite 930,Bradley,SC,29819,9dc526a2fa6e830901109232c2b1d775,34.79056,-82.617731,0,Low Risk
+Ana,213112402583773,2019-04-26 08:01:44,Friesen-D'Amore,gas_transport,58.95,4664 Sanchez Common Suite 930,Bradley,SC,29819,a46f5b686bf1823e99da13b431b04d86,34.886811,-82.157384,0,High Risk
+Ana,213112402583773,2019-04-26 12:15:54,"Turner, Ziemann and Lehner",food_dining,15.5,4664 Sanchez Common Suite 930,Bradley,SC,29819,a429606be104f5428bf7c47729541f59,33.867311,-82.925983,0,Low Risk
+Ana,213112402583773,2019-04-26 16:34:29,Kub-Heaney,health_fitness,11.29,4664 Sanchez Common Suite 930,Bradley,SC,29819,50799c2ddf0b6b795a6b2be1e70bf3c6,33.90582,-82.545091,0,Low Risk
+Ana,213112402583773,2019-04-26 17:14:22,Simonis-Prohaska,misc_pos,13.95,4664 Sanchez Common Suite 930,Bradley,SC,29819,a931ea84a26ac2fea0f1d8118e52cb80,34.980971999999994,-81.78309399999999,0,High Risk
+Ana,213112402583773,2019-04-26 17:59:44,Hilpert-Conroy,kids_pets,72.29,4664 Sanchez Common Suite 930,Bradley,SC,29819,e35b7199764940b1e160d16ec6ee6ee9,34.1561,-83.130307,0,Low Risk
+Ana,213112402583773,2019-04-26 18:05:51,Waelchi Inc,kids_pets,14.33,4664 Sanchez Common Suite 930,Bradley,SC,29819,6565be4a94664d56d96b1768e733cc8a,33.285478999999995,-81.293656,0,Low Risk
+Ana,36913587729122,2019-04-26 23:18:15,Gottlieb-Hansen,personal_care,34.64,4503 Patricia Route,Meridian,ID,83646,ae4c1761535b51020bbd1b79174f27ec,43.161339,-115.585644,0,Low Risk
+Ana,213112402583773,2019-04-27 03:40:02,Cummerata-Jones,gas_transport,66.81,4664 Sanchez Common Suite 930,Bradley,SC,29819,23e3309c92af2ab246f9a8aacc659c4a,34.771183,-83.02839399999999,0,High Risk
+Ana,213112402583773,2019-04-27 12:16:01,"Parker, Nolan and Trantow",entertainment,93.03,4664 Sanchez Common Suite 930,Bradley,SC,29819,f11d3ae650e38b6fede3217c2c19a63f,34.089245,-81.5406,0,Low Risk
+Ana,36913587729122,2019-04-27 17:38:45,"Durgan, Gislason and Spencer",home,1.84,4503 Patricia Route,Meridian,ID,83646,bbd0bd1f31a2844f187f645e3d41ea98,43.024413,-117.315512,0,Low Risk
+Ana,213112402583773,2019-04-27 19:30:32,"Mueller, Gerhold and Mueller",health_fitness,27.3,4664 Sanchez Common Suite 930,Bradley,SC,29819,e305d9606b7ed2e958381ec6e992ab4d,33.957716,-82.717053,0,Low Risk
+Ana,36913587729122,2019-04-27 21:30:04,Thiel-Thiel,entertainment,81.73,4503 Patricia Route,Meridian,ID,83646,e9af5c7ac43245ac71b50095ea05ce24,43.756025,-115.613681,0,Low Risk
+Ana,36913587729122,2019-04-27 21:55:08,"Champlin, Rolfson and Connelly",travel,6.47,4503 Patricia Route,Meridian,ID,83646,aea62c7fcd432efeb81ab2d1d038daa6,43.536249,-116.847702,0,Low Risk
+Ana,213112402583773,2019-04-27 22:51:38,Jacobi Inc,health_fitness,50.25,4664 Sanchez Common Suite 930,Bradley,SC,29819,596e2c1ab8b589f4fe2750872c0def4c,33.09617,-81.261643,0,Low Risk
+Ana,213112402583773,2019-04-28 00:22:26,Kilback LLC,grocery_pos,77.82,4664 Sanchez Common Suite 930,Bradley,SC,29819,9f30dc653e1bf265795b4b78113c66d0,33.742043,-81.624039,0,Low Risk
+Ana,36913587729122,2019-04-28 03:25:54,"Raynor, Reinger and Hagenes",gas_transport,65.93,4503 Patricia Route,Meridian,ID,83646,5c288d92d4e7579d62382496cadb293f,43.704299,-115.576136,0,High Risk
+Ana,213112402583773,2019-04-28 07:57:36,Hudson-Ratke,grocery_pos,108.34,4664 Sanchez Common Suite 930,Bradley,SC,29819,759c73a62e8ff4dbaac43196eaa2f0d1,33.799011,-81.813863,0,Low Risk
+Ana,36913587729122,2019-04-28 13:35:00,Gottlieb Group,kids_pets,70.57,4503 Patricia Route,Meridian,ID,83646,bd6c49aa24bdecbed71e46094445006b,43.627305,-117.329176,0,Low Risk
+Ana,36913587729122,2019-04-28 14:01:17,Lynch-Wisozk,home,110.47,4503 Patricia Route,Meridian,ID,83646,eeb34098583c6ac616a8567b24bd47ab,43.230565000000006,-115.883057,0,Low Risk
+Ana,213112402583773,2019-04-28 17:40:15,"Becker, Harris and Harvey",personal_care,14.97,4664 Sanchez Common Suite 930,Bradley,SC,29819,7be222423997ab41c3e7c779072b7409,33.613749,-81.756085,0,Low Risk
+Ana,213112402583773,2019-04-28 18:49:09,Medhurst Inc,home,15.18,4664 Sanchez Common Suite 930,Bradley,SC,29819,99adbc73385c6500caf705f88106a369,33.346064,-83.17199000000001,0,Low Risk
+Ana,36913587729122,2019-04-28 19:11:52,"Little, Gutmann and Lynch",shopping_net,238.14,4503 Patricia Route,Meridian,ID,83646,6966d24a44e4f2fc21364d4a256e99de,43.292219,-116.318631,0,Low Risk
+Ana,213112402583773,2019-04-28 21:05:54,"Durgan, Gislason and Spencer",home,151.14,4664 Sanchez Common Suite 930,Bradley,SC,29819,4c610c0ed7dc00ae236b161708011ca7,33.750168,-83.053618,0,Low Risk
+Ana,36913587729122,2019-04-28 21:13:34,Ankunding LLC,shopping_net,5.71,4503 Patricia Route,Meridian,ID,83646,1721cd2af72b46604d10c464f8a6a8bd,43.438291,-117.066424,0,Low Risk
+Ana,36913587729122,2019-04-28 21:17:14,Dickinson Ltd,personal_care,172.16,4503 Patricia Route,Meridian,ID,83646,6f7a9a3f165cd8be3dd4eb4f0998f0e7,43.984193,-116.80048,0,Low Risk
+Ana,36913587729122,2019-04-28 22:12:56,Brown Inc,kids_pets,50.83,4503 Patricia Route,Meridian,ID,83646,751aa3a9c8e541bcb87bf045c1137326,44.532252,-115.699848,0,Low Risk
+Ana,213112402583773,2019-04-28 23:31:53,Altenwerth-Kilback,home,21.05,4664 Sanchez Common Suite 930,Bradley,SC,29819,31981ba747263febb051a7fa264069de,33.744772999999995,-83.096091,0,Low Risk
+Ana,36913587729122,2019-04-28 23:33:15,Johns-Hoeger,entertainment,33.36,4503 Patricia Route,Meridian,ID,83646,a136ef1d73e4fc71398cdb989931dc17,43.976073,-117.206714,0,Low Risk
+Ana,36913587729122,2019-04-28 23:47:41,Fahey Inc,kids_pets,127.79,4503 Patricia Route,Meridian,ID,83646,c2590f782bf7fe27423817356f40ff95,44.265152,-116.7278,0,Low Risk
+Ana,213112402583773,2019-04-29 00:10:27,"Osinski, Ledner and Leuschke",grocery_pos,131.7,4664 Sanchez Common Suite 930,Bradley,SC,29819,0ca187b72b8db43d57275d64a98b25f4,34.166839,-82.242307,0,Low Risk
+Ana,213112402583773,2019-04-29 04:05:53,Kling Inc,gas_transport,66.71,4664 Sanchez Common Suite 930,Bradley,SC,29819,6d81db4b0785fdadc51050ab3b2dfef7,34.648282,-81.516092,0,High Risk
+Ana,36913587729122,2019-04-29 04:41:36,Miller-Hauck,grocery_pos,219.34,4503 Patricia Route,Meridian,ID,83646,b3911057eada6aafd8d113292e90d30a,44.173802,-116.404877,0,Low Risk
+Ana,213112402583773,2019-04-29 07:29:13,Cummerata-Jones,gas_transport,87.43,4664 Sanchez Common Suite 930,Bradley,SC,29819,4394cd391e2bc477952d5f389283e419,34.296163,-82.069238,0,High Risk
+Ana,213112402583773,2019-04-29 07:45:39,Harber Inc,gas_transport,64.09,4664 Sanchez Common Suite 930,Bradley,SC,29819,4001d3325954e373571a399bda20281d,33.67934,-83.025413,0,High Risk
+Ana,213112402583773,2019-04-29 08:15:25,McDermott-Weimann,grocery_pos,110.43,4664 Sanchez Common Suite 930,Bradley,SC,29819,b62069698a82f579e994e93651741b24,33.436894,-81.63075,0,Low Risk
+Ana,36913587729122,2019-04-29 08:36:59,Thiel PLC,misc_pos,46.29,4503 Patricia Route,Meridian,ID,83646,ab13376004db626735626b975c245c90,44.08404,-115.75168899999998,0,High Risk
+Ana,36913587729122,2019-04-29 09:09:22,Morar Inc,grocery_net,44.74,4503 Patricia Route,Meridian,ID,83646,2423096982b36fa8414a71f10a936954,42.759542,-117.05741299999998,0,Low Risk
+Ana,213112402583773,2019-04-29 11:10:47,"Robel, Cummerata and Prosacco",gas_transport,65.86,4664 Sanchez Common Suite 930,Bradley,SC,29819,5bf570e1a339e33e8dd6b51ff4c8fcb0,33.199971000000005,-82.043514,0,High Risk
+Ana,213112402583773,2019-04-29 12:17:41,Daugherty LLC,kids_pets,11.73,4664 Sanchez Common Suite 930,Bradley,SC,29819,98dd076cb31ccc4cd8dfcf859ce04dc3,33.276747,-81.358919,0,Low Risk
+Ana,213112402583773,2019-04-29 13:52:19,Kuhn Group,food_dining,1.69,4664 Sanchez Common Suite 930,Bradley,SC,29819,da17bd2d48c27eda457309b56be9a772,33.213169,-83.052759,0,Low Risk
+Ana,36913587729122,2019-04-29 13:57:20,Ruecker-Mayert,kids_pets,161.43,4503 Patricia Route,Meridian,ID,83646,f30cf3118406e701942fff183521984a,43.879685,-115.919555,0,Low Risk
+Ana,36913587729122,2019-04-29 14:21:27,"Hettinger, McCullough and Fay",home,88.51,4503 Patricia Route,Meridian,ID,83646,2b947fa10d2cab095bfa79d57d4dc173,44.408888,-115.829107,0,Low Risk
+Ana,213112402583773,2019-04-29 15:19:52,"Yost, Schamberger and Windler",kids_pets,12.38,4664 Sanchez Common Suite 930,Bradley,SC,29819,be57ca6fd9abbaef88f5008c701d0551,34.276749,-82.181027,0,Low Risk
+Ana,36913587729122,2019-04-29 17:57:18,Kuhn LLC,shopping_pos,87.04,4503 Patricia Route,Meridian,ID,83646,240da81fda0097090cf6e83a78f21673,44.532352,-115.582483,0,Low Risk
+Ana,36913587729122,2019-04-29 18:55:27,Streich Ltd,home,63.81,4503 Patricia Route,Meridian,ID,83646,d1c792dfac6c33b1daeba032298e42d5,42.654648,-116.919688,0,Low Risk
+Ana,213112402583773,2019-04-29 20:06:37,Volkman PLC,food_dining,9.38,4664 Sanchez Common Suite 930,Bradley,SC,29819,349676d07df5ccb6230478239e90e336,34.323078,-82.050016,0,Low Risk
+Ana,36913587729122,2019-04-29 20:48:07,Parker-Kunde,personal_care,6.11,4503 Patricia Route,Meridian,ID,83646,ee9bf3752bb80c2ee0ef9e9b07c046c1,43.887677,-117.350805,0,Low Risk
+Ana,36913587729122,2019-04-29 21:15:50,Kihn Inc,shopping_pos,525.94,4503 Patricia Route,Meridian,ID,83646,0245678fd3121125c2bd50bcd2e9884c,43.273976,-115.585102,0,Low Risk
+Ana,213112402583773,2019-04-29 21:59:13,Bins-Howell,personal_care,1.41,4664 Sanchez Common Suite 930,Bradley,SC,29819,e9b2ebb6444cff77cd73a0a82c6d3ee5,34.30703,-81.355298,0,Low Risk
+Ana,36913587729122,2019-04-29 22:41:16,Breitenberg LLC,travel,3.87,4503 Patricia Route,Meridian,ID,83646,736bccb438d3ae97e95ee433842094c5,42.905267,-116.698979,0,Low Risk
+Ana,213112402583773,2019-04-29 23:15:21,Kautzer and Sons,personal_care,39.66,4664 Sanchez Common Suite 930,Bradley,SC,29819,61fb13a8dc1e7564e507657be80f0517,33.923802,-82.33808499999999,0,Low Risk
+Ana,36913587729122,2019-04-30 01:17:33,Turcotte-Halvorson,misc_pos,67.78,4503 Patricia Route,Meridian,ID,83646,f086109b38c49f7d71ee9d5c463fac9f,42.843851,-116.641258,0,High Risk
+Ana,36913587729122,2019-04-30 11:31:22,Pacocha-O'Reilly,grocery_pos,177.39,4503 Patricia Route,Meridian,ID,83646,caa5e32a509f9aff7d0871873b198fe2,44.159497,-116.66285,0,Low Risk
+Ana,213112402583773,2019-04-30 15:00:30,"Hermiston, Russel and Price",food_dining,52.0,4664 Sanchez Common Suite 930,Bradley,SC,29819,736857f59f4ea4f4b854e10dc5340046,33.660827000000005,-82.894823,0,Low Risk
+Ana,213112402583773,2019-04-30 15:40:46,Schoen Ltd,kids_pets,71.46,4664 Sanchez Common Suite 930,Bradley,SC,29819,a0522ef1e3127c8cef90f48fde9a4391,34.023756,-82.137155,0,Low Risk
+Ana,213112402583773,2019-04-30 19:24:59,Kuhn LLC,shopping_pos,2.42,4664 Sanchez Common Suite 930,Bradley,SC,29819,d86d3bf1ece5a8df1af28962c0776d79,33.14802,-81.74007900000001,0,Low Risk
+Ana,213112402583773,2019-04-30 21:53:08,Spencer PLC,entertainment,93.61,4664 Sanchez Common Suite 930,Bradley,SC,29819,27dc658d751200c8944baef039dc603f,33.943954999999995,-82.266312,0,Low Risk
+Ana,36913587729122,2019-05-01 10:09:52,"Goldner, Kovacek and Abbott",grocery_pos,175.64,4503 Patricia Route,Meridian,ID,83646,188a4f1162aff017fbe0f49b266bd4cd,44.112217,-116.750173,0,Low Risk
+Ana,213112402583773,2019-05-01 15:53:24,Lind-Buckridge,entertainment,6.45,4664 Sanchez Common Suite 930,Bradley,SC,29819,74089bde679a3bd2d9298d9743a3a7f2,34.264145,-82.57249499999999,0,Low Risk
+Ana,36913587729122,2019-05-01 20:49:41,Ruecker-Mayert,kids_pets,1.22,4503 Patricia Route,Meridian,ID,83646,7dc891fbf9cace681da70866269f87f0,44.086518,-115.947263,0,Low Risk
+Ana,36913587729122,2019-05-01 21:15:33,Gottlieb-Hansen,personal_care,42.89,4503 Patricia Route,Meridian,ID,83646,4e17cba78ec277de10e43c093f5ddf4a,42.661282,-116.06746499999998,0,Low Risk
+Ana,213112402583773,2019-05-01 22:42:39,Fahey Inc,kids_pets,7.72,4664 Sanchez Common Suite 930,Bradley,SC,29819,3bf10cdb1901e481a200d42ba1c9364a,34.586942,-82.66306800000001,0,Low Risk
+Ana,36913587729122,2019-05-01 23:08:47,Schroeder Group,health_fitness,70.35,4503 Patricia Route,Meridian,ID,83646,83b0d361eaded78521e563b65bfc2c8e,44.277291,-115.723664,0,Low Risk
+Ana,213112402583773,2019-05-01 23:12:00,Conroy Ltd,shopping_pos,4.84,4664 Sanchez Common Suite 930,Bradley,SC,29819,30bcc10706f1c6c356c070754916ce77,33.060743,-81.567115,0,Low Risk
+Ana,213112402583773,2019-05-02 01:36:21,"Raynor, Feest and Miller",gas_transport,71.41,4664 Sanchez Common Suite 930,Bradley,SC,29819,548b2be86b90a8ec97061731a1297401,33.036045,-81.62931800000001,0,High Risk
+Ana,213112402583773,2019-05-02 08:37:15,Huel Ltd,misc_net,4.69,4664 Sanchez Common Suite 930,Bradley,SC,29819,0373efd85d36026941ebebe516cba78c,34.302347,-81.52544300000001,0,Low Risk
+Ana,213112402583773,2019-05-02 15:08:03,Terry Ltd,home,25.7,4664 Sanchez Common Suite 930,Bradley,SC,29819,b10784b395805814b6c753cd59fdacea,34.823847,-82.89208199999999,0,Low Risk
+Ana,36913587729122,2019-05-02 16:33:17,"Goyette, Howell and Collier",shopping_pos,26.23,4503 Patricia Route,Meridian,ID,83646,4c208bbdd5c634f8aecea501b4764a60,43.974732,-115.876849,0,Low Risk
+Ana,213112402583773,2019-05-02 16:33:29,"Goyette, Howell and Collier",shopping_pos,1105.77,4664 Sanchez Common Suite 930,Bradley,SC,29819,26c6c1eaf5fbd7e6e7573676e368583c,34.443114,-83.124356,0,Low Risk
+Ana,213112402583773,2019-05-02 17:06:20,"Yost, Schamberger and Windler",kids_pets,13.45,4664 Sanchez Common Suite 930,Bradley,SC,29819,7d7d8109b534a07e5776533b71650179,34.354024,-82.854157,0,Low Risk
+Ana,213112402583773,2019-05-02 18:49:25,"Yost, Schamberger and Windler",kids_pets,16.83,4664 Sanchez Common Suite 930,Bradley,SC,29819,5924bb6453d817c4105bf9a75ec1da6d,34.594553000000005,-81.449759,0,Low Risk
+Ana,213112402583773,2019-05-02 20:56:37,Ullrich Ltd,kids_pets,81.25,4664 Sanchez Common Suite 930,Bradley,SC,29819,d3cd7eecb95f02efa9b2fd83aac4c8ad,34.726706,-82.139093,0,Low Risk
+Ana,36913587729122,2019-05-03 05:07:54,Ruecker Group,misc_net,293.88,4503 Patricia Route,Meridian,ID,83646,1fd9adaffaa6b4330d24a195d8998684,44.056163,-117.050785,0,Low Risk
+Ana,213112402583773,2019-05-03 12:15:46,"Lakin, Ferry and Beatty",food_dining,2.67,4664 Sanchez Common Suite 930,Bradley,SC,29819,407d668b4f7c8560825f20bdfe1b38fb,33.876823,-82.561849,0,Low Risk
+Ana,36913587729122,2019-05-03 12:34:29,Reilly LLC,home,10.93,4503 Patricia Route,Meridian,ID,83646,933aa79c2ed2d50295aa8e60ef00fa87,43.61275,-116.458433,0,Low Risk
+Ana,36913587729122,2019-05-03 14:04:08,"Bahringer, Osinski and Block",food_dining,42.07,4503 Patricia Route,Meridian,ID,83646,1f0b5502d5383b183d730ff68d94b382,43.142838,-117.254939,0,Low Risk
+Ana,36913587729122,2019-05-03 15:29:51,"Lang, Towne and Schuppe",kids_pets,6.05,4503 Patricia Route,Meridian,ID,83646,7f456471d3e177871d2ebc05d7a34d68,44.023783,-117.182394,0,Low Risk
+Ana,213112402583773,2019-05-03 19:28:57,Haley Group,misc_pos,6.93,4664 Sanchez Common Suite 930,Bradley,SC,29819,32ed54c38f83d8c4d470337d4780e553,33.644304,-82.193903,0,High Risk
+Ana,36913587729122,2019-05-03 22:11:32,Schmeler-Howe,personal_care,60.81,4503 Patricia Route,Meridian,ID,83646,03796ee50dc7dd84c26daf8be96d6e22,44.411726,-116.443517,0,Low Risk
+Ana,36913587729122,2019-05-04 00:47:18,Bauch-Raynor,grocery_pos,174.71,4503 Patricia Route,Meridian,ID,83646,c7e1c499355d6f4eef47fcb8b8d125f5,44.392725,-116.816524,0,Low Risk
+Ana,213112402583773,2019-05-04 05:55:36,Friesen-Stamm,gas_transport,93.16,4664 Sanchez Common Suite 930,Bradley,SC,29819,e5308511da98b0d042feaf799347468a,33.092294,-81.51182,0,High Risk
+Ana,36913587729122,2019-05-04 11:18:41,Cassin-Harvey,grocery_net,88.85,4503 Patricia Route,Meridian,ID,83646,2c05e3be1b8c8cb1b10d53e5305081a6,42.81112,-116.681172,0,Low Risk
+Ana,213112402583773,2019-05-04 11:37:28,Koepp-Parker,grocery_pos,67.13,4664 Sanchez Common Suite 930,Bradley,SC,29819,be5636aded1dc563982f975658c6781f,34.969875,-82.57409100000001,0,Low Risk
+Ana,213112402583773,2019-05-04 12:36:15,Goyette Inc,shopping_net,1.06,4664 Sanchez Common Suite 930,Bradley,SC,29819,8dc16568c5028e47123c5c5a4bc5d90e,33.884211,-83.182668,0,Low Risk
+Ana,36913587729122,2019-05-04 14:06:01,"Kuhic, Bins and Pfeffer",shopping_net,1.55,4503 Patricia Route,Meridian,ID,83646,18eddfec92371feb416c965ab5f82035,43.672422,-117.239875,0,Low Risk
+Ana,36913587729122,2019-05-04 15:46:46,Harris Group,food_dining,30.95,4503 Patricia Route,Meridian,ID,83646,b6287072ae5ee628af66773537e20fe6,44.358629,-116.847636,0,Low Risk
+Ana,36913587729122,2019-05-04 16:07:50,"Pouros, Walker and Spencer",kids_pets,31.53,4503 Patricia Route,Meridian,ID,83646,2d2c0a263d1d5a5149aa961ee9f0083a,42.921326,-116.847956,0,Low Risk
+Ana,36913587729122,2019-05-04 17:36:04,Quitzon-Goyette,home,83.99,4503 Patricia Route,Meridian,ID,83646,98c5039b82b2599e17eeee2f77c3c771,42.985736,-116.266524,0,Low Risk
+Ana,213112402583773,2019-05-04 17:43:40,"Streich, Rolfson and Wilderman",kids_pets,13.72,4664 Sanchez Common Suite 930,Bradley,SC,29819,88166e72553994b45737b4d04d85906d,34.659098,-83.014513,0,Low Risk
+Ana,36913587729122,2019-05-04 17:45:28,Cartwright PLC,kids_pets,69.13,4503 Patricia Route,Meridian,ID,83646,6b29ebb259834d9d233013e16fa2f0b6,43.970636,-115.639845,0,Low Risk
+Ana,36913587729122,2019-05-04 19:20:17,"Hettinger, McCullough and Fay",home,120.89,4503 Patricia Route,Meridian,ID,83646,d7bc38b79ef41f61b5eb825c24942a9a,43.588077,-116.893393,0,Low Risk
+Ana,36913587729122,2019-05-04 21:43:39,Brown Inc,kids_pets,32.03,4503 Patricia Route,Meridian,ID,83646,01e2ae5f0a05f0ecb74d80123c91c478,43.789155,-117.063646,0,Low Risk
+Ana,36913587729122,2019-05-04 22:25:43,Kutch-Ferry,home,144.76,4503 Patricia Route,Meridian,ID,83646,d1a6ad98b1a0348677efec0277abaeb8,43.73729,-116.367897,0,Low Risk
+Ana,36913587729122,2019-05-04 22:40:39,Homenick LLC,personal_care,67.17,4503 Patricia Route,Meridian,ID,83646,d3b8d50586a0b9d891146c8b6b6b1281,42.895158,-117.408409,0,Low Risk
+Ana,213112402583773,2019-05-04 22:45:13,"Douglas, DuBuque and McKenzie",travel,4.8,4664 Sanchez Common Suite 930,Bradley,SC,29819,a8dac37d55961a3efa5202f0a4aba35e,35.010821,-82.68520699999999,0,Low Risk
+Ana,213112402583773,2019-05-04 23:24:52,"Turcotte, McKenzie and Koss",entertainment,159.23,4664 Sanchez Common Suite 930,Bradley,SC,29819,06edbb68dba8ca89089e95d99eb520af,34.460268,-82.053493,0,Low Risk
+Ana,36913587729122,2019-05-04 23:29:14,"Walter, Hettinger and Kessler",personal_care,10.08,4503 Patricia Route,Meridian,ID,83646,1df6f190c334dfcfa66cc417b7c2538b,44.151799,-115.71969,0,Low Risk
+Ana,213112402583773,2019-05-04 23:51:31,Heathcote LLC,shopping_net,6.94,4664 Sanchez Common Suite 930,Bradley,SC,29819,3e99485407804fc21ef4ae4bc9c6b07c,34.613312,-82.333217,0,Low Risk
+Ana,36913587729122,2019-05-05 02:06:06,Murray-Smitham,grocery_pos,206.88,4503 Patricia Route,Meridian,ID,83646,ae2077e8df53371bdbf3fd91b9bb303a,43.454191,-117.088752,0,Low Risk
+Ana,36913587729122,2019-05-05 05:12:31,Kunze Inc,grocery_pos,192.83,4503 Patricia Route,Meridian,ID,83646,421f487ed9808e6e4dd8d184e4e4e061,43.527385,-115.67029,0,Low Risk
+Ana,36913587729122,2019-05-05 06:16:48,"Hayes, Marquardt and Dibbert",misc_net,51.1,4503 Patricia Route,Meridian,ID,83646,36f5a71960665f441495d07f3d2becb6,43.410353,-116.112478,0,Low Risk
+Ana,36913587729122,2019-05-05 09:52:23,Ruecker Group,misc_net,118.56,4503 Patricia Route,Meridian,ID,83646,a185df42b514150b686051674b5ef350,44.385449,-117.2259,0,Low Risk
+Ana,36913587729122,2019-05-05 12:14:50,"Metz, Russel and Metz",kids_pets,6.67,4503 Patricia Route,Meridian,ID,83646,b63bd97ca081e81d4b31e281086f6e47,43.674464,-116.646613,0,Low Risk
+Ana,36913587729122,2019-05-05 18:32:42,Effertz LLC,entertainment,8.03,4503 Patricia Route,Meridian,ID,83646,55146683feb7058687f0270b13f1f9a5,44.087965,-117.211494,0,Low Risk
+Ana,213112402583773,2019-05-05 20:03:42,Gaylord-Powlowski,home,9.78,4664 Sanchez Common Suite 930,Bradley,SC,29819,e001548c10a2a84f4197b17ee84ec286,33.891412,-83.17432099999999,0,Low Risk
+Ana,36913587729122,2019-05-05 22:06:51,Gaylord-Powlowski,home,28.5,4503 Patricia Route,Meridian,ID,83646,42827900ff0005795b99cd5933bb515b,44.395215,-116.067231,0,Low Risk
+Ana,213112402583773,2019-05-05 23:08:58,Johnston-Casper,travel,5.77,4664 Sanchez Common Suite 930,Bradley,SC,29819,e8aeaec001d6751fde00ba8f4ceb78cd,34.80064,-81.77432900000001,0,Low Risk
+Ana,36913587729122,2019-05-06 05:19:25,"Casper, Hand and Zulauf",grocery_pos,209.88,4503 Patricia Route,Meridian,ID,83646,e770a3bd5bd0df11a269b09f5eb25ebd,42.67511,-116.292311,0,Low Risk
+Ana,36913587729122,2019-05-06 14:12:14,Lynch Ltd,shopping_pos,133.5,4503 Patricia Route,Meridian,ID,83646,84273dd07ae137b9922eb0e6e8c3579b,43.919099,-116.320366,0,Low Risk
+Ana,36913587729122,2019-05-06 15:45:43,Osinski Inc,personal_care,24.76,4503 Patricia Route,Meridian,ID,83646,126595a5d475405400a1c51d2e617d5f,43.052952000000005,-117.343249,0,Low Risk
+Ana,36913587729122,2019-05-06 17:25:11,"Reichel, Bradtke and Blanda",travel,1.05,4503 Patricia Route,Meridian,ID,83646,bfb7a58ae843be59fdec421c3c802750,44.37884,-117.348444,0,Low Risk
+Ana,36913587729122,2019-05-06 18:12:01,Windler LLC,kids_pets,224.33,4503 Patricia Route,Meridian,ID,83646,9d13518bddeb2ff58882af05df776eb8,43.986646,-115.881194,0,Low Risk
+Ana,36913587729122,2019-05-06 18:34:10,Skiles LLC,home,72.81,4503 Patricia Route,Meridian,ID,83646,8ad588a86c2f72a38ca10f7ff49f218c,44.34656,-115.928159,0,Low Risk
+Ana,36913587729122,2019-05-06 19:22:24,Swift PLC,kids_pets,77.69,4503 Patricia Route,Meridian,ID,83646,44132417b8d65cd918d64c143ea7a421,44.409145,-115.952735,0,Low Risk
+Ana,36913587729122,2019-05-06 20:34:14,"Nitzsche, Kessler and Wolff",shopping_pos,3.82,4503 Patricia Route,Meridian,ID,83646,bcb2b66304e571112a8ca5682878402d,43.550232,-115.727835,0,Low Risk
+Ana,36913587729122,2019-05-06 21:19:14,Haag-Blanda,food_dining,33.91,4503 Patricia Route,Meridian,ID,83646,f5ba76b99191f77716f68cfb11d7dc7a,43.745058,-115.887284,0,Low Risk
+Ana,213112402583773,2019-05-06 22:33:37,"Torp, Muller and Borer",health_fitness,111.09,4664 Sanchez Common Suite 930,Bradley,SC,29819,9f60529136c7dbe59d935de0fb078733,33.741323,-82.11277199999999,0,Low Risk
+Ana,36913587729122,2019-05-06 22:58:41,Kulas Group,health_fitness,55.29,4503 Patricia Route,Meridian,ID,83646,798437d0da51e9a94065e28d196cf48e,42.845254,-116.20688,0,Low Risk
+Ana,213112402583773,2019-05-06 23:05:10,"Lesch, D'Amore and Brown",food_dining,13.16,4664 Sanchez Common Suite 930,Bradley,SC,29819,d1418b16cebd3a4d89f40f6e562e4d36,33.988614,-83.10652900000001,0,Low Risk
+Ana,213112402583773,2019-05-07 07:18:50,Bradtke PLC,grocery_pos,106.92,4664 Sanchez Common Suite 930,Bradley,SC,29819,dff43d0a2d408a01323f47021a2da4c8,34.849683,-82.085998,0,Low Risk
+Ana,36913587729122,2019-05-07 10:18:51,Cummerata-Jones,gas_transport,56.94,4503 Patricia Route,Meridian,ID,83646,1e05b5935cc30204a9bbe4897bbc3542,44.304237,-116.850179,0,High Risk
+Ana,213112402583773,2019-05-07 11:00:37,"Raynor, Feest and Miller",gas_transport,68.87,4664 Sanchez Common Suite 930,Bradley,SC,29819,dff0792ba6abc3fb21375c16c14ea5eb,33.505204,-82.38804,0,High Risk
+Ana,213112402583773,2019-05-07 12:07:03,Kutch-Wilderman,home,85.75,4664 Sanchez Common Suite 930,Bradley,SC,29819,b6b2ce9f0cae5de1672cd3e5dc6a23cd,33.516009999999994,-82.61728199999999,0,Low Risk
+Ana,36913587729122,2019-05-07 14:07:27,Kerluke-Abshire,shopping_net,4.64,4503 Patricia Route,Meridian,ID,83646,a8c5dc7bf0f148de45552ef6c5be8eb5,43.245055,-116.385223,0,Low Risk
+Ana,213112402583773,2019-05-07 19:30:25,Simonis-Prohaska,misc_pos,5.85,4664 Sanchez Common Suite 930,Bradley,SC,29819,9113bb098aff5295b38a574dd101709f,34.635499,-83.13237,0,High Risk
+Ana,213112402583773,2019-05-07 20:11:39,Heaney-Marquardt,entertainment,18.15,4664 Sanchez Common Suite 930,Bradley,SC,29819,4b884a1c545770c31e8ebe38a258fe0d,33.585665000000006,-82.690108,0,Low Risk
+Ana,213112402583773,2019-05-07 20:12:46,"Hoppe, Harris and Bednar",entertainment,13.56,4664 Sanchez Common Suite 930,Bradley,SC,29819,34f1b02153d0bc27b128dffe33235e51,33.414405,-82.465864,0,Low Risk
+Ana,213112402583773,2019-05-07 23:13:00,"Graham, Hegmann and Hammes",food_dining,1.3,4664 Sanchez Common Suite 930,Bradley,SC,29819,eaf8734bb8c5c96e7826df91606de86e,33.181282,-81.587171,0,Low Risk
+Ana,213112402583773,2019-05-08 08:08:28,"Christiansen, Goyette and Schamberger",gas_transport,72.46,4664 Sanchez Common Suite 930,Bradley,SC,29819,4a8b6d26365748ba7f3c45c0114c428b,34.348227,-82.255984,0,High Risk
+Ana,36913587729122,2019-05-08 10:10:24,Murray-Smitham,grocery_pos,203.32,4503 Patricia Route,Meridian,ID,83646,4f7ed8007c67689dee4c89e4549102c9,43.101677,-117.060668,0,Low Risk
+Ana,213112402583773,2019-05-08 12:35:36,"Schmeler, Bashirian and Price",shopping_net,2.07,4664 Sanchez Common Suite 930,Bradley,SC,29819,4fc257371ee041f2e7530eb05d8c5e1d,34.327734,-83.06123000000001,0,Low Risk
+Ana,36913587729122,2019-05-08 23:27:44,Berge-Ullrich,home,51.59,4503 Patricia Route,Meridian,ID,83646,e34247aff61f8644c3b6792a1ef99518,44.307462,-116.885116,0,Low Risk
+Ana,36913587729122,2019-05-09 00:56:15,Doyle Ltd,grocery_pos,205.16,4503 Patricia Route,Meridian,ID,83646,9af8ac92bd9f83433d9760eb466f50b5,42.860469,-115.798194,0,Low Risk
+Ana,36913587729122,2019-05-09 02:39:41,Smitham-Boehm,grocery_net,39.87,4503 Patricia Route,Meridian,ID,83646,65db7db0dd9f86a86930f3a8de25b4da,44.570347,-116.35241200000002,0,Low Risk
+Ana,213112402583773,2019-05-09 05:04:10,"Goldner, Kovacek and Abbott",grocery_pos,102.04,4664 Sanchez Common Suite 930,Bradley,SC,29819,1a6569a9af9f2776c58deb029f8a89cf,34.672956,-82.058003,0,Low Risk
+Ana,213112402583773,2019-05-09 09:02:42,"Schultz, Simonis and Little",grocery_pos,89.18,4664 Sanchez Common Suite 930,Bradley,SC,29819,48453314ab520db3761e7c4698893b18,34.650573,-81.94293499999999,0,Low Risk
+Ana,213112402583773,2019-05-09 10:14:50,Prohaska-Murray,gas_transport,75.3,4664 Sanchez Common Suite 930,Bradley,SC,29819,fda3eeddaf6814d83009399c4777734a,33.944022,-82.444411,0,High Risk
+Ana,36913587729122,2019-05-09 16:25:11,Collier LLC,home,54.57,4503 Patricia Route,Meridian,ID,83646,c0594bb6d4a01a695e5d2a6931f74fcb,43.376925,-116.638489,0,Low Risk
+Ana,213112402583773,2019-05-09 17:53:31,Hilpert-Conroy,kids_pets,5.68,4664 Sanchez Common Suite 930,Bradley,SC,29819,024e7d8277005eeb93b754538f574b18,33.364732000000004,-83.06842900000001,0,Low Risk
+Ana,213112402583773,2019-05-09 19:04:33,"Goyette, Howell and Collier",shopping_pos,5.13,4664 Sanchez Common Suite 930,Bradley,SC,29819,20462b680641843951cb9aa66d2dc16c,33.098055,-81.28778100000001,0,Low Risk
+Ana,36913587729122,2019-05-09 19:05:13,Swift PLC,kids_pets,16.1,4503 Patricia Route,Meridian,ID,83646,f459d5d43b263fbe231eabe7fc89822f,44.062146000000006,-117.041991,0,Low Risk
+Ana,36913587729122,2019-05-09 20:45:15,"Hyatt, Russel and Gleichner",health_fitness,29.48,4503 Patricia Route,Meridian,ID,83646,babe82d996e999c1f13ee1036db45661,43.396034,-115.931317,0,Low Risk
+Ana,213112402583773,2019-05-09 21:56:06,"Lakin, Ferry and Beatty",food_dining,172.83,4664 Sanchez Common Suite 930,Bradley,SC,29819,3d75975e56b4d2aa82becfdb0d603ace,33.980128,-82.829278,0,Low Risk
+Ana,213112402583773,2019-05-10 02:24:10,"Ferry, Reichel and DuBuque",grocery_net,80.96,4664 Sanchez Common Suite 930,Bradley,SC,29819,4f91724714259cfeeecafd088a727e78,33.866527000000005,-82.721168,0,Low Risk
+Ana,213112402583773,2019-05-10 02:41:43,"Zieme, Bode and Dooley",gas_transport,48.91,4664 Sanchez Common Suite 930,Bradley,SC,29819,8da2c2d6b1d75265939913dd82106595,33.705124,-82.94120799999999,0,High Risk
+Ana,36913587729122,2019-05-10 05:31:50,Boyer PLC,misc_pos,4.9,4503 Patricia Route,Meridian,ID,83646,934a2d542d0b0fa0be8a56b19e28f308,42.790974,-117.010252,0,High Risk
+Ana,213112402583773,2019-05-10 13:11:07,Bernhard-Lesch,food_dining,9.4,4664 Sanchez Common Suite 930,Bradley,SC,29819,4ea93e1af255e874040ae520674aa7c1,33.248435,-82.646041,0,Low Risk
+Ana,213112402583773,2019-05-10 16:20:13,Kub PLC,personal_care,4.84,4664 Sanchez Common Suite 930,Bradley,SC,29819,196c7c4cac7be9d21aff708cea2a20db,34.698777,-81.40876999999999,0,Low Risk
+Ana,213112402583773,2019-05-10 22:23:02,Heller PLC,health_fitness,60.92,4664 Sanchez Common Suite 930,Bradley,SC,29819,28cd78c3ca08fc502c14da537a3b3069,35.02993,-82.96498100000001,0,Low Risk
+Ana,36913587729122,2019-05-11 01:21:41,Cartwright-Harris,grocery_pos,187.8,4503 Patricia Route,Meridian,ID,83646,21a4b69f3fb025194ad0b0b701d84282,43.119838,-116.897472,0,Low Risk
+Ana,36913587729122,2019-05-11 02:44:47,"Lockman, West and Runte",grocery_pos,196.62,4503 Patricia Route,Meridian,ID,83646,f19f839060cda478fb574377ce9d295c,44.320287,-117.229996,0,Low Risk
+Ana,36913587729122,2019-05-11 03:33:02,Kuphal-Predovic,misc_net,316.53,4503 Patricia Route,Meridian,ID,83646,76f54d4b3e00ebf874fdb6dfa4f08cc9,42.799088,-117.188748,0,Low Risk
+Ana,36913587729122,2019-05-11 09:39:45,Dach-Nader,misc_net,66.86,4503 Patricia Route,Meridian,ID,83646,29b2c3c534d085b6d7414a7d128c2c58,43.193221,-116.268427,0,Low Risk
+Ana,213112402583773,2019-05-11 11:11:13,Bahringer-Larson,grocery_net,73.99,4664 Sanchez Common Suite 930,Bradley,SC,29819,5e30b3e8f92c024c04259b0aa0551ad3,33.609595,-82.267349,0,Low Risk
+Ana,213112402583773,2019-05-11 11:26:59,Pacocha-O'Reilly,grocery_pos,114.01,4664 Sanchez Common Suite 930,Bradley,SC,29819,48305067bfea09a5beed61929bcd5e89,34.489115000000005,-82.861638,0,Low Risk
+Ana,36913587729122,2019-05-11 13:43:39,"Feil, Hilpert and Koss",food_dining,64.3,4503 Patricia Route,Meridian,ID,83646,d4e934420ad05fa9b5f1cbfdfcaa7dcf,43.380204,-115.475812,0,Low Risk
+Ana,36913587729122,2019-05-11 14:35:22,Kautzer and Sons,personal_care,154.04,4503 Patricia Route,Meridian,ID,83646,bbe193a99705ecf181cde553520f6c2c,43.693348,-116.27936499999998,0,Low Risk
+Ana,213112402583773,2019-05-11 15:10:53,Reilly and Sons,health_fitness,92.26,4664 Sanchez Common Suite 930,Bradley,SC,29819,a436671b8da90da1d307ac8829ef00ae,33.431194,-81.332015,0,Low Risk
+Ana,213112402583773,2019-05-11 15:51:56,Schulist Ltd,food_dining,51.69,4664 Sanchez Common Suite 930,Bradley,SC,29819,ea72550553c729f81ff7eb0eb0d420f7,34.764071,-81.797373,0,Low Risk
+Ana,36913587729122,2019-05-11 16:05:05,Jast-McDermott,shopping_pos,127.93,4503 Patricia Route,Meridian,ID,83646,a3ff6d09909237a98903045c52732ba8,43.456568,-116.851184,0,Low Risk
+Ana,36913587729122,2019-05-11 17:22:23,Jacobi and Sons,shopping_pos,15.89,4503 Patricia Route,Meridian,ID,83646,b6c958fe75c6b9583179445f2fb2a6d3,42.65449,-117.021761,0,Low Risk
+Ana,36913587729122,2019-05-11 18:02:43,Crona and Sons,kids_pets,35.35,4503 Patricia Route,Meridian,ID,83646,a956415214cde591ad645a74899b288e,42.919772,-116.643256,0,Low Risk
+Ana,36913587729122,2019-05-11 22:27:25,Weimann-Lockman,kids_pets,8.79,4503 Patricia Route,Meridian,ID,83646,5748ef1c19597a68dbed0f8d3c9a88d6,43.742829,-116.519645,0,Low Risk
+Ana,36913587729122,2019-05-12 04:38:22,Hackett-Lueilwitz,grocery_pos,201.46,4503 Patricia Route,Meridian,ID,83646,fb9f654a1af5796cfe73617323418015,44.131865000000005,-117.072918,0,Low Risk
+Ana,213112402583773,2019-05-12 08:26:22,"Stokes, Christiansen and Sipes",grocery_net,96.73,4664 Sanchez Common Suite 930,Bradley,SC,29819,ad7df921e8eb780f3b39f6fe05cc6433,33.813007,-81.2421,0,Low Risk
+Ana,213112402583773,2019-05-12 15:10:37,Goyette-Gerhold,kids_pets,3.83,4664 Sanchez Common Suite 930,Bradley,SC,29819,8a6e6b8e4653aa5871dd9e8bb88033c8,33.411524,-81.359373,0,Low Risk
+Ana,36913587729122,2019-05-12 15:18:08,"Schuppe, Nolan and Hoeger",shopping_pos,7.96,4503 Patricia Route,Meridian,ID,83646,7492aa34509b81d8464819866ad3caae,43.869527000000005,-115.588979,0,Low Risk
+Ana,213112402583773,2019-05-12 16:20:42,"Baumbach, Hodkiewicz and Walsh",shopping_pos,103.09,4664 Sanchez Common Suite 930,Bradley,SC,29819,d55a76c9b50ffb8322456ae1cea1843c,33.783456,-83.19788199999999,0,Low Risk
+Ana,36913587729122,2019-05-12 17:59:12,"Bahringer, Osinski and Block",food_dining,21.22,4503 Patricia Route,Meridian,ID,83646,3b38efcf1c8ccf60a624b10541d8cbb1,44.24029,-116.86321,0,Low Risk
+Ana,36913587729122,2019-05-12 18:03:49,Pouros-Haag,shopping_pos,3.58,4503 Patricia Route,Meridian,ID,83646,f349bde41de2e74a1986e5422dd06b30,43.732928,-115.726646,0,Low Risk
+Ana,213112402583773,2019-05-12 18:12:05,"Denesik, Powlowski and Pouros",home,15.86,4664 Sanchez Common Suite 930,Bradley,SC,29819,920331440b436318c2443f1bfb76bbdd,33.304476,-82.10485899999999,0,Low Risk
+Ana,36913587729122,2019-05-12 18:27:54,"Larkin, Stracke and Greenfelder",entertainment,39.13,4503 Patricia Route,Meridian,ID,83646,7cee87c2b1d9daafd9796a7ff77f94c1,43.401492,-115.745245,0,Low Risk
+Ana,36913587729122,2019-05-12 19:58:20,Gulgowski LLC,home,25.22,4503 Patricia Route,Meridian,ID,83646,b94c68e34d08c4a1ef71e6b5e9f05363,44.170174,-116.098585,0,Low Risk
+Ana,36913587729122,2019-05-12 20:11:29,Schumm PLC,health_fitness,79.99,4503 Patricia Route,Meridian,ID,83646,b6c0211acfceb8b1c8d55a72020a48ad,43.76563,-115.531788,0,Low Risk
+Ana,213112402583773,2019-05-12 20:18:45,Ernser-Lynch,food_dining,28.22,4664 Sanchez Common Suite 930,Bradley,SC,29819,0a3cc03480d88b71a94e9bf5561b753e,33.364849,-81.221563,0,Low Risk
+Ana,36913587729122,2019-05-12 21:16:28,Cartwright PLC,kids_pets,40.67,4503 Patricia Route,Meridian,ID,83646,3385ac82d6069055133ac3b1234c79f2,44.251283,-115.619944,0,Low Risk
+Ana,213112402583773,2019-05-12 21:55:13,Pfeffer and Sons,shopping_pos,1.05,4664 Sanchez Common Suite 930,Bradley,SC,29819,d8c874fe571415fb0cb97eee736e2427,33.519305,-82.988342,0,Low Risk
+Ana,36913587729122,2019-05-12 22:28:25,Ziemann-Waters,health_fitness,18.7,4503 Patricia Route,Meridian,ID,83646,8ff4e4d794addf79c5efe8237d8065b4,43.93979,-116.656106,0,Low Risk
+Ana,213112402583773,2019-05-12 23:12:13,"Crist, Jakubowski and Littel",home,96.75,4664 Sanchez Common Suite 930,Bradley,SC,29819,32c912e732f29012b669f0d192efb5f5,33.281119,-82.64277299999999,0,Low Risk
+Ana,36913587729122,2019-05-12 23:34:33,Thompson-Gleason,health_fitness,50.68,4503 Patricia Route,Meridian,ID,83646,b52a1950fbc24aa54447101aa8d956cb,43.851993,-116.567274,0,Low Risk
+Ana,36913587729122,2019-05-13 02:14:50,Keeling-Crist,misc_pos,31.68,4503 Patricia Route,Meridian,ID,83646,e890ece05a4624638c898b222a111d3e,43.513474,-115.867557,0,High Risk
+Ana,213112402583773,2019-05-13 08:18:16,Rau and Sons,grocery_pos,89.79,4664 Sanchez Common Suite 930,Bradley,SC,29819,0e8038c14aa9565295b9ca4976fb1fd7,34.046714,-82.825987,0,Low Risk
+Ana,36913587729122,2019-05-13 08:47:51,"Schumm, Bauch and Ondricka",grocery_pos,219.01,4503 Patricia Route,Meridian,ID,83646,a62a0c051bec0ae4b7976cb8bf8fc749,44.377002000000005,-116.843958,0,Low Risk
+Ana,213112402583773,2019-05-13 12:25:16,Pouros-Conroy,shopping_pos,8.21,4664 Sanchez Common Suite 930,Bradley,SC,29819,d5b76559e2d568a853ea6bae912add19,34.624331,-82.35221700000001,0,Low Risk
+Ana,36913587729122,2019-05-13 14:31:34,Hammes-Beatty,kids_pets,284.97,4503 Patricia Route,Meridian,ID,83646,14a0a935af3b650b1aa40ed6747a4478,43.558268,-117.006431,0,Low Risk
+Ana,36913587729122,2019-05-13 15:27:58,Botsford PLC,home,123.6,4503 Patricia Route,Meridian,ID,83646,a875791ab6ccf072eb19729a93d63fbe,43.530188,-115.606338,0,Low Risk
+Ana,213112402583773,2019-05-13 17:29:53,"Hagenes, Kohler and Hoppe",food_dining,4.8,4664 Sanchez Common Suite 930,Bradley,SC,29819,3e9812cc0652beaf9b785139765b8af6,34.962101000000004,-82.582963,0,Low Risk
+Ana,213112402583773,2019-05-13 18:46:19,Runte-Mohr,food_dining,9.52,4664 Sanchez Common Suite 930,Bradley,SC,29819,2f6e3a282272499d46465e833f16e521,34.489259999999994,-82.56733299999999,0,Low Risk
+Ana,213112402583773,2019-05-13 21:11:36,Dare-Marvin,entertainment,1.69,4664 Sanchez Common Suite 930,Bradley,SC,29819,b77e1656b4a1d02c9e751529448e3848,33.187316,-82.490849,0,Low Risk
+Ana,213112402583773,2019-05-13 23:09:06,Dare-Gibson,health_fitness,30.24,4664 Sanchez Common Suite 930,Bradley,SC,29819,952e25424266b55e26f5e1754ac4bcac,33.273716,-83.037304,0,Low Risk
+Ana,213112402583773,2019-05-14 01:41:51,"Tillman, Fritsch and Schmitt",misc_net,3.38,4664 Sanchez Common Suite 930,Bradley,SC,29819,1983cffbbe41df9640ccbad4b3b82f2c,33.247493,-81.608352,0,Low Risk
+Ana,213112402583773,2019-05-14 07:50:02,"Lockman, West and Runte",grocery_pos,90.78,4664 Sanchez Common Suite 930,Bradley,SC,29819,131a8303e57fcc282998cf968c7136cf,33.091025,-82.77713,0,Low Risk
+Ana,36913587729122,2019-05-14 16:46:36,Hoppe-Parisian,kids_pets,94.85,4503 Patricia Route,Meridian,ID,83646,838bb3c1321de8dacae7ae3056657bd3,44.233248,-116.016243,0,Low Risk
+Ana,213112402583773,2019-05-14 17:29:13,"Nitzsche, Kessler and Wolff",shopping_pos,8.41,4664 Sanchez Common Suite 930,Bradley,SC,29819,8d4565a4dd8a9634008f9c6238d73912,33.870124,-81.73944200000001,0,Low Risk
+Ana,36913587729122,2019-05-14 18:53:27,"Welch, Rath and Koepp",entertainment,23.87,4503 Patricia Route,Meridian,ID,83646,d5c937accc4687536465c645a49ed0ee,43.040344,-116.577334,0,Low Risk
+Ana,213112402583773,2019-05-14 18:57:36,Beier-Hyatt,shopping_pos,1.06,4664 Sanchez Common Suite 930,Bradley,SC,29819,d5b0bf719f5654de90d7bee85f37e7ba,34.665943,-83.035542,0,Low Risk
+Ana,213112402583773,2019-05-14 21:24:59,Lubowitz-Walter,kids_pets,19.23,4664 Sanchez Common Suite 930,Bradley,SC,29819,80b3266efe2797ad60243dfd6c713166,34.499578,-81.837034,0,Low Risk
+Ana,36913587729122,2019-05-15 00:30:49,"Johnston, Nikolaus and Maggio",grocery_net,33.5,4503 Patricia Route,Meridian,ID,83646,c381afa201a57ccdf920b2c3711fa5c8,43.072116,-115.735187,0,Low Risk
+Ana,36913587729122,2019-05-15 15:30:52,Renner Ltd,home,134.99,4503 Patricia Route,Meridian,ID,83646,0685b90a934fb6546d344c79571046c3,43.687153,-116.37088500000002,0,Low Risk
+Ana,213112402583773,2019-05-15 16:55:13,"Schmeler, Bashirian and Price",shopping_net,5.03,4664 Sanchez Common Suite 930,Bradley,SC,29819,1a4be8585238e0ac3d2147bc44274854,33.092071999999995,-82.710545,0,Low Risk
+Ana,213112402583773,2019-05-15 19:30:25,"Moore, Williamson and Emmerich",home,26.59,4664 Sanchez Common Suite 930,Bradley,SC,29819,cf8f82fbf90bd192dcada4d25168b185,34.838384999999995,-82.110167,0,Low Risk
+Ana,36913587729122,2019-05-15 19:46:35,Jacobi Inc,health_fitness,52.07,4503 Patricia Route,Meridian,ID,83646,2ada751ec84bbfcf77b3d6f60a0c9496,44.467749,-116.389094,0,Low Risk
+Ana,213112402583773,2019-05-15 21:14:12,Flatley-Durgan,misc_net,1.6,4664 Sanchez Common Suite 930,Bradley,SC,29819,2418fe215aa5322f31ac5f197af9f9e8,34.484783,-81.582987,0,Low Risk
+Ana,36913587729122,2019-05-15 23:03:07,"Kihn, Brakus and Goyette",personal_care,27.06,4503 Patricia Route,Meridian,ID,83646,0ccb884e3792da03cd8e93d0893d091e,43.770645,-115.706753,0,Low Risk
+Ana,36913587729122,2019-05-16 02:21:45,Stamm-Rodriguez,misc_pos,34.18,4503 Patricia Route,Meridian,ID,83646,9a9c480406b04c09c11fbde40bff8216,43.814068,-117.31634,0,High Risk
+Ana,36913587729122,2019-05-16 07:59:55,Hamill-Daugherty,misc_net,16.25,4503 Patricia Route,Meridian,ID,83646,e9e2a18dcca8a168aacf31c8cb4ec4a5,44.292143,-115.527898,0,Low Risk
+Ana,213112402583773,2019-05-16 11:44:56,"Kerluke, Considine and Macejkovic",misc_net,1.49,4664 Sanchez Common Suite 930,Bradley,SC,29819,f26d4076112c66ae20db1052710c84b0,33.935945000000004,-81.301878,0,Low Risk
+Ana,213112402583773,2019-05-16 13:44:37,"Schneider, Hayes and Nikolaus",food_dining,149.65,4664 Sanchez Common Suite 930,Bradley,SC,29819,6772591ca72e7becd25ac1c335f5473a,33.735619,-82.233337,0,Low Risk
+Ana,213112402583773,2019-05-16 14:34:08,Daugherty LLC,kids_pets,5.3,4664 Sanchez Common Suite 930,Bradley,SC,29819,e3755ebb3fd277edece71bd0f1f877b2,33.182327,-81.616837,0,Low Risk
+Ana,36913587729122,2019-05-16 19:13:40,"Conroy, Balistreri and Gorczany",health_fitness,22.84,4503 Patricia Route,Meridian,ID,83646,a49a14242ea5dd09f024704486189031,43.092531,-116.015257,0,Low Risk
+Ana,36913587729122,2019-05-16 19:39:33,"Konopelski, Schneider and Hartmann",food_dining,226.61,4503 Patricia Route,Meridian,ID,83646,f005cdc1e0bcd4a6f53556df4c486e35,43.418802,-115.524201,0,Low Risk
+Ana,213112402583773,2019-05-16 20:23:37,Bode-Schuster,kids_pets,19.24,4664 Sanchez Common Suite 930,Bradley,SC,29819,6a998a70f56f47c917f9a6e7758f76d8,34.671490000000006,-81.83773599999999,0,Low Risk
+Ana,36913587729122,2019-05-16 22:54:51,Streich Ltd,home,154.11,4503 Patricia Route,Meridian,ID,83646,04d54c03d8ebea8bf022c755372b1fab,43.619462,-115.72389,0,Low Risk
+Ana,213112402583773,2019-05-17 02:56:02,"Olson, Becker and Koch",gas_transport,65.37,4664 Sanchez Common Suite 930,Bradley,SC,29819,07a7b365f3cc06d369d0ab061f16ea2c,33.734552,-82.00446099999999,0,High Risk
+Ana,213112402583773,2019-05-17 03:26:56,Kuvalis Ltd,gas_transport,65.6,4664 Sanchez Common Suite 930,Bradley,SC,29819,bdaae88b31c4c2a376df52be2bf6ed01,34.038909000000004,-82.01230699999999,0,High Risk
+Ana,213112402583773,2019-05-17 15:04:10,"Boehm, Predovic and Reinger",misc_pos,12.74,4664 Sanchez Common Suite 930,Bradley,SC,29819,e2b4bd5049d6c543bfd28249a7e8531a,33.52093,-83.140679,0,High Risk
+Ana,213112402583773,2019-05-17 15:20:54,Fadel-Hilpert,health_fitness,63.04,4664 Sanchez Common Suite 930,Bradley,SC,29819,c8e1aeba5edd15f0151e29a5ba540257,34.7787,-82.254446,0,Low Risk
+Ana,213112402583773,2019-05-17 15:44:24,Cummerata-Hilpert,entertainment,16.09,4664 Sanchez Common Suite 930,Bradley,SC,29819,e8c24332ea0d6d95f3d4095dfd47d016,34.172066,-81.581001,0,Low Risk
+Ana,36913587729122,2019-05-17 15:54:26,"Kihn, Brakus and Goyette",personal_care,17.35,4503 Patricia Route,Meridian,ID,83646,9f2ed3174a0717295c372d2ab0d0b084,44.035732,-115.782292,0,Low Risk
+Ana,213112402583773,2019-05-17 20:40:28,Reilly LLC,home,6.14,4664 Sanchez Common Suite 930,Bradley,SC,29819,f1b236c502cae9d6b3ef94dce57e8426,34.577915000000004,-81.397909,0,Low Risk
+Ana,36913587729122,2019-05-17 22:00:51,Fisher Inc,shopping_net,2.99,4503 Patricia Route,Meridian,ID,83646,9fb6508014d16e827051bf4331c08b4e,44.640981,-116.71874,0,Low Risk
+Ana,36913587729122,2019-05-17 22:43:21,"Douglas, Schneider and Turner",shopping_pos,1.6,4503 Patricia Route,Meridian,ID,83646,c7a8333486ffedbf269285fe0a2d5442,43.225109,-115.649292,0,Low Risk
+Ana,36913587729122,2019-05-18 00:07:34,Bahringer-Larson,grocery_net,60.97,4503 Patricia Route,Meridian,ID,83646,2ac65965cf3a3ea3ce5afac3ee72ebf0,44.221929,-116.525734,0,Low Risk
+Ana,36913587729122,2019-05-18 07:44:59,"Kovacek, Dibbert and Ondricka",grocery_pos,210.09,4503 Patricia Route,Meridian,ID,83646,e3325f0de2e9bbe2cabe622f66e736a7,44.106303,-116.223282,0,Low Risk
+Ana,36913587729122,2019-05-18 11:11:17,Spinka Inc,grocery_net,61.5,4503 Patricia Route,Meridian,ID,83646,956baa1b82e2c5aa0a12dd15ab559a85,42.7233,-116.175088,0,Low Risk
+Ana,213112402583773,2019-05-18 14:51:32,Harris Group,food_dining,21.97,4664 Sanchez Common Suite 930,Bradley,SC,29819,8914fb0dea4a7c0e6f2a7978cbf02237,34.841583,-81.61861999999999,0,Low Risk
+Ana,36913587729122,2019-05-18 14:58:12,Kilback and Sons,entertainment,125.79,4503 Patricia Route,Meridian,ID,83646,f839ccb75ed619f9c95cdcec7af0df2e,43.499445,-115.562604,0,Low Risk
+Ana,213112402583773,2019-05-18 15:24:43,Lind-Buckridge,entertainment,54.12,4664 Sanchez Common Suite 930,Bradley,SC,29819,0808bbdfdaece8d5373b0c07a54ad1df,34.090099,-82.747415,0,Low Risk
+Ana,213112402583773,2019-05-18 17:56:58,Kihn-Schuster,food_dining,6.15,4664 Sanchez Common Suite 930,Bradley,SC,29819,32e9367270a876ca030ec605a4045553,34.245444,-83.12324699999999,0,Low Risk
+Ana,213112402583773,2019-05-18 18:41:57,Labadie LLC,personal_care,85.41,4664 Sanchez Common Suite 930,Bradley,SC,29819,558b574d878611610c4ab4d483713e56,33.410508,-82.521292,0,Low Risk
+Ana,36913587729122,2019-05-18 18:44:13,Metz-Boehm,shopping_pos,640.37,4503 Patricia Route,Meridian,ID,83646,70a02591dc881eb36f2f4d0898bb4d6f,42.821057,-117.003677,0,Low Risk
+Ana,213112402583773,2019-05-18 18:55:41,"Windler, Goodwin and Kovacek",home,11.57,4664 Sanchez Common Suite 930,Bradley,SC,29819,316f871b210e1a2e8f86d39a4cb24609,33.432632,-81.877803,0,Low Risk
+Ana,36913587729122,2019-05-18 20:34:26,Bashirian Group,shopping_net,9.27,4503 Patricia Route,Meridian,ID,83646,990b1149e100f0c00259288a4eaad9b6,43.624499,-115.946153,0,Low Risk
+Ana,36913587729122,2019-05-18 20:46:59,"Prosacco, Kreiger and Kovacek",home,245.53,4503 Patricia Route,Meridian,ID,83646,cc4714c3eb8f00aaca5b9f93cd871456,42.846333,-117.313631,0,Low Risk
+Ana,213112402583773,2019-05-18 20:51:28,Reilly and Sons,health_fitness,34.91,4664 Sanchez Common Suite 930,Bradley,SC,29819,90fb183517c0a98f83896cec9488de45,34.776781,-81.864037,0,Low Risk
+Ana,213112402583773,2019-05-18 23:12:56,Graham and Sons,health_fitness,177.63,4664 Sanchez Common Suite 930,Bradley,SC,29819,513b77df2a189c519735ea6475448afb,34.387170000000005,-81.216739,0,Low Risk
+Ana,36913587729122,2019-05-19 00:18:21,Koepp-Parker,grocery_pos,202.87,4503 Patricia Route,Meridian,ID,83646,fffc3f327fd409fd3589e740fc9ba6f5,42.992845,-117.279424,0,Low Risk
+Ana,213112402583773,2019-05-19 01:23:33,"Zieme, Bode and Dooley",gas_transport,51.35,4664 Sanchez Common Suite 930,Bradley,SC,29819,428ef6f6bececb91af93e94bc1a85f83,33.067476,-82.21759499999999,0,High Risk
+Ana,213112402583773,2019-05-19 03:44:34,Marks Inc,gas_transport,55.99,4664 Sanchez Common Suite 930,Bradley,SC,29819,fb83bdfb0865194cae8f5dda8fd0079f,33.971675,-82.001048,0,High Risk
+Ana,213112402583773,2019-05-19 05:19:07,Bartoletti-Wunsch,gas_transport,79.77,4664 Sanchez Common Suite 930,Bradley,SC,29819,c45a85fd0a22661765b7915b75a69fd6,33.845871,-82.860294,0,High Risk
+Ana,213112402583773,2019-05-19 11:22:07,Huels-Nolan,gas_transport,55.53,4664 Sanchez Common Suite 930,Bradley,SC,29819,c104277889002d54c569c0796cd3fca2,33.886794,-82.303816,0,High Risk
+Ana,36913587729122,2019-05-19 14:38:43,Wilkinson Ltd,entertainment,145.17,4503 Patricia Route,Meridian,ID,83646,fe70e15f8178d96676afc5c1b264e1f4,42.734975,-116.955551,0,Low Risk
+Ana,213112402583773,2019-05-19 15:12:30,"Mante, Luettgen and Hackett",health_fitness,55.94,4664 Sanchez Common Suite 930,Bradley,SC,29819,43a96b4aae0b4808a9e0115982358e19,33.495247,-82.11490400000001,0,Low Risk
+Ana,36913587729122,2019-05-19 15:59:35,Harris Group,food_dining,66.06,4503 Patricia Route,Meridian,ID,83646,17244cbf1944628e5f4badfa7e8a077b,43.961245,-117.064597,0,Low Risk
+Ana,36913587729122,2019-05-19 16:26:26,"Roob, Conn and Tremblay",shopping_pos,118.01,4503 Patricia Route,Meridian,ID,83646,c40c21f213c50143e3a98e03486cc2ab,43.667237,-116.291407,0,Low Risk
+Ana,213112402583773,2019-05-19 20:02:54,Williamson LLC,misc_pos,113.56,4664 Sanchez Common Suite 930,Bradley,SC,29819,f2d56b5f4af47b8a765b71090e3aa4da,34.098474,-81.333138,0,High Risk
+Ana,36913587729122,2019-05-19 20:43:15,"Mueller, Gerhold and Mueller",health_fitness,48.49,4503 Patricia Route,Meridian,ID,83646,1e86721f8f7b741a10c803ddd6686c3a,43.114472,-116.858254,0,Low Risk
+Ana,213112402583773,2019-05-19 22:28:01,Grimes LLC,entertainment,65.31,4664 Sanchez Common Suite 930,Bradley,SC,29819,2773dd264c8e59d7b9ce2ffdcdd86362,34.316685,-82.333702,0,Low Risk
+Ana,36913587729122,2019-05-19 22:59:49,"Langworth, Boehm and Gulgowski",shopping_net,15.09,4503 Patricia Route,Meridian,ID,83646,04f4564295144422d9537a00fe3f5146,43.689258,-116.525767,0,Low Risk
+Ana,213112402583773,2019-05-19 23:46:03,"Pouros, Walker and Spencer",kids_pets,122.57,4664 Sanchez Common Suite 930,Bradley,SC,29819,e1673b6e246fca331cb07dff8adc6771,33.812833000000005,-81.601096,0,Low Risk
+Ana,36913587729122,2019-05-20 05:10:07,Herzog Ltd,misc_pos,191.56,4503 Patricia Route,Meridian,ID,83646,c55a34c5785473bddcdd0feed26f5d01,42.981783,-116.115214,0,High Risk
+Ana,36913587729122,2019-05-20 11:35:55,Cassin-Harvey,grocery_net,96.72,4503 Patricia Route,Meridian,ID,83646,d443da871a21f079ec10fc7f61152a15,43.659136,-115.904521,0,Low Risk
+Ana,36913587729122,2019-05-20 15:29:19,Ruecker-Mayert,kids_pets,30.04,4503 Patricia Route,Meridian,ID,83646,e7de1f6d74f9f297ff23bda6a7dfa750,43.095301,-115.709678,0,Low Risk
+Ana,213112402583773,2019-05-20 15:37:06,Flatley Group,misc_pos,4.38,4664 Sanchez Common Suite 930,Bradley,SC,29819,be6798e8c3fe511fe8f0aad3db2b8d4d,33.56047,-81.366123,0,High Risk
+Ana,36913587729122,2019-05-20 16:11:47,"Kutch, Steuber and Gerhold",food_dining,61.64,4503 Patricia Route,Meridian,ID,83646,6f2a2071c596585cbe1dd04abed437f9,43.834274,-116.337646,0,Low Risk
+Ana,213112402583773,2019-05-20 17:08:42,Bode-Rempel,kids_pets,5.1,4664 Sanchez Common Suite 930,Bradley,SC,29819,2c4f6c4b0284dec847aa92b6bf4c1a89,34.93671,-82.336371,0,Low Risk
+Ana,213112402583773,2019-05-20 17:13:55,"Monahan, Hermann and Johns",travel,5.87,4664 Sanchez Common Suite 930,Bradley,SC,29819,fdbfb1350d34acd273b9502351bc7d05,33.779233000000005,-82.507795,0,Low Risk
+Ana,36913587729122,2019-05-20 17:30:49,"Haley, Batz and Auer",health_fitness,117.67,4503 Patricia Route,Meridian,ID,83646,7e19fa9eb741f793aba8b1422522943f,43.814129,-115.690578,0,Low Risk
+Ana,213112402583773,2019-05-20 18:35:44,Bogisich-Weimann,kids_pets,2.62,4664 Sanchez Common Suite 930,Bradley,SC,29819,832520a77258f1e2fb78116813641d9c,33.544321999999994,-81.57920899999999,0,Low Risk
+Ana,36913587729122,2019-05-20 19:20:03,Heaney-Marquardt,entertainment,407.81,4503 Patricia Route,Meridian,ID,83646,c6d4324a8f742ff9e5650a7655942f5a,44.157001,-115.904156,0,Low Risk
+Ana,213112402583773,2019-05-20 19:20:54,Torphy-Kertzmann,health_fitness,44.26,4664 Sanchez Common Suite 930,Bradley,SC,29819,74732bda6e08664a2e9d0d70892d2eed,33.774174,-83.024574,0,Low Risk
+Ana,36913587729122,2019-05-20 20:05:15,Schmidt and Sons,shopping_net,210.41,4503 Patricia Route,Meridian,ID,83646,8121931448feff0edc77153a8f1ae387,43.398906,-116.242046,0,Low Risk
+Ana,213112402583773,2019-05-20 22:28:19,"Altenwerth, Cartwright and Koss",shopping_net,1.81,4664 Sanchez Common Suite 930,Bradley,SC,29819,19a693364387ed9e29a51dfe23090db3,34.72814,-82.73436,0,Low Risk
+Ana,36913587729122,2019-05-20 23:29:57,Kulas Group,health_fitness,34.69,4503 Patricia Route,Meridian,ID,83646,fb2a0e00961fe36c180e39dc764ca5d8,43.777047,-115.80080900000002,0,Low Risk
+Ana,213112402583773,2019-05-21 07:23:22,"Rutherford, Homenick and Bergstrom",grocery_net,56.43,4664 Sanchez Common Suite 930,Bradley,SC,29819,72257d931c2bde7fd7cd8d37a2358e21,33.037289,-81.89599799999999,0,Low Risk
+Ana,213112402583773,2019-05-21 16:33:31,"Wintheiser, Dietrich and Schimmel",misc_pos,5.76,4664 Sanchez Common Suite 930,Bradley,SC,29819,b31914cff650ef2389ec8eaaa7ce355d,34.197481,-81.609078,0,High Risk
+Ana,213112402583773,2019-05-21 17:16:26,Kihn Inc,shopping_pos,92.18,4664 Sanchez Common Suite 930,Bradley,SC,29819,027373311caa45302d456bd7c9793073,33.654549,-81.83328399999999,0,Low Risk
+Ana,36913587729122,2019-05-21 19:18:28,"Weimann, Kuhic and Beahan",shopping_pos,1.81,4503 Patricia Route,Meridian,ID,83646,6db3e3505c38704bed07d4d59db54395,43.071937,-115.970861,0,Low Risk
+Ana,213112402583773,2019-05-21 21:43:27,"Reichert, Shanahan and Hayes",shopping_net,3.81,4664 Sanchez Common Suite 930,Bradley,SC,29819,edf597e5d26cf99019793511a178560d,34.390798,-82.013902,0,Low Risk
+Ana,213112402583773,2019-05-22 03:35:38,Hintz-Bruen,grocery_net,64.34,4664 Sanchez Common Suite 930,Bradley,SC,29819,4bd8674dd379fce709d449b43a08be4d,34.10081,-83.189939,0,Low Risk
+Ana,36913587729122,2019-05-22 04:47:34,Kiehn Inc,grocery_pos,206.46,4503 Patricia Route,Meridian,ID,83646,78714a58b962f52a928b1b32ce6b18e7,43.542066,-116.072376,0,Low Risk
+Ana,36913587729122,2019-05-22 05:43:50,Koepp-Witting,grocery_pos,186.38,4503 Patricia Route,Meridian,ID,83646,0cf613f8b619d5f64fa57db75617e00d,44.450729,-115.785637,0,Low Risk
+Ana,36913587729122,2019-05-22 08:28:31,Maggio-Fahey,misc_pos,139.72,4503 Patricia Route,Meridian,ID,83646,5bec2ad15f211813bb3d2f8362d80d86,44.227699,-117.338787,0,High Risk
+Ana,213112402583773,2019-05-22 09:22:24,Bins-Rice,gas_transport,112.58,4664 Sanchez Common Suite 930,Bradley,SC,29819,a9744c78cbab4cc38e02f962de4bc73f,33.49486,-83.012825,0,High Risk
+Ana,36913587729122,2019-05-22 12:07:20,Stiedemann Ltd,food_dining,68.05,4503 Patricia Route,Meridian,ID,83646,1f9cd16ffca30234ffcb37e5f65825fe,43.966851,-116.780002,0,Low Risk
+Ana,213112402583773,2019-05-22 14:34:23,"Reichert, Shanahan and Hayes",shopping_net,3.15,4664 Sanchez Common Suite 930,Bradley,SC,29819,c54e3678ca9ef6a18930013f5e0b3122,33.188501,-81.406531,0,Low Risk
+Ana,213112402583773,2019-05-22 15:14:30,Brown Inc,kids_pets,6.65,4664 Sanchez Common Suite 930,Bradley,SC,29819,6930636286c040ab16ece5f8bd2a5411,34.94095,-82.077212,0,Low Risk
+Ana,36913587729122,2019-05-22 18:06:10,Kilback Group,food_dining,108.02,4503 Patricia Route,Meridian,ID,83646,66372477433133351364758441eb91be,43.270628,-116.422281,0,Low Risk
+Ana,213112402583773,2019-05-22 23:39:36,"Kutch, Steuber and Gerhold",food_dining,6.1,4664 Sanchez Common Suite 930,Bradley,SC,29819,1835a977768eae33b1c43c254e571ba4,33.767983,-82.839421,0,Low Risk
+Ana,36913587729122,2019-05-23 06:27:47,Ortiz Group,grocery_net,44.16,4503 Patricia Route,Meridian,ID,83646,afecf0f4498798fb4b2e565d749ab164,42.779352,-115.448138,0,Low Risk
+Ana,36913587729122,2019-05-23 06:45:11,Padberg-Welch,grocery_pos,201.58,4503 Patricia Route,Meridian,ID,83646,01c8ea9157d4d8f2aa61a16a51f14caf,44.144391,-116.665697,0,Low Risk
+Ana,36913587729122,2019-05-23 08:52:50,"Lockman, West and Runte",grocery_pos,183.49,4503 Patricia Route,Meridian,ID,83646,74a0d2482ad959c02b4b28bd89656d24,44.278897,-116.938504,0,Low Risk
+Ana,36913587729122,2019-05-23 13:43:19,"Schoen, Nienow and Bauch",personal_care,5.78,4503 Patricia Route,Meridian,ID,83646,aaa74c1bfec0063adf3c5560d76d6924,42.781646,-116.593475,0,Low Risk
+Ana,36913587729122,2019-05-23 15:36:00,Tillman LLC,travel,27.13,4503 Patricia Route,Meridian,ID,83646,b3f6cd9d2b3949c4bee5d41386238363,43.528045,-116.73456000000002,0,Low Risk
+Ana,36913587729122,2019-05-23 16:52:25,Hermann and Sons,shopping_pos,214.46,4503 Patricia Route,Meridian,ID,83646,2f3221a6b55afbbaf35f69f1e4235081,43.921255,-116.465516,0,Low Risk
+Ana,36913587729122,2019-05-24 00:22:50,Hamill-Daugherty,misc_net,77.89,4503 Patricia Route,Meridian,ID,83646,7480c8082abc82e40586f321107ea171,44.182661,-116.35346,0,Low Risk
+Ana,213112402583773,2019-05-24 06:51:34,"Raynor, Feest and Miller",gas_transport,85.73,4664 Sanchez Common Suite 930,Bradley,SC,29819,4421a095810550fc75acd7079136a0cd,34.202604,-81.40071,0,High Risk
+Ana,213112402583773,2019-05-24 14:07:48,McGlynn-Jaskolski,misc_pos,8.3,4664 Sanchez Common Suite 930,Bradley,SC,29819,5be47392574165fd9a18bb058f3cfbdc,34.70753,-81.688425,0,High Risk
+Ana,36913587729122,2019-05-24 17:16:03,"Bins, Balistreri and Beatty",shopping_pos,10.35,4503 Patricia Route,Meridian,ID,83646,7dad022306707144e443f49fce10d23b,43.096351,-116.971893,0,Low Risk
+Ana,36913587729122,2019-05-24 20:02:10,Morissette PLC,shopping_pos,22.01,4503 Patricia Route,Meridian,ID,83646,ea9754ebdb0da39d1e534411dd111e4c,43.908109,-115.891343,0,Low Risk
+Ana,36913587729122,2019-05-24 21:58:21,Schuppe LLC,entertainment,107.89,4503 Patricia Route,Meridian,ID,83646,14dedbdc50a5d040ff8d74a1bb6a901b,43.556085,-115.772542,0,Low Risk
+Ana,36913587729122,2019-05-24 22:45:38,Bartoletti and Sons,personal_care,130.03,4503 Patricia Route,Meridian,ID,83646,c5eae437605702ac3076775d311c1ca6,43.644275,-116.209367,0,Low Risk
+Ana,213112402583773,2019-05-25 00:31:01,"Connelly, Reichert and Fritsch",gas_transport,51.94,4664 Sanchez Common Suite 930,Bradley,SC,29819,59430a041025d5f0c861907eec733896,33.900245,-81.589642,0,High Risk
+Ana,36913587729122,2019-05-25 08:45:37,Hintz-Bruen,grocery_net,84.39,4503 Patricia Route,Meridian,ID,83646,701423e5b44ab5c619a7df9d5869c325,44.052189,-116.8878,0,Low Risk
+Ana,213112402583773,2019-05-25 12:04:12,Conroy Ltd,shopping_pos,275.75,4664 Sanchez Common Suite 930,Bradley,SC,29819,e81dcc6a900b0c19a32664a4823f8066,34.767146000000004,-81.976412,0,Low Risk
+Ana,36913587729122,2019-05-25 12:34:16,"Zemlak, Tillman and Cremin",personal_care,100.23,4503 Patricia Route,Meridian,ID,83646,00ec5b0b378247355bbb1dfe2dbcb823,43.144882,-116.275372,0,Low Risk
+Ana,213112402583773,2019-05-25 12:53:00,Fahey Inc,kids_pets,3.19,4664 Sanchez Common Suite 930,Bradley,SC,29819,b1af9e6d8dab2a19952a2fad6f27e35e,33.871627000000004,-82.181885,0,Low Risk
+Ana,36913587729122,2019-05-25 13:26:59,Kassulke PLC,shopping_net,44.0,4503 Patricia Route,Meridian,ID,83646,cadbd574d5544860aa9ffff0b1254655,44.530644,-116.040405,0,Low Risk
+Ana,213112402583773,2019-05-25 17:38:35,"Wintheiser, Dietrich and Schimmel",misc_pos,5.63,4664 Sanchez Common Suite 930,Bradley,SC,29819,17bf2254d9b0415b1d9343dc3bcf0a45,33.708908,-82.50234499999999,0,High Risk
+Ana,36913587729122,2019-05-25 17:46:24,Labadie LLC,personal_care,53.3,4503 Patricia Route,Meridian,ID,83646,1ea066339567180caee025e15635d3ce,43.787108,-116.389411,0,Low Risk
+Ana,213112402583773,2019-05-25 18:58:27,"Roob, Conn and Tremblay",shopping_pos,4.29,4664 Sanchez Common Suite 930,Bradley,SC,29819,facc2c0164185808ffc2e1279915a9e8,34.008534999999995,-81.681251,0,Low Risk
+Ana,36913587729122,2019-05-25 20:22:03,"Durgan, Gislason and Spencer",home,49.11,4503 Patricia Route,Meridian,ID,83646,de37fa7acb659b4d2db9e149357f6c07,44.572365000000005,-116.289245,0,Low Risk
+Ana,36913587729122,2019-05-25 20:29:07,"Altenwerth, Cartwright and Koss",shopping_net,7.16,4503 Patricia Route,Meridian,ID,83646,b27992448077919dd9ed6b4edaa1b073,43.899614,-116.261903,0,Low Risk
+Ana,213112402583773,2019-05-25 21:03:35,Adams-Barrows,health_fitness,193.8,4664 Sanchez Common Suite 930,Bradley,SC,29819,f655907b5f93641fceb31214d8722ead,34.211667,-83.086681,0,Low Risk
+Ana,36913587729122,2019-05-25 21:10:38,"Armstrong, Walter and Gottlieb",food_dining,56.19,4503 Patricia Route,Meridian,ID,83646,6de96d0f9573e8b5f509c5a11d6d3991,43.346593,-117.006915,0,Low Risk
+Ana,213112402583773,2019-05-25 21:33:48,Gulgowski LLC,home,33.51,4664 Sanchez Common Suite 930,Bradley,SC,29819,e5c432e8759bd0224dd9022db80670f5,34.08359,-81.2763,0,Low Risk
+Ana,36913587729122,2019-05-25 21:35:22,"Watsica, Haag and Considine",shopping_pos,1.55,4503 Patricia Route,Meridian,ID,83646,0d275c5ab3080e1b2ca45830c634a417,43.063919,-116.284989,0,Low Risk
+Ana,36913587729122,2019-05-25 22:54:59,"Watsica, Haag and Considine",shopping_pos,918.12,4503 Patricia Route,Meridian,ID,83646,b5dcd97bd9c2b0ca9ddf1a593b7fe966,44.603237,-115.444498,0,Low Risk
+Ana,36913587729122,2019-05-26 01:31:28,Hudson-Ratke,grocery_pos,181.07,4503 Patricia Route,Meridian,ID,83646,ab63f1e571966f61f0ab9447f27a2c43,43.141454,-115.56814,0,Low Risk
+Ana,36913587729122,2019-05-26 01:38:33,Balistreri-Nader,misc_pos,8.0,4503 Patricia Route,Meridian,ID,83646,3537c05f5eea2f6d0498fa5d9d6cab9c,43.664881,-117.32972,0,High Risk
+Ana,213112402583773,2019-05-26 02:13:09,Heller-Langosh,gas_transport,88.1,4664 Sanchez Common Suite 930,Bradley,SC,29819,da9a500c3d98533887e5a8482a3a3c90,33.806908,-81.32486800000001,0,High Risk
+Ana,213112402583773,2019-05-26 02:34:33,Rau and Sons,grocery_pos,107.06,4664 Sanchez Common Suite 930,Bradley,SC,29819,7e783885c67a921d6c2ad26ef6d3d408,34.550986,-82.244159,0,Low Risk
+Ana,36913587729122,2019-05-26 03:51:12,Barton Inc,grocery_pos,212.34,4503 Patricia Route,Meridian,ID,83646,3fbd4d4d1d57b6c67abb83706fb0d96d,43.382584,-116.306521,0,Low Risk
+Ana,213112402583773,2019-05-26 04:47:54,Nader-Heller,misc_net,86.68,4664 Sanchez Common Suite 930,Bradley,SC,29819,8b3356b8cdfe2e174bd43e7f30fc7154,35.026321,-81.828746,0,Low Risk
+Ana,36913587729122,2019-05-26 05:56:34,"Schoen, Kuphal and Nitzsche",grocery_pos,208.39,4503 Patricia Route,Meridian,ID,83646,c062505bb606d75a836cdeea7bfe705f,43.524614,-115.711769,0,Low Risk
+Ana,36913587729122,2019-05-26 10:01:44,Torp-Lemke,misc_pos,9.91,4503 Patricia Route,Meridian,ID,83646,cce62f60028dbac49b1adb63cb2c1ceb,42.721864,-116.701127,0,High Risk
+Ana,213112402583773,2019-05-26 10:30:24,Lebsack and Sons,misc_net,1.05,4664 Sanchez Common Suite 930,Bradley,SC,29819,e8dfdee1ef2968d30bf36b124a2a53e4,34.385373,-82.128199,0,Low Risk
+Ana,36913587729122,2019-05-26 11:04:48,Buckridge PLC,misc_pos,41.95,4503 Patricia Route,Meridian,ID,83646,aba6aa1cdca9be7afff824368c6fddfa,43.375242,-116.459802,0,High Risk
+Ana,213112402583773,2019-05-26 12:15:15,"Prosacco, Kreiger and Kovacek",home,7.15,4664 Sanchez Common Suite 930,Bradley,SC,29819,2472098c92003919d4498b075acec4b0,34.590461,-81.832771,0,Low Risk
+Ana,36913587729122,2019-05-26 14:05:45,"Ledner, Hartmann and Feest",health_fitness,147.23,4503 Patricia Route,Meridian,ID,83646,0d9c62c8302e716a0a153ace73487c2f,42.905756,-115.76578,0,Low Risk
+Ana,213112402583773,2019-05-26 14:17:56,"Windler, Goodwin and Kovacek",home,32.41,4664 Sanchez Common Suite 930,Bradley,SC,29819,d587721bd67de2074bb62c8c4ec20859,34.889675,-82.347372,0,Low Risk
+Ana,36913587729122,2019-05-26 15:16:59,"Roob, Conn and Tremblay",shopping_pos,44.03,4503 Patricia Route,Meridian,ID,83646,b0fc686f9b71a5337f605b8231c4112f,42.718197,-117.3357,0,Low Risk
+Ana,213112402583773,2019-05-26 16:11:00,Thiel PLC,misc_pos,3.17,4664 Sanchez Common Suite 930,Bradley,SC,29819,2ae6f684e238c46d9de7eb21071e7527,34.132659000000004,-82.59743399999999,0,High Risk
+Ana,213112402583773,2019-05-26 16:28:57,Lemke-Gutmann,shopping_net,452.35,4664 Sanchez Common Suite 930,Bradley,SC,29819,c9b428ceac6e181fc1cbd278693b91ff,33.11103,-82.744187,0,Low Risk
+Ana,213112402583773,2019-05-26 17:17:52,"Moore, Williamson and Emmerich",home,3.61,4664 Sanchez Common Suite 930,Bradley,SC,29819,2557ecbdb54c6bea1b6381dc941bc1d0,33.112905,-82.90084300000001,0,Low Risk
+Ana,36913587729122,2019-05-26 20:03:47,Torphy-Goyette,shopping_pos,1.41,4503 Patricia Route,Meridian,ID,83646,94854b3d9e3432c1b7a874f84f24223e,43.64369,-117.284436,0,Low Risk
+Ana,213112402583773,2019-05-26 22:09:17,Windler LLC,kids_pets,82.4,4664 Sanchez Common Suite 930,Bradley,SC,29819,16f6b87a1bb94ac44a3767f5bc6d9e07,34.931543,-82.01742800000001,0,Low Risk
+Ana,213112402583773,2019-05-26 22:33:48,"Wintheiser, Dietrich and Schimmel",misc_pos,2.77,4664 Sanchez Common Suite 930,Bradley,SC,29819,7da29e93b6c129b64ce1ac753b80bfaa,33.201602,-82.54303399999999,0,High Risk
+Ana,36913587729122,2019-05-26 23:03:58,"Roberts, Daniel and Macejkovic",kids_pets,115.97,4503 Patricia Route,Meridian,ID,83646,20d4d54066f133930c844e60e744a00e,44.274424,-115.84216,0,Low Risk
+Ana,213112402583773,2019-05-26 23:43:44,Macejkovic-Lesch,shopping_pos,6.91,4664 Sanchez Common Suite 930,Bradley,SC,29819,b0a4b314b4615db8d1d4d927e1827296,34.739581,-81.537079,0,Low Risk
+Ana,36913587729122,2019-05-27 05:12:35,"Robel, Cummerata and Prosacco",gas_transport,61.83,4503 Patricia Route,Meridian,ID,83646,b035c762d2f074b6ce176904f80ae7b2,43.059893,-116.600854,0,High Risk
+Ana,213112402583773,2019-05-27 06:48:04,Kuvalis Ltd,gas_transport,82.54,4664 Sanchez Common Suite 930,Bradley,SC,29819,b9e735649c18651be696cd4f70aee304,34.193484000000005,-82.180265,0,High Risk
+Ana,36913587729122,2019-05-27 11:30:07,Ortiz Group,grocery_net,76.85,4503 Patricia Route,Meridian,ID,83646,8434057ad81913d8de32be903afd5115,42.922172,-117.022005,0,Low Risk
+Ana,213112402583773,2019-05-27 12:08:54,Hermann-Gaylord,misc_pos,36.24,4664 Sanchez Common Suite 930,Bradley,SC,29819,7d320fd98be46a15784141aba455493e,33.8879,-81.254716,0,High Risk
+Ana,36913587729122,2019-05-27 12:46:41,Heathcote LLC,shopping_net,2.33,4503 Patricia Route,Meridian,ID,83646,7c88d0c0171b5c4064fec225f51e1826,43.089372,-115.72723700000002,0,Low Risk
+Ana,36913587729122,2019-05-27 13:13:33,"Bahringer, Osinski and Block",food_dining,90.42,4503 Patricia Route,Meridian,ID,83646,06b079a3a7e288097e7e37f3104189b0,43.443889,-116.191705,0,Low Risk
+Ana,36913587729122,2019-05-27 13:34:28,"Kuhic, Bins and Pfeffer",shopping_net,2.23,4503 Patricia Route,Meridian,ID,83646,9754b1dfd91e010d80759e6174cdced2,42.722057,-116.823819,0,Low Risk
+Ana,36913587729122,2019-05-27 18:50:59,"Bahringer, Osinski and Block",food_dining,65.49,4503 Patricia Route,Meridian,ID,83646,7edfffa7b3d6da912e19015b96672bf7,43.163925,-115.827101,0,Low Risk
+Ana,36913587729122,2019-05-27 19:56:00,Bartoletti and Sons,personal_care,39.54,4503 Patricia Route,Meridian,ID,83646,3705b42d3a2d8817a16b95fe7667d64a,43.249,-115.763646,0,Low Risk
+Ana,36913587729122,2019-05-27 20:47:35,Dare-Gibson,health_fitness,91.44,4503 Patricia Route,Meridian,ID,83646,04ee33ab0cd91d8999fd679ede357c02,43.588542,-116.681324,0,Low Risk
+Ana,36913587729122,2019-05-27 21:12:06,"Yost, Schamberger and Windler",kids_pets,55.26,4503 Patricia Route,Meridian,ID,83646,cdf9f0ca2a8eb8cf385300056ca79fcf,43.794133,-115.705132,0,Low Risk
+Ana,36913587729122,2019-05-27 21:41:47,Morissette LLC,entertainment,74.14,4503 Patricia Route,Meridian,ID,83646,50b726f55f0340fa3141db4cda6cf614,43.828099,-116.498897,0,Low Risk
+Ana,213112402583773,2019-05-27 21:46:53,"Hoppe, Harris and Bednar",entertainment,18.63,4664 Sanchez Common Suite 930,Bradley,SC,29819,b2a3f37f395daca37c8842981a80ef66,34.813309000000004,-82.972473,0,Low Risk
+Ana,36913587729122,2019-05-28 05:21:10,"Huel, Hammes and Witting",grocery_pos,160.66,4503 Patricia Route,Meridian,ID,83646,175f9e1dbae9d276dee18e6d94e0f907,43.906674,-116.40703700000002,0,Low Risk
+Ana,36913587729122,2019-05-28 08:27:42,Brown PLC,misc_net,6.84,4503 Patricia Route,Meridian,ID,83646,f92bd5b3d77cb531fd5de5ac505b3d2c,43.323373,-116.711034,0,Low Risk
+Ana,213112402583773,2019-05-28 16:43:09,McCullough LLC,misc_pos,32.01,4664 Sanchez Common Suite 930,Bradley,SC,29819,32f7c16938aa0461ac4f2ce75cfa9729,34.937,-82.22034000000001,0,High Risk
+Ana,213112402583773,2019-05-28 18:08:51,Beer-Jast,kids_pets,21.26,4664 Sanchez Common Suite 930,Bradley,SC,29819,3ad96f57637ea1909df2aa5308b1c4ef,33.843859,-82.396869,0,Low Risk
+Ana,36913587729122,2019-05-28 18:22:02,Stark-Batz,entertainment,165.32,4503 Patricia Route,Meridian,ID,83646,7262aead00d01141d886c58806c079c2,44.542272,-115.861472,0,Low Risk
+Ana,213112402583773,2019-05-28 22:23:20,Predovic Inc,shopping_net,5.61,4664 Sanchez Common Suite 930,Bradley,SC,29819,f6d80851e4aed76bf11cb55bce0ea58a,33.33167,-82.48832900000001,0,Low Risk
+Ana,36913587729122,2019-05-28 23:36:15,Jewess LLC,shopping_pos,4.34,4503 Patricia Route,Meridian,ID,83646,b89116ad96d2897e60f58cf833356833,44.428535,-116.659755,0,Low Risk
+Ana,213112402583773,2019-05-29 01:14:06,Bartoletti-Wunsch,gas_transport,68.99,4664 Sanchez Common Suite 930,Bradley,SC,29819,36c97b70967b8bcd350eda42a033ef11,33.098306,-82.741256,0,High Risk
+Ana,213112402583773,2019-05-29 06:49:07,"Lehner, Mosciski and King",misc_net,7.2,4664 Sanchez Common Suite 930,Bradley,SC,29819,f705bf8047f2c9488655dedc40bdffb0,33.359456,-81.435179,0,Low Risk
+Ana,213112402583773,2019-05-29 10:24:15,Kutch-Hegmann,grocery_net,56.52,4664 Sanchez Common Suite 930,Bradley,SC,29819,81f3360333c052a977525f3998bb6d3b,35.000892,-82.039908,0,Low Risk
+Ana,36913587729122,2019-05-29 12:31:38,"Towne, Greenholt and Koepp",shopping_net,226.15,4503 Patricia Route,Meridian,ID,83646,0e3cdc0d9fba2014b95ff4695dd97787,43.235281,-116.72283600000002,0,Low Risk
+Ana,36913587729122,2019-05-29 12:38:28,Bartoletti and Sons,personal_care,96.77,4503 Patricia Route,Meridian,ID,83646,a86ded9516ed5b84f5069e2f805fe729,42.764657,-115.574565,0,Low Risk
+Ana,213112402583773,2019-05-29 15:19:35,Kilback and Sons,entertainment,93.48,4664 Sanchez Common Suite 930,Bradley,SC,29819,6fb2c8f0eb5c272d83b48983f9f9c234,33.116076,-81.384232,0,Low Risk
+Ana,213112402583773,2019-05-29 15:45:52,Stoltenberg-Beatty,shopping_pos,7.67,4664 Sanchez Common Suite 930,Bradley,SC,29819,964d8a55a8b69a754b32d1e8da4ac401,33.137128999999995,-81.718368,0,Low Risk
+Ana,36913587729122,2019-05-29 15:49:35,Pouros-Conroy,shopping_pos,16.94,4503 Patricia Route,Meridian,ID,83646,379dccd50d5c988db52a7019352cd463,43.229714,-117.170191,0,Low Risk
+Ana,36913587729122,2019-05-29 16:09:08,Barton LLC,kids_pets,7.62,4503 Patricia Route,Meridian,ID,83646,42e81ae7bb7941f80434ca183382f069,43.235239,-116.995796,0,Low Risk
+Ana,213112402583773,2019-05-29 21:47:21,Baumbach Ltd,personal_care,10.16,4664 Sanchez Common Suite 930,Bradley,SC,29819,e789335e44751d827ad9a7ea24261441,34.136216,-83.082165,0,Low Risk
+Ana,213112402583773,2019-05-29 22:42:53,Beier LLC,entertainment,4.75,4664 Sanchez Common Suite 930,Bradley,SC,29819,f1e0ceefc05f55c800a00dbf79850a32,34.408249,-82.406343,0,Low Risk
+Ana,213112402583773,2019-05-30 04:41:49,Bauch-Raynor,grocery_pos,91.39,4664 Sanchez Common Suite 930,Bradley,SC,29819,5dc458a86e8f0cadbb9652ffe6cd7c44,34.890902000000004,-82.549503,0,Low Risk
+Ana,213112402583773,2019-05-30 12:10:05,"Kling, Howe and Schneider",home,25.92,4664 Sanchez Common Suite 930,Bradley,SC,29819,0306e172e388e3c8d312dd29774b3044,33.539336,-82.703935,0,Low Risk
+Ana,213112402583773,2019-05-30 13:16:29,Gaylord-Powlowski,home,98.65,4664 Sanchez Common Suite 930,Bradley,SC,29819,51ceb871eb2708f07d62a53f5b27ca93,34.564661,-81.95276199999999,0,Low Risk
+Ana,213112402583773,2019-05-30 14:43:10,"Streich, Rolfson and Wilderman",kids_pets,133.13,4664 Sanchez Common Suite 930,Bradley,SC,29819,360b715d052a0c12b71d06101b04b9bb,34.4903,-83.038229,0,Low Risk
+Ana,213112402583773,2019-05-30 15:27:19,Morissette-Schaefer,personal_care,61.53,4664 Sanchez Common Suite 930,Bradley,SC,29819,80a6bdbdae1aeb9b24c5ac1bb2abbf2c,34.806726,-81.303127,0,Low Risk
+Ana,36913587729122,2019-05-30 17:19:12,Berge-Ullrich,home,97.77,4503 Patricia Route,Meridian,ID,83646,48bdb5dbc7d659bd432b9a486023d5f6,44.077499,-116.400485,0,Low Risk
+Ana,36913587729122,2019-05-30 17:52:23,Boyer PLC,shopping_net,10.12,4503 Patricia Route,Meridian,ID,83646,a88a24fa0f1f9eb4cbfd0c9e9ed010b3,43.470004,-116.066056,0,Low Risk
+Ana,213112402583773,2019-05-30 18:19:15,Hammes-Beatty,kids_pets,64.0,4664 Sanchez Common Suite 930,Bradley,SC,29819,108c3a7152799b62c67d12b3dddfe863,34.73043,-82.024713,0,Low Risk
+Ana,36913587729122,2019-05-30 18:20:43,Bauch-Blanda,entertainment,31.36,4503 Patricia Route,Meridian,ID,83646,6bf979b5e0b10599c6f63612b16a419c,44.119414,-115.669412,0,Low Risk
+Ana,36913587729122,2019-05-30 22:02:17,Lemke-Gutmann,shopping_net,1.98,4503 Patricia Route,Meridian,ID,83646,ac929a823ec64309f62a64c7a548840e,43.821164,-117.361792,0,Low Risk
+Ana,36913587729122,2019-05-30 22:45:16,Mohr Inc,shopping_pos,4.18,4503 Patricia Route,Meridian,ID,83646,ac42b509e20c547db95b90f306c4133f,43.516394,-116.229848,0,Low Risk
+Ana,213112402583773,2019-05-31 01:23:32,"Rowe, Batz and Goodwin",grocery_pos,86.56,4664 Sanchez Common Suite 930,Bradley,SC,29819,0adc1b02c63117724ab5e1131241f803,34.57549,-82.079533,0,Low Risk
+Ana,213112402583773,2019-05-31 12:27:04,Padberg-Rogahn,entertainment,10.51,4664 Sanchez Common Suite 930,Bradley,SC,29819,b5a84bc4b6c04e3e38d400bb28e0ee54,33.495469,-81.528238,0,Low Risk
+Ana,36913587729122,2019-05-31 14:34:23,"Fadel, Mertz and Rippin",entertainment,30.21,4503 Patricia Route,Meridian,ID,83646,a234839a6f39d956ac992664f9d8dbea,43.349645,-116.294902,0,Low Risk
+Ana,213112402583773,2019-05-31 16:35:54,Schmeler Inc,misc_pos,4.16,4664 Sanchez Common Suite 930,Bradley,SC,29819,53d336ed7fc3b69ebfb2cb3addd68a4a,34.578889000000004,-82.973134,0,High Risk
+Ana,213112402583773,2019-05-31 20:54:06,Rolfson-Kunde,personal_care,59.42,4664 Sanchez Common Suite 930,Bradley,SC,29819,3b371d2cd713734a6a115329c52dcfbf,34.183878,-81.29871700000001,0,Low Risk
+Ana,213112402583773,2019-05-31 21:25:10,Kling-Ernser,entertainment,22.95,4664 Sanchez Common Suite 930,Bradley,SC,29819,4c5e6c58e98a86517bd7767908b15aa2,34.444961,-81.749284,0,Low Risk
+Ana,213112402583773,2019-05-31 21:35:08,"Hahn, Bahringer and McLaughlin",personal_care,13.93,4664 Sanchez Common Suite 930,Bradley,SC,29819,04b1e0e09f1538e90599a7b4b1669524,34.005728000000005,-82.645163,0,Low Risk
+Ana,36913587729122,2019-05-31 22:04:57,"Kutch, Steuber and Gerhold",food_dining,32.34,4503 Patricia Route,Meridian,ID,83646,cfebaf887d901bb4bed363ece0027151,42.669504,-115.854277,0,Low Risk
+Ana,36913587729122,2019-05-31 22:57:11,Schaefer Ltd,kids_pets,12.57,4503 Patricia Route,Meridian,ID,83646,a4947ae9b21dd9229fb8d384cbd873bc,44.273425,-115.474535,0,Low Risk
+Ana,36913587729122,2019-06-01 00:15:10,Emmerich-Luettgen,grocery_net,35.59,4503 Patricia Route,Meridian,ID,83646,4caa7f34745ff958db1b1965f9afe590,43.924139,-116.375312,0,Low Risk
+Ana,36913587729122,2019-06-01 02:14:22,Turcotte-Halvorson,misc_pos,350.8,4503 Patricia Route,Meridian,ID,83646,a850774bebb74d74aa3682185052af98,43.387824,-116.58981599999998,0,High Risk
+Ana,213112402583773,2019-06-01 03:51:14,Cartwright-Harris,grocery_pos,117.78,4664 Sanchez Common Suite 930,Bradley,SC,29819,5386c6306b94be11e0c65679e920be7f,33.8228,-81.6712,0,Low Risk
+Ana,213112402583773,2019-06-01 04:59:04,Bartoletti-Wunsch,gas_transport,59.97,4664 Sanchez Common Suite 930,Bradley,SC,29819,97262155b84c4aafc5e77a8b8503df69,34.531071000000004,-82.12387,0,High Risk
+Ana,213112402583773,2019-06-01 13:02:55,Leannon-Ward,food_dining,5.59,4664 Sanchez Common Suite 930,Bradley,SC,29819,d1efd3fd1684129e2dc7d941ecb6c391,34.819061,-82.293477,0,Low Risk
+Ana,213112402583773,2019-06-01 13:20:59,Williamson LLC,misc_pos,126.7,4664 Sanchez Common Suite 930,Bradley,SC,29819,1f00a47269beb476a707c369e0c180c6,34.047344,-82.199619,0,High Risk
+Ana,36913587729122,2019-06-01 14:53:09,Ratke and Sons,health_fitness,56.4,4503 Patricia Route,Meridian,ID,83646,befc879c4cf12459c71d939104333f87,44.140285,-117.043562,0,Low Risk
+Ana,213112402583773,2019-06-01 16:57:20,Monahan-Morar,personal_care,58.08,4664 Sanchez Common Suite 930,Bradley,SC,29819,2ef04b22de61ce0775675dd4f60fa4e5,33.454708000000004,-82.525657,0,Low Risk
+Ana,36913587729122,2019-06-01 18:09:50,Zulauf LLC,personal_care,92.96,4503 Patricia Route,Meridian,ID,83646,2efd4f778b3bda17551561ae54f9e94f,43.384032,-116.543971,0,Low Risk
+Ana,36913587729122,2019-06-01 20:26:25,"Schiller, Blanda and Johnson",home,15.75,4503 Patricia Route,Meridian,ID,83646,0aa418d0650d4896139cbc8191eb16e9,44.153247,-115.948601,0,Low Risk
+Ana,36913587729122,2019-06-01 20:39:39,Champlin and Sons,home,45.62,4503 Patricia Route,Meridian,ID,83646,2143552944e323dee3e5bb086c85e748,42.95073,-115.889969,0,Low Risk
+Ana,213112402583773,2019-06-01 20:44:30,McCullough LLC,misc_pos,5.94,4664 Sanchez Common Suite 930,Bradley,SC,29819,39df69ec39602cbbfeaa95ceacd471cb,33.891724,-81.480917,0,High Risk
+Ana,36913587729122,2019-06-01 20:51:45,"Lakin, Ferry and Beatty",food_dining,62.28,4503 Patricia Route,Meridian,ID,83646,f60d3aa0f9b9fa58de68c537dc1314a2,43.695801,-116.682524,0,Low Risk
+Ana,213112402583773,2019-06-01 21:34:58,Wiza LLC,misc_pos,120.65,4664 Sanchez Common Suite 930,Bradley,SC,29819,cdd0b34d40d17869ff518d5c7655ca29,34.139965999999994,-81.61513199999999,0,High Risk
+Ana,36913587729122,2019-06-01 21:55:22,Bernier and Sons,kids_pets,85.26,4503 Patricia Route,Meridian,ID,83646,c7379f8e03fe3319f189694550d489b5,43.336624,-116.449108,0,Low Risk
+Ana,36913587729122,2019-06-02 00:53:48,"Huel, Hammes and Witting",grocery_pos,209.49,4503 Patricia Route,Meridian,ID,83646,f297defd4989b2d7ad18b83a7ab26d34,43.395646,-116.699971,0,Low Risk
+Ana,213112402583773,2019-06-02 01:13:10,"Lockman, West and Runte",grocery_pos,115.88,4664 Sanchez Common Suite 930,Bradley,SC,29819,03a27c67a19bdb2195f3a64873cbd3f6,33.093079,-81.76813100000001,0,Low Risk
+Ana,213112402583773,2019-06-02 01:42:52,"Schumm, Bauch and Ondricka",grocery_pos,125.93,4664 Sanchez Common Suite 930,Bradley,SC,29819,9533fb8f0a14a65f661ffa768b92e390,33.740295,-81.570921,0,Low Risk
+Ana,213112402583773,2019-06-02 02:46:57,Friesen-D'Amore,gas_transport,81.68,4664 Sanchez Common Suite 930,Bradley,SC,29819,533de6312592535140c555b6952c0a76,33.21533,-82.445571,0,High Risk
+Ana,213112402583773,2019-06-02 02:49:02,Bradtke PLC,grocery_pos,97.59,4664 Sanchez Common Suite 930,Bradley,SC,29819,5ee76c747ae7b09525fc79bc63ac968c,33.255031,-82.265153,0,Low Risk
+Ana,36913587729122,2019-06-02 07:39:24,Corwin-Gorczany,misc_net,12.24,4503 Patricia Route,Meridian,ID,83646,69c3e9732d3157951efb01b74c8ac415,43.039936,-116.828535,0,Low Risk
+Ana,36913587729122,2019-06-02 09:19:34,"Adams, Kovacek and Kuhlman",grocery_net,52.81,4503 Patricia Route,Meridian,ID,83646,4ad3e8c7b571862fc88ce1a2c639a04a,44.347337,-116.698636,0,Low Risk
+Ana,213112402583773,2019-06-02 11:11:52,Bailey-Morar,grocery_pos,73.91,4664 Sanchez Common Suite 930,Bradley,SC,29819,500e66df4063423be64779fb529876ae,33.557201,-81.4961,0,Low Risk
+Ana,213112402583773,2019-06-02 11:35:59,Kuphal-Predovic,misc_net,103.01,4664 Sanchez Common Suite 930,Bradley,SC,29819,67f5757b4f3c0dc6f85f4abfc9e02dd4,33.099757000000004,-82.731086,0,Low Risk
+Ana,213112402583773,2019-06-02 12:05:48,"Weber, Thiel and Hammes",kids_pets,58.52,4664 Sanchez Common Suite 930,Bradley,SC,29819,6cb2445bf721bcb1822a6c6c0b8ad431,34.416546000000004,-82.455584,0,Low Risk
+Ana,36913587729122,2019-06-02 12:31:47,Monahan-Morar,personal_care,42.86,4503 Patricia Route,Meridian,ID,83646,2a277338b82f794b9b91d419b24853fb,43.859109,-115.553999,0,Low Risk
+Ana,213112402583773,2019-06-02 12:52:04,"Lubowitz, Terry and Stracke",personal_care,63.0,4664 Sanchez Common Suite 930,Bradley,SC,29819,eb8584174d2bab53218a676e7e9981ed,34.97166,-83.096295,0,Low Risk
+Ana,213112402583773,2019-06-02 13:03:28,Larkin Ltd,kids_pets,75.34,4664 Sanchez Common Suite 930,Bradley,SC,29819,aa46bc44caa4e6fc792b27f13c317a20,33.204429,-83.148634,0,Low Risk
+Ana,213112402583773,2019-06-02 14:22:02,Bode-Rempel,kids_pets,86.29,4664 Sanchez Common Suite 930,Bradley,SC,29819,0a0eaf753f2a6f967a0ee9064303ac6c,33.25055,-82.527521,0,Low Risk
+Ana,36913587729122,2019-06-02 15:36:52,"Hintz, Bauch and Smith",health_fitness,25.08,4503 Patricia Route,Meridian,ID,83646,4670077b711df05aba5a75972205f356,44.611578,-116.22413,0,Low Risk
+Ana,213112402583773,2019-06-02 17:12:00,Kling-Ernser,entertainment,10.94,4664 Sanchez Common Suite 930,Bradley,SC,29819,f3d2781b39fa91024fbc055713e1ab06,34.102126,-82.682364,0,Low Risk
+Ana,213112402583773,2019-06-02 17:57:23,Kuhn LLC,shopping_pos,3.38,4664 Sanchez Common Suite 930,Bradley,SC,29819,6843bfb23adbd2ca6f2964a2e8218ba0,34.918096000000006,-83.181519,0,Low Risk
+Ana,36913587729122,2019-06-02 20:04:14,Shields-Wunsch,health_fitness,56.72,4503 Patricia Route,Meridian,ID,83646,68ade166854bfe7d13e9c86ac02fd28e,43.388152000000005,-117.041063,0,Low Risk
+Ana,36913587729122,2019-06-02 20:10:05,Beier-Hyatt,shopping_pos,8.8,4503 Patricia Route,Meridian,ID,83646,6cbb9cf9d2f3a9d759160b3278dd4940,42.859821,-115.877414,0,Low Risk
+Ana,213112402583773,2019-06-02 20:31:10,Hilpert-Conroy,kids_pets,157.78,4664 Sanchez Common Suite 930,Bradley,SC,29819,c64676e50fc043321d4fc944fb4772ad,33.332684,-81.539975,0,Low Risk
+Ana,213112402583773,2019-06-02 21:11:47,"Haley, Jewess and Bechtelar",shopping_pos,9.29,4664 Sanchez Common Suite 930,Bradley,SC,29819,940ec495a6fe9942fef9075701881b32,33.512842,-81.204895,0,Low Risk
+Ana,213112402583773,2019-06-03 01:13:57,Kunde-Sanford,misc_net,173.18,4664 Sanchez Common Suite 930,Bradley,SC,29819,18e9d304e718db14f1e852bfd1f74826,34.810838000000004,-83.10422700000001,0,Low Risk
+Ana,36913587729122,2019-06-03 02:28:18,Dach-Nader,misc_net,11.6,4503 Patricia Route,Meridian,ID,83646,73c538489ccac86348873d46f4ebb16b,44.446693,-115.968522,0,Low Risk
+Ana,213112402583773,2019-06-03 04:52:39,"Schaefer, Maggio and Daugherty",gas_transport,72.73,4664 Sanchez Common Suite 930,Bradley,SC,29819,f50939b853abe4e9854cad239dd5019e,34.406019,-83.050252,0,High Risk
+Ana,36913587729122,2019-06-03 07:25:12,Shields Inc,grocery_net,63.36,4503 Patricia Route,Meridian,ID,83646,08a88d83486bf530098886941523190f,44.033277000000005,-116.292201,0,Low Risk
+Ana,213112402583773,2019-06-03 07:59:56,Kunze Inc,grocery_pos,67.1,4664 Sanchez Common Suite 930,Bradley,SC,29819,38de2d19af7fa74edb687c3a93a59976,33.767836,-83.041724,0,Low Risk
+Ana,36913587729122,2019-06-03 15:06:41,Beier-Hyatt,shopping_pos,13.48,4503 Patricia Route,Meridian,ID,83646,71d838eca34732cf47997f9500f761ff,43.893115,-115.791648,0,Low Risk
+Ana,213112402583773,2019-06-03 15:29:03,"Gutmann, McLaughlin and Wiza",home,37.72,4664 Sanchez Common Suite 930,Bradley,SC,29819,312f3bd6a2ac202c48b02e233c69bffc,33.308433,-82.78828399999999,0,Low Risk
+Ana,213112402583773,2019-06-03 17:01:27,"Cremin, Hamill and Reichel",misc_pos,7.28,4664 Sanchez Common Suite 930,Bradley,SC,29819,c9fe0d16c4e0d4cc48e02809fac8ca91,33.349367,-81.781309,0,High Risk
+Ana,36913587729122,2019-06-03 17:27:50,"Cronin, Kshlerin and Weber",health_fitness,53.41,4503 Patricia Route,Meridian,ID,83646,40ac033f5c79afd45f3a81819a961bb4,43.208381,-115.553935,0,Low Risk
+Ana,36913587729122,2019-06-03 17:30:41,Smith-Stokes,misc_pos,6.84,4503 Patricia Route,Meridian,ID,83646,3c3f376a4d1da391b1a3d8b0d13c09ae,43.351461,-116.488918,0,High Risk
+Ana,213112402583773,2019-06-03 20:43:28,"Dare, Casper and Bartoletti",kids_pets,51.75,4664 Sanchez Common Suite 930,Bradley,SC,29819,3191e7f1e9a4b14ea4d468574e04740c,34.949771000000005,-82.96695,0,Low Risk
+Ana,36913587729122,2019-06-03 22:13:20,"Willms, Kris and Bergnaum",shopping_pos,61.89,4503 Patricia Route,Meridian,ID,83646,f5e6dbfc04b40202b074605a7ba9a7bb,44.644987,-116.291969,0,Low Risk
+Ana,36913587729122,2019-06-03 22:23:15,Kutch-Wilderman,home,31.69,4503 Patricia Route,Meridian,ID,83646,33dff27be202c9407609d6b0f33a4e47,43.570104,-116.436198,0,Low Risk
+Ana,213112402583773,2019-06-03 23:25:38,"Bernhard, Grant and Langworth",shopping_pos,2.07,4664 Sanchez Common Suite 930,Bradley,SC,29819,7d4566c734a19cb84113f41b520232ec,34.334001,-83.182594,0,Low Risk
+Ana,213112402583773,2019-06-04 05:02:00,Brekke and Sons,gas_transport,39.59,4664 Sanchez Common Suite 930,Bradley,SC,29819,1aa73f8c46a486f55ef83601802f495b,34.81292,-81.75109,0,High Risk
+Ana,213112402583773,2019-06-04 08:48:20,Friesen-Stamm,gas_transport,64.25,4664 Sanchez Common Suite 930,Bradley,SC,29819,39d8ee2d690e9cba4540f76a7ca6ee99,34.018621,-81.871583,0,High Risk
+Ana,36913587729122,2019-06-04 14:48:23,"Hermiston, Pacocha and Smith",health_fitness,234.67,4503 Patricia Route,Meridian,ID,83646,6a16e4261414d6d77b1cad479c9f20ad,44.564544,-115.703943,0,Low Risk
+Ana,213112402583773,2019-06-04 17:48:37,Beier and Sons,home,3.24,4664 Sanchez Common Suite 930,Bradley,SC,29819,d431426c3e964273cbcd47259b519d3c,34.946736,-81.449473,0,Low Risk
+Ana,213112402583773,2019-06-04 17:51:16,Wuckert-Goldner,home,20.5,4664 Sanchez Common Suite 930,Bradley,SC,29819,cc407b7e7845fb7f38db9935f342d28f,34.11481,-82.32294,0,Low Risk
+Ana,36913587729122,2019-06-04 20:54:39,Spencer PLC,entertainment,130.61,4503 Patricia Route,Meridian,ID,83646,faee7f58d8a8db0ebd438114ce59671d,42.966479,-115.702455,0,Low Risk
+Ana,213112402583773,2019-06-04 21:46:54,Pacocha-Weissnat,kids_pets,20.57,4664 Sanchez Common Suite 930,Bradley,SC,29819,f2610876b463761d9b42146fc5b80929,33.714652,-81.92594,0,Low Risk
+Ana,36913587729122,2019-06-04 21:56:35,Kihn-Schuster,food_dining,62.97,4503 Patricia Route,Meridian,ID,83646,e23a2baf1720f3b7be7f485a029dff3a,43.436796,-116.783628,0,Low Risk
+Ana,213112402583773,2019-06-04 22:55:11,Beier LLC,entertainment,16.07,4664 Sanchez Common Suite 930,Bradley,SC,29819,c5927bacb0af42b6cf006396aeb8995e,33.351706,-82.312387,0,Low Risk
+Ana,36913587729122,2019-06-04 23:49:14,Goyette-Gerhold,kids_pets,205.02,4503 Patricia Route,Meridian,ID,83646,e71a3e78e990d6998df695e5780be7e7,44.461847,-117.118719,0,Low Risk
+Ana,36913587729122,2019-06-05 02:48:51,Ortiz Group,grocery_net,73.43,4503 Patricia Route,Meridian,ID,83646,b534b888008e9c8cd6860903982a1266,43.76732,-116.039422,0,Low Risk
+Ana,213112402583773,2019-06-05 06:10:58,Ruecker Group,misc_net,4.95,4664 Sanchez Common Suite 930,Bradley,SC,29819,7839d8b850f8c50edc22b83a6739c63e,33.937402,-82.847554,0,Low Risk
+Ana,213112402583773,2019-06-05 08:28:18,Wolf Inc,grocery_pos,89.31,4664 Sanchez Common Suite 930,Bradley,SC,29819,1182bcf41c3dcff7ede39ab07436fa6e,33.554303000000004,-81.88761,0,Low Risk
+Ana,213112402583773,2019-06-05 12:50:22,"Schroeder, Hauck and Treutel",entertainment,34.27,4664 Sanchez Common Suite 930,Bradley,SC,29819,3519fd75afb161c12400b11e6f13dabc,34.466125,-83.038364,0,Low Risk
+Ana,36913587729122,2019-06-05 12:59:07,Gleason and Sons,kids_pets,156.21,4503 Patricia Route,Meridian,ID,83646,889291e641fea2f8fb346fbc5054bbd2,43.295943,-115.988593,0,Low Risk
+Ana,213112402583773,2019-06-05 13:02:41,"Rohan, White and Aufderhar",misc_net,6.43,4664 Sanchez Common Suite 930,Bradley,SC,29819,11599e2bac4eb37b0b4f63c9b6ee7cf6,34.286584999999995,-81.685264,0,Low Risk
+Ana,213112402583773,2019-06-05 13:43:28,Graham and Sons,health_fitness,37.68,4664 Sanchez Common Suite 930,Bradley,SC,29819,496ca740da997d864dfc578865296d78,33.499894,-81.255675,0,Low Risk
+Ana,213112402583773,2019-06-05 14:31:58,Shanahan-Lehner,personal_care,21.33,4664 Sanchez Common Suite 930,Bradley,SC,29819,7d4054d27bd473679594dffc9bbbdf45,33.771144,-82.588964,0,Low Risk
+Ana,36913587729122,2019-06-05 15:52:40,Renner Ltd,home,9.13,4503 Patricia Route,Meridian,ID,83646,31d7c5a4593a0cb68970cd40e4302daa,43.544325,-116.58598,0,Low Risk
+Ana,213112402583773,2019-06-05 21:35:00,Cartwright PLC,kids_pets,29.34,4664 Sanchez Common Suite 930,Bradley,SC,29819,fa798a1cb4f611b38b0cf75d57aea56d,33.691537,-82.395491,0,Low Risk
+Ana,36913587729122,2019-06-05 22:35:49,"Schuppe, Nolan and Hoeger",shopping_pos,502.3,4503 Patricia Route,Meridian,ID,83646,265f1ae8b6a0648ecad0a5e046d37293,43.01908,-116.418382,0,Low Risk
+Ana,213112402583773,2019-06-05 22:57:25,Gerhold LLC,home,49.08,4664 Sanchez Common Suite 930,Bradley,SC,29819,1bce95055ccdd8ad61c28f6d95adbc17,34.208220000000004,-81.768443,0,Low Risk
+Ana,213112402583773,2019-06-05 23:42:13,"Roberts, Daniel and Macejkovic",kids_pets,109.99,4664 Sanchez Common Suite 930,Bradley,SC,29819,42144d66bad1ff44e359f02981151b63,33.578014,-81.664075,0,Low Risk
+Ana,36913587729122,2019-06-05 23:47:05,O'Connell-Ullrich,home,57.06,4503 Patricia Route,Meridian,ID,83646,88f9622783fba5ec8ea7390dd2191fa6,43.437096,-115.76676,0,Low Risk
+Ana,213112402583773,2019-06-06 03:14:14,DuBuque LLC,grocery_pos,92.27,4664 Sanchez Common Suite 930,Bradley,SC,29819,00a5b5336374795ebbc3c9f2b71590e1,34.883022,-82.451126,0,Low Risk
+Ana,213112402583773,2019-06-06 07:53:09,Block-Parisian,misc_net,5.24,4664 Sanchez Common Suite 930,Bradley,SC,29819,01a6283f7795c470ecff7cc4c194e014,33.16372,-82.639663,0,Low Risk
+Ana,213112402583773,2019-06-06 10:06:58,Parisian and Sons,gas_transport,51.37,4664 Sanchez Common Suite 930,Bradley,SC,29819,7ac6fd5a64385c447981f5a5de2d3d6a,33.829824,-81.835677,0,High Risk
+Ana,213112402583773,2019-06-06 12:24:59,"Bernhard, Grant and Langworth",shopping_pos,9.46,4664 Sanchez Common Suite 930,Bradley,SC,29819,b7e64db5d0ebba381a747fd406e33aac,34.058852,-82.017185,0,Low Risk
+Ana,36913587729122,2019-06-06 14:50:44,Stamm-Witting,shopping_net,376.23,4503 Patricia Route,Meridian,ID,83646,dcf735e021333b7813d87d8857fe9018,42.954162,-116.843377,0,Low Risk
+Ana,36913587729122,2019-06-06 14:53:04,"Becker, Harris and Harvey",personal_care,58.88,4503 Patricia Route,Meridian,ID,83646,baeb523c772bc014d5973ba7b1cb8bc9,44.419306,-116.495283,0,Low Risk
+Ana,36913587729122,2019-06-06 17:22:32,Homenick LLC,personal_care,37.31,4503 Patricia Route,Meridian,ID,83646,dfcd52ccca50d432dfa9e66d62e41c73,44.061939,-116.717688,0,Low Risk
+Ana,36913587729122,2019-06-06 17:34:09,"Weber, Thiel and Hammes",kids_pets,45.16,4503 Patricia Route,Meridian,ID,83646,868976545496533e70bebe3967762650,43.003459,-116.861651,0,Low Risk
+Ana,213112402583773,2019-06-06 19:15:05,Schmeler Inc,misc_pos,5.49,4664 Sanchez Common Suite 930,Bradley,SC,29819,7be683390e46c5d04088fa3e662b0537,34.453337,-81.24586,0,High Risk
+Ana,36913587729122,2019-06-06 21:46:46,"Eichmann, Hayes and Treutel",travel,2.11,4503 Patricia Route,Meridian,ID,83646,84719068a867d25ad8c07ba5987d3100,43.533518,-116.614165,0,Low Risk
+Ana,213112402583773,2019-06-06 23:19:00,Skiles LLC,home,66.52,4664 Sanchez Common Suite 930,Bradley,SC,29819,8e2dccfe8b3e8c3b3fcf6739c2b5ecd9,34.287602,-82.355048,0,Low Risk
+Ana,36913587729122,2019-06-07 01:11:44,Bogisich Inc,grocery_pos,179.45,4503 Patricia Route,Meridian,ID,83646,0d3c428e0f4c31c20677512792d6c3ca,44.235173,-115.92998,0,Low Risk
+Ana,36913587729122,2019-06-07 02:20:05,Kilback LLC,grocery_pos,236.25,4503 Patricia Route,Meridian,ID,83646,92aaa7cb06a1f4e62ed9b5c5dd3d9ed3,44.179116,-116.053416,0,Low Risk
+Ana,213112402583773,2019-06-07 06:07:09,Pacocha-O'Reilly,grocery_pos,85.7,4664 Sanchez Common Suite 930,Bradley,SC,29819,e91d5aba11db494177f5eb5045e3c225,33.123914,-83.15578599999999,0,Low Risk
+Ana,36913587729122,2019-06-07 08:38:40,Wiza LLC,misc_pos,87.23,4503 Patricia Route,Meridian,ID,83646,88c59c9691bd300d588658057813eae3,43.05568,-116.99662,0,High Risk
+Ana,213112402583773,2019-06-07 14:31:45,Weimann-Lockman,kids_pets,7.3,4664 Sanchez Common Suite 930,Bradley,SC,29819,032263594f37e31d9fd00e8ae3cb8d33,34.333676000000004,-82.303538,0,Low Risk
+Ana,213112402583773,2019-06-07 14:50:33,Parker-Kunde,personal_care,160.31,4664 Sanchez Common Suite 930,Bradley,SC,29819,66cfe4d9eba1ef38d9d1e731a1b2416d,33.980571999999995,-82.244338,0,Low Risk
+Ana,213112402583773,2019-06-07 17:11:01,"Crist, Jakubowski and Littel",home,40.16,4664 Sanchez Common Suite 930,Bradley,SC,29819,77537b8833eb3538d596885b9dadda15,33.535513,-82.788601,0,Low Risk
+Ana,36913587729122,2019-06-07 17:17:44,Shields-Wunsch,health_fitness,22.27,4503 Patricia Route,Meridian,ID,83646,178980eb650c8f9a94ad2091b17f1250,43.419374,-117.415064,0,Low Risk
+Ana,213112402583773,2019-06-07 17:26:01,"Durgan, Gislason and Spencer",home,88.05,4664 Sanchez Common Suite 930,Bradley,SC,29819,2691e58b05c72ee343804adf379b650b,33.914993,-82.95303100000001,0,Low Risk
+Ana,213112402583773,2019-06-07 18:23:51,Stamm-Rodriguez,misc_pos,1.8,4664 Sanchez Common Suite 930,Bradley,SC,29819,326365071437bf49f9437d0a414db062,34.374208,-82.348136,0,High Risk
+Ana,36913587729122,2019-06-07 19:24:39,Jacobi and Sons,shopping_pos,34.93,4503 Patricia Route,Meridian,ID,83646,40b47a28deaad25ba0c318bcc496fae0,42.653099,-117.422341,0,Low Risk
+Ana,36913587729122,2019-06-07 21:40:38,Botsford PLC,home,26.27,4503 Patricia Route,Meridian,ID,83646,f3f51a139f66112a0110b9076e75ca90,43.267144,-116.406513,0,Low Risk
+Ana,213112402583773,2019-06-07 22:54:03,"Reinger, Weissnat and Strosin",food_dining,5.33,4664 Sanchez Common Suite 930,Bradley,SC,29819,96b3fb105c522d331cc7cb8b9129ee2e,33.373658,-82.118259,0,Low Risk
+Ana,213112402583773,2019-06-07 23:16:21,"Walter, Hettinger and Kessler",personal_care,16.5,4664 Sanchez Common Suite 930,Bradley,SC,29819,4aeaa2985c64214c678b9b1d6e049a5c,34.512440999999995,-82.164978,0,Low Risk
+Ana,213112402583773,2019-06-08 02:12:04,Friesen-Stamm,gas_transport,62.71,4664 Sanchez Common Suite 930,Bradley,SC,29819,08948e63950b8a11010920b10afaa66a,34.172358,-81.95706700000001,0,High Risk
+Ana,213112402583773,2019-06-08 02:48:16,Erdman-Kertzmann,gas_transport,66.53,4664 Sanchez Common Suite 930,Bradley,SC,29819,df5241eac0ef7aab6d742b03280996e3,34.255184,-83.175382,0,High Risk
+Ana,213112402583773,2019-06-08 03:17:30,Harber Inc,gas_transport,66.86,4664 Sanchez Common Suite 930,Bradley,SC,29819,5dc4222a60453457306bf92082f1896d,34.819254,-81.89308199999999,0,High Risk
+Ana,36913587729122,2019-06-08 07:12:26,Stiedemann Inc,misc_pos,42.35,4503 Patricia Route,Meridian,ID,83646,17480fabca7dabc52bf84702c335b82b,43.561303,-115.777138,0,High Risk
+Ana,36913587729122,2019-06-08 08:07:39,Kuvalis Ltd,gas_transport,44.78,4503 Patricia Route,Meridian,ID,83646,9be6bbc3765384d58c260db15b20fe4a,43.690851,-117.429518,0,High Risk
+Ana,36913587729122,2019-06-08 09:02:35,Corwin-Gorczany,misc_net,69.21,4503 Patricia Route,Meridian,ID,83646,c78cacd4c00bc7b7dbd1716697450e1b,42.769324,-115.669431,0,Low Risk
+Ana,213112402583773,2019-06-08 14:43:36,Mohr-Bayer,shopping_net,8.8,4664 Sanchez Common Suite 930,Bradley,SC,29819,46d72674364887a60248c96f2ea86a6c,35.03103,-82.870643,0,Low Risk
+Ana,213112402583773,2019-06-08 15:11:10,Langworth LLC,personal_care,26.41,4664 Sanchez Common Suite 930,Bradley,SC,29819,7b492bbc1d68764c731f75b1dd00e7b2,34.82309,-82.441851,0,Low Risk
+Ana,36913587729122,2019-06-08 17:26:22,"Labadie, Treutel and Bode",shopping_net,2.38,4503 Patricia Route,Meridian,ID,83646,914dd191d00f25e9770e0e209c59c993,44.561213,-115.61526299999998,0,Low Risk
+Ana,36913587729122,2019-06-08 18:53:12,Denesik and Sons,shopping_pos,8.13,4503 Patricia Route,Meridian,ID,83646,d4681f3dc180f344273264cab254c18a,43.317998,-116.858001,0,Low Risk
+Ana,36913587729122,2019-06-08 18:54:41,Jast Ltd,shopping_net,64.33,4503 Patricia Route,Meridian,ID,83646,6d8d5039ea5a5a750c3b4f699a1a797b,43.162928,-117.14829,0,Low Risk
+Ana,213112402583773,2019-06-08 20:46:40,Abshire PLC,entertainment,150.02,4664 Sanchez Common Suite 930,Bradley,SC,29819,79a84c029282540f9ce1a81e334d39e7,33.782646,-82.594821,0,Low Risk
+Ana,36913587729122,2019-06-08 21:08:04,"Romaguera, Cruickshank and Greenholt",shopping_net,1.26,4503 Patricia Route,Meridian,ID,83646,fb24fb1556cd4d59c96a320ea9f1d557,43.49051,-116.715539,0,Low Risk
+Ana,36913587729122,2019-06-09 01:58:32,Kilback LLC,grocery_pos,191.86,4503 Patricia Route,Meridian,ID,83646,649e07315c295cf00bdd63126c581c53,43.504898,-115.97033799999998,0,Low Risk
+Ana,213112402583773,2019-06-09 02:02:30,"Schultz, Simonis and Little",grocery_pos,98.05,4664 Sanchez Common Suite 930,Bradley,SC,29819,1aed035b5e6cab91ebda7e358bbe50f8,33.558355,-81.24938399999999,0,Low Risk
+Ana,213112402583773,2019-06-09 05:03:41,Kuhic Inc,grocery_pos,98.57,4664 Sanchez Common Suite 930,Bradley,SC,29819,3c47a4661a7a5b345ea2e6e1c9a20384,34.136424,-82.906368,0,Low Risk
+Ana,213112402583773,2019-06-09 05:15:19,Kling Inc,gas_transport,72.26,4664 Sanchez Common Suite 930,Bradley,SC,29819,628c41547e290ae9ed497af860c20bdd,33.560629,-81.535038,0,High Risk
+Ana,213112402583773,2019-06-09 05:36:58,Cole PLC,grocery_pos,94.51,4664 Sanchez Common Suite 930,Bradley,SC,29819,ca94bad95fa6a676370c5921ed1c6294,33.425096999999994,-82.51890999999999,0,Low Risk
+Ana,213112402583773,2019-06-09 08:24:59,"Stroman, Hudson and Erdman",gas_transport,66.33,4664 Sanchez Common Suite 930,Bradley,SC,29819,a77438359be96c06303fab72a0b32268,34.48796,-82.488203,0,High Risk
+Ana,36913587729122,2019-06-09 09:03:02,"Cremin, Hamill and Reichel",misc_pos,90.56,4503 Patricia Route,Meridian,ID,83646,ece7f6939bbcfdbec400769a41704e0a,44.210642,-117.035354,0,High Risk
+Ana,36913587729122,2019-06-09 12:57:24,"Berge, Kautzer and Harris",personal_care,68.58,4503 Patricia Route,Meridian,ID,83646,a5d340d814564f1eb82ad2eec9ea2554,43.2368,-116.127221,0,Low Risk
+Ana,36913587729122,2019-06-09 13:12:00,Stamm-Witting,shopping_net,7.94,4503 Patricia Route,Meridian,ID,83646,2f5f348dd556df6680b822e29c6fa1f2,43.087286,-117.174179,0,Low Risk
+Ana,36913587729122,2019-06-09 13:28:40,Quitzon-Goyette,home,7.08,4503 Patricia Route,Meridian,ID,83646,48733f9a636a5106b4f505f06c033778,42.713735,-115.444751,0,Low Risk
+Ana,213112402583773,2019-06-09 13:45:44,Corwin-Romaguera,travel,1.74,4664 Sanchez Common Suite 930,Bradley,SC,29819,b31cd7172c7815be8789fd62d26b0cd8,33.725697,-82.500456,0,Low Risk
+Ana,36913587729122,2019-06-09 16:12:19,Kuhn LLC,shopping_pos,138.92,4503 Patricia Route,Meridian,ID,83646,f3d7407f438bbec694b68b1dfc0d55da,44.350841,-116.572723,0,Low Risk
+Ana,36913587729122,2019-06-09 16:21:57,Eichmann-Kilback,home,87.29,4503 Patricia Route,Meridian,ID,83646,ebabbd11cc9b753c4bb2f77046889bcd,44.165056,-115.986039,0,Low Risk
+Ana,36913587729122,2019-06-09 16:49:16,Wilkinson PLC,kids_pets,76.48,4503 Patricia Route,Meridian,ID,83646,e684440ee9644ba0e1056c4674fdf80c,44.515059,-117.036529,0,Low Risk
+Ana,213112402583773,2019-06-09 18:13:45,Smith-Stokes,misc_pos,1.25,4664 Sanchez Common Suite 930,Bradley,SC,29819,b793454c2c455b6f7b1138c5514b6b5b,33.478324,-82.249391,0,High Risk
+Ana,36913587729122,2019-06-09 19:09:38,Reichel LLC,personal_care,77.11,4503 Patricia Route,Meridian,ID,83646,4f21b33ab0c0571ee3aec0b79e0c2f30,42.696208,-116.839551,0,Low Risk
+Ana,36913587729122,2019-06-09 21:24:32,Erdman-Schaden,personal_care,25.21,4503 Patricia Route,Meridian,ID,83646,6faabd1e24831770ac5e8d1e6beb7327,43.408859,-115.645807,0,Low Risk
+Ana,213112402583773,2019-06-09 22:58:55,Bins-Howell,personal_care,5.07,4664 Sanchez Common Suite 930,Bradley,SC,29819,773c81c99fd5eae06b1503ad1a3f78a0,33.888545,-82.433878,0,Low Risk
+Ana,213112402583773,2019-06-10 00:04:52,Schmitt Inc,gas_transport,42.67,4664 Sanchez Common Suite 930,Bradley,SC,29819,0fa6f670c545039f9806d5f52fdfa240,34.443435,-83.084745,0,High Risk
+Ana,213112402583773,2019-06-10 00:45:37,"Schaefer, McGlynn and Bosco",gas_transport,64.72,4664 Sanchez Common Suite 930,Bradley,SC,29819,1047bb58a96311a61a3eaf9b504008c7,33.578816,-82.872844,0,High Risk
+Ana,36913587729122,2019-06-10 01:49:15,Pacocha-O'Reilly,grocery_pos,207.08,4503 Patricia Route,Meridian,ID,83646,2940383dfc1188012a10d9180062e484,43.561618,-117.279404,0,Low Risk
+Ana,213112402583773,2019-06-10 04:13:31,Padberg-Welch,grocery_pos,105.14,4664 Sanchez Common Suite 930,Bradley,SC,29819,290b54cc236983cffdbcf197887318d7,33.650979,-83.190686,0,Low Risk
+Ana,213112402583773,2019-06-10 05:14:10,Erdman-Kertzmann,gas_transport,80.1,4664 Sanchez Common Suite 930,Bradley,SC,29819,b4bfcb558b6db32271e40046886a9d74,34.253694,-83.168943,0,High Risk
+Ana,213112402583773,2019-06-10 07:42:13,"Streich, Hansen and Veum",gas_transport,62.54,4664 Sanchez Common Suite 930,Bradley,SC,29819,d3eb33770a23a2a4c88dbce5eaffc6db,34.135106,-81.910164,0,High Risk
+Ana,213112402583773,2019-06-10 08:11:01,Koss and Sons,gas_transport,53.02,4664 Sanchez Common Suite 930,Bradley,SC,29819,2ca16716e2b2f5358b1eea853680c1c7,33.505514,-81.543897,0,High Risk
+Ana,213112402583773,2019-06-10 12:23:14,"Altenwerth, Cartwright and Koss",shopping_net,1.99,4664 Sanchez Common Suite 930,Bradley,SC,29819,3513ee94aad6e030fe84e46b16e6ae06,34.604831,-83.152772,0,Low Risk
+Ana,213112402583773,2019-06-10 13:00:02,"Koss, Hansen and Lueilwitz",home,30.59,4664 Sanchez Common Suite 930,Bradley,SC,29819,8091915fe3ffab9e424c4f5e542997d6,33.991382,-81.71016,0,Low Risk
+Ana,213112402583773,2019-06-10 14:19:12,Dickinson Ltd,misc_pos,9.24,4664 Sanchez Common Suite 930,Bradley,SC,29819,7b757f45bf59fb2f9179756648689571,33.543578000000004,-82.117181,0,High Risk
+Ana,213112402583773,2019-06-10 14:57:34,"Streich, Rolfson and Wilderman",kids_pets,58.09,4664 Sanchez Common Suite 930,Bradley,SC,29819,d113e3978b290068d030d70e591aec8b,33.612613,-81.470176,0,Low Risk
+Ana,213112402583773,2019-06-10 16:54:54,Gulgowski LLC,home,39.99,4664 Sanchez Common Suite 930,Bradley,SC,29819,9b49e0ee39d9362396f896d6d2c2bb70,33.152916999999995,-81.565578,0,Low Risk
+Ana,36913587729122,2019-06-10 17:18:36,"Becker, Harris and Harvey",personal_care,194.39,4503 Patricia Route,Meridian,ID,83646,0586faed955dd2c0fe1d21e16ae9d6b5,43.151507,-115.880677,0,Low Risk
+Ana,213112402583773,2019-06-10 17:45:07,"Walter, Hettinger and Kessler",personal_care,22.8,4664 Sanchez Common Suite 930,Bradley,SC,29819,ec239134c9e9a117c3c5d5da73a97601,34.330843,-81.98812,0,Low Risk
+Ana,36913587729122,2019-06-10 17:47:17,"Schuppe, Nolan and Hoeger",shopping_pos,8.23,4503 Patricia Route,Meridian,ID,83646,596edbeaf68e063fd24110dc2ca2e1be,42.748252,-115.831738,0,Low Risk
+Ana,36913587729122,2019-06-10 21:33:53,Berge-Hills,kids_pets,101.21,4503 Patricia Route,Meridian,ID,83646,51524af8e57f2441eb86763f29aa0646,44.145924,-115.503323,0,Low Risk
+Ana,213112402583773,2019-06-10 22:16:19,Marvin-Lind,personal_care,19.47,4664 Sanchez Common Suite 930,Bradley,SC,29819,9ae2133f848216ada3132aae38e24037,33.147351,-82.409382,0,Low Risk
+Ana,213112402583773,2019-06-10 23:15:43,Hermann-Gaylord,misc_pos,56.0,4664 Sanchez Common Suite 930,Bradley,SC,29819,74665f76990687afa01203abe70f9d59,34.971872,-81.72863199999999,0,High Risk
+Ana,213112402583773,2019-06-11 00:12:51,"Eichmann, Bogan and Rodriguez",gas_transport,82.95,4664 Sanchez Common Suite 930,Bradley,SC,29819,41b688a859691fef1db158a0550d63bd,34.464336,-81.94626099999999,0,High Risk
+Ana,213112402583773,2019-06-11 00:20:06,Wolf Inc,grocery_pos,103.61,4664 Sanchez Common Suite 930,Bradley,SC,29819,43e42bede3a25a82cb936ac0f35318fa,33.427313,-82.245221,0,Low Risk
+Ana,213112402583773,2019-06-11 05:21:25,Kutch and Sons,grocery_pos,106.39,4664 Sanchez Common Suite 930,Bradley,SC,29819,bc4b6482a306205d016ec5f31eec80fb,33.149138,-81.23286999999999,0,Low Risk
+Ana,36913587729122,2019-06-11 10:43:30,Luettgen PLC,gas_transport,67.59,4503 Patricia Route,Meridian,ID,83646,e54700a9d137d5aef6089c80dfc9975a,43.035007,-117.13429,0,High Risk
+Ana,213112402583773,2019-06-11 13:01:43,Little-Gleichner,travel,2.28,4664 Sanchez Common Suite 930,Bradley,SC,29819,8d5e92f96e74716a2b19ca8d682b6f15,34.168554,-82.117273,0,Low Risk
+Ana,213112402583773,2019-06-11 14:40:53,Jast and Sons,food_dining,46.74,4664 Sanchez Common Suite 930,Bradley,SC,29819,5f1352a39efd5e209c28169f20a37dbc,34.225811,-82.701654,0,Low Risk
+Ana,36913587729122,2019-06-11 14:59:07,Turner and Sons,shopping_pos,17.41,4503 Patricia Route,Meridian,ID,83646,212319892c0708a33d738fb00fc3deb9,43.095446,-116.88354,0,Low Risk
+Ana,213112402583773,2019-06-11 17:52:16,Maggio-Fahey,misc_pos,15.51,4664 Sanchez Common Suite 930,Bradley,SC,29819,25f9d00c9b29a5126596985ce94ccbb9,34.899849,-82.682424,0,High Risk
+Ana,213112402583773,2019-06-11 18:34:10,Dickinson Ltd,personal_care,74.67,4664 Sanchez Common Suite 930,Bradley,SC,29819,125a1dc5f4f4c12f1745ceca7f1e710d,33.342884999999995,-83.146611,0,Low Risk
+Ana,36913587729122,2019-06-11 20:35:40,Sporer-Keebler,personal_care,28.15,4503 Patricia Route,Meridian,ID,83646,6dacc5482dfcc8dcdccfbe9053200c2e,44.432035,-117.260494,0,Low Risk
+Ana,36913587729122,2019-06-11 23:01:17,"Cole, Hills and Jewess",home,37.18,4503 Patricia Route,Meridian,ID,83646,aee1d8cc3e864b8142b6202c91600acd,43.667691,-117.34095,0,Low Risk
+Ana,213112402583773,2019-06-11 23:02:10,"Lubowitz, Terry and Stracke",personal_care,1.68,4664 Sanchez Common Suite 930,Bradley,SC,29819,b052b1e6f37a704cd78ca45b964c5930,33.754919,-82.195122,0,Low Risk
+Ana,36913587729122,2019-06-12 02:31:19,"Casper, Hand and Zulauf",grocery_pos,197.55,4503 Patricia Route,Meridian,ID,83646,3e17dfd963d353ee242b26ec3447bd14,44.562866,-115.54033,0,Low Risk
+Ana,36913587729122,2019-06-12 06:19:39,Turcotte-Halvorson,misc_pos,78.34,4503 Patricia Route,Meridian,ID,83646,044b9a0ad3247ede96a4a5743af0aac1,43.481454,-116.620906,0,High Risk
+Ana,36913587729122,2019-06-12 07:13:30,VonRueden Group,grocery_net,67.15,4503 Patricia Route,Meridian,ID,83646,159d4ec0c991852509523f7db032d0e8,42.791145,-116.469532,0,Low Risk
+Ana,213112402583773,2019-06-12 07:31:18,Donnelly PLC,misc_net,7.97,4664 Sanchez Common Suite 930,Bradley,SC,29819,793aa82c9fcf99a47e05f51d3ecd8029,34.644853000000005,-83.003911,0,Low Risk
+Ana,36913587729122,2019-06-12 12:53:19,Altenwerth-Kilback,home,42.94,4503 Patricia Route,Meridian,ID,83646,44adafb5c0526201441e7ec01b812b03,42.801128000000006,-115.802116,0,Low Risk
+Ana,213112402583773,2019-06-12 13:37:36,Shields-Wunsch,health_fitness,12.68,4664 Sanchez Common Suite 930,Bradley,SC,29819,bf71c39567816804dcde6067bea08d78,33.578327,-82.037565,0,Low Risk
+Ana,36913587729122,2019-06-12 14:57:29,Kuphal-Toy,food_dining,19.37,4503 Patricia Route,Meridian,ID,83646,5305e84d81010e342da4c53b4adfe92f,43.542976,-117.425285,0,Low Risk
+Ana,213112402583773,2019-06-12 18:48:09,Watsica LLC,personal_care,215.18,4664 Sanchez Common Suite 930,Bradley,SC,29819,46c21011c268654e19d45201e0519c32,33.380484,-81.671718,0,Low Risk
+Ana,36913587729122,2019-06-12 20:56:09,Jast-McDermott,shopping_pos,325.4,4503 Patricia Route,Meridian,ID,83646,2a85a9789ab9f19d4d697f360ade253c,44.105108,-116.481402,0,Low Risk
+Ana,213112402583773,2019-06-12 21:31:06,Jast-McDermott,shopping_pos,5.72,4664 Sanchez Common Suite 930,Bradley,SC,29819,d9c3c2b11983d1b49055c3b940211236,35.014892,-82.685232,0,Low Risk
+Ana,36913587729122,2019-06-12 22:46:39,Pacocha-Bauch,shopping_pos,185.54,4503 Patricia Route,Meridian,ID,83646,454378b2539fa346882b3b13dec82e85,43.098624,-116.765648,0,Low Risk
+Ana,213112402583773,2019-06-13 03:19:48,Bailey-Morar,grocery_pos,75.19,4664 Sanchez Common Suite 930,Bradley,SC,29819,0d71b955ca82a968940c94f460079010,34.699282000000004,-82.84747800000001,0,Low Risk
+Ana,213112402583773,2019-06-13 08:04:54,Barton Inc,grocery_pos,119.04,4664 Sanchez Common Suite 930,Bradley,SC,29819,55d68efaf82e2349296efe674c9f83b1,34.329389,-82.110602,0,Low Risk
+Ana,213112402583773,2019-06-13 12:33:51,Halvorson Group,misc_pos,3.35,4664 Sanchez Common Suite 930,Bradley,SC,29819,f7452db10205f697e060e9f6eb5ddc8c,34.401354,-81.979523,0,High Risk
+Ana,36913587729122,2019-06-13 14:52:15,"Langworth, Boehm and Gulgowski",shopping_net,9.05,4503 Patricia Route,Meridian,ID,83646,e3753f55680703086ba8229cc0690dcb,43.28882,-116.193199,0,Low Risk
+Ana,213112402583773,2019-06-13 16:01:35,Bruen-Yost,misc_pos,128.0,4664 Sanchez Common Suite 930,Bradley,SC,29819,f281c917a8287856c2119996148c2045,34.133901,-82.714729,0,High Risk
+Ana,36913587729122,2019-06-13 18:23:12,Schumm PLC,shopping_net,36.31,4503 Patricia Route,Meridian,ID,83646,6206698cea4478fac244ee8d7fbc8c2a,43.592033,-116.725975,0,Low Risk
+Ana,213112402583773,2019-06-13 19:02:56,"Kuhic, Bins and Pfeffer",shopping_net,7.19,4664 Sanchez Common Suite 930,Bradley,SC,29819,bac02f45960b28741b6369a7ae359bff,33.266637,-81.922784,0,Low Risk
+Ana,213112402583773,2019-06-13 19:17:57,Simonis-Prohaska,misc_pos,143.82,4664 Sanchez Common Suite 930,Bradley,SC,29819,6eea91ac497fd54a3c4fd122e7652f7d,33.129535,-81.239767,0,High Risk
+Ana,36913587729122,2019-06-13 20:16:15,"Hermiston, Pacocha and Smith",health_fitness,53.96,4503 Patricia Route,Meridian,ID,83646,438a2f656e1225d6b18001bb64de3cfb,43.862167,-115.933644,0,Low Risk
+Ana,36913587729122,2019-06-14 01:20:14,Luettgen PLC,gas_transport,75.52,4503 Patricia Route,Meridian,ID,83646,89687faf4bab40013b2ba9e890735332,43.028787,-116.720271,0,High Risk
+Ana,36913587729122,2019-06-14 04:40:58,Runolfsson and Sons,grocery_net,68.54,4503 Patricia Route,Meridian,ID,83646,f4a4eb4d7c12db5bdf2bbcaf78747ee4,43.1823,-116.25448,0,Low Risk
+Ana,213112402583773,2019-06-14 12:09:50,"O'Connell, Botsford and Hand",home,3.52,4664 Sanchez Common Suite 930,Bradley,SC,29819,9882d65121b46c5c4b8b5cd88ea1850a,33.586574,-82.83779799999999,0,Low Risk
+Ana,213112402583773,2019-06-14 13:25:58,"Kilback, Nitzsche and Leffler",travel,2.41,4664 Sanchez Common Suite 930,Bradley,SC,29819,72b1390607dce61466ea668f02b1eb0d,33.726857,-81.529438,0,Low Risk
+Ana,36913587729122,2019-06-14 13:30:09,Beier and Sons,home,60.98,4503 Patricia Route,Meridian,ID,83646,34e9acb1c0668df73d28d542f4f086f0,44.544144,-116.52443,0,Low Risk
+Ana,213112402583773,2019-06-14 17:41:59,"Dare, Casper and Bartoletti",kids_pets,3.34,4664 Sanchez Common Suite 930,Bradley,SC,29819,bb6993e98a30441359b57042a6601077,34.001051000000004,-81.85983399999999,0,Low Risk
+Ana,213112402583773,2019-06-14 18:15:42,Gerhold LLC,home,8.75,4664 Sanchez Common Suite 930,Bradley,SC,29819,09876da6f1da43e89ae4f0acde9bfb40,33.3034,-82.09743399999999,0,Low Risk
+Ana,36913587729122,2019-06-14 18:24:24,Bode-Schuster,kids_pets,25.44,4503 Patricia Route,Meridian,ID,83646,5979efc44825ddff3f75fb7acc364ac4,43.801965,-116.820972,0,Low Risk
+Ana,213112402583773,2019-06-14 20:14:57,Schoen-Quigley,kids_pets,9.74,4664 Sanchez Common Suite 930,Bradley,SC,29819,bfe650ee2b140f1f3b09f93fc76f8674,33.314287,-82.190985,0,Low Risk
+Ana,36913587729122,2019-06-14 20:50:35,Ernser-Feest,home,136.17,4503 Patricia Route,Meridian,ID,83646,17ace94f3561540c9bca27dd5b78ab77,44.146588,-115.513478,0,Low Risk
+Ana,213112402583773,2019-06-14 23:14:04,Prosacco LLC,personal_care,30.82,4664 Sanchez Common Suite 930,Bradley,SC,29819,a8380cc8df4dfbec823b62019377b1dd,33.881125,-82.935488,0,Low Risk
+Ana,213112402583773,2019-06-15 00:19:01,Bartoletti-Wunsch,gas_transport,53.85,4664 Sanchez Common Suite 930,Bradley,SC,29819,9b73d6a31b111979cc867a81d43e2351,34.230018,-82.15504200000001,0,High Risk
+Ana,213112402583773,2019-06-15 03:04:12,"Heller, Gutmann and Zieme",grocery_pos,116.7,4664 Sanchez Common Suite 930,Bradley,SC,29819,350f4031d18a8100992f20a5e6a93cfe,34.782212,-82.334047,0,Low Risk
+Ana,36913587729122,2019-06-15 05:26:58,"Rodriguez, Yost and Jenkins",misc_net,458.07,4503 Patricia Route,Meridian,ID,83646,07f1b348e02a0c7b208bf0aeb86fe624,42.989244,-115.906823,0,Low Risk
+Ana,36913587729122,2019-06-15 09:51:39,Schamberger-O'Keefe,grocery_pos,186.52,4503 Patricia Route,Meridian,ID,83646,7bface2416513ebfb4b9cfe8bb755f6c,44.304685,-115.455535,0,Low Risk
+Ana,36913587729122,2019-06-15 11:37:07,"Stokes, Christiansen and Sipes",grocery_net,73.96,4503 Patricia Route,Meridian,ID,83646,e59d5f27044ff267a7d5001f95583aa8,43.690331,-117.29643,0,Low Risk
+Ana,36913587729122,2019-06-15 12:06:01,Heller PLC,health_fitness,70.63,4503 Patricia Route,Meridian,ID,83646,e7ee211e19f79dce0a2342d17714030d,43.601308,-117.295103,0,Low Risk
+Ana,213112402583773,2019-06-15 15:07:48,Dare-Marvin,entertainment,44.07,4664 Sanchez Common Suite 930,Bradley,SC,29819,d17c3d08b383f6c81b174fc34380f45d,33.186152,-81.609268,0,Low Risk
+Ana,213112402583773,2019-06-15 15:08:57,Kirlin and Sons,personal_care,7.17,4664 Sanchez Common Suite 930,Bradley,SC,29819,0e389f8aecaaf1d173db0e3979194237,34.035362,-81.661857,0,Low Risk
+Ana,36913587729122,2019-06-15 15:11:58,Kihn-Schuster,food_dining,31.93,4503 Patricia Route,Meridian,ID,83646,9b07fe185e60dc4da37c29e7b7a17075,43.258664,-117.377699,0,Low Risk
+Ana,213112402583773,2019-06-15 17:26:11,Dibbert and Sons,entertainment,165.08,4664 Sanchez Common Suite 930,Bradley,SC,29819,4e0cb58ed11d6c8cbc80fa8906fc8ab4,34.122162,-81.859023,0,Low Risk
+Ana,213112402583773,2019-06-15 19:25:30,"Hintz, Bauch and Smith",health_fitness,48.71,4664 Sanchez Common Suite 930,Bradley,SC,29819,8ef0dad4e11016bf201c9f60e539096a,34.472686,-83.00275500000001,0,Low Risk
+Ana,213112402583773,2019-06-15 21:55:33,Buckridge PLC,misc_pos,8.31,4664 Sanchez Common Suite 930,Bradley,SC,29819,a52fa73924ebb7842f226126d1b41ebf,34.992141,-82.94086800000001,0,High Risk
+Ana,36913587729122,2019-06-15 22:18:36,Kessler Group,travel,3.27,4503 Patricia Route,Meridian,ID,83646,9a7c19cce44725c0007bdf217f9b53ec,43.806045000000005,-116.396189,0,Low Risk
+Ana,213112402583773,2019-06-15 23:17:06,"Schmeler, Bashirian and Price",shopping_net,2.25,4664 Sanchez Common Suite 930,Bradley,SC,29819,d20438d089f47c9d87321843423a4e95,34.658573,-82.618783,0,Low Risk
+Ana,213112402583773,2019-06-16 01:14:01,Schmitt Inc,gas_transport,55.83,4664 Sanchez Common Suite 930,Bradley,SC,29819,40b3a97c39be17e6eee20ddbbefdd942,34.226202,-81.584907,0,High Risk
+Ana,213112402583773,2019-06-16 03:28:12,Rodriguez Group,gas_transport,75.29,4664 Sanchez Common Suite 930,Bradley,SC,29819,6112f69983ce3dd6d7f0a6ae17081a30,33.046095,-83.067233,0,High Risk
+Ana,213112402583773,2019-06-16 04:45:21,"Rowe, Batz and Goodwin",grocery_pos,110.13,4664 Sanchez Common Suite 930,Bradley,SC,29819,b89998fc83dee2c3735ea8d8603f12c5,34.404467,-82.405252,0,Low Risk
+Ana,213112402583773,2019-06-16 05:09:39,"Lockman, West and Runte",grocery_pos,96.1,4664 Sanchez Common Suite 930,Bradley,SC,29819,7ca7b69cba3011c9f51f5376bf57c837,34.375302000000005,-81.833827,0,Low Risk
+Ana,36913587729122,2019-06-16 08:28:22,Bradtke PLC,grocery_pos,203.64,4503 Patricia Route,Meridian,ID,83646,51167e995b0f6368b73f12cefc875b4f,43.102305,-116.956167,0,Low Risk
+Ana,213112402583773,2019-06-16 09:15:32,Murray-Smitham,grocery_pos,90.6,4664 Sanchez Common Suite 930,Bradley,SC,29819,72b6280c76f99d24cf2a119303dffcd0,33.661693,-82.692565,0,Low Risk
+Ana,213112402583773,2019-06-16 12:24:46,Lemke and Sons,travel,8.67,4664 Sanchez Common Suite 930,Bradley,SC,29819,6ecec0c971463ed2defc3118b61f3708,34.160551,-81.90848199999999,0,Low Risk
+Ana,36913587729122,2019-06-16 12:28:03,Abernathy and Sons,food_dining,70.26,4503 Patricia Route,Meridian,ID,83646,970e36230aae51558f6b94fa4f090840,42.913694,-117.29272,0,Low Risk
+Ana,213112402583773,2019-06-16 13:51:10,Dooley Inc,shopping_pos,7.68,4664 Sanchez Common Suite 930,Bradley,SC,29819,006796c6cf5b889d006cf69d351c5b07,33.64437,-81.464927,0,Low Risk
+Ana,36913587729122,2019-06-16 13:52:07,Weimann-Lockman,kids_pets,2.2,4503 Patricia Route,Meridian,ID,83646,68543ddeb32f524885d806c3e0091496,44.221789,-116.661048,0,Low Risk
+Ana,213112402583773,2019-06-16 14:04:37,Wilkinson PLC,kids_pets,185.21,4664 Sanchez Common Suite 930,Bradley,SC,29819,0df4bf6441edaf386fb9e056a887be9b,34.941151,-82.563068,0,Low Risk
+Ana,213112402583773,2019-06-16 14:13:10,Bauch-Blanda,entertainment,57.17,4664 Sanchez Common Suite 930,Bradley,SC,29819,5e82742489eb98b7857d5073c0ea5526,33.10493,-81.282451,0,Low Risk
+Ana,213112402583773,2019-06-16 14:23:59,"Hahn, Bahringer and McLaughlin",personal_care,5.29,4664 Sanchez Common Suite 930,Bradley,SC,29819,88fdcd61de6318fa05138160cf41461c,34.719822,-81.356595,0,Low Risk
+Ana,213112402583773,2019-06-16 15:12:24,Volkman PLC,food_dining,7.55,4664 Sanchez Common Suite 930,Bradley,SC,29819,fd4293fdc1cf2f783943d6c9daa94c77,34.973761,-81.530349,0,Low Risk
+Ana,36913587729122,2019-06-16 18:24:33,"Zemlak, Tillman and Cremin",personal_care,27.51,4503 Patricia Route,Meridian,ID,83646,26037d15484e3b83c58d03b2ff752091,43.320849,-117.025215,0,Low Risk
+Ana,213112402583773,2019-06-16 19:39:30,Dooley Inc,shopping_pos,2.15,4664 Sanchez Common Suite 930,Bradley,SC,29819,d88449f9e1b02b643e8f34d38a32f3f2,33.077225,-82.66591,0,Low Risk
+Ana,36913587729122,2019-06-16 20:30:39,Erdman-Ebert,personal_care,140.17,4503 Patricia Route,Meridian,ID,83646,9020537a35e6f9f50084822a3e34edfb,44.492759,-116.109409,0,Low Risk
+Ana,36913587729122,2019-06-16 21:10:20,"Kutch, Steuber and Gerhold",food_dining,11.53,4503 Patricia Route,Meridian,ID,83646,a375966c424be29574a7b3c31c2a93b5,44.191997,-117.203032,0,Low Risk
+Ana,36913587729122,2019-06-16 22:01:50,"Haley, Jewess and Bechtelar",shopping_pos,5.87,4503 Patricia Route,Meridian,ID,83646,a1280b7e5ecde6a850f2a0242eb0dcae,44.536014,-115.892548,0,Low Risk
+Ana,36913587729122,2019-06-16 22:08:47,Bahringer-Streich,food_dining,27.44,4503 Patricia Route,Meridian,ID,83646,1638e5739c1235a0751a1c06f031725b,43.977054,-116.163339,0,Low Risk
+Ana,213112402583773,2019-06-16 22:27:06,"Haley, Jewess and Bechtelar",shopping_pos,1.84,4664 Sanchez Common Suite 930,Bradley,SC,29819,97172ae62621f57a918462b7bd3a2547,33.674045,-82.433575,0,Low Risk
+Ana,213112402583773,2019-06-16 23:31:32,"Bahringer, Osinski and Block",food_dining,14.41,4664 Sanchez Common Suite 930,Bradley,SC,29819,0a822faebd7ff3619f712defb6f821bd,34.552049,-82.93815500000001,0,Low Risk
+Ana,213112402583773,2019-06-16 23:54:01,"Roob, Conn and Tremblay",shopping_pos,4.78,4664 Sanchez Common Suite 930,Bradley,SC,29819,e655a2bdfa29d6984275593665c6f746,34.125337,-82.219181,0,Low Risk
+Ana,213112402583773,2019-06-17 00:22:15,"Eichmann, Bogan and Rodriguez",gas_transport,39.31,4664 Sanchez Common Suite 930,Bradley,SC,29819,170e387972d745e513462f3f972071ce,33.938336,-81.77933399999999,0,High Risk
+Ana,213112402583773,2019-06-17 01:57:04,"Olson, Becker and Koch",gas_transport,67.56,4664 Sanchez Common Suite 930,Bradley,SC,29819,2a33298bec390facd0858fb8353cd34a,34.246164,-83.010474,0,High Risk
+Ana,36913587729122,2019-06-17 04:43:50,Harris Inc,gas_transport,86.28,4503 Patricia Route,Meridian,ID,83646,eaa9ad9fcddecb4014df5de3a48cd2c6,44.083415,-117.397058,0,High Risk
+Ana,36913587729122,2019-06-17 11:57:40,DuBuque LLC,grocery_pos,165.38,4503 Patricia Route,Meridian,ID,83646,438b0d75e0ea12e9ec756278221b3540,43.837861,-117.127831,0,Low Risk
+Ana,36913587729122,2019-06-17 11:59:00,Roob LLC,grocery_net,73.95,4503 Patricia Route,Meridian,ID,83646,2a53e73c94d0cf8ab3b5152f0112fa52,44.515697,-117.382609,0,Low Risk
+Ana,36913587729122,2019-06-17 13:54:18,"Hahn, Bahringer and McLaughlin",personal_care,22.81,4503 Patricia Route,Meridian,ID,83646,5e06e5294130eff452832dbe0569955d,44.117589,-116.478705,0,Low Risk
+Ana,36913587729122,2019-06-17 14:13:40,"Okuneva, Schneider and Rau",shopping_pos,7.78,4503 Patricia Route,Meridian,ID,83646,2fbb7cafcb649dcded7485a9dd2179d1,43.983036,-116.889787,0,Low Risk
+Ana,213112402583773,2019-06-17 14:34:25,Langworth LLC,personal_care,109.71,4664 Sanchez Common Suite 930,Bradley,SC,29819,fd95d4eca6e5b532070d83a2bc651c5c,33.678331,-81.770165,0,Low Risk
+Ana,213112402583773,2019-06-17 15:17:21,Morissette PLC,shopping_pos,5.42,4664 Sanchez Common Suite 930,Bradley,SC,29819,6f6b0ded733af530cae5f23ca050f740,33.586886,-81.258361,0,Low Risk
+Ana,36913587729122,2019-06-17 16:58:17,"Streich, Rolfson and Wilderman",kids_pets,30.21,4503 Patricia Route,Meridian,ID,83646,08d155acca71a4f15a878f684997ede1,44.379498,-116.305684,0,Low Risk
+Ana,36913587729122,2019-06-17 19:20:13,Kassulke PLC,shopping_net,3.24,4503 Patricia Route,Meridian,ID,83646,224b3869023be2dbf297108c48ccb8bb,43.651604,-115.725657,0,Low Risk
+Ana,213112402583773,2019-06-18 04:57:21,"Schaefer, McGlynn and Bosco",gas_transport,43.52,4664 Sanchez Common Suite 930,Bradley,SC,29819,acfefbbddec72370a4337db9424a7a8e,33.429355,-82.320987,0,High Risk
+Ana,36913587729122,2019-06-18 05:49:04,Towne LLC,misc_pos,14.38,4503 Patricia Route,Meridian,ID,83646,0c2b8d9bad210eaea07bb1911a3f081e,43.750066,-116.277162,0,High Risk
+Ana,213112402583773,2019-06-18 05:55:15,Hudson-Ratke,grocery_pos,86.66,4664 Sanchez Common Suite 930,Bradley,SC,29819,fc094d643eb2a1777d9b129650248a9b,34.784661,-82.447779,0,Low Risk
+Ana,213112402583773,2019-06-18 11:41:51,Cummings LLC,gas_transport,47.53,4664 Sanchez Common Suite 930,Bradley,SC,29819,6d538915f2732dbd7e8a98214903a7d8,34.0322,-82.835325,0,High Risk
+Ana,213112402583773,2019-06-18 12:45:26,"Towne, Greenholt and Koepp",shopping_net,8.83,4664 Sanchez Common Suite 930,Bradley,SC,29819,987033b22db6f51191f167bfdac5ae46,34.877029,-81.444337,0,Low Risk
+Ana,36913587729122,2019-06-18 13:00:38,Eichmann-Kilback,home,43.92,4503 Patricia Route,Meridian,ID,83646,e657101d5da503ee7dbd17f1f28b0d26,44.04064,-116.54124,0,Low Risk
+Ana,213112402583773,2019-06-18 13:51:54,Abbott-Rogahn,entertainment,14.71,4664 Sanchez Common Suite 930,Bradley,SC,29819,dcfb99b5e0e6d53e231f77838260d782,34.880990999999995,-82.528811,0,Low Risk
+Ana,213112402583773,2019-06-18 14:27:45,Kihn Inc,shopping_pos,5.19,4664 Sanchez Common Suite 930,Bradley,SC,29819,38453a723fdd35220e62c919f3203941,34.398343,-81.843469,0,Low Risk
+Ana,213112402583773,2019-06-18 16:03:43,"McDermott, Osinski and Morar",home,126.58,4664 Sanchez Common Suite 930,Bradley,SC,29819,bb224c1e5c0ae98a7c712b7467694fd1,34.37489,-81.287003,0,Low Risk
+Ana,36913587729122,2019-06-18 17:28:21,Weber and Sons,food_dining,97.48,4503 Patricia Route,Meridian,ID,83646,cc55ef0be43fd2df062620530303809b,43.470613,-115.458172,0,Low Risk
+Ana,36913587729122,2019-06-18 21:59:34,Ernser-Feest,home,90.53,4503 Patricia Route,Meridian,ID,83646,8ec593f91dadbdb5f0d517ff167c8630,43.011444,-115.870298,0,Low Risk
+Ana,213112402583773,2019-06-18 22:36:39,"Metz, Russel and Metz",kids_pets,248.76,4664 Sanchez Common Suite 930,Bradley,SC,29819,d260bb06c0ef2859365b12573f65af0a,33.574683,-82.038348,0,Low Risk
+Ana,213112402583773,2019-06-18 23:19:37,Macejkovic-Lesch,shopping_pos,4.41,4664 Sanchez Common Suite 930,Bradley,SC,29819,6d4acf2f532c06954b5246dbca0ba60a,33.442987,-81.669957,0,Low Risk
+Ana,213112402583773,2019-06-19 14:14:31,"Crist, Jakubowski and Littel",home,68.03,4664 Sanchez Common Suite 930,Bradley,SC,29819,6214bb51ce33da7c7acbfd75d9548b4f,33.112295,-83.164446,0,Low Risk
+Ana,213112402583773,2019-06-19 14:32:53,"Kling, Howe and Schneider",home,35.85,4664 Sanchez Common Suite 930,Bradley,SC,29819,edf9071ea5649e9f10a8fc09677627d7,33.675449,-81.412808,0,Low Risk
+Ana,36913587729122,2019-06-19 17:52:20,Stark-Koss,home,167.49,4503 Patricia Route,Meridian,ID,83646,2eec440556984be901384809b76e3e73,42.884843,-116.913132,0,Low Risk
+Ana,36913587729122,2019-06-19 20:39:33,"Nitzsche, Kessler and Wolff",shopping_pos,526.55,4503 Patricia Route,Meridian,ID,83646,bae9a0f8e3a83c93e0304cc7e4e39592,42.704955,-115.556873,0,Low Risk
+Ana,213112402583773,2019-06-19 20:45:09,Morissette PLC,shopping_pos,5.06,4664 Sanchez Common Suite 930,Bradley,SC,29819,7447fc1297e56504147d06a8e6db29f9,33.426129,-82.13280400000001,0,Low Risk
+Ana,36913587729122,2019-06-19 23:19:17,"Parker, Nolan and Trantow",entertainment,20.49,4503 Patricia Route,Meridian,ID,83646,b17aed526e8b03f6321b1457771948f9,43.648438,-116.782629,0,Low Risk
+Ana,213112402583773,2019-06-19 23:33:40,Padberg-Rogahn,entertainment,43.18,4664 Sanchez Common Suite 930,Bradley,SC,29819,b0644035bdd3751cda69fa692a94cd11,34.136018,-82.372517,0,Low Risk
+Ana,213112402583773,2019-06-20 02:55:03,Bartoletti-Wunsch,gas_transport,48.03,4664 Sanchez Common Suite 930,Bradley,SC,29819,b7a10e79e97fcb52faed80476c51810c,34.669363,-81.721657,0,High Risk
+Ana,213112402583773,2019-06-20 03:11:28,"Streich, Hansen and Veum",gas_transport,87.77,4664 Sanchez Common Suite 930,Bradley,SC,29819,366171b032ed54f971e7ac8d49760bd1,34.916566,-82.224242,0,High Risk
+Ana,36913587729122,2019-06-20 06:36:45,"Harris, Gusikowski and Heaney",grocery_net,88.32,4503 Patricia Route,Meridian,ID,83646,325e96f7a653e8d8617c164d9c4aab95,43.373362,-115.576147,0,Low Risk
+Ana,36913587729122,2019-06-20 11:45:02,"Schoen, Kuphal and Nitzsche",grocery_pos,208.47,4503 Patricia Route,Meridian,ID,83646,bf8aa505b75f6e2921fdfb32c999a53e,43.589084,-115.939062,0,Low Risk
+Ana,36913587729122,2019-06-20 12:42:10,Stark-Koss,home,65.91,4503 Patricia Route,Meridian,ID,83646,f7ae960a9f7676c030f8be343d502931,43.375447,-116.677752,0,Low Risk
+Ana,213112402583773,2019-06-20 12:45:04,Dibbert and Sons,entertainment,117.42,4664 Sanchez Common Suite 930,Bradley,SC,29819,d102c2545b2fdb5f862806bc8c9723a3,34.177316,-82.816532,0,Low Risk
+Ana,36913587729122,2019-06-20 15:12:33,"Douglas, Schneider and Turner",shopping_pos,3.15,4503 Patricia Route,Meridian,ID,83646,33697fbacdd7d54a5c1c59e2731473ac,43.540761,-115.638627,0,Low Risk
+Ana,213112402583773,2019-06-20 18:15:37,Ernser-Feest,home,49.89,4664 Sanchez Common Suite 930,Bradley,SC,29819,e6bb0171541b95fe190f1f1b220c7d0a,33.90006,-81.243359,0,Low Risk
+Ana,213112402583773,2019-06-20 18:47:30,Rolfson-Kunde,personal_care,158.75,4664 Sanchez Common Suite 930,Bradley,SC,29819,06e2e4a3e5b0c202b80fca46dd1d60f7,33.404158,-83.060209,0,Low Risk
+Ana,36913587729122,2019-06-20 19:00:39,Larkin Ltd,kids_pets,42.25,4503 Patricia Route,Meridian,ID,83646,58410d930723f149e18d422eaf331ef9,42.799481,-117.23189,0,Low Risk
+Ana,213112402583773,2019-06-20 19:36:16,"Kihn, Brakus and Goyette",personal_care,18.42,4664 Sanchez Common Suite 930,Bradley,SC,29819,6bc4439ee79ec2502c36e34d33896f43,33.736499,-82.099801,0,Low Risk
+Ana,36913587729122,2019-06-20 20:50:49,Bednar Inc,travel,9.25,4503 Patricia Route,Meridian,ID,83646,1c1288f5f928162bfcf65caccd19f931,44.154708,-116.335303,0,Low Risk
+Ana,36913587729122,2019-06-20 22:20:56,Kilback and Sons,entertainment,57.4,4503 Patricia Route,Meridian,ID,83646,c17faa08ee10f29e35a922ae4666ee81,43.504241,-115.715378,0,Low Risk
+Ana,213112402583773,2019-06-20 23:44:19,Weimann-Lockman,kids_pets,216.14,4664 Sanchez Common Suite 930,Bradley,SC,29819,6475e6d1cc68ec022913048e00c0549c,34.424981,-81.342001,0,Low Risk
+Ana,36913587729122,2019-06-21 05:18:01,Smitham-Boehm,grocery_net,49.76,4503 Patricia Route,Meridian,ID,83646,66ebc9e44a01a79cc5e01280c073e68b,44.225365,-115.497006,0,Low Risk
+Ana,36913587729122,2019-06-21 11:52:47,"Schultz, Simonis and Little",grocery_pos,177.91,4503 Patricia Route,Meridian,ID,83646,2e3f4fbaef96e4f9f66717d9cd2f1827,44.426712,-115.949973,0,Low Risk
+Ana,213112402583773,2019-06-21 12:19:51,Stiedemann Ltd,food_dining,4.24,4664 Sanchez Common Suite 930,Bradley,SC,29819,45a067083c5a0f6fb3822681187263b5,34.053026,-82.303106,0,Low Risk
+Ana,36913587729122,2019-06-21 13:07:30,Gerlach Inc,shopping_net,3.16,4503 Patricia Route,Meridian,ID,83646,b2972d04f2ba7c9a043af3c14bf185b9,44.496868,-116.12569,0,Low Risk
+Ana,213112402583773,2019-06-21 14:32:49,Wuckert-Goldner,home,131.54,4664 Sanchez Common Suite 930,Bradley,SC,29819,5705e458198b09adee917d7814f0d76e,33.295062,-83.088664,0,Low Risk
+Ana,213112402583773,2019-06-21 14:58:46,Fahey Inc,kids_pets,138.49,4664 Sanchez Common Suite 930,Bradley,SC,29819,1edf086236483a4169e4e371935614db,34.807891999999995,-83.02584,0,Low Risk
+Ana,36913587729122,2019-06-21 15:26:43,"Towne, Greenholt and Koepp",shopping_net,55.13,4503 Patricia Route,Meridian,ID,83646,999ed501b328b4cbfd7d1ba550cdcc67,44.032394,-116.29528700000002,0,Low Risk
+Ana,213112402583773,2019-06-21 15:47:19,Barton LLC,kids_pets,33.18,4664 Sanchez Common Suite 930,Bradley,SC,29819,9642a1086ac21233f08d49c989596614,33.083677,-81.608767,0,Low Risk
+Ana,213112402583773,2019-06-21 16:16:56,Halvorson Group,misc_pos,4.32,4664 Sanchez Common Suite 930,Bradley,SC,29819,6da1a6881ac8c2bf7b542cdd223af69c,34.824856,-82.510347,0,High Risk
+Ana,213112402583773,2019-06-21 19:54:31,"Kuhic, Bins and Pfeffer",shopping_net,4.03,4664 Sanchez Common Suite 930,Bradley,SC,29819,d73e161ee81b5b71b2842df30acc3e3c,33.046843,-82.137831,0,Low Risk
+Ana,213112402583773,2019-06-22 00:51:47,"Rowe, Batz and Goodwin",grocery_pos,87.34,4664 Sanchez Common Suite 930,Bradley,SC,29819,e60895e852bcf40ae0c39d97f3a04b1f,33.8623,-81.58027,0,Low Risk
+Ana,213112402583773,2019-06-22 03:18:58,Emard Inc,gas_transport,39.65,4664 Sanchez Common Suite 930,Bradley,SC,29819,d900d1ba0cded391f326222ab4bc4fdf,33.775063,-82.2918,0,High Risk
+Ana,36913587729122,2019-06-22 06:15:33,"Schoen, Kuphal and Nitzsche",grocery_pos,243.73,4503 Patricia Route,Meridian,ID,83646,cf361c78f13591c6f1fb8a28ac4a1bff,43.069478,-116.180207,0,Low Risk
+Ana,213112402583773,2019-06-22 07:51:52,"Stehr, Jewess and Schimmel",misc_net,7.53,4664 Sanchez Common Suite 930,Bradley,SC,29819,d51d259217570c56b76cebca921efed2,34.667266999999995,-82.53052,0,Low Risk
+Ana,213112402583773,2019-06-22 11:35:58,"Tillman, Dickinson and Labadie",gas_transport,57.52,4664 Sanchez Common Suite 930,Bradley,SC,29819,e094b1b157600e92739e46ec5fb0c7a4,34.730155,-82.210342,0,High Risk
+Ana,213112402583773,2019-06-22 11:40:54,Wolf Inc,grocery_pos,92.11,4664 Sanchez Common Suite 930,Bradley,SC,29819,fd1455f994c20b0e178a5088632ff31a,33.050688,-82.639489,0,Low Risk
+Ana,36913587729122,2019-06-22 14:42:36,Haag-Blanda,food_dining,85.06,4503 Patricia Route,Meridian,ID,83646,9e3ebf24a9cdd1948f7f447b912f2c42,43.357017,-117.162642,0,Low Risk
+Ana,213112402583773,2019-06-22 16:17:46,"Monahan, Bogisich and Ledner",misc_pos,2.65,4664 Sanchez Common Suite 930,Bradley,SC,29819,c3574a49f4dcc31a5847357f0cdb236d,33.806145,-81.57938399999999,0,High Risk
+Ana,36913587729122,2019-06-22 17:20:52,Boyer PLC,shopping_net,79.99,4503 Patricia Route,Meridian,ID,83646,955a8f78b722ee7a3c9c5f41354d970e,43.509615,-117.070627,0,Low Risk
+Ana,213112402583773,2019-06-22 20:48:22,Stark-Koss,home,12.77,4664 Sanchez Common Suite 930,Bradley,SC,29819,e1f3b28cbc002e84d7bf801133e3540f,33.948786,-82.78410699999999,0,Low Risk
+Ana,213112402583773,2019-06-22 22:56:53,Pacocha-Bauch,shopping_pos,2.63,4664 Sanchez Common Suite 930,Bradley,SC,29819,be6cb4b962d4d0e1573dd99757deef9b,33.912668,-82.40308900000001,0,Low Risk
+Ana,36913587729122,2019-06-22 23:44:45,"Baumbach, Strosin and Nicolas",shopping_pos,30.03,4503 Patricia Route,Meridian,ID,83646,6f044ce66de3adc68ab91394d050002c,42.657562,-115.68158,0,Low Risk
+Ana,213112402583773,2019-06-23 03:49:21,"Streich, Hansen and Veum",gas_transport,68.45,4664 Sanchez Common Suite 930,Bradley,SC,29819,1b159343a8ac85e2c8a1eccdc93a54d4,33.464739,-82.793254,0,High Risk
+Ana,213112402583773,2019-06-23 06:27:22,"Ferry, Reichel and DuBuque",grocery_net,115.6,4664 Sanchez Common Suite 930,Bradley,SC,29819,30d960e9410593efac32a36523e1bf68,33.224723,-82.749354,0,Low Risk
+Ana,213112402583773,2019-06-23 07:29:30,Marks Inc,gas_transport,89.02,4664 Sanchez Common Suite 930,Bradley,SC,29819,6bd5a80a616b18e50a3074eb6aaea976,33.201733000000004,-81.48128299999999,0,High Risk
+Ana,36913587729122,2019-06-23 07:52:43,"Kerluke, Considine and Macejkovic",misc_net,20.6,4503 Patricia Route,Meridian,ID,83646,01496398ff710bb428a219f06e77d37f,42.917849,-116.689541,0,Low Risk
+Ana,213112402583773,2019-06-23 12:13:19,Hamill-D'Amore,health_fitness,3.5,4664 Sanchez Common Suite 930,Bradley,SC,29819,b821697d0fd76c98754f40ee26df5f89,34.662419,-81.993442,0,Low Risk
+Ana,36913587729122,2019-06-23 12:21:43,"Baumbach, Feeney and Morar",shopping_net,19.87,4503 Patricia Route,Meridian,ID,83646,3e88825f3d62fa880b025876fae3393a,43.036281,-116.169466,0,Low Risk
+Ana,213112402583773,2019-06-23 13:41:49,"Kunze, Larkin and Mayert",travel,2.33,4664 Sanchez Common Suite 930,Bradley,SC,29819,a788bdde9a09fc5dadb988c0baa178a6,33.470040000000004,-81.56665500000001,0,Low Risk
+Ana,213112402583773,2019-06-23 14:57:49,"Hills, Hegmann and Schaefer",health_fitness,36.33,4664 Sanchez Common Suite 930,Bradley,SC,29819,fafe4091c2c677322401282087e2787d,33.232820000000004,-81.710448,0,Low Risk
+Ana,36913587729122,2019-06-23 17:08:18,"Streich, Rolfson and Wilderman",kids_pets,38.3,4503 Patricia Route,Meridian,ID,83646,2f1f74b61a688e3c123d309bc109c569,44.058277,-116.166867,0,Low Risk
+Ana,36913587729122,2019-06-23 18:52:27,"Quitzon, Green and Bashirian",shopping_pos,17.37,4503 Patricia Route,Meridian,ID,83646,27610692f16b711df61531acdff23ac9,43.824866,-117.122987,0,Low Risk
+Ana,213112402583773,2019-06-23 19:39:16,Flatley-Durgan,misc_net,2.05,4664 Sanchez Common Suite 930,Bradley,SC,29819,6b68488e73dc59f964645da74aaff7ad,33.595015999999994,-82.161956,0,Low Risk
+Ana,213112402583773,2019-06-23 23:16:09,Ullrich Ltd,kids_pets,30.7,4664 Sanchez Common Suite 930,Bradley,SC,29819,7afafec334c92757bc3e5746b8c37318,33.773691,-82.813355,0,Low Risk
+Ana,213112402583773,2019-06-23 23:18:49,"Nitzsche, Kessler and Wolff",shopping_pos,6.47,4664 Sanchez Common Suite 930,Bradley,SC,29819,8038bf4d40bf41cc3f286172626e1eb8,34.886949,-81.92702299999999,0,Low Risk
+Ana,36913587729122,2019-06-24 01:17:32,Kutch-Hegmann,grocery_net,50.75,4503 Patricia Route,Meridian,ID,83646,daff8b96ba158712aa1197e89fa40cf0,43.453348,-115.83951,0,Low Risk
+Ana,36913587729122,2019-06-24 01:54:57,Wuckert-Walter,grocery_net,45.71,4503 Patricia Route,Meridian,ID,83646,6295e25235096f3ddc84ff152ee3222b,43.491213,-117.411165,0,Low Risk
+Ana,36913587729122,2019-06-24 02:34:27,Murray Ltd,grocery_net,66.67,4503 Patricia Route,Meridian,ID,83646,14670ac39d19ddf4a2737c933ced52cf,43.450243,-115.523649,0,Low Risk
+Ana,36913587729122,2019-06-24 10:15:25,Jaskolski-Dibbert,grocery_net,39.43,4503 Patricia Route,Meridian,ID,83646,27f0a3ff08f736a23030b70a213d33c7,44.390791,-115.491904,0,Low Risk
+Ana,36913587729122,2019-06-24 13:01:02,Gottlieb-Hansen,personal_care,41.89,4503 Patricia Route,Meridian,ID,83646,eb6cea227230822c106db7ed588e278e,43.065387,-117.02756399999998,0,Low Risk
+Ana,213112402583773,2019-06-24 15:31:02,Heathcote LLC,shopping_net,3.08,4664 Sanchez Common Suite 930,Bradley,SC,29819,f104f5c546694e8fd513d9eaf143b24f,34.894309,-82.97762,0,Low Risk
+Ana,213112402583773,2019-06-24 15:32:37,Barton LLC,kids_pets,77.57,4664 Sanchez Common Suite 930,Bradley,SC,29819,be201f60c3d081d9cfc6bdf4f5e20de0,34.740206,-82.825491,0,Low Risk
+Ana,213112402583773,2019-06-24 16:01:15,"Medhurst, Cartwright and Ebert",personal_care,9.7,4664 Sanchez Common Suite 930,Bradley,SC,29819,8976f2143bf08c8af3cf3bfb7f2d4375,34.630808,-82.886112,0,Low Risk
+Ana,36913587729122,2019-06-24 16:49:35,"Romaguera, Wehner and Tromp",kids_pets,50.26,4503 Patricia Route,Meridian,ID,83646,a5e0e3a4ebcc52c089640701838e401c,43.532856,-115.99039,0,Low Risk
+Ana,36913587729122,2019-06-24 16:51:14,Goyette Inc,shopping_net,5.78,4503 Patricia Route,Meridian,ID,83646,b156fcb5af7ec8c2677bd3172921e346,43.193617,-115.990933,0,Low Risk
+Ana,36913587729122,2019-06-24 18:22:41,Spencer PLC,entertainment,158.31,4503 Patricia Route,Meridian,ID,83646,5b6117c4f87455b4832591f16a5efb07,42.987794,-116.537823,0,Low Risk
+Ana,36913587729122,2019-06-24 18:55:07,Stoltenberg-Beatty,shopping_pos,259.08,4503 Patricia Route,Meridian,ID,83646,1018e65f109e2677cf55dd28d6f1bf44,42.772531,-117.192763,0,Low Risk
+Ana,36913587729122,2019-06-24 19:01:42,"Turcotte, McKenzie and Koss",entertainment,57.37,4503 Patricia Route,Meridian,ID,83646,9b44b58defc781f1a786a17cef4975af,42.966901,-116.756449,0,Low Risk
+Ana,36913587729122,2019-06-24 19:04:15,Pollich LLC,home,37.98,4503 Patricia Route,Meridian,ID,83646,d38df0dfbc472c28358ab17b66329e8d,43.568179,-116.4203,0,Low Risk
+Ana,36913587729122,2019-06-24 19:10:02,Gleason and Sons,kids_pets,84.97,4503 Patricia Route,Meridian,ID,83646,a4a5ac3403a2bd8919196434b4fcc6fa,43.496156,-115.532864,0,Low Risk
+Ana,213112402583773,2019-06-24 19:28:47,Stark-Batz,entertainment,16.91,4664 Sanchez Common Suite 930,Bradley,SC,29819,4a277bd571882a12bd379b822ecdeb89,34.894008,-82.321608,0,Low Risk
+Ana,213112402583773,2019-06-24 21:15:08,"Turner, Ruecker and Parisian",misc_pos,7.86,4664 Sanchez Common Suite 930,Bradley,SC,29819,76c26b9185c0774160a009dd76e22a6a,33.634485999999995,-81.744844,0,High Risk
+Ana,36913587729122,2019-06-24 22:05:29,Dickinson Ltd,personal_care,20.32,4503 Patricia Route,Meridian,ID,83646,00e03e80692bf4495f54ad8cb56a3c6d,44.328407,-116.014994,0,Low Risk
+Ana,213112402583773,2019-06-24 22:22:47,Johnston-Casper,travel,6.82,4664 Sanchez Common Suite 930,Bradley,SC,29819,dad064a9bbff19cab7dd5923938709b9,33.126289,-82.861179,0,Low Risk
+Ana,213112402583773,2019-06-24 23:36:07,Berge-Hills,kids_pets,19.81,4664 Sanchez Common Suite 930,Bradley,SC,29819,813891d9cb15e4dcb338a95725027c66,34.926731,-82.738683,0,Low Risk
+Ana,36913587729122,2019-06-25 02:56:26,Hamill-Daugherty,misc_net,76.07,4503 Patricia Route,Meridian,ID,83646,e9ad0d5b91202690135a3802545a1b5a,43.144747,-115.86441200000002,0,Low Risk
+Ana,213112402583773,2019-06-25 04:25:13,Berge LLC,gas_transport,52.11,4664 Sanchez Common Suite 930,Bradley,SC,29819,74a9a8316569f78c1bd8c6618f465182,34.847376000000004,-82.430358,0,High Risk
+Ana,213112402583773,2019-06-25 05:42:34,"Olson, Becker and Koch",gas_transport,43.47,4664 Sanchez Common Suite 930,Bradley,SC,29819,7be482799cff74efdef26ba53eb52bad,33.240444000000004,-82.00474,0,High Risk
+Ana,213112402583773,2019-06-25 10:14:07,Conroy-Cruickshank,gas_transport,57.53,4664 Sanchez Common Suite 930,Bradley,SC,29819,d4ea29fea00338e84239289f55703635,34.288436,-81.526027,0,High Risk
+Ana,213112402583773,2019-06-25 15:22:15,Ziemann-Waters,health_fitness,21.4,4664 Sanchez Common Suite 930,Bradley,SC,29819,833fd6f124aef1315e6d87a6c13bd54f,34.00499,-82.792621,0,Low Risk
+Ana,213112402583773,2019-06-26 01:02:35,Murray-Smitham,grocery_pos,144.35,4664 Sanchez Common Suite 930,Bradley,SC,29819,eb3ecaac699f51b25d629dc4458a90b8,34.159728,-82.21204300000001,0,Low Risk
+Ana,213112402583773,2019-06-26 04:44:19,Huels-Hahn,gas_transport,54.84,4664 Sanchez Common Suite 930,Bradley,SC,29819,7368183805dc38d5580fc3258d8149af,34.665263,-81.982484,0,High Risk
+Ana,213112402583773,2019-06-26 08:26:35,"Tillman, Dickinson and Labadie",gas_transport,55.51,4664 Sanchez Common Suite 930,Bradley,SC,29819,0790ce26c5dbd5162fd97d7103eb1ccb,33.32792,-82.725952,0,High Risk
+Ana,36913587729122,2019-06-26 12:10:38,"Graham, Hegmann and Hammes",food_dining,16.74,4503 Patricia Route,Meridian,ID,83646,25584fe050de3e0508150c817024b8ec,43.436,-115.64070900000002,0,Low Risk
+Ana,213112402583773,2019-06-26 15:08:10,Reichel Inc,entertainment,59.2,4664 Sanchez Common Suite 930,Bradley,SC,29819,5c33f5e106508395dee60fe109b0e9b6,33.840964,-81.256659,0,Low Risk
+Ana,213112402583773,2019-06-26 18:27:29,"Boehm, Predovic and Reinger",misc_pos,5.59,4664 Sanchez Common Suite 930,Bradley,SC,29819,3ffc3dad46f8556311f7ed4e50c9b422,33.941025,-82.380648,0,High Risk
+Ana,213112402583773,2019-06-26 21:20:40,Stark-Koss,home,2.56,4664 Sanchez Common Suite 930,Bradley,SC,29819,37b9d108a706f24765eb5db0df2b1443,33.280576,-81.35664799999999,0,Low Risk
+Ana,213112402583773,2019-06-26 22:25:05,"Nienow, Barrows and Romaguera",personal_care,37.48,4664 Sanchez Common Suite 930,Bradley,SC,29819,e03fd8214146b8738b13d8faf3ac19cf,34.123836,-82.728685,0,Low Risk
+Ana,213112402583773,2019-06-26 22:35:40,"Schneider, Hayes and Nikolaus",food_dining,3.56,4664 Sanchez Common Suite 930,Bradley,SC,29819,02a1399a8089de2d1c868df770ac0f5e,33.694429,-81.980876,0,Low Risk
+Ana,36913587729122,2019-06-26 22:42:26,Botsford and Sons,home,6.04,4503 Patricia Route,Meridian,ID,83646,cfd34a03975d8829f314ae0e4a09567d,43.841907,-116.034549,0,Low Risk
+Ana,36913587729122,2019-06-26 23:35:01,"Roberts, Ryan and Smith",personal_care,23.95,4503 Patricia Route,Meridian,ID,83646,731ef08454945d0dc29f16552b14379f,44.319565,-116.4968,0,Low Risk
+Ana,213112402583773,2019-06-27 01:00:38,Hudson-Ratke,grocery_pos,110.36,4664 Sanchez Common Suite 930,Bradley,SC,29819,19613de94c1844631fba782ff06a364b,33.90975,-82.920947,0,Low Risk
+Ana,36913587729122,2019-06-27 09:44:29,Cole PLC,grocery_pos,200.73,4503 Patricia Route,Meridian,ID,83646,780f62d30184159d8fe2de0a2b2b25a2,43.842148,-116.7552,0,Low Risk
+Ana,213112402583773,2019-06-27 10:21:45,Harber Inc,gas_transport,56.78,4664 Sanchez Common Suite 930,Bradley,SC,29819,226d6b0538ff9815c0a892fb9e4dd1f7,33.622108000000004,-81.731818,0,High Risk
+Ana,36913587729122,2019-06-27 14:10:47,"Lubowitz, Terry and Stracke",personal_care,123.36,4503 Patricia Route,Meridian,ID,83646,2b2348d12da314b004237eea8dccabcf,43.637524,-116.889896,0,Low Risk
+Ana,36913587729122,2019-06-27 14:40:11,Pacocha-Bauch,shopping_pos,7.08,4503 Patricia Route,Meridian,ID,83646,5f662d0d0c793aae8a6973a91b6d540a,43.475541,-115.937383,0,Low Risk
+Ana,36913587729122,2019-06-27 15:06:03,Beier-Hyatt,shopping_pos,400.45,4503 Patricia Route,Meridian,ID,83646,c8d989d5ef273d0787fbcd1824f66adf,44.34817,-116.706264,0,Low Risk
+Ana,213112402583773,2019-06-27 15:14:33,Baumbach Ltd,personal_care,119.1,4664 Sanchez Common Suite 930,Bradley,SC,29819,22caebb93990a7ab3812aff67d5c36fb,34.316015,-82.960136,0,Low Risk
+Ana,36913587729122,2019-06-27 16:11:31,Dickinson Ltd,personal_care,4.11,4503 Patricia Route,Meridian,ID,83646,017425d0d58ab0de33ae2f879918b8fc,43.17333,-116.757963,0,Low Risk
+Ana,36913587729122,2019-06-27 18:41:02,Brown Inc,kids_pets,78.21,4503 Patricia Route,Meridian,ID,83646,2a2cec3a57e9750914519a2fa44abc3b,43.354768,-115.6286,0,Low Risk
+Ana,213112402583773,2019-06-27 18:48:45,"Haley, Batz and Auer",health_fitness,3.26,4664 Sanchez Common Suite 930,Bradley,SC,29819,20c75db3e9f2fd713e72ac701ea2236a,33.582081,-81.372113,0,Low Risk
+Ana,213112402583773,2019-06-27 22:39:12,Larson-Moen,entertainment,96.41,4664 Sanchez Common Suite 930,Bradley,SC,29819,e5b4e7117aa810e1d85f9abee93a53db,33.956355,-81.630057,0,Low Risk
+Ana,213112402583773,2019-06-27 22:55:23,Thompson-Gleason,health_fitness,54.79,4664 Sanchez Common Suite 930,Bradley,SC,29819,fed9e208091c04b7de13d7d6b0aa2976,34.891715000000005,-82.928493,0,Low Risk
+Ana,36913587729122,2019-06-27 23:34:33,"Heathcote, Yost and Kertzmann",shopping_net,70.91,4503 Patricia Route,Meridian,ID,83646,0273a9d1fd68502ddae9f38bef7e303f,43.497002,-116.376816,0,Low Risk
+Ana,213112402583773,2019-06-28 04:47:53,Kuhic Inc,grocery_pos,71.42,4664 Sanchez Common Suite 930,Bradley,SC,29819,7500bc37c2c27cd3c823f81b4e7a6cf6,34.689481,-82.543384,0,Low Risk
+Ana,213112402583773,2019-06-28 05:19:28,McDermott-Weimann,grocery_pos,125.8,4664 Sanchez Common Suite 930,Bradley,SC,29819,b6293fa6c1f621d189fe9ec62cdcc9cc,34.673158,-82.665233,0,Low Risk
+Ana,213112402583773,2019-06-28 05:20:05,McGlynn-Heathcote,misc_net,5.03,4664 Sanchez Common Suite 930,Bradley,SC,29819,32a2ea3432f2f3d4c1f989d61f9ca882,34.625191,-81.424553,0,Low Risk
+Ana,36913587729122,2019-06-28 06:11:00,Schamberger-O'Keefe,grocery_pos,192.24,4503 Patricia Route,Meridian,ID,83646,68a79fa74c6f2ee5cb280716868b5dd5,43.840524,-116.193389,0,Low Risk
+Ana,213112402583773,2019-06-28 07:35:38,Runolfsson and Sons,grocery_net,58.55,4664 Sanchez Common Suite 930,Bradley,SC,29819,5255c4d7b9470a67be91feaf878fcf15,33.654179,-81.399385,0,Low Risk
+Ana,213112402583773,2019-06-28 14:42:13,Denesik and Sons,shopping_pos,4.31,4664 Sanchez Common Suite 930,Bradley,SC,29819,824d9056eb28176b384e6a59d268ef44,33.753124,-81.30802800000001,0,Low Risk
+Ana,213112402583773,2019-06-28 14:54:03,"Quitzon, Green and Bashirian",shopping_pos,5.8,4664 Sanchez Common Suite 930,Bradley,SC,29819,98d376517fabbe6a01a3a6f2c12652d4,34.900399,-82.69151,0,Low Risk
+Ana,213112402583773,2019-06-28 16:42:11,"Nicolas, Hills and McGlynn",entertainment,13.27,4664 Sanchez Common Suite 930,Bradley,SC,29819,90c68f6da390dccf1ef770f57cf6213f,34.053877,-82.082227,0,Low Risk
+Ana,36913587729122,2019-06-28 18:24:23,Jakubowski Inc,home,29.26,4503 Patricia Route,Meridian,ID,83646,e9d0ea442a4c4210249c4ee0f83218d4,43.713481,-116.704426,0,Low Risk
+Ana,36913587729122,2019-06-28 20:19:49,"Windler, Goodwin and Kovacek",home,26.59,4503 Patricia Route,Meridian,ID,83646,c34ec4eae6d241075cf6634a2f0d6d07,44.239302,-116.233419,0,Low Risk

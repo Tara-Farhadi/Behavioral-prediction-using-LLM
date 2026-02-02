@@ -1,0 +1,84 @@
+first,cc_num,trans_date_trans_time,merchant,category,amt,street,city,state,zip,trans_num,merch_lat,merch_long,fraud_history,merchant_risk_category
+Angie,2227671554547514,2019-04-02 05:09:17,Bauch-Raynor,grocery_pos,201.78,6970 Blake Trail,Clearwater,FL,33760,277ae7dd9697b238de9ecc353c27c085,27.561113,-83.384785,0,Low Risk
+Angie,2227671554547514,2019-04-04 06:44:40,"Turner, Ruecker and Parisian",misc_pos,29.58,6970 Blake Trail,Clearwater,FL,33760,e75dde9b2c15362e7271d87d9896b762,27.756026,-83.443299,0,High Risk
+Angie,2227671554547514,2019-04-07 11:19:41,Halvorson Group,misc_pos,10.86,6970 Blake Trail,Clearwater,FL,33760,73fadb329b4d4dd93542d2ca6aa5083d,27.677955,-82.27054100000001,0,High Risk
+Angie,2227671554547514,2019-04-07 14:01:23,Lubowitz-Walter,kids_pets,4.05,6970 Blake Trail,Clearwater,FL,33760,5c339685e523243037437a8e1ae89695,27.079267,-83.58935799999999,0,Low Risk
+Angie,2227671554547514,2019-04-07 21:13:24,Kassulke Inc,entertainment,63.48,6970 Blake Trail,Clearwater,FL,33760,e70f690996fb2eadd0b540bb3a55bfde,27.941714,-82.508777,0,Low Risk
+Angie,2227671554547514,2019-04-10 06:39:50,Kunze Inc,grocery_pos,210.02,6970 Blake Trail,Clearwater,FL,33760,786ff39cae951db00ef562ca7abca1a3,27.825346000000003,-82.92541800000001,0,Low Risk
+Angie,2227671554547514,2019-04-11 02:41:26,Dickinson-Rempel,misc_pos,313.7,6970 Blake Trail,Clearwater,FL,33760,a1d909d5bca69dadc78cadfaf0dc3797,27.456987,-83.565599,0,High Risk
+Angie,2227671554547514,2019-04-12 08:08:51,"Ferry, Reichel and DuBuque",grocery_net,43.33,6970 Blake Trail,Clearwater,FL,33760,7e650e8f72e4d80bc083c4d611b393cc,28.655749,-82.666753,0,Low Risk
+Angie,2227671554547514,2019-04-13 17:55:30,Gleason and Sons,kids_pets,185.36,6970 Blake Trail,Clearwater,FL,33760,eba301359e5710e558064e5952b0e102,28.441185,-82.44803399999999,0,Low Risk
+Angie,2227671554547514,2019-04-13 19:50:18,"Reichert, Huels and Hoppe",shopping_net,7.82,6970 Blake Trail,Clearwater,FL,33760,3e301bd242f4785fc2a4f65e1d971797,28.485699,-82.00980200000001,0,Low Risk
+Angie,2227671554547514,2019-04-15 13:34:18,Schiller Ltd,personal_care,101.05,6970 Blake Trail,Clearwater,FL,33760,4a0336d56d8c271af5c82e64393210d7,28.737916,-83.60112,0,Low Risk
+Angie,2227671554547514,2019-04-15 16:37:03,Quitzon-Goyette,home,3.98,6970 Blake Trail,Clearwater,FL,33760,e174d2f4cc13e94949594b9649f58ebf,26.929634000000004,-82.127021,0,Low Risk
+Angie,2227671554547514,2019-04-17 06:36:37,"Mosciski, Gislason and Mertz",grocery_pos,194.13,6970 Blake Trail,Clearwater,FL,33760,fd8fa9bf177c25ee73d40c470924c9d0,28.635718,-82.275335,0,Low Risk
+Angie,2227671554547514,2019-04-18 13:11:54,"Streich, Rolfson and Wilderman",kids_pets,55.57,6970 Blake Trail,Clearwater,FL,33760,6b83cfbddb1221daa8b9178c1a50fc34,28.091052,-81.963473,0,Low Risk
+Angie,2227671554547514,2019-04-20 21:35:01,Skiles LLC,home,21.54,6970 Blake Trail,Clearwater,FL,33760,8fcf0d203cb02c3bb93f3704be38e02e,28.378489,-81.806158,0,Low Risk
+Angie,2227671554547514,2019-04-21 01:18:19,Bradtke PLC,grocery_pos,187.02,6970 Blake Trail,Clearwater,FL,33760,f24c242fb9be46cc9f0e909f62139542,27.900882,-83.138449,0,Low Risk
+Angie,2227671554547514,2019-04-21 13:42:12,Collier LLC,home,56.69,6970 Blake Trail,Clearwater,FL,33760,bb44a748162e07aca88cf1a12af40ada,28.205268,-83.006033,0,Low Risk
+Angie,2227671554547514,2019-04-22 16:15:44,"Watsica, Haag and Considine",shopping_pos,905.46,6970 Blake Trail,Clearwater,FL,33760,04b40c0f561d44c5736681289126d641,27.430644,-83.643529,0,Low Risk
+Angie,2227671554547514,2019-04-22 23:17:21,Volkman PLC,food_dining,42.2,6970 Blake Trail,Clearwater,FL,33760,c0631fbc4ddee729e7d17582cf7e4efc,27.807955,-82.45061899999999,0,Low Risk
+Angie,2227671554547514,2019-04-26 02:08:04,"Rowe, Batz and Goodwin",grocery_pos,199.13,6970 Blake Trail,Clearwater,FL,33760,ceb16e9c49c1d10dc8848e96974cf427,27.721008,-83.464572,0,Low Risk
+Angie,2227671554547514,2019-04-27 04:15:58,Kutch and Sons,grocery_pos,203.71,6970 Blake Trail,Clearwater,FL,33760,b9d73896a59817f61bb83e614d38178f,27.333996000000003,-82.81161,0,Low Risk
+Angie,2227671554547514,2019-04-27 16:00:00,Kub PLC,personal_care,77.81,6970 Blake Trail,Clearwater,FL,33760,fb954cd65d69fbb435906817c68d89ff,28.363921,-81.85250699999999,0,Low Risk
+Angie,2227671554547514,2019-04-27 21:34:49,Prosacco LLC,personal_care,11.3,6970 Blake Trail,Clearwater,FL,33760,745394780153b8717709a33835dafb3f,27.450288,-82.30111,0,Low Risk
+Angie,2227671554547514,2019-04-29 20:07:55,"Lang, Towne and Schuppe",kids_pets,132.07,6970 Blake Trail,Clearwater,FL,33760,632893a3a67ade779f5f49e9e987c4ec,27.007040000000003,-83.472075,0,Low Risk
+Angie,2227671554547514,2019-04-29 21:35:39,O'Hara-Wilderman,food_dining,90.68,6970 Blake Trail,Clearwater,FL,33760,a3956edbeaa7aa3e5d821925b5b20675,27.02173,-82.62832900000001,0,Low Risk
+Angie,2227671554547514,2019-04-30 19:50:18,"Larson, Quitzon and Spencer",travel,231.85,6970 Blake Trail,Clearwater,FL,33760,918dd7d91103336ed4f2cdb7c9e2e2f7,27.238357,-82.71858399999999,0,Low Risk
+Angie,2227671554547514,2019-05-01 18:59:52,Dare-Marvin,entertainment,76.52,6970 Blake Trail,Clearwater,FL,33760,2b25d6b00eb2251f760beea88c0ca072,28.746240000000004,-83.02303,0,Low Risk
+Angie,2227671554547514,2019-05-02 08:38:32,"Harris, Gusikowski and Heaney",grocery_net,70.26,6970 Blake Trail,Clearwater,FL,33760,e8e0d38a0f979519e712caac5ccfd58e,28.060913,-83.226801,0,Low Risk
+Angie,2227671554547514,2019-05-05 03:25:10,"Stokes, Christiansen and Sipes",grocery_net,62.36,6970 Blake Trail,Clearwater,FL,33760,703ecdcce73c33c3c9572394664b7604,28.610481,-82.232067,0,Low Risk
+Angie,2227671554547514,2019-05-05 13:27:39,"Schiller, Blanda and Johnson",home,83.68,6970 Blake Trail,Clearwater,FL,33760,77224795cf70fb0a0fadf5bacebbedf2,27.253262,-82.717652,0,Low Risk
+Angie,2227671554547514,2019-05-06 17:43:59,Bednar PLC,kids_pets,53.99,6970 Blake Trail,Clearwater,FL,33760,8b37cf0a60375534e07db2a15ac8d5f1,27.828647,-83.156082,0,Low Risk
+Angie,2227671554547514,2019-05-06 20:48:44,"Roberts, Ryan and Smith",personal_care,83.33,6970 Blake Trail,Clearwater,FL,33760,df5ef08486f8b0a2c46550890f65a869,28.180149,-82.729437,0,Low Risk
+Angie,2227671554547514,2019-05-07 03:08:42,Hackett-Lueilwitz,grocery_pos,162.01,6970 Blake Trail,Clearwater,FL,33760,13763e52667a7fae027f57cf95ac3fb4,28.061666,-82.527491,0,Low Risk
+Angie,2227671554547514,2019-05-08 18:53:10,Hermann-Gaylord,misc_pos,89.76,6970 Blake Trail,Clearwater,FL,33760,2b443d1a984b11f61f8824031f5032aa,27.284927000000003,-82.914485,0,High Risk
+Angie,2227671554547514,2019-05-10 05:50:30,"Stokes, Christiansen and Sipes",grocery_net,54.85,6970 Blake Trail,Clearwater,FL,33760,ce02cf312c346dc3b5491a6b584041a6,27.859349,-82.017545,0,Low Risk
+Angie,2227671554547514,2019-05-10 18:09:57,"Weimann, Kuhic and Beahan",shopping_pos,62.05,6970 Blake Trail,Clearwater,FL,33760,a59cd602b57bca6fa3706541572f503f,28.316903000000003,-83.57141999999999,0,Low Risk
+Angie,2227671554547514,2019-05-10 22:47:39,Thompson-Gleason,health_fitness,11.92,6970 Blake Trail,Clearwater,FL,33760,03df81d90d0a5fe7f94b476b00617ded,28.124057,-82.599345,0,Low Risk
+Angie,2227671554547514,2019-05-12 18:29:01,Jacobi and Sons,shopping_pos,6.23,6970 Blake Trail,Clearwater,FL,33760,1ae6488535ca4f6761798b602487271f,27.610248,-82.97048000000001,0,Low Risk
+Angie,2227671554547514,2019-05-13 12:26:30,Bins-Howell,personal_care,17.53,6970 Blake Trail,Clearwater,FL,33760,14af6ba373f76207d3749c9959c4a376,28.16346,-82.506783,0,Low Risk
+Angie,2227671554547514,2019-05-14 11:00:37,"Tillman, Fritsch and Schmitt",misc_net,78.13,6970 Blake Trail,Clearwater,FL,33760,bc776da7b4e1b973e91ebd394239f7b9,27.176139000000003,-83.180545,0,Low Risk
+Angie,2227671554547514,2019-05-14 23:13:18,Boyer PLC,shopping_net,41.43,6970 Blake Trail,Clearwater,FL,33760,a4f2b4175231aeca271f056c90528443,26.905712,-82.04502,0,Low Risk
+Angie,2227671554547514,2019-05-16 23:24:58,"Baumbach, Strosin and Nicolas",shopping_pos,104.76,6970 Blake Trail,Clearwater,FL,33760,c47a564ccf0c0ac6bfbde90aa3b92405,27.185632,-81.782889,0,Low Risk
+Angie,2227671554547514,2019-05-20 02:07:39,Thiel PLC,misc_pos,12.31,6970 Blake Trail,Clearwater,FL,33760,70c6b9ade56a09ba4331473240697316,28.829638,-83.445509,0,High Risk
+Angie,2227671554547514,2019-05-20 23:15:13,"Welch, Rath and Koepp",entertainment,78.66,6970 Blake Trail,Clearwater,FL,33760,009636484f918d96b9da20c9f1f380e6,28.560375,-82.366668,0,Low Risk
+Angie,2227671554547514,2019-05-21 07:08:13,"Rutherford, Homenick and Bergstrom",grocery_net,75.38,6970 Blake Trail,Clearwater,FL,33760,06c04aa14953639bb42a00a2228d26f5,28.399312,-82.915697,0,Low Risk
+Angie,2227671554547514,2019-05-22 23:40:05,Jast-McDermott,shopping_pos,1.2,6970 Blake Trail,Clearwater,FL,33760,462cb926f6b8f114bc627e182f1c8182,28.759388,-83.412064,0,Low Risk
+Angie,2227671554547514,2019-05-24 18:24:34,Kilback and Sons,entertainment,62.0,6970 Blake Trail,Clearwater,FL,33760,e5618b56786c9884f5d173ab01020241,27.81546,-83.28373,0,Low Risk
+Angie,2227671554547514,2019-05-25 19:12:16,"Feil, Hilpert and Koss",food_dining,34.05,6970 Blake Trail,Clearwater,FL,33760,e378ecb9e010975bf53bef0426260b95,28.712723,-83.144626,0,Low Risk
+Angie,2227671554547514,2019-05-26 00:08:58,Torp-Lemke,misc_pos,3.74,6970 Blake Trail,Clearwater,FL,33760,d7b899b54d758eba88f390e0e4721f8c,28.727055,-83.230373,0,High Risk
+Angie,2227671554547514,2019-05-27 13:58:50,"Kihn, Abernathy and Douglas",shopping_net,11.37,6970 Blake Trail,Clearwater,FL,33760,674e35b22c56959abc5abea2756220c1,28.680663,-83.611151,0,Low Risk
+Angie,2227671554547514,2019-05-30 21:34:34,"Roberts, Ryan and Smith",personal_care,99.24,6970 Blake Trail,Clearwater,FL,33760,9c741da5a630e2920f4666389bf63153,27.20715,-83.329756,0,Low Risk
+Angie,2227671554547514,2019-06-02 10:30:08,"Swaniawski, Bahringer and Ledner",grocery_net,61.07,6970 Blake Trail,Clearwater,FL,33760,288f219cdfc38237fa06209939c50e45,28.884314,-82.172476,0,Low Risk
+Angie,2227671554547514,2019-06-02 15:48:00,Cartwright PLC,kids_pets,140.72,6970 Blake Trail,Clearwater,FL,33760,5e645e76861b592ece1be55a8c7e7187,28.433573,-82.377453,0,Low Risk
+Angie,2227671554547514,2019-06-03 15:21:52,Kihn Inc,shopping_pos,6.21,6970 Blake Trail,Clearwater,FL,33760,c04f6cb1f3066f47003a09814e5c123e,27.116106,-81.995075,0,Low Risk
+Angie,2227671554547514,2019-06-03 21:48:06,"Kilback, Nitzsche and Leffler",travel,3.98,6970 Blake Trail,Clearwater,FL,33760,eb6b2724b27b1fe596a993380fb1d92a,28.634396,-82.649752,0,Low Risk
+Angie,2227671554547514,2019-06-05 13:01:14,"Baumbach, Feeney and Morar",shopping_net,116.2,6970 Blake Trail,Clearwater,FL,33760,064805e559e653162c79db21532ebcb6,28.065793,-82.92255300000001,0,Low Risk
+Angie,2227671554547514,2019-06-05 16:11:01,O'Keefe-Wisoky,food_dining,7.62,6970 Blake Trail,Clearwater,FL,33760,f3aa7a10b0315d62ee30dcb621ca05eb,26.920226,-82.467885,0,Low Risk
+Angie,2227671554547514,2019-06-06 12:52:25,"Streich, Dietrich and Barton",shopping_net,113.15,6970 Blake Trail,Clearwater,FL,33760,317ece2f8286a7796d41b749424a7209,28.161295000000003,-82.550213,0,Low Risk
+Angie,2227671554547514,2019-06-06 17:36:42,Reilly LLC,home,27.36,6970 Blake Trail,Clearwater,FL,33760,0fe516421509d13172e9dcbb308790f5,28.377079,-83.568686,0,Low Risk
+Angie,2227671554547514,2019-06-07 01:23:18,Bailey-Morar,grocery_pos,212.01,6970 Blake Trail,Clearwater,FL,33760,d7b10ce7fe8735ae09e05d2a2833f275,28.01008,-81.844774,0,Low Risk
+Angie,2227671554547514,2019-06-07 12:16:18,"Douglas, Schneider and Turner",shopping_pos,44.55,6970 Blake Trail,Clearwater,FL,33760,fba3b3113c9c0b48d76464f39baf49bf,28.88931,-82.045576,0,Low Risk
+Angie,2227671554547514,2019-06-08 22:03:17,"Kling, Howe and Schneider",home,17.67,6970 Blake Trail,Clearwater,FL,33760,462ced18ee78554f814615be48bd282a,28.802391,-82.945799,0,Low Risk
+Angie,2227671554547514,2019-06-08 22:58:17,Heaney-Marquardt,entertainment,80.73,6970 Blake Trail,Clearwater,FL,33760,55bc8fae07b90c47fa12cbeb72d77ea0,27.306591,-83.4634,0,Low Risk
+Angie,2227671554547514,2019-06-09 06:30:22,McCullough Group,grocery_net,100.81,6970 Blake Trail,Clearwater,FL,33760,b62ebbe0d120c9966eb8443f11c1dc15,28.356921000000003,-81.98082600000001,0,Low Risk
+Angie,2227671554547514,2019-06-09 17:51:34,"Quitzon, Green and Bashirian",shopping_pos,257.7,6970 Blake Trail,Clearwater,FL,33760,51347ada4eb63182d33fbe93f9fdf034,27.426696000000003,-82.906415,0,Low Risk
+Angie,2227671554547514,2019-06-14 03:34:20,Bernhard Inc,gas_transport,64.7,6970 Blake Trail,Clearwater,FL,33760,0e3792f092454192a0b79c9b12f8f7f7,28.048683,-81.73012299999999,0,High Risk
+Angie,2227671554547514,2019-06-14 18:21:30,Pfeffer and Sons,shopping_pos,55.38,6970 Blake Trail,Clearwater,FL,33760,2a84841854fb3447465f51edff1b39b1,28.08339,-83.42443,0,Low Risk
+Angie,2227671554547514,2019-06-14 23:09:19,"Roberts, Daniel and Macejkovic",kids_pets,18.87,6970 Blake Trail,Clearwater,FL,33760,711b8a77002b6fcf2a158921fcd98a84,27.422859000000003,-83.61681999999999,0,Low Risk
+Angie,2227671554547514,2019-06-15 15:05:32,Friesen Inc,shopping_pos,6.2,6970 Blake Trail,Clearwater,FL,33760,0c309d426ca3c6a13aa73e5b3ef9bb89,27.644198,-82.210911,0,Low Risk
+Angie,2227671554547514,2019-06-15 20:47:48,Skiles LLC,home,25.72,6970 Blake Trail,Clearwater,FL,33760,f6491a83fc2d78a49a5c99b82a346a3f,27.632763,-82.638176,0,Low Risk
+Angie,2227671554547514,2019-06-16 22:49:08,Weimann-Lockman,kids_pets,14.42,6970 Blake Trail,Clearwater,FL,33760,d08b4e0d3e8ce02d9a394b39460e6520,27.906114,-82.472273,0,Low Risk
+Angie,2227671554547514,2019-06-18 00:42:49,Herzog Ltd,misc_pos,66.19,6970 Blake Trail,Clearwater,FL,33760,c8eee0978e52a952ea151b414f3e06e4,28.582554,-83.67133000000001,0,High Risk
+Angie,2227671554547514,2019-06-20 22:13:36,Schmidt and Sons,shopping_net,23.67,6970 Blake Trail,Clearwater,FL,33760,8c49055abecd67e0f697b4d4a0c56599,28.550517,-82.345262,0,Low Risk
+Angie,2227671554547514,2019-06-21 22:45:06,Gaylord-Powlowski,home,32.48,6970 Blake Trail,Clearwater,FL,33760,369a9564e4908570251eaeb84c449794,28.572254,-83.01854,0,Low Risk
+Angie,2227671554547514,2019-06-23 14:18:07,Harris Group,food_dining,32.92,6970 Blake Trail,Clearwater,FL,33760,76c048e770200b6f1032eedc57cbb0ec,27.548281,-82.56636400000001,0,Low Risk
+Angie,2227671554547514,2019-06-23 22:01:10,"Hermiston, Pacocha and Smith",health_fitness,47.15,6970 Blake Trail,Clearwater,FL,33760,65e4fe64cab5f9973106942f94d0dc5f,28.098869,-82.747922,0,Low Risk
+Angie,2227671554547514,2019-06-23 22:24:43,"Nicolas, Hills and McGlynn",entertainment,97.95,6970 Blake Trail,Clearwater,FL,33760,80834d444a342d5e73dd8ab7d13972d8,26.918876,-81.846007,0,Low Risk
+Angie,2227671554547514,2019-06-24 22:23:15,Shanahan-Lehner,personal_care,82.32,6970 Blake Trail,Clearwater,FL,33760,793af9c7c1d132e033a86b5df8ba03f0,27.020838,-82.930025,0,Low Risk
+Angie,2227671554547514,2019-06-25 06:21:03,"Towne, Walker and Borer",grocery_net,69.52,6970 Blake Trail,Clearwater,FL,33760,cd58d816ccfb18e4544d3f688abe0dbf,27.083346,-83.040685,0,Low Risk
+Angie,2227671554547514,2019-06-25 22:24:11,"Runte, Green and Emard",health_fitness,22.53,6970 Blake Trail,Clearwater,FL,33760,692f1f4fae8ff10305db4f910bcd4233,26.989765,-81.753191,0,Low Risk
+Angie,2227671554547514,2019-06-26 17:04:35,"Bahringer, Bergnaum and Quitzon",home,119.23,6970 Blake Trail,Clearwater,FL,33760,d00a50e0da987aaf5003b316249a1813,28.248244,-82.441438,0,Low Risk
+Angie,2227671554547514,2019-06-26 22:47:46,Pagac LLC,shopping_pos,7.35,6970 Blake Trail,Clearwater,FL,33760,51e6f0c3672be55b66443dccd508fbfd,28.264263,-83.231308,0,Low Risk
+Angie,2227671554547514,2019-06-28 06:19:12,Zemlak Group,misc_net,2.85,6970 Blake Trail,Clearwater,FL,33760,f4de04145bcaae1b95e42c109f2c0314,27.986079,-83.67430999999999,0,Low Risk

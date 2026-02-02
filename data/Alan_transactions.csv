@@ -1,0 +1,756 @@
+first,cc_num,trans_date_trans_time,merchant,category,amt,street,city,state,zip,trans_num,merch_lat,merch_long,fraud_history,merchant_risk_category
+Alan,213178765398315,2019-04-01 02:15:31,"Herman, Treutel and Dickens",misc_net,1.85,748 Bryan Fields Suite 935,Riverton,WY,82501,1575229084b9a6d572e598be9cb62038,43.410951,-107.820701,0,Low Risk
+Alan,213178765398315,2019-04-01 04:23:07,Goodwin-Nitzsche,grocery_pos,66.39,748 Bryan Fields Suite 935,Riverton,WY,82501,8e3c5d81b030c485d73e7e088e944a15,43.436772,-108.3993,0,Low Risk
+Alan,6523180720198790,2019-04-01 07:30:34,Predovic Inc,shopping_net,7.37,560 Molina Path,Oakdale,NY,11769,9071bea97a707ab76be2acaa9933a7b4,41.397096000000005,-72.535364,0,Low Risk
+Alan,2657850734909997,2019-04-01 13:17:23,Kilback Group,food_dining,157.43,04139 Johnson Prairie Suite 401,Detroit,MI,48206,95fc682b267af847af3710ae9a500c5b,41.68475,-83.607332,0,Low Risk
+Alan,2657850734909997,2019-04-01 15:27:48,Pacocha-Weissnat,kids_pets,15.52,04139 Johnson Prairie Suite 401,Detroit,MI,48206,510060a9dd5d59cbd0181de6d9c47bb3,43.22185,-83.567679,0,Low Risk
+Alan,2657850734909997,2019-04-01 16:30:28,"Berge, Kautzer and Harris",personal_care,2.41,04139 Johnson Prairie Suite 401,Detroit,MI,48206,890c22f4de65fe1ad2af3c9d2e4f28ef,42.580479,-83.915872,0,Low Risk
+Alan,213178765398315,2019-04-01 23:18:35,"Dare, Fritsch and Zboncak",health_fitness,94.23,748 Bryan Fields Suite 935,Riverton,WY,82501,62ce6b7e410c63c5680751f1c900bfa1,42.334884,-108.122706,0,Low Risk
+Alan,6523180720198790,2019-04-02 02:49:21,Berge LLC,gas_transport,72.17,560 Molina Path,Oakdale,NY,11769,d1d990f0c159ca34187f43ebc3817d13,40.956641,-72.70085300000001,0,High Risk
+Alan,4957924165498,2019-04-02 10:40:43,Morissette PLC,shopping_pos,5.08,0547 Russell Ford Suite 574,Kirk,CO,80824,08452e8ccece1d2f4577be2fb97538a4,39.712054,-101.624894,0,Low Risk
+Alan,4957924165498,2019-04-02 14:06:19,Nolan-Williamson,kids_pets,80.25,0547 Russell Ford Suite 574,Kirk,CO,80824,a65317d6bf6b86d2e5d2e287126baf8b,38.87118,-102.456529,0,Low Risk
+Alan,213178765398315,2019-04-02 23:46:30,"Schroeder, Wolff and Hermiston",travel,2.3,748 Bryan Fields Suite 935,Riverton,WY,82501,76f6b57629d0244a9f1783043bb8c022,43.901565000000005,-109.14468,0,Low Risk
+Alan,213178765398315,2019-04-03 04:32:26,Goodwin-Nitzsche,grocery_pos,81.19,748 Bryan Fields Suite 935,Riverton,WY,82501,edefcf6c6e7fd63b7007a42bbe400d73,43.570255,-108.242825,0,Low Risk
+Alan,4957924165498,2019-04-03 09:25:55,Parisian and Sons,gas_transport,66.95,0547 Russell Ford Suite 574,Kirk,CO,80824,65acae69038a8a1948257e6d5243b181,39.062216,-101.894056,0,High Risk
+Alan,4957924165498,2019-04-03 16:02:32,"McCullough, Hudson and Schuster",food_dining,81.61,0547 Russell Ford Suite 574,Kirk,CO,80824,4f01dd15f2faf555fd589ff795abd5e8,38.786238,-101.47773,0,Low Risk
+Alan,213178765398315,2019-04-03 16:33:06,Volkman-Predovic,shopping_net,8.14,748 Bryan Fields Suite 935,Riverton,WY,82501,432610d88a5bb3b276bdc437598cd064,43.237237,-107.43875,0,Low Risk
+Alan,213178765398315,2019-04-03 16:56:39,Beier-Hyatt,shopping_pos,5.94,748 Bryan Fields Suite 935,Riverton,WY,82501,9d39b340701d2266bb6f677f2e334612,42.775883,-107.365333,0,Low Risk
+Alan,6523180720198790,2019-04-03 18:10:38,"Ledner, Hartmann and Feest",health_fitness,24.65,560 Molina Path,Oakdale,NY,11769,0c9629d913e840f9fc01496fc76bab9e,41.266839,-72.314238,0,Low Risk
+Alan,213178765398315,2019-04-03 23:12:56,Jaskolski-Vandervort,misc_net,6.2,748 Bryan Fields Suite 935,Riverton,WY,82501,29ccaff17ddae6ff92b3c2ae687165b4,43.884876,-108.079739,0,Low Risk
+Alan,213178765398315,2019-04-04 02:32:19,Goodwin-Nitzsche,grocery_pos,32.25,748 Bryan Fields Suite 935,Riverton,WY,82501,616d3b0bd1ffa95d466080233177ad02,43.262702,-107.299071,0,Low Risk
+Alan,4957924165498,2019-04-04 12:49:36,"Mueller, Gerhold and Mueller",health_fitness,38.59,0547 Russell Ford Suite 574,Kirk,CO,80824,078cbe38572ad9029c79d1a104ae3beb,39.77055,-101.760342,0,Low Risk
+Alan,213178765398315,2019-04-04 14:54:24,Stiedemann Ltd,food_dining,56.44,748 Bryan Fields Suite 935,Riverton,WY,82501,5bb3583846102ef2ef724c1b1cbe9c4b,42.844505,-107.918471,0,Low Risk
+Alan,2657850734909997,2019-04-04 22:06:22,Baumbach Ltd,personal_care,29.82,04139 Johnson Prairie Suite 401,Detroit,MI,48206,cc0e9ec9b440e9d2b39d980ed42d914f,42.271527,-83.177853,0,Low Risk
+Alan,4957924165498,2019-04-04 22:51:32,"Conroy, Balistreri and Gorczany",health_fitness,1.04,0547 Russell Ford Suite 574,Kirk,CO,80824,afbd1b5be94aeaac5c8f2017a6784282,39.590609,-102.390128,0,Low Risk
+Alan,4957924165498,2019-04-05 01:14:24,"Zboncak, Rowe and Murazik",shopping_net,1.41,0547 Russell Ford Suite 574,Kirk,CO,80824,064b583837192656b1b723c50ae4c735,39.828245,-101.850593,0,Low Risk
+Alan,213178765398315,2019-04-05 17:02:57,"Becker, Harris and Harvey",personal_care,14.22,748 Bryan Fields Suite 935,Riverton,WY,82501,f006895ffd2d63f2a284819ebd616368,43.238645,-109.134965,0,Low Risk
+Alan,213178765398315,2019-04-05 18:18:59,"Altenwerth, Cartwright and Koss",shopping_net,7.47,748 Bryan Fields Suite 935,Riverton,WY,82501,00e0726d62e54f3c9a31fb4dcf8b498d,43.459611,-108.560346,0,Low Risk
+Alan,213178765398315,2019-04-05 23:59:40,Zboncak LLC,food_dining,14.15,748 Bryan Fields Suite 935,Riverton,WY,82501,c57894dca805f0ee2a880af1dd653e98,42.044899,-109.175288,0,Low Risk
+Alan,6523180720198790,2019-04-06 00:00:56,Leannon-Ward,food_dining,47.79,560 Molina Path,Oakdale,NY,11769,ea6e1193fac73adfb5ce0b9edbbf2c4a,41.114087,-73.214913,0,Low Risk
+Alan,2657850734909997,2019-04-06 10:18:43,"Greenholt, O'Hara and Balistreri",shopping_net,8.48,04139 Johnson Prairie Suite 401,Detroit,MI,48206,6fe070b5fa69305dfb497653edb4a4e8,42.999722,-82.135984,0,Low Risk
+Alan,2657850734909997,2019-04-06 17:06:45,Marvin-Lind,personal_care,5.17,04139 Johnson Prairie Suite 401,Detroit,MI,48206,451d0d3e545909c5d87547281ec112ae,43.043838,-82.305785,0,Low Risk
+Alan,4957924165498,2019-04-06 17:13:15,Skiles LLC,home,10.53,0547 Russell Ford Suite 574,Kirk,CO,80824,d7175ebbe1badd9320747ee10e69d203,39.746886,-102.439084,0,Low Risk
+Alan,213178765398315,2019-04-06 17:45:38,"Wintheiser, Dietrich and Schimmel",misc_pos,9.72,748 Bryan Fields Suite 935,Riverton,WY,82501,cc1e360c0fdfddf7f233cdba8eeb33eb,42.386809,-107.276664,0,High Risk
+Alan,6523180720198790,2019-04-06 18:20:43,"O'Connell, Botsford and Hand",home,58.2,560 Molina Path,Oakdale,NY,11769,debd9e5fe4b610984ec93e9b36c5865a,41.203956,-74.008176,0,Low Risk
+Alan,4957924165498,2019-04-06 18:59:20,Goyette-Gerhold,kids_pets,11.47,0547 Russell Ford Suite 574,Kirk,CO,80824,42ed7739b7ce8a0502f8893b1cdeedc6,38.642764,-102.474777,0,Low Risk
+Alan,213178765398315,2019-04-06 19:10:11,Hermann and Sons,shopping_pos,1883.9,748 Bryan Fields Suite 935,Riverton,WY,82501,e2318d490b8014cbaf1fe607ed9f34db,42.883958,-107.780841,0,Low Risk
+Alan,213178765398315,2019-04-06 19:46:37,"Heathcote, Yost and Kertzmann",shopping_net,6.37,748 Bryan Fields Suite 935,Riverton,WY,82501,7325b73b826d9f4266137cf45e019c2a,42.556295,-107.417828,0,Low Risk
+Alan,4957924165498,2019-04-07 06:24:47,Koss and Sons,gas_transport,38.16,0547 Russell Ford Suite 574,Kirk,CO,80824,360c27a3732b145e844592f486d4ae98,39.413256,-102.445839,0,High Risk
+Alan,6523180720198790,2019-04-07 09:48:29,"Lockman, West and Runte",grocery_pos,111.78,560 Molina Path,Oakdale,NY,11769,556610379160cc49c97790ed461436bf,40.261791,-73.794978,0,Low Risk
+Alan,2657850734909997,2019-04-07 11:26:14,Sawayn PLC,shopping_pos,106.23,04139 Johnson Prairie Suite 401,Detroit,MI,48206,4a847fc2cefac3d9e2a8260ad127d904,42.860989,-83.641958,0,Low Risk
+Alan,213178765398315,2019-04-07 14:24:20,"Haley, Jewess and Bechtelar",shopping_pos,5.77,748 Bryan Fields Suite 935,Riverton,WY,82501,48299eeedf32842e20d9c036fdf96f8a,43.111218,-109.070242,0,Low Risk
+Alan,2657850734909997,2019-04-07 16:53:33,"Weber, Thiel and Hammes",kids_pets,90.9,04139 Johnson Prairie Suite 401,Detroit,MI,48206,81cedacac8fea3f2a49aa31ff265e93b,42.648038,-83.027105,0,Low Risk
+Alan,213178765398315,2019-04-07 17:29:14,"Labadie, Treutel and Bode",shopping_net,2.82,748 Bryan Fields Suite 935,Riverton,WY,82501,d406fe72b7dbe52b184b5723a173137b,43.228633,-109.13916299999998,0,Low Risk
+Alan,6523180720198790,2019-04-07 18:24:33,Schiller Ltd,personal_care,9.51,560 Molina Path,Oakdale,NY,11769,8cf710c0dce692fbe80f5f849b03ad91,40.518685,-73.11510899999999,0,Low Risk
+Alan,213178765398315,2019-04-07 19:33:05,Kuhn Group,food_dining,27.29,748 Bryan Fields Suite 935,Riverton,WY,82501,e9920f718573b9af360940b8476303ac,43.928691,-108.017905,0,Low Risk
+Alan,6523180720198790,2019-04-08 00:21:53,Dare-Marvin,entertainment,4.7,560 Molina Path,Oakdale,NY,11769,13b42a03ac7cce38d5c6ebcbeceb0cdb,40.663647,-73.23352299999999,0,Low Risk
+Alan,2657850734909997,2019-04-08 01:40:10,Pacocha-Bauch,shopping_pos,6.59,04139 Johnson Prairie Suite 401,Detroit,MI,48206,cf602f40d1dd002d83178831118bb606,43.108239000000005,-83.684997,0,Low Risk
+Alan,6523180720198790,2019-04-08 04:37:39,Hudson-Ratke,grocery_pos,103.99,560 Molina Path,Oakdale,NY,11769,88526e1b03aa9fb51a1aa2789771d489,41.018349,-74.051609,0,Low Risk
+Alan,213178765398315,2019-04-08 04:55:18,"Bernier, Volkman and Hoeger",misc_net,1.16,748 Bryan Fields Suite 935,Riverton,WY,82501,afecc872b7b66a9f3f5b104ea3b3d89d,43.689139,-108.543839,0,Low Risk
+Alan,4957924165498,2019-04-08 05:30:01,"Moen, Reinger and Murphy",grocery_pos,174.18,0547 Russell Ford Suite 574,Kirk,CO,80824,b4e882c8134637744d7f7c11feef37c6,39.105476,-102.861313,0,Low Risk
+Alan,2657850734909997,2019-04-08 06:31:23,Sawayn PLC,shopping_pos,30.26,04139 Johnson Prairie Suite 401,Detroit,MI,48206,71943875eef672a5705050395f495be6,43.156537,-82.997155,0,Low Risk
+Alan,2657850734909997,2019-04-08 07:17:18,Bernhard-Lesch,food_dining,275.44,04139 Johnson Prairie Suite 401,Detroit,MI,48206,f300db3e887c9958b4b3db1a6becac4d,42.673292,-83.089109,0,Low Risk
+Alan,2657850734909997,2019-04-08 09:17:44,"Swaniawski, Lowe and Robel",shopping_pos,9.89,04139 Johnson Prairie Suite 401,Detroit,MI,48206,0245e1231d1fb4c5bb7860478e48c030,42.810948,-82.167345,0,Low Risk
+Alan,2657850734909997,2019-04-08 10:01:46,Herman Inc,misc_pos,165.14,04139 Johnson Prairie Suite 401,Detroit,MI,48206,704b3373c5282ef9b74566ee328550f3,42.236199,-83.534775,0,High Risk
+Alan,4957924165498,2019-04-08 19:01:56,"Witting, Beer and Ernser",home,43.45,0547 Russell Ford Suite 574,Kirk,CO,80824,7150592eedf76b15cb2621c1fccefab2,38.628296,-102.567548,0,Low Risk
+Alan,213178765398315,2019-04-08 19:32:35,Fritsch and Sons,health_fitness,66.52,748 Bryan Fields Suite 935,Riverton,WY,82501,b59ac9dcdda2bde1b4d5d905f78a80d0,43.0909,-107.805776,0,Low Risk
+Alan,6523180720198790,2019-04-08 19:42:25,Nolan-Williamson,kids_pets,137.35,560 Molina Path,Oakdale,NY,11769,d44b01419acb40793907cb80e94aa11a,40.436699,-73.715048,0,Low Risk
+Alan,2657850734909997,2019-04-08 20:14:07,Treutel-King,travel,2.76,04139 Johnson Prairie Suite 401,Detroit,MI,48206,e0708e0f609876c50fdfb9a9e89e4b30,41.438998,-83.43293800000001,0,Low Risk
+Alan,2657850734909997,2019-04-08 20:49:39,Bogisich-Weimann,kids_pets,90.98,04139 Johnson Prairie Suite 401,Detroit,MI,48206,d13817b472161b3a77927086394c2366,42.813255,-84.010834,0,Low Risk
+Alan,213178765398315,2019-04-08 21:38:50,"Wuckert, Wintheiser and Friesen",home,64.0,748 Bryan Fields Suite 935,Riverton,WY,82501,b7eeb42b5a4801082edf15f9bd7bd0a6,42.505597,-108.926996,0,Low Risk
+Alan,213178765398315,2019-04-08 21:45:24,Dibbert-Green,entertainment,1.47,748 Bryan Fields Suite 935,Riverton,WY,82501,2a8f93e2157eed24621b81b1779b5668,43.768919,-108.70909,0,Low Risk
+Alan,2657850734909997,2019-04-09 02:16:05,"Altenwerth, Cartwright and Koss",shopping_net,7.01,04139 Johnson Prairie Suite 401,Detroit,MI,48206,cadb5a5909ded8f095371237d7dc75eb,42.139903,-82.406687,0,Low Risk
+Alan,4957924165498,2019-04-09 02:25:51,"Wiza, Schaden and Stark",misc_pos,7.08,0547 Russell Ford Suite 574,Kirk,CO,80824,26b7fb647c41d75f05e8486f4b51e8e5,39.138055,-102.958046,0,High Risk
+Alan,6523180720198790,2019-04-09 02:52:23,Mraz-Herzog,gas_transport,62.97,560 Molina Path,Oakdale,NY,11769,695c2a7a8b472b695f8925588f7a2e13,41.124327,-73.358347,0,High Risk
+Alan,2657850734909997,2019-04-09 05:50:58,"Lockman, West and Runte",grocery_pos,81.86,04139 Johnson Prairie Suite 401,Detroit,MI,48206,03f39d30557f8aba5483bfe18ecef85c,42.689833,-83.335237,0,Low Risk
+Alan,213178765398315,2019-04-09 08:47:45,McDermott-Weimann,grocery_pos,78.51,748 Bryan Fields Suite 935,Riverton,WY,82501,b988b4e9b617a219ab35e2c6dd60e87a,42.942254,-107.770336,0,Low Risk
+Alan,4957924165498,2019-04-09 09:08:49,Williamson LLC,misc_pos,7.85,0547 Russell Ford Suite 574,Kirk,CO,80824,2286e58020d57a676eb6dca27c06f5c4,40.103975,-101.737135,0,High Risk
+Alan,4957924165498,2019-04-09 11:38:08,"Towne, Greenholt and Koepp",shopping_net,7.65,0547 Russell Ford Suite 574,Kirk,CO,80824,8aa59a1c1b354f821c2f39e69ab4a027,39.789438,-102.991239,0,Low Risk
+Alan,4957924165498,2019-04-09 17:51:58,"Hettinger, McCullough and Fay",home,24.77,0547 Russell Ford Suite 574,Kirk,CO,80824,3a661bae89e056887a51b7d53f00ba9b,40.009312,-102.756893,0,Low Risk
+Alan,2657850734909997,2019-04-09 19:17:10,Kihn-Schuster,food_dining,163.41,04139 Johnson Prairie Suite 401,Detroit,MI,48206,f9b325e86265c657f1617587bf18fe59,43.316116,-83.76588000000001,0,Low Risk
+Alan,213178765398315,2019-04-10 01:44:50,Wolf Inc,grocery_pos,127.5,748 Bryan Fields Suite 935,Riverton,WY,82501,396e41fb5c70df980c4268fd27fcffd3,42.567302000000005,-107.972224,0,Low Risk
+Alan,213178765398315,2019-04-10 02:11:21,"Schumm, Bauch and Ondricka",grocery_pos,89.52,748 Bryan Fields Suite 935,Riverton,WY,82501,28296a618bd149db1f890fa6e29cd372,43.259859000000006,-108.869481,0,Low Risk
+Alan,4957924165498,2019-04-10 03:21:57,Wolf Inc,grocery_pos,139.23,0547 Russell Ford Suite 574,Kirk,CO,80824,d841f77868f29ac4b0f031f9020f33a0,40.333963,-103.120046,0,Low Risk
+Alan,2657850734909997,2019-04-10 05:28:48,Cormier LLC,shopping_net,8.43,04139 Johnson Prairie Suite 401,Detroit,MI,48206,34d6ea7e27b05ed3387987b86d8102bd,42.161814,-83.172724,0,Low Risk
+Alan,4957924165498,2019-04-10 07:58:51,Rutherford-Mertz,grocery_pos,160.35,0547 Russell Ford Suite 574,Kirk,CO,80824,578871c7c9d6ce04f04b5cc76375c23c,40.058206,-102.51746,0,Low Risk
+Alan,2657850734909997,2019-04-10 08:12:44,Hudson-Grady,shopping_pos,7.24,04139 Johnson Prairie Suite 401,Detroit,MI,48206,c4e95dbf029ff50e56287613dfbc52e9,41.72099,-82.976057,0,Low Risk
+Alan,213178765398315,2019-04-10 09:36:38,Kling Inc,gas_transport,73.22,748 Bryan Fields Suite 935,Riverton,WY,82501,2a83e8dae52263f701baf53c5855be8e,42.652923,-107.79817,0,High Risk
+Alan,213178765398315,2019-04-10 15:42:54,Nader-Maggio,personal_care,8.18,748 Bryan Fields Suite 935,Riverton,WY,82501,044b166e258f748f0f6af8db24ba6bf2,43.909568,-107.268165,0,Low Risk
+Alan,4957924165498,2019-04-10 15:56:32,Grimes LLC,entertainment,90.26,0547 Russell Ford Suite 574,Kirk,CO,80824,07e36e4310324c489f212532ced12f4a,39.089566,-101.953325,0,Low Risk
+Alan,213178765398315,2019-04-10 17:38:03,Haag-Blanda,food_dining,14.33,748 Bryan Fields Suite 935,Riverton,WY,82501,1437561c12ac9eff0a9ad8477f483be3,43.177265000000006,-108.883274,0,Low Risk
+Alan,213178765398315,2019-04-10 18:35:35,Kutch-Wilderman,home,71.26,748 Bryan Fields Suite 935,Riverton,WY,82501,d512106084f09d50bde0eea5e1e6cb7c,42.635524,-108.738545,0,Low Risk
+Alan,213178765398315,2019-04-10 18:37:59,"Nicolas, Hills and McGlynn",entertainment,18.85,748 Bryan Fields Suite 935,Riverton,WY,82501,2396a2d7acc8401ee67a54f24f160d69,44.02729,-108.52813,0,Low Risk
+Alan,213178765398315,2019-04-11 14:31:55,McCullough LLC,misc_pos,1.25,748 Bryan Fields Suite 935,Riverton,WY,82501,b6675689ae92e8e97e1951c95e315f41,42.622962,-108.920373,0,High Risk
+Alan,4957924165498,2019-04-11 15:10:22,Botsford and Sons,home,84.77,0547 Russell Ford Suite 574,Kirk,CO,80824,17ef09c1669531081836a432b5dd4d69,38.994793,-101.480316,0,Low Risk
+Alan,213178765398315,2019-04-11 16:24:20,"Bahringer, Bergnaum and Quitzon",home,15.77,748 Bryan Fields Suite 935,Riverton,WY,82501,d804aa0b60ca2bfa938f6caa7841ab06,42.447808,-109.200874,0,Low Risk
+Alan,213178765398315,2019-04-11 16:52:45,"Kihn, Abernathy and Douglas",shopping_net,8.42,748 Bryan Fields Suite 935,Riverton,WY,82501,8f9eeff5b33e4a7d9a678bb744b4d298,43.575527,-107.699478,0,Low Risk
+Alan,2657850734909997,2019-04-11 21:49:17,Padberg-Sauer,home,17.72,04139 Johnson Prairie Suite 401,Detroit,MI,48206,5d215b1f9bd1ac55e8930dc366b9b828,41.94203,-82.8329,0,Low Risk
+Alan,4957924165498,2019-04-12 06:19:46,Reynolds-Schinner,misc_pos,4.5,0547 Russell Ford Suite 574,Kirk,CO,80824,627d32959974d8f596a04e73d0d11aa6,40.558651,-102.286366,0,High Risk
+Alan,4957924165498,2019-04-12 11:56:43,Kilback LLC,grocery_pos,124.02,0547 Russell Ford Suite 574,Kirk,CO,80824,06e964a5acafeb9a5d03d1d2a3ca9f27,39.661696,-103.345522,0,Low Risk
+Alan,213178765398315,2019-04-12 14:50:51,Schoen-Quigley,kids_pets,75.42,748 Bryan Fields Suite 935,Riverton,WY,82501,75af04de74d51003d80cbaecfb64bc5d,43.741916,-108.417495,0,Low Risk
+Alan,2657850734909997,2019-04-12 19:04:27,Schoen-Quigley,kids_pets,67.98,04139 Johnson Prairie Suite 401,Detroit,MI,48206,3e2f39f416ea9e49857a55c5a43a97d6,41.581961,-82.45329699999999,0,Low Risk
+Alan,213178765398315,2019-04-12 20:06:09,Goyette-Gerhold,kids_pets,102.66,748 Bryan Fields Suite 935,Riverton,WY,82501,6333425abddd408e6532efcf4c2b062c,43.489349,-108.389698,0,Low Risk
+Alan,4957924165498,2019-04-13 07:06:34,Kuhic LLC,shopping_net,7.46,0547 Russell Ford Suite 574,Kirk,CO,80824,7a674178e13d4d7612b9e42fad27c5fc,40.06535,-103.181591,0,Low Risk
+Alan,213178765398315,2019-04-13 07:16:46,"Ferry, Lynch and Kautzer",misc_net,23.37,748 Bryan Fields Suite 935,Riverton,WY,82501,55b73ba8b5b4177350cd8ab046f4d989,42.880326,-108.700366,0,Low Risk
+Alan,2657850734909997,2019-04-13 11:06:33,Hudson-Ratke,grocery_pos,77.03,04139 Johnson Prairie Suite 401,Detroit,MI,48206,4dc0ae5e0fd958a469b59a4e9d3f6c62,42.492133,-82.194191,0,Low Risk
+Alan,2657850734909997,2019-04-13 15:10:41,Fahey Inc,kids_pets,136.49,04139 Johnson Prairie Suite 401,Detroit,MI,48206,9cea9a57922273c4fc239fe69022342d,42.725865,-83.60037,0,Low Risk
+Alan,213178765398315,2019-04-13 23:41:53,Lemke-Gutmann,shopping_net,11.39,748 Bryan Fields Suite 935,Riverton,WY,82501,1b38bf8444d0468cf3b124066f2cae89,42.289782,-108.115964,0,Low Risk
+Alan,4957924165498,2019-04-14 02:19:32,Predovic Inc,shopping_net,74.26,0547 Russell Ford Suite 574,Kirk,CO,80824,b8efa4e64c629978add64eeaa8ff5158,39.788494,-102.372522,0,Low Risk
+Alan,4957924165498,2019-04-14 04:37:55,Hudson-Ratke,grocery_pos,98.34,0547 Russell Ford Suite 574,Kirk,CO,80824,df1654512a9155df171990a20a584a5f,40.466501,-102.921011,0,Low Risk
+Alan,2657850734909997,2019-04-14 06:59:30,Koepp-Parker,grocery_pos,95.82,04139 Johnson Prairie Suite 401,Detroit,MI,48206,78cf9e4930a5578d5e47d096be805940,41.846408,-82.11989200000001,0,Low Risk
+Alan,213178765398315,2019-04-14 08:00:29,Conroy-Cruickshank,gas_transport,70.63,748 Bryan Fields Suite 935,Riverton,WY,82501,43bb8f44ea4ce4d1abd5112788d5d2cf,42.47461,-107.701119,0,High Risk
+Alan,2657850734909997,2019-04-14 09:26:10,Strosin-Cruickshank,grocery_pos,82.14,04139 Johnson Prairie Suite 401,Detroit,MI,48206,e944458c76d8bc611ef17090d114a593,42.27584,-83.180225,0,Low Risk
+Alan,6523180720198790,2019-04-14 09:40:22,Frami Group,entertainment,8.97,560 Molina Path,Oakdale,NY,11769,b112b467f4155e88f6fb6cba0660539d,41.322225,-72.674122,0,Low Risk
+Alan,2657850734909997,2019-04-14 10:55:28,Harris Inc,gas_transport,84.2,04139 Johnson Prairie Suite 401,Detroit,MI,48206,1655f74ccab0413fd05dff20dccf077b,42.838727,-83.36567099999999,0,High Risk
+Alan,2657850734909997,2019-04-14 14:05:37,Botsford and Sons,home,97.04,04139 Johnson Prairie Suite 401,Detroit,MI,48206,3b99857162197fafe80d79ac7ebb4172,43.303446,-82.602003,0,Low Risk
+Alan,213178765398315,2019-04-14 16:30:21,Rempel Inc,shopping_net,26.99,748 Bryan Fields Suite 935,Riverton,WY,82501,2fc512e9e97ce430cb801750c3b184d4,43.676991,-108.560324,0,Low Risk
+Alan,213178765398315,2019-04-14 19:14:11,"Weimann, Kuhic and Beahan",shopping_pos,2.98,748 Bryan Fields Suite 935,Riverton,WY,82501,3098409d343e6e1ce8ffd7886c20deac,42.128059,-107.747204,0,Low Risk
+Alan,213178765398315,2019-04-14 20:01:00,"Kihn, Abernathy and Douglas",shopping_net,5.58,748 Bryan Fields Suite 935,Riverton,WY,82501,625547fa73034a08d257d9139f44c909,42.688079,-107.518456,0,Low Risk
+Alan,213178765398315,2019-04-14 20:45:16,Price Inc,shopping_net,9.97,748 Bryan Fields Suite 935,Riverton,WY,82501,58f424cd37cb5a137c3d3610c3688aee,43.584524,-109.185736,0,Low Risk
+Alan,2657850734909997,2019-04-14 21:24:25,Goyette-Gerhold,kids_pets,27.04,04139 Johnson Prairie Suite 401,Detroit,MI,48206,67599883ebf065e826ada7d6ff24ee25,41.571396,-83.815703,0,Low Risk
+Alan,213178765398315,2019-04-15 02:29:40,Kuvalis Ltd,gas_transport,51.44,748 Bryan Fields Suite 935,Riverton,WY,82501,73ab5b3a5c1afe6a50aab2a615d8de9c,42.444182,-108.320068,0,High Risk
+Alan,213178765398315,2019-04-15 03:12:55,"Robel, Cummerata and Prosacco",gas_transport,66.61,748 Bryan Fields Suite 935,Riverton,WY,82501,27fb20ca3389967a7adf48bc1cb5a117,43.748973,-108.200156,0,High Risk
+Alan,213178765398315,2019-04-15 04:51:36,Erdman-Kertzmann,gas_transport,60.45,748 Bryan Fields Suite 935,Riverton,WY,82501,dca709b5bf2a2af8575f34512dac07fa,43.839942,-107.845354,0,High Risk
+Alan,2657850734909997,2019-04-15 05:10:39,Durgan-Auer,misc_net,4.23,04139 Johnson Prairie Suite 401,Detroit,MI,48206,2832bdf3d327d04b7c8b1ce9cf1bcd3e,42.145589,-83.832863,0,Low Risk
+Alan,4957924165498,2019-04-15 05:53:59,"Casper, Hand and Zulauf",grocery_pos,138.42,0547 Russell Ford Suite 574,Kirk,CO,80824,664abe49de8df5e1a378cdcb22c4248d,40.328929,-101.664405,0,Low Risk
+Alan,213178765398315,2019-04-15 10:53:22,"Rowe, Batz and Goodwin",grocery_pos,54.99,748 Bryan Fields Suite 935,Riverton,WY,82501,a0cf442e1b8c4e8f7176516d8523217c,43.044005,-107.955411,0,Low Risk
+Alan,2657850734909997,2019-04-15 11:11:05,Jast-McDermott,shopping_pos,7.1,04139 Johnson Prairie Suite 401,Detroit,MI,48206,c484328afc9653efcb92437eec0a0103,42.006144,-83.03268800000001,0,Low Risk
+Alan,4957924165498,2019-04-15 11:13:38,"Quitzon, Green and Bashirian",shopping_pos,2.97,0547 Russell Ford Suite 574,Kirk,CO,80824,d1761d49b76516e6eb21029aac9befef,40.441678,-103.014329,0,Low Risk
+Alan,213178765398315,2019-04-15 11:45:32,"Stokes, Christiansen and Sipes",grocery_net,91.92,748 Bryan Fields Suite 935,Riverton,WY,82501,e12eddcc0f7f272e0e2d763ab04f9f18,43.897412,-108.545373,0,Low Risk
+Alan,4957924165498,2019-04-15 12:02:11,Brown-Greenholt,entertainment,107.58,0547 Russell Ford Suite 574,Kirk,CO,80824,cbb0eb9e3e2ee8bc82e17044830b6117,39.699046,-102.316266,0,Low Risk
+Alan,4957924165498,2019-04-15 12:29:08,"Yost, Schamberger and Windler",kids_pets,9.51,0547 Russell Ford Suite 574,Kirk,CO,80824,08b70ed5217eb9139c6d72b48bc2eb2b,39.234831,-101.662268,0,Low Risk
+Alan,213178765398315,2019-04-15 12:43:25,Hilpert-Conroy,kids_pets,51.75,748 Bryan Fields Suite 935,Riverton,WY,82501,8a3b1d23a468708448e972a105a28531,42.300737,-108.77423,0,Low Risk
+Alan,213178765398315,2019-04-15 14:40:32,"Hahn, Douglas and Schowalter",travel,4.32,748 Bryan Fields Suite 935,Riverton,WY,82501,5e99ae637973e380af266abb3b84028e,42.46622,-108.367842,0,Low Risk
+Alan,6523180720198790,2019-04-15 16:19:24,Brown Inc,kids_pets,29.74,560 Molina Path,Oakdale,NY,11769,d6fac1e359f23223a12a3e21d9499f55,40.124207,-72.180605,0,Low Risk
+Alan,4957924165498,2019-04-15 16:26:01,"Windler, Goodwin and Kovacek",home,43.42,0547 Russell Ford Suite 574,Kirk,CO,80824,243997a897e993f1fe91f1c2eb8ca7bd,40.581627000000005,-102.063361,0,Low Risk
+Alan,4957924165498,2019-04-15 18:51:07,"Hoppe, Harris and Bednar",entertainment,30.67,0547 Russell Ford Suite 574,Kirk,CO,80824,be9c29edcea103bd23050e4fe4b5a6e7,39.906288,-102.58792,0,Low Risk
+Alan,4957924165498,2019-04-15 19:28:28,Kozey-Kuhlman,personal_care,26.56,0547 Russell Ford Suite 574,Kirk,CO,80824,1f5ecc6f3847fe62e90f62fcc64fa7a7,39.203523,-102.051676,0,Low Risk
+Alan,2657850734909997,2019-04-15 21:47:04,Ebert-Daugherty,travel,6.25,04139 Johnson Prairie Suite 401,Detroit,MI,48206,db8033720ce9debd25f846044f308187,43.241416,-82.13855699999999,0,Low Risk
+Alan,213178765398315,2019-04-15 22:55:28,"Bins, Balistreri and Beatty",shopping_pos,55.8,748 Bryan Fields Suite 935,Riverton,WY,82501,6cbf9d54473a1c3f8e628c660dcf2621,43.323056,-108.762924,0,Low Risk
+Alan,213178765398315,2019-04-16 02:26:04,McDermott-Weimann,grocery_pos,45.3,748 Bryan Fields Suite 935,Riverton,WY,82501,c53613b4919275e6a66a9e3c3b7d6445,42.490021,-107.864834,0,Low Risk
+Alan,213178765398315,2019-04-16 06:54:43,"Swaniawski, Bahringer and Ledner",grocery_net,47.09,748 Bryan Fields Suite 935,Riverton,WY,82501,ce034e4371d10da7c2948e22d228fea4,42.809658,-108.834671,0,Low Risk
+Alan,2657850734909997,2019-04-16 13:45:34,Hammes-Beatty,kids_pets,81.41,04139 Johnson Prairie Suite 401,Detroit,MI,48206,e3696247446d86834ef329671cb93c53,42.7677,-84.073293,0,Low Risk
+Alan,213178765398315,2019-04-16 17:21:47,Windler LLC,kids_pets,80.92,748 Bryan Fields Suite 935,Riverton,WY,82501,4afde96e1b27185ee186f63c0b7086bb,44.025237,-108.583099,0,Low Risk
+Alan,213178765398315,2019-04-16 20:58:47,Pacocha-Bauch,shopping_pos,3.83,748 Bryan Fields Suite 935,Riverton,WY,82501,2e0629d3ea85c36525699199b614a15b,42.139276,-107.533017,0,Low Risk
+Alan,2657850734909997,2019-04-17 01:09:48,Macejkovic-Lesch,shopping_pos,7.67,04139 Johnson Prairie Suite 401,Detroit,MI,48206,eff7129c7f819d325a81e965c9e4ecfc,42.488311,-82.267723,0,Low Risk
+Alan,2657850734909997,2019-04-17 09:25:36,Bruen-Yost,misc_pos,67.53,04139 Johnson Prairie Suite 401,Detroit,MI,48206,d87e586d6a02b142595db37b25f5b088,42.191331,-83.54709100000001,0,High Risk
+Alan,213178765398315,2019-04-17 12:28:38,Stoltenberg-Beatty,shopping_pos,7.69,748 Bryan Fields Suite 935,Riverton,WY,82501,87c6647074bda3698fcfb8822c3dd426,42.091524,-108.460156,0,Low Risk
+Alan,6523180720198790,2019-04-17 15:32:35,"Durgan, Gislason and Spencer",home,8.88,560 Molina Path,Oakdale,NY,11769,d4152884f0efdd4682c1bcb11bf7b34b,40.612421000000005,-72.442215,0,Low Risk
+Alan,213178765398315,2019-04-17 18:25:15,"Larkin, Stracke and Greenfelder",entertainment,20.8,748 Bryan Fields Suite 935,Riverton,WY,82501,83e2dcb6d2940c2d2dd72baa9efa03c4,43.537671,-108.904303,0,Low Risk
+Alan,213178765398315,2019-04-17 20:34:33,"Kihn, Abernathy and Douglas",shopping_net,3.27,748 Bryan Fields Suite 935,Riverton,WY,82501,0a356e6da3187dc8f1a470e1a6e76e52,42.583578,-108.698395,0,Low Risk
+Alan,2657850734909997,2019-04-18 12:11:28,"Eichmann, Hayes and Treutel",travel,7.78,04139 Johnson Prairie Suite 401,Detroit,MI,48206,864be3e44eed381c0f9813320bb5770c,41.781282,-83.158904,0,Low Risk
+Alan,4957924165498,2019-04-18 14:24:33,"Schiller, Blanda and Johnson",home,70.7,0547 Russell Ford Suite 574,Kirk,CO,80824,266cef9880fb167c08a6a8b4a70f29f4,40.311376,-103.20807,0,Low Risk
+Alan,213178765398315,2019-04-18 15:36:01,"Turner, Ziemann and Lehner",food_dining,18.79,748 Bryan Fields Suite 935,Riverton,WY,82501,cef6ed3fbdb0c7aac9f4e2f48fddc765,42.36996,-107.904641,0,Low Risk
+Alan,2657850734909997,2019-04-18 17:12:06,"Medhurst, Cartwright and Ebert",personal_care,9.04,04139 Johnson Prairie Suite 401,Detroit,MI,48206,ae18ea789f328583a79a164fd6202f80,41.931935,-82.251951,0,Low Risk
+Alan,213178765398315,2019-04-18 18:13:20,Klein Group,entertainment,26.86,748 Bryan Fields Suite 935,Riverton,WY,82501,f7ea859c2df143a1453722ea17e77939,42.158669,-107.806841,0,Low Risk
+Alan,213178765398315,2019-04-18 18:38:28,Nienow PLC,entertainment,44.62,748 Bryan Fields Suite 935,Riverton,WY,82501,8ac2765676fd62cff21580a0ac3817f0,42.34646,-108.452427,0,Low Risk
+Alan,213178765398315,2019-04-18 22:09:58,Bins-Howell,personal_care,4.05,748 Bryan Fields Suite 935,Riverton,WY,82501,c95b8143a26537e3425608767b9f8853,43.454592,-107.366735,0,Low Risk
+Alan,4957924165498,2019-04-19 02:24:15,Bartoletti-Wunsch,gas_transport,91.45,0547 Russell Ford Suite 574,Kirk,CO,80824,880240afbd067874c8b7c3ed39db3696,39.323624,-102.232982,0,High Risk
+Alan,2657850734909997,2019-04-19 04:36:32,"Schaefer, Maggio and Daugherty",gas_transport,84.13,04139 Johnson Prairie Suite 401,Detroit,MI,48206,0d03157881b26a3bc85703035299d46e,42.165704,-83.77744,0,High Risk
+Alan,4957924165498,2019-04-19 05:11:08,"Schumm, Bauch and Ondricka",grocery_pos,142.44,0547 Russell Ford Suite 574,Kirk,CO,80824,048f215aa3bab5c3c2e7ca64f75cf510,39.373051,-102.138912,0,Low Risk
+Alan,2657850734909997,2019-04-19 09:45:14,Schulist Ltd,food_dining,93.53,04139 Johnson Prairie Suite 401,Detroit,MI,48206,721b8c3defcfcdaac0d53995afaa54c6,42.488249,-83.628573,0,Low Risk
+Alan,213178765398315,2019-04-19 14:19:42,"Champlin, Rolfson and Connelly",travel,5.37,748 Bryan Fields Suite 935,Riverton,WY,82501,a142ebf76cd46d54ae580f590552a132,43.834612,-107.277371,0,Low Risk
+Alan,213178765398315,2019-04-19 16:45:46,Berge-Hills,kids_pets,3.11,748 Bryan Fields Suite 935,Riverton,WY,82501,95586864c994f030c51e89e3ca4971c9,43.13203,-108.427328,0,Low Risk
+Alan,2657850734909997,2019-04-19 19:42:42,"Hagenes, Kohler and Hoppe",food_dining,77.85,04139 Johnson Prairie Suite 401,Detroit,MI,48206,b1653998f1596c00f0d43fe0f84bb486,42.531107,-82.575168,0,Low Risk
+Alan,213178765398315,2019-04-19 22:49:10,"Klocko, Runolfsdottir and Breitenberg",health_fitness,32.45,748 Bryan Fields Suite 935,Riverton,WY,82501,0a737622ee29af4b120617f271bc6e8b,42.457759,-107.709173,0,Low Risk
+Alan,4957924165498,2019-04-20 00:25:26,Ruecker Group,misc_net,8.53,0547 Russell Ford Suite 574,Kirk,CO,80824,ed38b2736f0ccdfb520f1f5fadd3e924,40.530892,-102.32699,0,Low Risk
+Alan,2657850734909997,2019-04-20 02:44:20,"Cremin, Hamill and Reichel",misc_pos,5.13,04139 Johnson Prairie Suite 401,Detroit,MI,48206,64da06d6825e93e68f066559697a8363,42.796041,-82.541762,0,High Risk
+Alan,213178765398315,2019-04-20 04:29:11,"Towne, Walker and Borer",grocery_net,50.01,748 Bryan Fields Suite 935,Riverton,WY,82501,6d6c818456e7c50f788b89a768993e93,42.472451,-108.555254,0,Low Risk
+Alan,2657850734909997,2019-04-20 04:36:53,Kihn Inc,shopping_pos,6.21,04139 Johnson Prairie Suite 401,Detroit,MI,48206,726fd6d9e8fa9a20a45d3d54dd60244a,41.687473,-82.996679,0,Low Risk
+Alan,2657850734909997,2019-04-20 05:25:04,Dickinson Ltd,misc_pos,587.57,04139 Johnson Prairie Suite 401,Detroit,MI,48206,6af09dd7aa950a21c548975e5574fd98,42.20609,-83.575908,0,High Risk
+Alan,213178765398315,2019-04-20 05:29:10,"Swift, Bradtke and Marquardt",grocery_net,52.17,748 Bryan Fields Suite 935,Riverton,WY,82501,60b37c70d2349fc4c11883f4cc668e72,43.733654,-107.647879,0,Low Risk
+Alan,213178765398315,2019-04-20 07:42:21,Welch Inc,misc_net,1.54,748 Bryan Fields Suite 935,Riverton,WY,82501,004078d507fed05378df77ed36064988,42.383587,-107.616376,0,Low Risk
+Alan,213178765398315,2019-04-20 08:37:02,Conroy-Cruickshank,gas_transport,87.94,748 Bryan Fields Suite 935,Riverton,WY,82501,0e7c938aecea574dcebcac8c78f3f45d,43.721041,-108.0765,0,High Risk
+Alan,213178765398315,2019-04-20 09:28:47,Dach-Borer,grocery_net,49.81,748 Bryan Fields Suite 935,Riverton,WY,82501,277a8381de3792bb560dc70cb883b261,42.993459,-108.848318,0,Low Risk
+Alan,2657850734909997,2019-04-20 18:30:41,"Ritchie, Oberbrunner and Cremin",travel,1.91,04139 Johnson Prairie Suite 401,Detroit,MI,48206,169ecadfa327b70bbb1e135c5c54b765,43.14222,-83.03678199999999,0,Low Risk
+Alan,4957924165498,2019-04-20 21:45:25,"Kunze, Larkin and Mayert",travel,7.39,0547 Russell Ford Suite 574,Kirk,CO,80824,ca75a12ae41927dbeb2d8a0039c4df99,39.79659,-102.960046,0,Low Risk
+Alan,213178765398315,2019-04-20 23:24:09,White and Sons,home,30.33,748 Bryan Fields Suite 935,Riverton,WY,82501,0ba22853ddb94e6740a53b56645d8033,42.331219,-107.51362,0,Low Risk
+Alan,2657850734909997,2019-04-21 03:59:23,Goldner-Lemke,entertainment,25.45,04139 Johnson Prairie Suite 401,Detroit,MI,48206,9451e35b01c3004123e234b1bd553388,42.89027,-83.355334,0,Low Risk
+Alan,213178765398315,2019-04-21 04:16:14,Emard Inc,gas_transport,54.87,748 Bryan Fields Suite 935,Riverton,WY,82501,a6bc9b0e988a5fb38fc499f5c9d5f90f,43.90551,-108.752406,0,High Risk
+Alan,213178765398315,2019-04-21 05:15:50,Schamberger-O'Keefe,grocery_pos,58.97,748 Bryan Fields Suite 935,Riverton,WY,82501,8a8b36e033e9ca6fdcba43f37efd5cd5,43.489826,-108.76498,0,Low Risk
+Alan,213178765398315,2019-04-21 08:05:09,Schmitt Ltd,misc_net,2.16,748 Bryan Fields Suite 935,Riverton,WY,82501,1fe4b2e65c454f8698897160dcc0b4dc,42.673086,-107.457299,0,Low Risk
+Alan,6523180720198790,2019-04-21 18:23:48,Lubowitz-Walter,kids_pets,60.38,560 Molina Path,Oakdale,NY,11769,f282214f02061a80f3c3d9d3b2cb268a,41.290534,-73.15475699999999,0,Low Risk
+Alan,4957924165498,2019-04-21 18:36:01,"Hills, Hegmann and Schaefer",health_fitness,80.5,0547 Russell Ford Suite 574,Kirk,CO,80824,3e6d0d593a6482c73c998e0643e6e821,39.182982,-102.659242,0,Low Risk
+Alan,213178765398315,2019-04-21 20:02:04,"Welch, Rath and Koepp",entertainment,1.56,748 Bryan Fields Suite 935,Riverton,WY,82501,07cbb53c118460b4bd6d3f865e99c094,43.275758,-108.112368,0,Low Risk
+Alan,213178765398315,2019-04-21 20:10:59,Medhurst Inc,home,77.94,748 Bryan Fields Suite 935,Riverton,WY,82501,36b46e52454ace214a920cd07f67bce2,43.036426,-108.88943,0,Low Risk
+Alan,2657850734909997,2019-04-22 01:29:52,"Baumbach, Feeney and Morar",shopping_net,29.47,04139 Johnson Prairie Suite 401,Detroit,MI,48206,a385f5619038396ea718ffd741dfda27,41.932559000000005,-83.884407,0,Low Risk
+Alan,2657850734909997,2019-04-22 01:32:48,Zemlak Group,misc_net,16.77,04139 Johnson Prairie Suite 401,Detroit,MI,48206,56c3d9ac416ec1667972c9b12c11d33f,43.176957,-82.701438,0,Low Risk
+Alan,2657850734909997,2019-04-22 02:55:11,Boyer-Reichert,shopping_net,75.25,04139 Johnson Prairie Suite 401,Detroit,MI,48206,e0c43b361aaebbf8ae33e1d7d16b855a,42.166825,-84.011125,0,Low Risk
+Alan,2657850734909997,2019-04-22 06:10:14,Stamm-Rodriguez,misc_pos,84.35,04139 Johnson Prairie Suite 401,Detroit,MI,48206,8c57b7bf3abdcd2d80bdf281019b056c,42.933072,-82.843129,0,High Risk
+Alan,4957924165498,2019-04-22 07:23:36,Prohaska-Murray,gas_transport,71.22,0547 Russell Ford Suite 574,Kirk,CO,80824,b58aafff6e1bb754285e54d953fe2236,39.420905,-103.083901,0,High Risk
+Alan,213178765398315,2019-04-22 07:40:34,Block-Parisian,misc_net,9.39,748 Bryan Fields Suite 935,Riverton,WY,82501,e68ae36be3f262511aaf09adf84be992,42.946651,-108.226634,0,Low Risk
+Alan,213178765398315,2019-04-22 13:48:56,Boyer PLC,misc_pos,1.47,748 Bryan Fields Suite 935,Riverton,WY,82501,d0e31bb0188f4aa88d2bdffeab59dc08,42.604409,-108.836545,0,High Risk
+Alan,213178765398315,2019-04-22 18:45:13,"Schroeder, Hauck and Treutel",entertainment,9.11,748 Bryan Fields Suite 935,Riverton,WY,82501,b00115e6a01106db5287e8474498acab,42.561645,-108.157113,0,Low Risk
+Alan,6523180720198790,2019-04-22 19:51:20,Gerhold LLC,home,15.31,560 Molina Path,Oakdale,NY,11769,42cb66cff374091ced89e2ff53da3e82,40.191433,-73.006173,0,Low Risk
+Alan,213178765398315,2019-04-22 23:08:43,"Durgan, Gislason and Spencer",home,9.99,748 Bryan Fields Suite 935,Riverton,WY,82501,3304292e16e20a0bba38113f9c7a6b6d,43.235708,-107.920993,0,Low Risk
+Alan,4957924165498,2019-04-23 20:30:45,Hammes-Beatty,kids_pets,7.83,0547 Russell Ford Suite 574,Kirk,CO,80824,1a09d2fcbfbfcd1b3d7bd837c029a92e,39.090435,-102.402987,0,Low Risk
+Alan,213178765398315,2019-04-23 21:38:09,Lynch Ltd,shopping_pos,7.25,748 Bryan Fields Suite 935,Riverton,WY,82501,332261c99bc6b05ba375b4f31c4fe735,42.79631,-109.028464,0,Low Risk
+Alan,4957924165498,2019-04-23 21:50:07,"Bradtke, Torp and Bahringer",personal_care,27.83,0547 Russell Ford Suite 574,Kirk,CO,80824,460f12018cae735d61a6a0d53aabbd71,40.570725,-102.90609,0,Low Risk
+Alan,4957924165498,2019-04-23 23:29:23,"Roberts, Ryan and Smith",personal_care,66.52,0547 Russell Ford Suite 574,Kirk,CO,80824,3299914fa2754fa456c519652eb9676c,39.339191,-102.674205,0,Low Risk
+Alan,4957924165498,2019-04-23 23:50:35,Thompson-Gleason,health_fitness,17.55,0547 Russell Ford Suite 574,Kirk,CO,80824,50a473c9439ba8f0971019023c1113d0,38.689612,-102.225014,0,Low Risk
+Alan,4957924165498,2019-04-24 04:04:36,Harris Inc,gas_transport,65.68,0547 Russell Ford Suite 574,Kirk,CO,80824,5ea9468d9c658899e2d11fd9423fe650,39.238753,-101.523649,0,High Risk
+Alan,4957924165498,2019-04-25 15:51:36,Block-Hauck,travel,8.4,0547 Russell Ford Suite 574,Kirk,CO,80824,28636bdbee61410fd3b10b9fa23ac62a,38.802302000000005,-103.320352,0,Low Risk
+Alan,2657850734909997,2019-04-26 00:38:19,Lockman Ltd,grocery_pos,80.24,04139 Johnson Prairie Suite 401,Detroit,MI,48206,424582d827853aa6ae8ba331fe0d1ab1,42.065053000000006,-82.341657,0,Low Risk
+Alan,2657850734909997,2019-04-26 11:16:54,Kerluke Inc,misc_net,9.52,04139 Johnson Prairie Suite 401,Detroit,MI,48206,2bab2bd2ac679893f01b92ae1c88db1d,41.597748,-82.858002,0,Low Risk
+Alan,213178765398315,2019-04-26 16:06:39,"Monahan, Bogisich and Ledner",misc_pos,3.37,748 Bryan Fields Suite 935,Riverton,WY,82501,332f09c541ab48d7f94784916d7457b7,42.750242,-108.945593,0,High Risk
+Alan,213178765398315,2019-04-26 16:07:38,Little-Gleichner,travel,6.12,748 Bryan Fields Suite 935,Riverton,WY,82501,944851017413d5ec36523ad190c51b84,43.332397,-108.751595,0,Low Risk
+Alan,213178765398315,2019-04-26 18:07:39,Rempel Inc,shopping_net,5.42,748 Bryan Fields Suite 935,Riverton,WY,82501,af0a164ab33e8f96429faf3461c62fd3,43.549631,-108.5759,0,Low Risk
+Alan,4957924165498,2019-04-27 02:10:30,Friesen-Stamm,gas_transport,49.42,0547 Russell Ford Suite 574,Kirk,CO,80824,105ca76c16c199e728ab0e9e427d6f31,39.479542,-102.098513,0,High Risk
+Alan,213178765398315,2019-04-27 04:44:09,"Johnson, Runolfsdottir and Mayer",misc_net,8.97,748 Bryan Fields Suite 935,Riverton,WY,82501,a1da9eace0f88553abf7b2dcd319a8c4,42.73216,-108.990281,0,Low Risk
+Alan,6523180720198790,2019-04-27 05:29:31,"Langworth, Boehm and Gulgowski",shopping_net,2.38,560 Molina Path,Oakdale,NY,11769,e9e77a6c9ca595b82bd37f0a35648c62,40.62183,-73.769688,0,Low Risk
+Alan,4957924165498,2019-04-27 08:30:37,Kling Inc,gas_transport,54.62,0547 Russell Ford Suite 574,Kirk,CO,80824,5a55e0329e0aa7396c4e67a5ec9b262b,39.207953,-102.472984,0,High Risk
+Alan,213178765398315,2019-04-27 14:50:23,McCullough LLC,misc_pos,3.27,748 Bryan Fields Suite 935,Riverton,WY,82501,7d25ed7b3409381137740ce5d4900fd9,43.689126,-107.773761,0,High Risk
+Alan,213178765398315,2019-04-27 16:04:58,Jast and Sons,food_dining,5.78,748 Bryan Fields Suite 935,Riverton,WY,82501,5455bb7879f8a20933f2a678279f8ad4,43.341602,-108.49291399999998,0,Low Risk
+Alan,213178765398315,2019-04-27 17:34:24,Weber and Sons,food_dining,56.84,748 Bryan Fields Suite 935,Riverton,WY,82501,7d4426a3182b893b89b4515f874e5bcf,43.408303,-108.324771,0,Low Risk
+Alan,213178765398315,2019-04-27 18:54:53,"Langosh, Wintheiser and Hyatt",food_dining,6.54,748 Bryan Fields Suite 935,Riverton,WY,82501,853f606a42022580ec8d8a2a3e79ac8e,42.629256,-107.840337,0,Low Risk
+Alan,2657850734909997,2019-04-27 19:16:12,Beer-Jast,kids_pets,141.0,04139 Johnson Prairie Suite 401,Detroit,MI,48206,3bc6f13592629d8e2fce1682325fd337,42.799927,-83.38976,0,Low Risk
+Alan,2657850734909997,2019-04-27 20:40:42,Gaylord-Powlowski,home,40.17,04139 Johnson Prairie Suite 401,Detroit,MI,48206,2083954146f7e60dceccdb99946924bb,42.05901,-83.623023,0,Low Risk
+Alan,213178765398315,2019-04-27 20:57:30,Balistreri-Nader,misc_pos,3.35,748 Bryan Fields Suite 935,Riverton,WY,82501,2ff439e1f371e31e51c006b19e60c3ed,42.220654,-108.075859,0,High Risk
+Alan,6523180720198790,2019-04-27 21:35:01,Leffler-Goldner,personal_care,53.02,560 Molina Path,Oakdale,NY,11769,c8bafbea2bd3d6b07745742b17d5f8b2,41.141811,-72.499269,0,Low Risk
+Alan,213178765398315,2019-04-27 23:22:50,"Turner, Ziemann and Lehner",food_dining,66.01,748 Bryan Fields Suite 935,Riverton,WY,82501,329c0bae72cc38f821935705b737a231,42.655459,-109.067771,0,Low Risk
+Alan,213178765398315,2019-04-28 01:13:50,Cole PLC,grocery_pos,73.85,748 Bryan Fields Suite 935,Riverton,WY,82501,82a1bdec4279027078da124497dd0b67,43.260661,-108.44938700000002,0,Low Risk
+Alan,2657850734909997,2019-04-28 02:48:52,"Kihn, Abernathy and Douglas",shopping_net,623.3,04139 Johnson Prairie Suite 401,Detroit,MI,48206,064f127c7b29da965a9daa3ca095aab5,42.540098,-82.315313,0,Low Risk
+Alan,6523180720198790,2019-04-28 04:26:27,Kilback LLC,grocery_pos,77.47,560 Molina Path,Oakdale,NY,11769,23511053d504d407f6d26868620c2cac,40.690142,-72.809744,0,Low Risk
+Alan,4957924165498,2019-04-28 04:42:25,"Hayes, Marquardt and Dibbert",misc_net,1.91,0547 Russell Ford Suite 574,Kirk,CO,80824,aa8eae3250917a9ca91e8be3992fad6a,39.868007,-102.308956,0,Low Risk
+Alan,213178765398315,2019-04-28 09:46:23,Vandervort-Funk,grocery_pos,80.1,748 Bryan Fields Suite 935,Riverton,WY,82501,03954261f7df1bd911051f672255f753,42.117467,-109.111071,0,Low Risk
+Alan,2657850734909997,2019-04-28 10:02:31,Abshire PLC,entertainment,157.78,04139 Johnson Prairie Suite 401,Detroit,MI,48206,3d088a36aafb012182307e1743468860,41.728561,-82.984199,0,Low Risk
+Alan,2657850734909997,2019-04-28 12:55:08,Baumbach Ltd,personal_care,84.46,04139 Johnson Prairie Suite 401,Detroit,MI,48206,1781f060322b5806ca1ff39aa54b91d4,42.484051,-84.07737,0,Low Risk
+Alan,213178765398315,2019-04-28 16:14:28,Cartwright PLC,kids_pets,25.33,748 Bryan Fields Suite 935,Riverton,WY,82501,229b4301ca86baa24c72e2db51df937a,42.211316,-108.60416,0,Low Risk
+Alan,2657850734909997,2019-04-28 17:02:55,O'Keefe-Wisoky,food_dining,60.17,04139 Johnson Prairie Suite 401,Detroit,MI,48206,4d69d9551c3d23b738a76087f29b7542,42.051542,-83.590588,0,Low Risk
+Alan,2657850734909997,2019-04-28 17:31:46,"Torp, Muller and Borer",health_fitness,24.91,04139 Johnson Prairie Suite 401,Detroit,MI,48206,086ac09b512b32725f539f228712c2b8,42.639709,-82.11115,0,Low Risk
+Alan,213178765398315,2019-04-28 19:23:26,Volkman-Predovic,shopping_net,7.07,748 Bryan Fields Suite 935,Riverton,WY,82501,d15418385c1815ec3beb6c04b1bff525,42.595975,-108.69337,0,Low Risk
+Alan,213178765398315,2019-04-29 01:20:14,"Stehr, Jewess and Schimmel",misc_net,2.54,748 Bryan Fields Suite 935,Riverton,WY,82501,19ab08e2a8a54537bb22a71bbc0c3ac0,42.745835,-107.797581,0,Low Risk
+Alan,4957924165498,2019-04-29 02:13:08,Stamm-Rodriguez,misc_pos,141.05,0547 Russell Ford Suite 574,Kirk,CO,80824,8b27cb9cc50f192b517f355914bd097d,39.845649,-103.422465,0,High Risk
+Alan,2657850734909997,2019-04-29 04:49:00,McDermott-Rice,misc_pos,3.35,04139 Johnson Prairie Suite 401,Detroit,MI,48206,1d17254a5c808af227b74e9d39fbb2be,42.417184000000006,-82.218102,0,High Risk
+Alan,2657850734909997,2019-04-29 05:52:17,Kutch Group,grocery_net,111.77,04139 Johnson Prairie Suite 401,Detroit,MI,48206,38fd1089aed78ea3ac35807485b2dcfc,43.238027,-83.796297,0,Low Risk
+Alan,2657850734909997,2019-04-29 07:34:48,"Zieme, Bode and Dooley",gas_transport,61.19,04139 Johnson Prairie Suite 401,Detroit,MI,48206,957b2dcbf3f49b18806031eb175b2c97,42.517069,-82.733001,0,High Risk
+Alan,6523180720198790,2019-04-29 08:47:26,Torp-Lemke,misc_pos,66.27,560 Molina Path,Oakdale,NY,11769,7e820226327b5b5ab29532e5f8ceb134,40.604305,-72.64552900000001,0,High Risk
+Alan,4957924165498,2019-04-29 10:00:44,"Haley, Jewess and Bechtelar",shopping_pos,5.7,0547 Russell Ford Suite 574,Kirk,CO,80824,3937e9cdf4dbbe31c01e483925395cd5,38.725354,-102.935907,0,Low Risk
+Alan,213178765398315,2019-04-29 12:59:34,Dickinson-Rempel,misc_pos,1.31,748 Bryan Fields Suite 935,Riverton,WY,82501,17a35b69a8ea02af5f5a696b19cf729d,42.995699,-107.558019,0,High Risk
+Alan,213178765398315,2019-04-29 13:58:06,"Cole, Hills and Jewess",home,72.86,748 Bryan Fields Suite 935,Riverton,WY,82501,3bc9fd0c88e2e70928c08cf637556c8d,42.50549,-108.078285,0,Low Risk
+Alan,213178765398315,2019-04-29 16:11:20,Schaefer Ltd,kids_pets,88.05,748 Bryan Fields Suite 935,Riverton,WY,82501,131e4fef35d924054a8dfecc07d09058,43.858369,-108.29381399999998,0,Low Risk
+Alan,213178765398315,2019-04-29 17:08:35,Nienow PLC,entertainment,4.24,748 Bryan Fields Suite 935,Riverton,WY,82501,c917628a6b5b4ef6a97b5f6dac1d7dc3,43.929665,-108.792898,0,Low Risk
+Alan,4957924165498,2019-04-29 23:17:47,"Larkin, Stracke and Greenfelder",entertainment,178.02,0547 Russell Ford Suite 574,Kirk,CO,80824,8074b6ba9919736333907268a563c89a,40.198225,-101.557386,0,Low Risk
+Alan,4957924165498,2019-04-30 02:16:03,"Douglas, Schneider and Turner",shopping_pos,6.14,0547 Russell Ford Suite 574,Kirk,CO,80824,93a0d15b5cd79add622ebbdb82e0795b,40.306302,-103.354078,0,Low Risk
+Alan,213178765398315,2019-04-30 07:08:09,Kunde-Sanford,misc_net,247.24,748 Bryan Fields Suite 935,Riverton,WY,82501,a2a68ce5cd88137880b1cb5d640cb128,43.531679,-108.717142,0,Low Risk
+Alan,213178765398315,2019-05-01 11:30:01,Kemmer-Reinger,grocery_net,26.11,748 Bryan Fields Suite 935,Riverton,WY,82501,8879c90af150e1a98ebfcbc558bca7a3,42.50716,-108.024752,0,Low Risk
+Alan,4957924165498,2019-05-01 11:47:32,Cormier LLC,shopping_net,521.69,0547 Russell Ford Suite 574,Kirk,CO,80824,1ddec9114bce983e917d5dc68181d151,40.50507,-101.71814,0,Low Risk
+Alan,4957924165498,2019-05-01 13:36:47,"Turcotte, Batz and Buckridge",health_fitness,64.73,0547 Russell Ford Suite 574,Kirk,CO,80824,30568759b0beff453af6a0f6089c16d6,38.625023,-102.648311,0,Low Risk
+Alan,213178765398315,2019-05-02 03:01:36,Bogisich-Homenick,misc_net,7.26,748 Bryan Fields Suite 935,Riverton,WY,82501,2e8e8b49d499c7c75cf426b188047958,43.243786,-108.829538,0,Low Risk
+Alan,6523180720198790,2019-05-02 03:21:00,Bahringer-Larson,grocery_net,131.87,560 Molina Path,Oakdale,NY,11769,70f8405515c19eaa5b79142eef39c048,40.848408,-73.024455,0,Low Risk
+Alan,4957924165498,2019-05-02 04:19:03,Hackett-Lueilwitz,grocery_pos,149.42,0547 Russell Ford Suite 574,Kirk,CO,80824,85520aaabc3dad91123debd3ef002d33,38.854964,-101.76675,0,Low Risk
+Alan,4957924165498,2019-05-02 06:26:25,"Rowe, Batz and Goodwin",grocery_pos,100.16,0547 Russell Ford Suite 574,Kirk,CO,80824,6b3db0260d112663e286db44678ed3f2,40.508326,-102.733243,0,Low Risk
+Alan,4957924165498,2019-05-02 08:24:39,"Baumbach, Feeney and Morar",shopping_net,7.86,0547 Russell Ford Suite 574,Kirk,CO,80824,c9e19e46a134ec25f32606863da93a34,39.291952,-102.732554,0,Low Risk
+Alan,6523180720198790,2019-05-02 10:06:01,"Effertz, Welch and Schowalter",entertainment,114.54,560 Molina Path,Oakdale,NY,11769,5841eb2c6334cf9b1e2143af160bd04b,41.541695,-74.117667,0,Low Risk
+Alan,213178765398315,2019-05-02 12:38:59,Predovic Inc,shopping_net,6.53,748 Bryan Fields Suite 935,Riverton,WY,82501,1c36d8366f091758df818375d880e1ce,42.800343,-108.356203,0,Low Risk
+Alan,213178765398315,2019-05-02 19:33:10,"Baumbach, Feeney and Morar",shopping_net,9.35,748 Bryan Fields Suite 935,Riverton,WY,82501,f8c87b73145e73eab59b3fe7eaa49bd9,42.306664000000005,-107.436152,0,Low Risk
+Alan,4957924165498,2019-05-02 21:50:18,Effertz LLC,entertainment,114.01,0547 Russell Ford Suite 574,Kirk,CO,80824,f919af97d61f21b6c4874f068f9d572a,39.415046,-103.473958,0,Low Risk
+Alan,213178765398315,2019-05-02 22:09:50,Stiedemann Ltd,food_dining,87.76,748 Bryan Fields Suite 935,Riverton,WY,82501,f059814632502d5005cf66d5459dc0a4,42.063869,-109.155567,0,Low Risk
+Alan,4957924165498,2019-05-02 22:37:14,Fadel-Hilpert,health_fitness,17.04,0547 Russell Ford Suite 574,Kirk,CO,80824,a0154edb20cc0f8b39defda060d1f8d7,39.921896,-102.67029,0,Low Risk
+Alan,2657850734909997,2019-05-03 03:01:41,Dibbert and Sons,entertainment,222.16,04139 Johnson Prairie Suite 401,Detroit,MI,48206,d802b0975969839fc6a3dcc79732237e,42.598081,-82.509547,0,Low Risk
+Alan,2657850734909997,2019-05-03 07:35:26,"Kutch, Steuber and Gerhold",food_dining,65.57,04139 Johnson Prairie Suite 401,Detroit,MI,48206,468aaf1bab7f90421120cb5b67fdf819,42.229752000000005,-84.08691,0,Low Risk
+Alan,213178765398315,2019-05-03 08:10:07,Huels-Nolan,gas_transport,103.26,748 Bryan Fields Suite 935,Riverton,WY,82501,ed56470381a5a27ff30235c6c75b5dc3,43.028439,-108.472807,0,High Risk
+Alan,6523180720198790,2019-05-03 09:03:56,Pouros-Conroy,shopping_pos,3.82,560 Molina Path,Oakdale,NY,11769,5bee3e0ebd79687e1bda9b056ff9e3a4,41.388024,-73.160803,0,Low Risk
+Alan,4957924165498,2019-05-03 12:36:41,Prosacco LLC,personal_care,77.12,0547 Russell Ford Suite 574,Kirk,CO,80824,b6fa87a248b028149f698ca56744f102,39.645435,-102.74441,0,Low Risk
+Alan,213178765398315,2019-05-03 18:39:29,Lynch Ltd,shopping_pos,8.09,748 Bryan Fields Suite 935,Riverton,WY,82501,f7de1b25083867b0fa10ddfe572031fc,42.328317,-108.900197,0,Low Risk
+Alan,4957924165498,2019-05-03 21:31:31,Gibson-Deckow,entertainment,31.44,0547 Russell Ford Suite 574,Kirk,CO,80824,c132c43672563f05833cd2e6596231ae,39.893915,-102.857033,0,Low Risk
+Alan,6523180720198790,2019-05-03 22:32:39,Stark-Koss,home,1.64,560 Molina Path,Oakdale,NY,11769,cb5dbca7a844fd40474823cb9547395e,39.929515,-73.444868,0,Low Risk
+Alan,213178765398315,2019-05-03 23:52:09,Lynch-Mohr,travel,2.77,748 Bryan Fields Suite 935,Riverton,WY,82501,c6715871db8740694b126daf760ebb90,43.515592,-107.239765,0,Low Risk
+Alan,2657850734909997,2019-05-04 06:05:49,Bauch-Blanda,entertainment,14.25,04139 Johnson Prairie Suite 401,Detroit,MI,48206,1b6626a51e33bd6ef42d9c406019b9e1,43.237729,-82.45246999999999,0,Low Risk
+Alan,6523180720198790,2019-05-04 08:02:07,"Jones, Sawayn and Romaguera",misc_net,11.03,560 Molina Path,Oakdale,NY,11769,49a7989824caa1104c5c3d6d9ce0278a,39.838762,-72.22470600000001,0,Low Risk
+Alan,6523180720198790,2019-05-04 09:35:44,"Weimann, Kuhic and Beahan",shopping_pos,3.17,560 Molina Path,Oakdale,NY,11769,00c5d8f193215d0a33f2f30b027069a6,40.672487,-73.783741,0,Low Risk
+Alan,4957924165498,2019-05-04 12:08:48,Botsford and Sons,home,16.74,0547 Russell Ford Suite 574,Kirk,CO,80824,793cb0351e620846c489b380a3ff3bc8,38.904212,-103.103179,0,Low Risk
+Alan,4957924165498,2019-05-04 14:35:26,"Hoppe, Harris and Bednar",entertainment,29.67,0547 Russell Ford Suite 574,Kirk,CO,80824,11b6e60e27fe8c8707fe836fc143b2e0,39.266256,-103.295492,0,Low Risk
+Alan,6523180720198790,2019-05-04 16:01:29,Kutch-Wilderman,home,97.65,560 Molina Path,Oakdale,NY,11769,e310c418ec85a0741be271582516571b,40.399067,-72.307041,0,Low Risk
+Alan,4957924165498,2019-05-04 19:44:06,Fadel Inc,health_fitness,5.59,0547 Russell Ford Suite 574,Kirk,CO,80824,7b7d501874aff614447dd556f8a91bd5,40.519261,-101.94894,0,Low Risk
+Alan,4957924165498,2019-05-05 00:12:19,Fisher Inc,shopping_net,34.95,0547 Russell Ford Suite 574,Kirk,CO,80824,d317874b45dc62814290c31da3713b98,40.343159,-102.335067,0,Low Risk
+Alan,2657850734909997,2019-05-05 00:14:24,"Goldner, Kovacek and Abbott",grocery_pos,106.56,04139 Johnson Prairie Suite 401,Detroit,MI,48206,761fc416bbe3d4d96fa3406b56197a8f,42.646989000000005,-83.312411,0,Low Risk
+Alan,2657850734909997,2019-05-05 02:30:17,Vandervort-Funk,grocery_pos,92.77,04139 Johnson Prairie Suite 401,Detroit,MI,48206,bc7cf0a71a859e8f80da06510cf66d12,42.765678,-84.073355,0,Low Risk
+Alan,2657850734909997,2019-05-05 02:42:41,Botsford Ltd,shopping_pos,3.47,04139 Johnson Prairie Suite 401,Detroit,MI,48206,1eff2359e77b3c9a5b00f5cc608ceede,42.572451,-83.574466,0,Low Risk
+Alan,2657850734909997,2019-05-05 05:17:51,Thiel-Thiel,entertainment,9.01,04139 Johnson Prairie Suite 401,Detroit,MI,48206,6ea361ae7e546c11a18063e0ad8804ff,41.820144,-83.12508100000001,0,Low Risk
+Alan,4957924165498,2019-05-05 05:37:09,Ledner-Pfannerstill,gas_transport,61.92,0547 Russell Ford Suite 574,Kirk,CO,80824,3dd52d2a89443262d86aa242868a5f08,39.498656,-102.069339,0,High Risk
+Alan,4957924165498,2019-05-05 06:27:47,Durgan-Auer,misc_net,38.93,0547 Russell Ford Suite 574,Kirk,CO,80824,fa7b0197d4dd3da7662c281c0030d2b5,39.817457,-101.712013,0,Low Risk
+Alan,213178765398315,2019-05-05 07:16:53,Wuckert-Walter,grocery_net,21.99,748 Bryan Fields Suite 935,Riverton,WY,82501,54ba60c69f7d13ea0303af16d7d19c80,43.017291,-108.079317,0,Low Risk
+Alan,2657850734909997,2019-05-05 07:22:42,Brown-Greenholt,entertainment,33.23,04139 Johnson Prairie Suite 401,Detroit,MI,48206,bc4401a0139c8f5674eb4fae28caf5be,42.273898,-82.768067,0,Low Risk
+Alan,2657850734909997,2019-05-05 08:22:55,Jakubowski Group,food_dining,68.19,04139 Johnson Prairie Suite 401,Detroit,MI,48206,7651d685985d14383cea5faafa755c83,42.569394,-83.926622,0,Low Risk
+Alan,213178765398315,2019-05-05 10:35:09,"Jones, Sawayn and Romaguera",misc_net,9.16,748 Bryan Fields Suite 935,Riverton,WY,82501,0f9d6ff3278507bbff7da3b31cff731d,43.680795,-107.818888,0,Low Risk
+Alan,213178765398315,2019-05-05 13:05:40,Kris-Padberg,shopping_pos,5.08,748 Bryan Fields Suite 935,Riverton,WY,82501,8748004bd35b827bfe942943dac03aab,43.22903,-109.041152,0,Low Risk
+Alan,213178765398315,2019-05-05 17:14:57,Beier and Sons,home,123.57,748 Bryan Fields Suite 935,Riverton,WY,82501,7f1afafcf8a49857a7e82cfd5cb81383,42.360646,-108.224993,0,Low Risk
+Alan,4957924165498,2019-05-05 21:23:46,Schroeder Group,health_fitness,42.98,0547 Russell Ford Suite 574,Kirk,CO,80824,637664850f95956120535ee72601a3e6,40.226764,-101.561615,0,Low Risk
+Alan,213178765398315,2019-05-05 22:31:28,"Streich, Dietrich and Barton",shopping_net,2.03,748 Bryan Fields Suite 935,Riverton,WY,82501,9f4d3a6d8052ee310cb0fff06c7bbce5,43.058727000000005,-108.423303,0,Low Risk
+Alan,213178765398315,2019-05-06 03:02:46,"Schumm, Bauch and Ondricka",grocery_pos,60.15,748 Bryan Fields Suite 935,Riverton,WY,82501,265084b3570f09348e5620ff95227748,43.151219,-108.468031,0,Low Risk
+Alan,2657850734909997,2019-05-06 04:07:59,"Yost, Block and Koepp",misc_pos,2.77,04139 Johnson Prairie Suite 401,Detroit,MI,48206,62ef55e4cdf6532e1a557a4d9051f9d1,42.839854,-83.232512,0,High Risk
+Alan,2657850734909997,2019-05-06 08:04:43,"Schuppe, Nolan and Hoeger",shopping_pos,109.1,04139 Johnson Prairie Suite 401,Detroit,MI,48206,755c8e06325baf6e6e9dbb9b7622e6cb,42.825544,-83.482842,0,Low Risk
+Alan,4957924165498,2019-05-06 10:42:23,Mohr-Bayer,shopping_net,5.05,0547 Russell Ford Suite 574,Kirk,CO,80824,8fbf6cb50cb6c0fa895dcf6d80a8d3fa,38.668674,-102.189352,0,Low Risk
+Alan,213178765398315,2019-05-06 10:56:38,Kemmer-Reinger,grocery_net,49.78,748 Bryan Fields Suite 935,Riverton,WY,82501,b8896e68db73003a76662c0cccae6325,43.057575,-108.954196,0,Low Risk
+Alan,4957924165498,2019-05-06 10:59:15,Jast-McDermott,shopping_pos,8.17,0547 Russell Ford Suite 574,Kirk,CO,80824,0a6556176ea0dc39ecd2f2eb24163df9,38.928792,-101.973263,0,Low Risk
+Alan,213178765398315,2019-05-06 16:29:10,Gulgowski LLC,home,69.61,748 Bryan Fields Suite 935,Riverton,WY,82501,8e16200ae6a7cd11f2f7bcb2adfb20cc,42.742505,-108.430621,0,Low Risk
+Alan,213178765398315,2019-05-06 19:46:52,Gleason and Sons,kids_pets,65.22,748 Bryan Fields Suite 935,Riverton,WY,82501,5c511d7cabeb2b0156e2276ae9f2e264,42.464703,-107.661409,0,Low Risk
+Alan,213178765398315,2019-05-06 20:32:31,"Roberts, Daniel and Macejkovic",kids_pets,39.5,748 Bryan Fields Suite 935,Riverton,WY,82501,d6687635fb5de39e39c3eb1a9bbf99a9,43.073575,-107.534993,0,Low Risk
+Alan,2657850734909997,2019-05-07 10:29:42,Grimes LLC,entertainment,3.1,04139 Johnson Prairie Suite 401,Detroit,MI,48206,1a3a87905d1cb9a2475f992e19d064e2,43.354366,-83.882475,0,Low Risk
+Alan,213178765398315,2019-05-07 19:20:57,Bechtelar-Rippin,food_dining,205.73,748 Bryan Fields Suite 935,Riverton,WY,82501,f088fb61a7a9e2d0d12223407d9e1fe8,42.64727,-107.597831,0,Low Risk
+Alan,213178765398315,2019-05-08 02:10:02,"Kovacek, Dibbert and Ondricka",grocery_pos,79.27,748 Bryan Fields Suite 935,Riverton,WY,82501,70784abc4105166341e9e4513dbbae34,42.170426,-109.071768,0,Low Risk
+Alan,213178765398315,2019-05-08 04:12:26,"Zieme, Bode and Dooley",gas_transport,77.6,748 Bryan Fields Suite 935,Riverton,WY,82501,a0a030ea75ea47d166c5614d4c309347,43.944902,-107.395072,0,High Risk
+Alan,213178765398315,2019-05-08 06:01:44,Goodwin-Nitzsche,grocery_pos,86.03,748 Bryan Fields Suite 935,Riverton,WY,82501,83041ef1e944e57631f23978482241b4,42.805973,-107.22003,0,Low Risk
+Alan,213178765398315,2019-05-08 13:12:02,"Bins, Balistreri and Beatty",shopping_pos,42.1,748 Bryan Fields Suite 935,Riverton,WY,82501,769415fdebb25543a1a58c54bc959b00,42.533847,-108.760934,0,Low Risk
+Alan,6523180720198790,2019-05-08 14:36:21,Johnston-Casper,travel,6.14,560 Molina Path,Oakdale,NY,11769,b83ebc4d4adc6f96ee2567825ee79331,40.994040000000005,-73.717299,0,Low Risk
+Alan,4957924165498,2019-05-08 18:20:34,"Dare, Fritsch and Zboncak",health_fitness,44.52,0547 Russell Ford Suite 574,Kirk,CO,80824,c376b0d2ef91fd485ffb415f422fb08c,39.396305,-103.366075,0,Low Risk
+Alan,4957924165498,2019-05-09 12:16:18,Weimann-Lockman,kids_pets,33.17,0547 Russell Ford Suite 574,Kirk,CO,80824,9f2bcb8bde097bc8f5eba9cf96d4d38b,38.74846,-102.063183,0,Low Risk
+Alan,213178765398315,2019-05-09 16:25:17,Labadie LLC,personal_care,2.3,748 Bryan Fields Suite 935,Riverton,WY,82501,0c0bdb725a4c68af1fb44ae6c9ac8547,43.590738,-108.360364,0,Low Risk
+Alan,213178765398315,2019-05-09 17:13:37,Terry Ltd,home,14.05,748 Bryan Fields Suite 935,Riverton,WY,82501,c04318bb3b68f1fa40af77bc1fe561f3,42.10227,-107.845595,0,Low Risk
+Alan,4957924165498,2019-05-09 18:00:49,"Hermiston, Pacocha and Smith",health_fitness,107.2,0547 Russell Ford Suite 574,Kirk,CO,80824,2019d5fea6ea9f78b4fff958be8b1364,40.251475,-102.583392,0,Low Risk
+Alan,4957924165498,2019-05-09 18:46:43,O'Keefe-Wisoky,food_dining,83.02,0547 Russell Ford Suite 574,Kirk,CO,80824,a212df8c334a2ad7cbfd80766db82f85,39.009311,-102.325839,0,Low Risk
+Alan,4957924165498,2019-05-09 20:37:05,"Ritchie, Oberbrunner and Cremin",travel,7.67,0547 Russell Ford Suite 574,Kirk,CO,80824,597b3e00940c080f5e0fb41f2e385ade,38.630432,-102.459068,0,Low Risk
+Alan,213178765398315,2019-05-10 00:25:33,"Robel, Cummerata and Prosacco",gas_transport,54.97,748 Bryan Fields Suite 935,Riverton,WY,82501,2df2bde3098ec87d0771f0a51b4e572a,42.779905,-107.442382,0,High Risk
+Alan,213178765398315,2019-05-10 00:49:43,Heidenreich PLC,grocery_pos,57.66,748 Bryan Fields Suite 935,Riverton,WY,82501,553f8ac03e2763d3fc73bacc671e06d0,42.946463,-107.285953,0,Low Risk
+Alan,2657850734909997,2019-05-10 03:46:33,Howe Ltd,misc_pos,7.67,04139 Johnson Prairie Suite 401,Detroit,MI,48206,344b478c6075adf2a160f0d4499d373b,42.265687,-82.78814,0,High Risk
+Alan,213178765398315,2019-05-10 08:43:52,Berge LLC,gas_transport,68.58,748 Bryan Fields Suite 935,Riverton,WY,82501,0c150f54618cdfa2f1bbff379d6512b1,43.179604,-108.787197,0,High Risk
+Alan,4957924165498,2019-05-10 12:05:12,Dibbert and Sons,entertainment,5.32,0547 Russell Ford Suite 574,Kirk,CO,80824,27a1ff5d26e6f7035f3098be76435596,39.267215,-102.346862,0,Low Risk
+Alan,213178765398315,2019-05-10 14:21:10,Friesen-Ortiz,personal_care,36.23,748 Bryan Fields Suite 935,Riverton,WY,82501,57db7421b6c8b4cabdb6bb9b976be384,43.710537,-108.644708,0,Low Risk
+Alan,213178765398315,2019-05-10 14:47:15,Stark-Batz,entertainment,49.08,748 Bryan Fields Suite 935,Riverton,WY,82501,5e473a5e65cec431f2e5e61eef1307a4,42.590182,-107.912852,0,Low Risk
+Alan,4957924165498,2019-05-10 16:17:33,Gaylord-Powlowski,home,210.32,0547 Russell Ford Suite 574,Kirk,CO,80824,ec0b0fcbe5df6229a4f1a100338e50aa,39.151558,-102.723526,0,Low Risk
+Alan,213178765398315,2019-05-10 17:11:16,Gleason-Macejkovic,shopping_net,7.03,748 Bryan Fields Suite 935,Riverton,WY,82501,0ec8476d39034e556480b0b4edf85b2c,42.562467,-107.625235,0,Low Risk
+Alan,213178765398315,2019-05-11 02:57:45,Sporer Inc,gas_transport,98.39,748 Bryan Fields Suite 935,Riverton,WY,82501,8c3c7e4bf527c5e56d0fc4c874a8862c,42.651347,-107.36909,0,High Risk
+Alan,4957924165498,2019-05-11 03:03:18,Terry-Huel,shopping_net,6.58,0547 Russell Ford Suite 574,Kirk,CO,80824,bd0e0c89fc4f4186424565eb725d266b,40.272231,-102.140359,0,Low Risk
+Alan,2657850734909997,2019-05-11 07:50:13,Pagac LLC,shopping_pos,1.18,04139 Johnson Prairie Suite 401,Detroit,MI,48206,4765516a771aa81d5ddf9527e775f30e,42.63946,-83.063949,0,Low Risk
+Alan,213178765398315,2019-05-11 12:31:08,Ankunding LLC,shopping_net,2295.87,748 Bryan Fields Suite 935,Riverton,WY,82501,1002470c2873a0afdf3bdcb93b9450fe,43.387441,-108.486655,0,Low Risk
+Alan,2657850734909997,2019-05-11 14:44:05,Rau-Robel,kids_pets,22.65,04139 Johnson Prairie Suite 401,Detroit,MI,48206,3f969e210ef71ece0c72f35ce40c1766,43.02315,-83.892403,0,Low Risk
+Alan,213178765398315,2019-05-11 17:13:15,Pouros-Conroy,shopping_pos,92.31,748 Bryan Fields Suite 935,Riverton,WY,82501,8fa08d6b8e45d653c16fa0e761c817fd,44.015577,-108.604431,0,Low Risk
+Alan,4957924165498,2019-05-11 23:33:15,Schroeder Group,health_fitness,37.62,0547 Russell Ford Suite 574,Kirk,CO,80824,4f68d703f82652eff07e4800274efc4e,39.169981,-101.830324,0,Low Risk
+Alan,213178765398315,2019-05-12 02:16:40,Rutherford-Mertz,grocery_pos,74.3,748 Bryan Fields Suite 935,Riverton,WY,82501,539f3c1a8991390827329f1f20b4b506,43.895155,-109.155824,0,Low Risk
+Alan,213178765398315,2019-05-12 02:19:44,Dach-Nader,misc_net,13.02,748 Bryan Fields Suite 935,Riverton,WY,82501,c2e868726aac5a6124e2742d1f28fc8d,43.589688,-108.291111,0,Low Risk
+Alan,2657850734909997,2019-05-12 04:35:22,Ledner-Pfannerstill,gas_transport,82.07,04139 Johnson Prairie Suite 401,Detroit,MI,48206,5bb072ad839df6ceea4c09133c2c90a5,42.665764,-83.528386,0,High Risk
+Alan,213178765398315,2019-05-12 06:21:08,Hamill-Daugherty,misc_net,74.0,748 Bryan Fields Suite 935,Riverton,WY,82501,c87f2f97edb58a6ecbfc24a923de2f6d,43.30855,-107.411967,0,Low Risk
+Alan,213178765398315,2019-05-12 06:26:47,Klocko LLC,misc_net,3.8,748 Bryan Fields Suite 935,Riverton,WY,82501,561b11a2f01cebf77fc44956e9602d98,42.068232,-108.526127,0,Low Risk
+Alan,213178765398315,2019-05-12 06:34:58,Shields Inc,grocery_net,26.06,748 Bryan Fields Suite 935,Riverton,WY,82501,ef4e9198748f06ec3a997af557fc8d61,43.447983,-109.18639,0,Low Risk
+Alan,213178765398315,2019-05-12 06:35:38,Dooley-Thompson,misc_net,7.36,748 Bryan Fields Suite 935,Riverton,WY,82501,9be045c5ef030f944df168509012c64c,42.212559000000006,-108.661765,0,Low Risk
+Alan,4957924165498,2019-05-12 06:59:26,Jewess LLC,shopping_pos,147.76,0547 Russell Ford Suite 574,Kirk,CO,80824,fc4a8b03d6600c028d8e43675cd0aab7,39.681821,-102.305954,0,Low Risk
+Alan,6523180720198790,2019-05-12 10:46:47,Bruen-Yost,misc_pos,7.59,560 Molina Path,Oakdale,NY,11769,1dfe9ce29e48bacb023406321bc301b8,40.819021,-73.539917,0,High Risk
+Alan,2657850734909997,2019-05-12 13:55:03,Weimann-Lockman,kids_pets,13.57,04139 Johnson Prairie Suite 401,Detroit,MI,48206,a280df649df693bde698737b0b30ebf8,41.860412,-82.499037,0,Low Risk
+Alan,213178765398315,2019-05-12 22:32:33,"Bahringer, Schoen and Corkery",shopping_pos,1.43,748 Bryan Fields Suite 935,Riverton,WY,82501,6cea4eafeee657cbe56b58063ce03b65,42.123102,-107.263197,0,Low Risk
+Alan,213178765398315,2019-05-13 01:49:03,Bogisich Inc,grocery_pos,39.14,748 Bryan Fields Suite 935,Riverton,WY,82501,5dbadcf187b528d2ecaa93e6235e734c,43.120211,-107.261549,0,Low Risk
+Alan,4957924165498,2019-05-13 02:15:27,"Jenkins, Hauck and Friesen",gas_transport,68.88,0547 Russell Ford Suite 574,Kirk,CO,80824,830e67177f7da513dd9b29c957451bf7,38.767826,-103.237974,0,High Risk
+Alan,2657850734909997,2019-05-13 02:19:50,Hermann-Gaylord,misc_pos,4.22,04139 Johnson Prairie Suite 401,Detroit,MI,48206,3219b155ba62f19b50be08120883f76d,42.306806,-82.646087,0,High Risk
+Alan,2657850734909997,2019-05-13 04:17:59,Dooley Inc,shopping_pos,9.05,04139 Johnson Prairie Suite 401,Detroit,MI,48206,d5149f1ae961b43f42ca1688745f05fa,41.643913,-82.961465,0,Low Risk
+Alan,2657850734909997,2019-05-13 04:33:44,Stracke-Lemke,grocery_pos,64.61,04139 Johnson Prairie Suite 401,Detroit,MI,48206,d698cdf4b8975954e03f6e066d523aec,42.173506,-83.543509,0,Low Risk
+Alan,2657850734909997,2019-05-13 05:26:13,"Okuneva, Schneider and Rau",shopping_pos,148.36,04139 Johnson Prairie Suite 401,Detroit,MI,48206,ac458fc60b4fe1dc582c75a2997f7f98,43.089597,-82.539968,0,Low Risk
+Alan,213178765398315,2019-05-13 08:37:44,Paucek-Wiza,grocery_net,23.43,748 Bryan Fields Suite 935,Riverton,WY,82501,fb2c75c1bb62804ac66537a945f403c4,42.417614,-108.53059,0,Low Risk
+Alan,6523180720198790,2019-05-13 09:10:13,"Bins, Balistreri and Beatty",shopping_pos,2.12,560 Molina Path,Oakdale,NY,11769,3169881a957f7a2474ad93c15b9c3c83,39.783536,-73.892778,0,Low Risk
+Alan,4957924165498,2019-05-13 10:32:44,"Goldner, Kovacek and Abbott",grocery_pos,142.35,0547 Russell Ford Suite 574,Kirk,CO,80824,3b6c2042575b579263c415cb8dc533d5,40.380666,-103.196002,0,Low Risk
+Alan,6523180720198790,2019-05-13 11:39:35,Denesik and Sons,shopping_pos,4.12,560 Molina Path,Oakdale,NY,11769,58e9555742ced25b51abb31c38cecb2c,40.466638,-72.969712,0,Low Risk
+Alan,2657850734909997,2019-05-13 12:31:17,Beier and Sons,home,77.82,04139 Johnson Prairie Suite 401,Detroit,MI,48206,144e0a6fc5b9213df6fa36601d560d91,41.835202,-82.671649,0,Low Risk
+Alan,213178765398315,2019-05-13 19:04:44,Barton LLC,kids_pets,26.74,748 Bryan Fields Suite 935,Riverton,WY,82501,3a979d3df90ea511f14228097fdc13ec,42.144018,-107.306655,0,Low Risk
+Alan,213178765398315,2019-05-13 19:47:35,Kozey-Kuhlman,personal_care,1.68,748 Bryan Fields Suite 935,Riverton,WY,82501,2dbfaf03f2ac7c3d5cf291749d6e97d0,42.974181,-108.163926,0,Low Risk
+Alan,213178765398315,2019-05-13 19:54:13,"Nienow, Ankunding and Collier",misc_pos,2.13,748 Bryan Fields Suite 935,Riverton,WY,82501,d8d8ee12d4c0d6ca0d4b31ae226ec6d9,43.001435,-109.103717,0,High Risk
+Alan,213178765398315,2019-05-13 21:42:22,Barrows PLC,shopping_pos,1.21,748 Bryan Fields Suite 935,Riverton,WY,82501,e7b48e9af82ac8ae9972156c499ec0a6,43.577529,-107.27713,0,Low Risk
+Alan,213178765398315,2019-05-14 00:04:20,Emard Inc,gas_transport,48.61,748 Bryan Fields Suite 935,Riverton,WY,82501,88246f3998777c54633a48cfac1fef2d,43.414464,-108.142105,0,High Risk
+Alan,2657850734909997,2019-05-14 00:06:28,McCullough LLC,misc_pos,673.8,04139 Johnson Prairie Suite 401,Detroit,MI,48206,67a081b729041440f8fe13ab244b281c,42.159511,-82.796891,0,High Risk
+Alan,213178765398315,2019-05-14 03:23:47,Bins-Rice,gas_transport,52.37,748 Bryan Fields Suite 935,Riverton,WY,82501,a50c30b7b97fb76f352ab14c8b83391d,43.95155,-108.536797,0,High Risk
+Alan,213178765398315,2019-05-14 03:41:58,Wuckert-Walter,grocery_net,42.77,748 Bryan Fields Suite 935,Riverton,WY,82501,36a92f47e13d24bf6f56d01ed25318d2,43.834403,-107.998402,0,Low Risk
+Alan,213178765398315,2019-05-14 08:44:35,"Schoen, Kuphal and Nitzsche",grocery_pos,59.42,748 Bryan Fields Suite 935,Riverton,WY,82501,bccf734c8426261bbea540822030c55c,42.657887,-109.154928,0,Low Risk
+Alan,213178765398315,2019-05-14 20:04:06,Rippin-VonRueden,health_fitness,46.09,748 Bryan Fields Suite 935,Riverton,WY,82501,4ef15b6967083e6be78633e21bac57f3,42.051468,-108.439106,0,Low Risk
+Alan,213178765398315,2019-05-14 21:52:08,Mohr Inc,shopping_pos,6.37,748 Bryan Fields Suite 935,Riverton,WY,82501,d4b4e47f7b527d5b797c568d6675fe12,42.887108000000005,-109.177926,0,Low Risk
+Alan,213178765398315,2019-05-15 02:18:12,"Casper, Hand and Zulauf",grocery_pos,84.29,748 Bryan Fields Suite 935,Riverton,WY,82501,11f6b500b603b89cb56f5c3fb2afeb85,42.681093,-107.256182,0,Low Risk
+Alan,2657850734909997,2019-05-15 08:03:39,Deckow-O'Conner,grocery_pos,60.99,04139 Johnson Prairie Suite 401,Detroit,MI,48206,2adb567514379847934772e697f1a8c9,42.47135,-82.176295,0,Low Risk
+Alan,213178765398315,2019-05-15 12:29:46,"Goyette, Howell and Collier",shopping_pos,7.5,748 Bryan Fields Suite 935,Riverton,WY,82501,fbb40f23ff9ad9529ea3853c639bef99,42.098757,-108.500465,0,Low Risk
+Alan,6523180720198790,2019-05-15 12:59:18,"Conroy, Balistreri and Gorczany",health_fitness,160.58,560 Molina Path,Oakdale,NY,11769,d46b648713fc123b4630a32e77fa839a,41.062416,-73.714772,0,Low Risk
+Alan,213178765398315,2019-05-15 14:03:51,Schuppe-Schuppe,food_dining,35.74,748 Bryan Fields Suite 935,Riverton,WY,82501,19584b27434e182bc243b9724b35aa10,43.297949,-108.194983,0,Low Risk
+Alan,213178765398315,2019-05-15 16:56:45,Thompson-Gleason,health_fitness,28.98,748 Bryan Fields Suite 935,Riverton,WY,82501,8f43515244d9990956beba9e43b10211,43.804705,-108.833812,0,Low Risk
+Alan,213178765398315,2019-05-15 20:37:56,Morissette LLC,entertainment,7.78,748 Bryan Fields Suite 935,Riverton,WY,82501,f90e148e757852f6c814393250d8484d,43.903998,-108.568847,0,Low Risk
+Alan,4957924165498,2019-05-15 22:45:25,Larson-Moen,entertainment,17.6,0547 Russell Ford Suite 574,Kirk,CO,80824,a948b37c1fea848e1da5000d9b99e378,39.672108,-101.627129,0,Low Risk
+Alan,4957924165498,2019-05-16 10:36:34,"Bernhard, Grant and Langworth",shopping_pos,4.86,0547 Russell Ford Suite 574,Kirk,CO,80824,c71e056967fcf5d6bf73367353b8285d,40.511744,-103.086812,0,Low Risk
+Alan,213178765398315,2019-05-16 14:42:47,Bahringer Group,health_fitness,15.18,748 Bryan Fields Suite 935,Riverton,WY,82501,d7ec5a915c01ae98ba3ba281b75d4c3b,43.827222,-108.598187,0,Low Risk
+Alan,213178765398315,2019-05-16 14:46:40,Reilly LLC,home,7.57,748 Bryan Fields Suite 935,Riverton,WY,82501,22ba22184f3280d6bf320d024ff09825,42.440501,-108.27343799999998,0,Low Risk
+Alan,213178765398315,2019-05-16 18:53:48,"Denesik, Powlowski and Pouros",home,83.37,748 Bryan Fields Suite 935,Riverton,WY,82501,4a442e5b903c6bd424fb9162da5e34f6,43.317335,-108.943351,0,Low Risk
+Alan,213178765398315,2019-05-16 21:02:02,Morissette-Schaefer,personal_care,9.83,748 Bryan Fields Suite 935,Riverton,WY,82501,d6776ab616eb5b0aceaa7ab32b64c447,43.255728000000005,-107.650128,0,Low Risk
+Alan,4957924165498,2019-05-17 02:55:32,"Baumbach, Hodkiewicz and Walsh",shopping_pos,137.47,0547 Russell Ford Suite 574,Kirk,CO,80824,157e1b0efa08d7a07eb606a02f0fa0bd,38.67733,-101.678753,0,Low Risk
+Alan,2657850734909997,2019-05-17 08:30:21,"Kutch, Hermiston and Farrell",gas_transport,47.45,04139 Johnson Prairie Suite 401,Detroit,MI,48206,14a8dba265a2b615161abb57eb7e0395,43.063075,-83.877365,0,High Risk
+Alan,2657850734909997,2019-05-17 08:30:31,"Parker, Nolan and Trantow",entertainment,52.13,04139 Johnson Prairie Suite 401,Detroit,MI,48206,0b4359f78c1522299a531962185020d5,42.046292,-84.07530200000001,0,Low Risk
+Alan,2657850734909997,2019-05-17 10:12:58,Metz-Boehm,shopping_pos,5.95,04139 Johnson Prairie Suite 401,Detroit,MI,48206,855bf671378fd766d4f45ae700f1a4f3,43.135474,-82.11244,0,Low Risk
+Alan,213178765398315,2019-05-17 10:38:34,"Schaefer, Maggio and Daugherty",gas_transport,69.82,748 Bryan Fields Suite 935,Riverton,WY,82501,f18c1bb204a5ffe7273d199cc9dd0f18,43.298733,-107.89368799999998,0,High Risk
+Alan,213178765398315,2019-05-17 12:51:28,"Ruecker, Beer and Collier",shopping_net,342.9,748 Bryan Fields Suite 935,Riverton,WY,82501,bad5b22a2cd290ee68dc333768f8abee,42.246135,-108.800034,0,Low Risk
+Alan,6523180720198790,2019-05-17 16:10:28,"Zemlak, Tillman and Cremin",personal_care,28.07,560 Molina Path,Oakdale,NY,11769,ee026234cb6711331767c7084240c4fb,41.551467,-73.99358000000001,0,Low Risk
+Alan,6523180720198790,2019-05-17 16:51:50,Gottlieb-Hansen,personal_care,7.27,560 Molina Path,Oakdale,NY,11769,8a717cc3cc0841369311ba3f8a44087c,40.546204,-73.732437,0,Low Risk
+Alan,2657850734909997,2019-05-17 17:07:07,Marvin-Lind,personal_care,12.43,04139 Johnson Prairie Suite 401,Detroit,MI,48206,0d1605984efafa44ed11ab5ec2a43750,41.776378,-83.24238299999999,0,Low Risk
+Alan,213178765398315,2019-05-17 22:22:21,"Stanton, Jakubowski and Baumbach",shopping_net,1.94,748 Bryan Fields Suite 935,Riverton,WY,82501,7a27916523d59c22f650fc073aa80632,42.546469,-109.079533,0,Low Risk
+Alan,2657850734909997,2019-05-17 23:17:49,"Schiller, Blanda and Johnson",home,22.18,04139 Johnson Prairie Suite 401,Detroit,MI,48206,04a0336e35c2bb3976aabe4d31e87825,41.658779,-84.040289,0,Low Risk
+Alan,4957924165498,2019-05-18 05:41:34,Lemke-Gutmann,shopping_net,47.54,0547 Russell Ford Suite 574,Kirk,CO,80824,e4a3f2ac79afeb6e129a92311894490a,40.225905,-102.621072,0,Low Risk
+Alan,4957924165498,2019-05-18 08:10:29,Vandervort-Funk,grocery_pos,116.66,0547 Russell Ford Suite 574,Kirk,CO,80824,07523fdf7667fbb08686ca478d4d0874,39.909813,-102.735366,0,Low Risk
+Alan,4957924165498,2019-05-18 11:34:00,Kiehn-Emmerich,grocery_pos,103.44,0547 Russell Ford Suite 574,Kirk,CO,80824,ba0a961e17e667230c316455bb5ba46f,40.249318,-101.716545,0,Low Risk
+Alan,213178765398315,2019-05-18 13:55:30,Goyette Inc,shopping_net,4.57,748 Bryan Fields Suite 935,Riverton,WY,82501,dd089952b6045a0eaab3d7697407ed0d,43.966309,-108.56223500000002,0,Low Risk
+Alan,2657850734909997,2019-05-18 21:41:19,Connelly-Carter,home,31.44,04139 Johnson Prairie Suite 401,Detroit,MI,48206,1f1e231d29d586ddb8977ad907379e8f,41.449467,-84.037194,0,Low Risk
+Alan,2657850734909997,2019-05-18 21:42:21,Bogisich-Weimann,kids_pets,46.84,04139 Johnson Prairie Suite 401,Detroit,MI,48206,5fb15fe42b638abb7a49cf7e3556fb43,41.732881,-82.579595,0,Low Risk
+Alan,4957924165498,2019-05-18 22:14:26,Marvin-Lind,personal_care,64.48,0547 Russell Ford Suite 574,Kirk,CO,80824,f4e44e32f52f35d2719b6a39fe018c1f,40.086156,-102.656517,0,Low Risk
+Alan,6523180720198790,2019-05-18 23:05:54,Crona and Sons,kids_pets,8.86,560 Molina Path,Oakdale,NY,11769,1a23eaf797febb7833f0cf44f7880c62,40.495722,-73.564165,0,Low Risk
+Alan,213178765398315,2019-05-19 00:15:14,Wiegand-Lowe,grocery_net,28.04,748 Bryan Fields Suite 935,Riverton,WY,82501,22650d1517d9ef91fbff8b1db01d0e7f,42.47676,-107.464445,0,Low Risk
+Alan,4957924165498,2019-05-19 02:32:11,Price Inc,shopping_net,8.22,0547 Russell Ford Suite 574,Kirk,CO,80824,747151fbb1910b82d6bdf2b2e2fcbf79,40.286772,-101.539708,0,Low Risk
+Alan,2657850734909997,2019-05-19 04:31:19,Cruickshank-Mills,entertainment,7.64,04139 Johnson Prairie Suite 401,Detroit,MI,48206,af67f72da87b1ce96e4698707f7c2e66,43.016964,-82.821923,0,Low Risk
+Alan,6523180720198790,2019-05-19 07:26:06,Hudson-Ratke,grocery_pos,96.25,560 Molina Path,Oakdale,NY,11769,9d4d5f17ebe41fb5fbcb290d0374c11c,40.874834,-73.90204200000001,0,Low Risk
+Alan,6523180720198790,2019-05-19 08:15:26,Hackett-Lueilwitz,grocery_pos,100.82,560 Molina Path,Oakdale,NY,11769,58970943d45f942609a07f9adea554a4,40.2522,-72.446676,0,Low Risk
+Alan,4957924165498,2019-05-19 08:28:30,"Tillman, Dickinson and Labadie",gas_transport,63.81,0547 Russell Ford Suite 574,Kirk,CO,80824,0effacc067e9de5d28cca3d6ae93a315,38.860893,-102.524798,0,High Risk
+Alan,2657850734909997,2019-05-19 13:50:53,"Schumm, McLaughlin and Carter",food_dining,62.13,04139 Johnson Prairie Suite 401,Detroit,MI,48206,f07683a53dc3d32df2f4e806f0faa96d,41.432903,-83.914889,0,Low Risk
+Alan,4957924165498,2019-05-19 15:04:40,Cormier LLC,health_fitness,58.82,0547 Russell Ford Suite 574,Kirk,CO,80824,52ba0a51f87e39df864f7890610fb9e2,39.68781,-102.895616,0,Low Risk
+Alan,2657850734909997,2019-05-20 00:30:05,Douglas-White,entertainment,1.8,04139 Johnson Prairie Suite 401,Detroit,MI,48206,d484d571e6a1787b4c6c55822deb3b07,42.199928,-84.042567,0,Low Risk
+Alan,2657850734909997,2019-05-20 04:21:22,Thiel PLC,misc_pos,12.52,04139 Johnson Prairie Suite 401,Detroit,MI,48206,424ca6b0835f284371e8c4cd1c687c0a,43.228217,-83.973663,0,High Risk
+Alan,213178765398315,2019-05-20 09:41:10,Friesen-Stamm,gas_transport,52.3,748 Bryan Fields Suite 935,Riverton,WY,82501,aa6f5416749b29f7812264519ed91a6b,42.256193,-108.522899,0,High Risk
+Alan,2657850734909997,2019-05-20 10:51:07,Jast-McDermott,shopping_pos,5.92,04139 Johnson Prairie Suite 401,Detroit,MI,48206,87ce3b12a40d4be644e98c373be7c02c,41.91697,-83.58630600000001,0,Low Risk
+Alan,4957924165498,2019-05-20 13:31:03,Ernser-Lynch,food_dining,226.41,0547 Russell Ford Suite 574,Kirk,CO,80824,dff975dfa9f49efd59137a2ab23a2eb2,38.662921,-103.188858,0,Low Risk
+Alan,213178765398315,2019-05-20 14:02:09,Bogisich-Weimann,kids_pets,5.89,748 Bryan Fields Suite 935,Riverton,WY,82501,d144d90d26e79810892e62943977f273,42.65742,-107.288984,0,Low Risk
+Alan,2657850734909997,2019-05-20 15:51:45,Breitenberg-Hermiston,kids_pets,55.48,04139 Johnson Prairie Suite 401,Detroit,MI,48206,ee3b1764ebe028ff0c359e80506ccd48,42.879209,-83.81231600000001,0,Low Risk
+Alan,213178765398315,2019-05-20 16:42:23,"Okuneva, Schneider and Rau",shopping_pos,2.25,748 Bryan Fields Suite 935,Riverton,WY,82501,dac6ae777eec7005f844dd60e5a289b9,42.263025,-108.803948,0,Low Risk
+Alan,2657850734909997,2019-05-20 18:00:18,"Pouros, Walker and Spencer",kids_pets,98.59,04139 Johnson Prairie Suite 401,Detroit,MI,48206,ecf08172c0b0400118770e1d513a9c1f,42.454198,-83.580963,0,Low Risk
+Alan,213178765398315,2019-05-20 19:58:50,Hermann and Sons,shopping_pos,4.96,748 Bryan Fields Suite 935,Riverton,WY,82501,18446793a3550c2d3cce609b7b95c948,43.872714,-108.847793,0,Low Risk
+Alan,213178765398315,2019-05-20 22:13:41,"Pouros, Walker and Spencer",kids_pets,57.91,748 Bryan Fields Suite 935,Riverton,WY,82501,1023ff677155f781de2d5ecabd9075f5,42.948994,-108.41336499999998,0,Low Risk
+Alan,2657850734909997,2019-05-21 04:07:19,Bradtke PLC,grocery_pos,88.85,04139 Johnson Prairie Suite 401,Detroit,MI,48206,420dddeac53da6fe8766bb22c284b8e8,42.617049,-83.067883,0,Low Risk
+Alan,213178765398315,2019-05-21 10:02:42,Pacocha-O'Reilly,grocery_pos,49.41,748 Bryan Fields Suite 935,Riverton,WY,82501,1800e3999b5bd1bbb552d0e701606d69,43.593097,-109.107322,0,Low Risk
+Alan,213178765398315,2019-05-21 15:51:52,Pouros-Haag,shopping_pos,6.41,748 Bryan Fields Suite 935,Riverton,WY,82501,5751f0a210670922dd12290366cc7755,42.433551,-107.369364,0,Low Risk
+Alan,4957924165498,2019-05-21 17:03:17,Berge-Ullrich,home,149.46,0547 Russell Ford Suite 574,Kirk,CO,80824,aaadf76b3dd11850ed359494abf3b8a1,39.885797,-101.559871,0,Low Risk
+Alan,2657850734909997,2019-05-21 19:42:04,Bode-Schuster,kids_pets,73.13,04139 Johnson Prairie Suite 401,Detroit,MI,48206,a6a8c90ef9d7173e519a73bff1f7796f,42.547379,-82.588959,0,Low Risk
+Alan,2657850734909997,2019-05-22 00:46:26,Marks Inc,gas_transport,61.68,04139 Johnson Prairie Suite 401,Detroit,MI,48206,e12f489e58263ce49b751abfa0042a7f,41.519724,-82.413033,0,High Risk
+Alan,2657850734909997,2019-05-22 01:45:11,"Welch, Rath and Koepp",entertainment,150.51,04139 Johnson Prairie Suite 401,Detroit,MI,48206,5811c73a86cf623485483d8e13233dd4,41.970056,-83.554288,0,Low Risk
+Alan,213178765398315,2019-05-22 12:04:17,Schoen-Quigley,kids_pets,76.93,748 Bryan Fields Suite 935,Riverton,WY,82501,f56854605194bea9aa088251fcee593a,43.397739,-107.528514,0,Low Risk
+Alan,2657850734909997,2019-05-22 17:17:19,Osinski Inc,personal_care,61.68,04139 Johnson Prairie Suite 401,Detroit,MI,48206,de94957f95c35e6fd51226f53195add1,42.346643,-82.524698,0,Low Risk
+Alan,213178765398315,2019-05-22 20:31:07,Brown Inc,kids_pets,63.44,748 Bryan Fields Suite 935,Riverton,WY,82501,411c5041ab724fa47beb1094ffbe9fea,42.522093,-107.602901,0,Low Risk
+Alan,213178765398315,2019-05-23 23:29:00,"Reichert, Shanahan and Hayes",shopping_net,6.78,748 Bryan Fields Suite 935,Riverton,WY,82501,8f45203ba330da97105c7db875a811a7,42.983951,-107.384258,0,Low Risk
+Alan,6523180720198790,2019-05-24 06:57:30,Cummerata-Jones,gas_transport,62.79,560 Molina Path,Oakdale,NY,11769,f20126a6c47dc0eac088443478a77895,41.22422,-73.738967,0,High Risk
+Alan,213178765398315,2019-05-24 07:12:11,Hackett-Lueilwitz,grocery_pos,53.44,748 Bryan Fields Suite 935,Riverton,WY,82501,92f94e72171fd54991801a4890e1aad4,42.637135,-108.193443,0,Low Risk
+Alan,4957924165498,2019-05-24 08:55:43,Mohr Inc,shopping_pos,21.77,0547 Russell Ford Suite 574,Kirk,CO,80824,e75f0604f1034addff8b5fed857651cb,39.639688,-102.214046,0,Low Risk
+Alan,213178765398315,2019-05-24 09:23:34,Bins-Rice,gas_transport,80.49,748 Bryan Fields Suite 935,Riverton,WY,82501,64ed67dcee8017212fa96e1ca12592f8,42.584819,-109.117419,0,High Risk
+Alan,213178765398315,2019-05-24 11:02:15,"Eichmann, Bogan and Rodriguez",gas_transport,81.71,748 Bryan Fields Suite 935,Riverton,WY,82501,58ae239c26806a0b0849aca8513841e5,43.8655,-108.674079,0,High Risk
+Alan,213178765398315,2019-05-24 14:45:15,Kulas Group,health_fitness,45.49,748 Bryan Fields Suite 935,Riverton,WY,82501,e1de622217cf91fe49c45fcff402c578,42.389948,-107.809379,0,Low Risk
+Alan,4957924165498,2019-05-24 15:44:03,"Roberts, Ryan and Smith",personal_care,34.94,0547 Russell Ford Suite 574,Kirk,CO,80824,9a225111910507a62cd6081f12a3753f,38.819006,-102.403845,0,Low Risk
+Alan,4957924165498,2019-05-24 22:04:11,Kautzer and Sons,personal_care,13.07,0547 Russell Ford Suite 574,Kirk,CO,80824,f8ad6e30e3b33e4b6a22b1f3a201875c,40.068373,-101.536443,0,Low Risk
+Alan,4957924165498,2019-05-25 00:49:55,Brekke and Sons,gas_transport,49.85,0547 Russell Ford Suite 574,Kirk,CO,80824,a6136975bd217d62b8a160bc3041ab11,40.5343,-102.147624,0,High Risk
+Alan,213178765398315,2019-05-25 00:56:26,Auer-Mosciski,grocery_pos,86.0,748 Bryan Fields Suite 935,Riverton,WY,82501,812dbcd1edf013715dec820ec6564a0a,42.559061,-108.348926,0,Low Risk
+Alan,213178765398315,2019-05-25 12:32:16,Feil-Morar,health_fitness,87.54,748 Bryan Fields Suite 935,Riverton,WY,82501,d62f116abe4ab10ab280cfd3825b86bd,43.125058,-107.872398,0,Low Risk
+Alan,213178765398315,2019-05-25 12:50:06,Thiel PLC,misc_pos,7.71,748 Bryan Fields Suite 935,Riverton,WY,82501,df6054fd1e7fb4d642176a2063e8d2af,43.585351,-108.280389,0,High Risk
+Alan,213178765398315,2019-05-25 15:09:36,Kassulke Inc,entertainment,12.11,748 Bryan Fields Suite 935,Riverton,WY,82501,b4e2c8ae3830025a87fae17c98349a34,42.22112,-108.382192,0,Low Risk
+Alan,6523180720198790,2019-05-25 15:11:10,Renner Ltd,home,32.56,560 Molina Path,Oakdale,NY,11769,5ba3ecc5c67618386150b596881c85cd,40.317776,-73.575299,0,Low Risk
+Alan,213178765398315,2019-05-25 16:46:59,"Heathcote, Yost and Kertzmann",shopping_net,5.1,748 Bryan Fields Suite 935,Riverton,WY,82501,fff43b239137d50ee316c40614c96659,43.371746,-108.69245,0,Low Risk
+Alan,4957924165498,2019-05-25 18:23:38,Zboncak Ltd,food_dining,30.52,0547 Russell Ford Suite 574,Kirk,CO,80824,1012dc2dda6b44e6722c0bc21043ff60,40.267078000000005,-101.533957,0,Low Risk
+Alan,4957924165498,2019-05-25 19:38:40,Crooks and Sons,personal_care,106.11,0547 Russell Ford Suite 574,Kirk,CO,80824,ca1e213a44b972a3e2a88aec7b59182d,39.402301,-102.243899,0,Low Risk
+Alan,4957924165498,2019-05-25 20:50:43,Champlin-Casper,home,100.04,0547 Russell Ford Suite 574,Kirk,CO,80824,eb823460d2c88aa3db3a39e12a72e848,39.206981,-102.380504,0,Low Risk
+Alan,2657850734909997,2019-05-25 20:55:11,"Lubowitz, Terry and Stracke",personal_care,11.62,04139 Johnson Prairie Suite 401,Detroit,MI,48206,fee635d827ea2f26015238ca3202301a,41.652284,-83.871053,0,Low Risk
+Alan,2657850734909997,2019-05-26 04:19:48,"Huel, Hammes and Witting",grocery_pos,142.22,04139 Johnson Prairie Suite 401,Detroit,MI,48206,e36d6cdc9a0ebf001afd5e98ac22fbc5,42.261332,-82.913089,0,Low Risk
+Alan,4957924165498,2019-05-26 08:24:00,Fisher Inc,shopping_net,6.57,0547 Russell Ford Suite 574,Kirk,CO,80824,7b4f664ff9cb866b642b52fc2e3fe97e,39.611363,-103.296345,0,Low Risk
+Alan,4957924165498,2019-05-26 10:06:55,Auer-Mosciski,grocery_pos,133.36,0547 Russell Ford Suite 574,Kirk,CO,80824,afef502e3ea38cce5258d6c0574b5a74,40.173086,-102.283618,0,Low Risk
+Alan,4957924165498,2019-05-26 10:18:14,Huels-Nolan,gas_transport,48.73,0547 Russell Ford Suite 574,Kirk,CO,80824,ac1f71d7cb67405177fb3311035eecfc,40.600521,-102.172373,0,High Risk
+Alan,6523180720198790,2019-05-26 14:37:14,Turner LLC,travel,2.31,560 Molina Path,Oakdale,NY,11769,1901423955a1e0d7c416bdb0d7c39552,41.096537,-72.75121,0,Low Risk
+Alan,213178765398315,2019-05-26 14:43:09,Jast-McDermott,shopping_pos,1.97,748 Bryan Fields Suite 935,Riverton,WY,82501,bc8979b5998326b9bf8bf7cc936f3454,43.686995,-108.265346,0,Low Risk
+Alan,4957924165498,2019-05-26 15:04:47,Rau-Grant,kids_pets,63.46,0547 Russell Ford Suite 574,Kirk,CO,80824,a1f637419f4dfa522425e79cb55f2178,39.790334,-101.528495,0,Low Risk
+Alan,213178765398315,2019-05-26 18:04:49,Little Ltd,kids_pets,48.06,748 Bryan Fields Suite 935,Riverton,WY,82501,a7622b4a6d3c841261b9de90ca234af4,43.49223,-107.292554,0,Low Risk
+Alan,2657850734909997,2019-05-26 18:28:35,Waelchi Inc,kids_pets,87.78,04139 Johnson Prairie Suite 401,Detroit,MI,48206,0f17922caf3736165d9aab2fd12c4a3f,42.813748,-83.816194,0,Low Risk
+Alan,2657850734909997,2019-05-26 19:14:29,Crona and Sons,kids_pets,85.47,04139 Johnson Prairie Suite 401,Detroit,MI,48206,56ff83237851bb29ad427d58b5f2f0f4,42.701491,-82.600589,0,Low Risk
+Alan,213178765398315,2019-05-26 20:30:25,"Windler, Goodwin and Kovacek",home,78.4,748 Bryan Fields Suite 935,Riverton,WY,82501,99ff10a6094e1292c0f3069cdd18d723,43.308667,-109.083854,0,Low Risk
+Alan,2657850734909997,2019-05-26 22:29:24,Lubowitz-Walter,kids_pets,127.19,04139 Johnson Prairie Suite 401,Detroit,MI,48206,ec8f678cec5ecb3faa1012a9c845b9e5,42.344668,-83.310701,0,Low Risk
+Alan,6523180720198790,2019-05-26 23:09:30,Kozey-Kuhlman,personal_care,30.84,560 Molina Path,Oakdale,NY,11769,5ee09283700d378a3db5ad59fcd9d27a,40.199276,-72.63422800000001,0,Low Risk
+Alan,213178765398315,2019-05-27 01:45:37,McDermott-Weimann,grocery_pos,42.66,748 Bryan Fields Suite 935,Riverton,WY,82501,cae3f0c07dd3421928dfdd6cdd6b6733,42.157188,-108.609579,0,Low Risk
+Alan,4957924165498,2019-05-27 02:20:27,"Labadie, Treutel and Bode",shopping_net,1.31,0547 Russell Ford Suite 574,Kirk,CO,80824,01297b01a772ec4bc675edbbe1b00a06,39.661142,-102.191403,0,Low Risk
+Alan,213178765398315,2019-05-27 03:25:12,Corwin-Collins,gas_transport,82.17,748 Bryan Fields Suite 935,Riverton,WY,82501,fdb351e7582f786389c3d37f224dd4ed,43.421809,-109.136525,0,High Risk
+Alan,4957924165498,2019-05-27 03:44:28,Heidenreich PLC,grocery_pos,132.51,0547 Russell Ford Suite 574,Kirk,CO,80824,5ac1d8d7cd971e459650343aa0ad4667,39.612726,-102.778798,0,Low Risk
+Alan,213178765398315,2019-05-27 03:58:18,"Eichmann, Bogan and Rodriguez",gas_transport,91.24,748 Bryan Fields Suite 935,Riverton,WY,82501,33b2606472e13e95e07367c3abb7b96d,43.589658,-108.182194,0,High Risk
+Alan,4957924165498,2019-05-27 04:38:18,Kunze Inc,grocery_pos,123.73,0547 Russell Ford Suite 574,Kirk,CO,80824,ff35dcde3c036eaccc53eeed6585ffd4,39.998683,-101.6532,0,Low Risk
+Alan,4957924165498,2019-05-27 07:29:32,Gleason-Macejkovic,shopping_net,78.83,0547 Russell Ford Suite 574,Kirk,CO,80824,fb9ac395a820b6ef7433d75a1235f9e7,38.678591,-103.447991,0,Low Risk
+Alan,2657850734909997,2019-05-27 09:52:41,Wolf Inc,grocery_pos,71.74,04139 Johnson Prairie Suite 401,Detroit,MI,48206,65c917f05767f6676d8b87526e412a6a,42.858504,-82.233604,0,Low Risk
+Alan,213178765398315,2019-05-27 12:00:17,Shields-Wunsch,health_fitness,73.61,748 Bryan Fields Suite 935,Riverton,WY,82501,485cdba7b582d27759c3d7d6604d2827,43.503587,-108.327718,0,Low Risk
+Alan,4957924165498,2019-05-27 12:41:50,Wilkinson PLC,kids_pets,16.46,0547 Russell Ford Suite 574,Kirk,CO,80824,2ff9950db43b1a60491829d42e9c3229,40.186664,-102.85507,0,Low Risk
+Alan,213178765398315,2019-05-27 14:11:33,Schumm PLC,health_fitness,116.26,748 Bryan Fields Suite 935,Riverton,WY,82501,de2bab68e1b675cf81406c6a3d4380d6,42.120901,-108.373283,0,Low Risk
+Alan,2657850734909997,2019-05-27 16:40:02,Erdman-Durgan,health_fitness,44.57,04139 Johnson Prairie Suite 401,Detroit,MI,48206,1358aca1a333504edf1555af756efbac,43.015034,-84.102502,0,Low Risk
+Alan,4957924165498,2019-05-27 18:26:35,Bernier and Sons,kids_pets,1.48,0547 Russell Ford Suite 574,Kirk,CO,80824,5febad1bbf903af4da8aa6b831ec08c9,40.382348,-102.514693,0,Low Risk
+Alan,213178765398315,2019-05-27 18:40:17,Romaguera Ltd,health_fitness,42.47,748 Bryan Fields Suite 935,Riverton,WY,82501,06dd486e79b6dd3eab26bb09aa82be45,42.395709,-108.219149,0,Low Risk
+Alan,213178765398315,2019-05-27 20:41:06,Gottlieb-Hansen,personal_care,87.32,748 Bryan Fields Suite 935,Riverton,WY,82501,78794e241db4ac5878ba3d101554e0dd,42.396191,-108.644678,0,Low Risk
+Alan,6523180720198790,2019-05-28 02:13:29,"Schumm, Bauch and Ondricka",grocery_pos,99.04,560 Molina Path,Oakdale,NY,11769,09b2e184b0e4d51bd39a0aa39c0418fc,41.668421,-72.779347,0,Low Risk
+Alan,4957924165498,2019-05-28 05:54:37,Williamson LLC,misc_pos,5.21,0547 Russell Ford Suite 574,Kirk,CO,80824,08efa3b8c7223c8dc3cb29977a5e140f,39.9682,-101.586671,0,High Risk
+Alan,4957924165498,2019-05-28 07:32:32,Smith-Stokes,misc_pos,447.03,0547 Russell Ford Suite 574,Kirk,CO,80824,091957989a13ddc7d2976f72391b2d98,39.227464000000005,-101.829548,0,High Risk
+Alan,2657850734909997,2019-05-28 09:20:00,Abbott-Rogahn,entertainment,6.3,04139 Johnson Prairie Suite 401,Detroit,MI,48206,04bb78b4973a20e85f5225c8bc05d042,41.391887,-82.228466,0,Low Risk
+Alan,213178765398315,2019-05-28 15:43:28,"Streich, Dietrich and Barton",shopping_net,1014.68,748 Bryan Fields Suite 935,Riverton,WY,82501,f67e6a349ec5d87eebae1615148c9b8c,43.901077,-108.32456100000002,1,Low Risk
+Alan,2657850734909997,2019-05-28 18:46:04,"Prosacco, Kreiger and Kovacek",home,25.03,04139 Johnson Prairie Suite 401,Detroit,MI,48206,6353d5bde53c7cf6739638e6d6df3c9f,42.855496,-82.967089,0,Low Risk
+Alan,4957924165498,2019-05-28 23:16:19,"McDermott, Osinski and Morar",home,18.47,0547 Russell Ford Suite 574,Kirk,CO,80824,5bcd93d1d109fc09063ac9e1ab2840ee,39.765849,-102.71618,0,Low Risk
+Alan,213178765398315,2019-05-29 01:01:57,Bednar Group,misc_net,924.45,748 Bryan Fields Suite 935,Riverton,WY,82501,34e4e1ad6289f831101d9163f4fd3d52,42.655037,-108.014219,1,Low Risk
+Alan,213178765398315,2019-05-29 01:16:17,Rodriguez Group,gas_transport,6.84,748 Bryan Fields Suite 935,Riverton,WY,82501,53eebb6aedbe696846632408daef8f98,43.707644,-107.326056,1,High Risk
+Alan,213178765398315,2019-05-29 03:13:37,Schamberger-O'Keefe,grocery_pos,339.21,748 Bryan Fields Suite 935,Riverton,WY,82501,1a873e116bb79cd9931937eb9358f24d,43.198771,-108.150158,1,Low Risk
+Alan,6523180720198790,2019-05-29 16:05:31,"Roberts, Daniel and Macejkovic",kids_pets,29.72,560 Molina Path,Oakdale,NY,11769,165ad93db73215d6852867bb2912b193,40.414029,-73.902511,0,Low Risk
+Alan,6523180720198790,2019-05-29 17:35:47,"Koss, Hansen and Lueilwitz",home,11.0,560 Molina Path,Oakdale,NY,11769,fbeb159340430c5d0aec502ad329d760,41.456432,-72.56594,0,Low Risk
+Alan,213178765398315,2019-05-29 20:54:14,"Romaguera, Cruickshank and Greenholt",shopping_net,857.79,748 Bryan Fields Suite 935,Riverton,WY,82501,3d3eb0cb7793788cabb28a3fe7f9615c,42.343435,-108.644922,1,Low Risk
+Alan,213178765398315,2019-05-29 23:37:46,Kozey-Boehm,shopping_net,793.81,748 Bryan Fields Suite 935,Riverton,WY,82501,61c4bffa898c99f4fb0df460259f1b9e,43.442907,-109.060297,1,Low Risk
+Alan,213178765398315,2019-05-29 23:57:34,"Kuhic, Bins and Pfeffer",shopping_net,1020.23,748 Bryan Fields Suite 935,Riverton,WY,82501,bcf3270d6aeb02fec8965eaaf614a664,43.573202,-108.7889,1,Low Risk
+Alan,2657850734909997,2019-05-30 02:34:17,"Mosciski, Ziemann and Farrell",shopping_net,10.45,04139 Johnson Prairie Suite 401,Detroit,MI,48206,9bf4cbfeac395731dbd75377c2ac61c1,43.342874,-83.26249,0,Low Risk
+Alan,4957924165498,2019-05-30 04:56:55,Kling-Grant,grocery_net,53.32,0547 Russell Ford Suite 574,Kirk,CO,80824,9fc2f408e162868938ce9a499529050d,39.770219,-102.051954,0,Low Risk
+Alan,2657850734909997,2019-05-30 11:50:15,"Heller, Gutmann and Zieme",grocery_pos,78.51,04139 Johnson Prairie Suite 401,Detroit,MI,48206,781ae341b52624ed5b27013659219c05,43.362222,-83.983427,0,Low Risk
+Alan,213178765398315,2019-05-30 16:55:01,Beier LLC,entertainment,2.03,748 Bryan Fields Suite 935,Riverton,WY,82501,005ee92ab0c6770be59bc6e5ce37e2df,42.822874,-107.622069,0,Low Risk
+Alan,4957924165498,2019-05-30 20:28:39,Hammes-Beatty,kids_pets,55.13,0547 Russell Ford Suite 574,Kirk,CO,80824,f3791a324e5b3bf213b8e513a59bfec2,38.798132,-102.770828,0,Low Risk
+Alan,213178765398315,2019-05-30 22:12:19,Deckow-Dare,food_dining,5.03,748 Bryan Fields Suite 935,Riverton,WY,82501,4d9e40e9f96bfea70d7daf13b5b68edc,42.74237,-107.793963,0,Low Risk
+Alan,2657850734909997,2019-05-31 02:13:50,Flatley-Durgan,misc_net,1.14,04139 Johnson Prairie Suite 401,Detroit,MI,48206,64f7b2af8fcc1f155bfa476d96506016,43.373267,-82.705916,0,Low Risk
+Alan,4957924165498,2019-05-31 03:08:10,Bednar Group,misc_net,3.53,0547 Russell Ford Suite 574,Kirk,CO,80824,3d71791a1579582283064df422179614,38.837294,-103.432817,0,Low Risk
+Alan,6523180720198790,2019-05-31 03:20:31,Gibson-Deckow,entertainment,15.19,560 Molina Path,Oakdale,NY,11769,955d9e1dc362b9cecaa78f8d65de7647,40.87775,-73.258949,0,Low Risk
+Alan,2657850734909997,2019-05-31 03:48:56,Lesch Ltd,shopping_pos,5.66,04139 Johnson Prairie Suite 401,Detroit,MI,48206,d416a2550fec3ecaff023c3f9e4f59b3,41.485051,-82.76775699999999,0,Low Risk
+Alan,213178765398315,2019-05-31 10:13:26,Collier Inc,grocery_net,20.48,748 Bryan Fields Suite 935,Riverton,WY,82501,a7fccd695aec186bb1dfae2acd018e10,43.726199,-109.03307,0,Low Risk
+Alan,213178765398315,2019-05-31 12:31:00,Keeling-Crist,misc_pos,27.34,748 Bryan Fields Suite 935,Riverton,WY,82501,7a280876f514ded38e7b973ed7815568,43.196805,-109.115545,0,High Risk
+Alan,6523180720198790,2019-05-31 12:52:51,"Hettinger, McCullough and Fay",home,40.92,560 Molina Path,Oakdale,NY,11769,54456607c3e12cd6b87d08c5addff7f3,41.532089,-72.583938,0,Low Risk
+Alan,4957924165498,2019-05-31 17:15:21,Medhurst Inc,home,2.34,0547 Russell Ford Suite 574,Kirk,CO,80824,5e4a7a3cc5e91b17529a0c9d812a3e20,39.614065,-103.460907,0,Low Risk
+Alan,4957924165498,2019-05-31 17:27:03,Morissette-Schaefer,personal_care,35.83,0547 Russell Ford Suite 574,Kirk,CO,80824,683b603aa21cce706617e3c5de2407e2,40.218487,-102.834548,0,Low Risk
+Alan,213178765398315,2019-05-31 19:44:59,Schaefer Ltd,kids_pets,28.72,748 Bryan Fields Suite 935,Riverton,WY,82501,2146580aabe15085b9932c69dca12084,42.894157,-107.45272,0,Low Risk
+Alan,213178765398315,2019-05-31 21:29:06,Bahringer Group,health_fitness,23.57,748 Bryan Fields Suite 935,Riverton,WY,82501,3658034021676aa5f0364c27b611f7c1,43.142031,-108.050366,0,Low Risk
+Alan,213178765398315,2019-05-31 22:31:48,"Hills, Hegmann and Schaefer",health_fitness,51.92,748 Bryan Fields Suite 935,Riverton,WY,82501,2e6052860e72d3fa3acb536277f7a200,43.122101,-107.956592,0,Low Risk
+Alan,2657850734909997,2019-05-31 23:19:18,Rau-Grant,kids_pets,15.9,04139 Johnson Prairie Suite 401,Detroit,MI,48206,bcdbe27c39870609a135341fabc9eec7,41.491634000000005,-83.312777,0,Low Risk
+Alan,4957924165498,2019-06-01 00:00:52,Torp-Labadie,gas_transport,67.05,0547 Russell Ford Suite 574,Kirk,CO,80824,be7fd244faa8ce8dea3fe978de78de19,40.576794,-102.497639,0,High Risk
+Alan,4957924165498,2019-06-01 00:07:30,"Lockman, West and Runte",grocery_pos,130.2,0547 Russell Ford Suite 574,Kirk,CO,80824,d6f5836e0338e6651ab2965f4b3a2a4b,40.060489,-102.186918,0,Low Risk
+Alan,4957924165498,2019-06-01 00:09:01,"Kuhic, Bins and Pfeffer",shopping_net,7.6,0547 Russell Ford Suite 574,Kirk,CO,80824,21b895b0f72722032011b8183c456e15,38.634115,-102.919584,0,Low Risk
+Alan,213178765398315,2019-06-01 00:46:45,Hintz-Bruen,grocery_net,42.09,748 Bryan Fields Suite 935,Riverton,WY,82501,1f9ce6985a5d4e62f952698fd61cb333,43.061809,-108.23936299999998,0,Low Risk
+Alan,6523180720198790,2019-06-01 01:21:47,Cummings Group,grocery_net,96.53,560 Molina Path,Oakdale,NY,11769,c465914c80ee7992c8aded9e3f71eeba,39.912189,-72.411663,0,Low Risk
+Alan,4957924165498,2019-06-01 01:38:45,"Tillman, Dickinson and Labadie",gas_transport,35.59,0547 Russell Ford Suite 574,Kirk,CO,80824,bf414a26492ef27dff3b33fdbe8badee,39.228349,-101.802963,0,High Risk
+Alan,2657850734909997,2019-06-01 07:08:54,Flatley Group,misc_pos,2.35,04139 Johnson Prairie Suite 401,Detroit,MI,48206,b3a9788841edeaaee99a31a6aefb2d08,42.101434000000005,-83.148798,0,High Risk
+Alan,2657850734909997,2019-06-01 14:01:33,"Nienow, Barrows and Romaguera",personal_care,79.69,04139 Johnson Prairie Suite 401,Detroit,MI,48206,946546c89a5334a6b26a26bd5a8de14d,41.72242,-83.35022099999999,0,Low Risk
+Alan,4957924165498,2019-06-01 15:39:00,"Brown, Homenick and Lesch",health_fitness,34.14,0547 Russell Ford Suite 574,Kirk,CO,80824,adbab00bf091eb797bf85ef8ac27ceb0,38.71046,-103.145627,0,Low Risk
+Alan,213178765398315,2019-06-01 21:01:59,Morissette PLC,shopping_pos,193.3,748 Bryan Fields Suite 935,Riverton,WY,82501,d9816915fa5106331b2b020543733ca6,43.823236,-109.163706,0,Low Risk
+Alan,2657850734909997,2019-06-01 23:32:48,"Hermiston, Russel and Price",food_dining,30.25,04139 Johnson Prairie Suite 401,Detroit,MI,48206,d61bd871e894acbb96d898348f35a5d9,42.477546,-82.765601,0,Low Risk
+Alan,4957924165498,2019-06-02 05:13:13,Klocko LLC,misc_net,2.21,0547 Russell Ford Suite 574,Kirk,CO,80824,12b01f9155f2d36d206ead0388b7729a,38.877344,-102.186171,0,Low Risk
+Alan,2657850734909997,2019-06-02 05:20:42,Klein Group,entertainment,2.88,04139 Johnson Prairie Suite 401,Detroit,MI,48206,3de7783f3513e8e03b7dc4a41d189522,41.749922,-83.66221999999999,0,Low Risk
+Alan,2657850734909997,2019-06-02 06:12:40,Frami Group,entertainment,4.16,04139 Johnson Prairie Suite 401,Detroit,MI,48206,9d85765878578cbfacc50d9a96a1827f,42.363064,-82.337749,0,Low Risk
+Alan,213178765398315,2019-06-02 08:07:25,Huel-Langworth,misc_net,285.92,748 Bryan Fields Suite 935,Riverton,WY,82501,2a4a1fba37172f67a96f028c595c2fff,43.268473,-107.254989,0,Low Risk
+Alan,2657850734909997,2019-06-02 09:23:01,"Tillman, Dickinson and Labadie",gas_transport,59.58,04139 Johnson Prairie Suite 401,Detroit,MI,48206,a42db724bf0629b4cdc3b66110141620,43.326757,-83.28089200000001,0,High Risk
+Alan,2657850734909997,2019-06-02 09:43:28,"Stanton, Jakubowski and Baumbach",shopping_net,4.78,04139 Johnson Prairie Suite 401,Detroit,MI,48206,8f06e695a6eaf08fbb29a81a3e3c6a63,42.56952,-83.242306,0,Low Risk
+Alan,2657850734909997,2019-06-02 11:43:14,"Lockman, West and Runte",grocery_pos,110.99,04139 Johnson Prairie Suite 401,Detroit,MI,48206,bf16f86cd562b131ef0f0a768afe3c46,41.673026,-82.83212900000001,0,Low Risk
+Alan,4957924165498,2019-06-02 12:06:40,Thompson-Gleason,health_fitness,13.45,0547 Russell Ford Suite 574,Kirk,CO,80824,08865f22c11b680c4ccd3480625d5b4a,39.473567,-102.640777,0,Low Risk
+Alan,213178765398315,2019-06-02 12:08:34,Lubowitz-Walter,kids_pets,63.37,748 Bryan Fields Suite 935,Riverton,WY,82501,80db0626ed950a52ec925d9fdd62961b,42.224989,-108.99438700000002,0,Low Risk
+Alan,213178765398315,2019-06-02 16:48:59,Wilkinson PLC,kids_pets,137.58,748 Bryan Fields Suite 935,Riverton,WY,82501,e3384a11fa0a96c8d89332876d810e02,42.4281,-108.498999,0,Low Risk
+Alan,213178765398315,2019-06-02 23:23:18,"Turcotte, McKenzie and Koss",entertainment,117.24,748 Bryan Fields Suite 935,Riverton,WY,82501,f6af604512462f7a8feeb67282615e1d,43.709184,-107.938731,0,Low Risk
+Alan,2657850734909997,2019-06-03 01:56:01,Kilback and Sons,entertainment,45.6,04139 Johnson Prairie Suite 401,Detroit,MI,48206,31e42b3a983297e2805ed65eb4dc34c3,42.847845,-82.866055,0,Low Risk
+Alan,2657850734909997,2019-06-03 01:59:01,Klein Group,entertainment,5.63,04139 Johnson Prairie Suite 401,Detroit,MI,48206,632765cf51ddeb021082582756cff328,42.784755,-83.383551,0,Low Risk
+Alan,213178765398315,2019-06-03 05:29:57,Morar Inc,grocery_net,39.49,748 Bryan Fields Suite 935,Riverton,WY,82501,bd109b69275230935073dff750665713,43.623494,-107.372227,0,Low Risk
+Alan,6523180720198790,2019-06-03 06:15:23,Howe PLC,entertainment,96.64,560 Molina Path,Oakdale,NY,11769,cfbaa98ba15a4a4cc171c1f7a3ac6efb,41.24507,-73.105333,0,Low Risk
+Alan,2657850734909997,2019-06-03 06:48:01,Huels-Nolan,gas_transport,64.09,04139 Johnson Prairie Suite 401,Detroit,MI,48206,efd30ea4928b1d03c0e9798ee3c7a7d0,41.692822,-83.10794,0,High Risk
+Alan,4957924165498,2019-06-03 07:36:22,Friesen-D'Amore,gas_transport,58.19,0547 Russell Ford Suite 574,Kirk,CO,80824,8e1ed547ea926abb919a7bcebb87800a,39.705711,-101.599871,0,High Risk
+Alan,2657850734909997,2019-06-03 09:50:03,"Nicolas, Hills and McGlynn",entertainment,24.08,04139 Johnson Prairie Suite 401,Detroit,MI,48206,42e6aa4612d4197bfe6762e7b0d837de,43.026053000000005,-83.340406,0,Low Risk
+Alan,2657850734909997,2019-06-03 09:55:03,"Streich, Hansen and Veum",gas_transport,84.76,04139 Johnson Prairie Suite 401,Detroit,MI,48206,c67853280a29adfb5c03f7d431c5b38e,43.06741,-82.867378,0,High Risk
+Alan,213178765398315,2019-06-03 09:57:33,Kutch LLC,gas_transport,72.41,748 Bryan Fields Suite 935,Riverton,WY,82501,6a6ee26ab185c172860690b744f4f8a9,43.132092,-108.813982,0,High Risk
+Alan,6523180720198790,2019-06-03 10:26:54,"Greenholt, Jacobi and Gleason",gas_transport,78.88,560 Molina Path,Oakdale,NY,11769,69eee117dae712fee281d7d1fcd2acca,40.402846,-72.699205,0,High Risk
+Alan,4957924165498,2019-06-03 11:55:46,"Bernhard, Grant and Langworth",shopping_pos,21.18,0547 Russell Ford Suite 574,Kirk,CO,80824,be6ea6e652cd1b19e214c4757cd1efb3,39.281791,-102.514679,0,Low Risk
+Alan,213178765398315,2019-06-03 12:17:50,Wuckert-Goldner,home,67.35,748 Bryan Fields Suite 935,Riverton,WY,82501,fb30414eac80e2b3ac76e0118571232a,43.019997,-107.461282,0,Low Risk
+Alan,213178765398315,2019-06-03 13:55:04,Kessler Inc,travel,8.16,748 Bryan Fields Suite 935,Riverton,WY,82501,2e9fbae7bfc4f042c60d220a80caf514,43.442804,-107.811557,0,Low Risk
+Alan,4957924165498,2019-06-03 14:18:34,"Hermiston, Russel and Price",food_dining,20.94,0547 Russell Ford Suite 574,Kirk,CO,80824,21b512b27c75d4490a24fa30c84e06d0,39.655546,-102.338635,0,Low Risk
+Alan,213178765398315,2019-06-03 15:38:20,Upton PLC,entertainment,12.12,748 Bryan Fields Suite 935,Riverton,WY,82501,d92f432ed871f56763c16f72b6b916c3,43.632349,-107.27603700000002,0,Low Risk
+Alan,213178765398315,2019-06-03 17:49:20,"Romaguera, Wehner and Tromp",kids_pets,50.71,748 Bryan Fields Suite 935,Riverton,WY,82501,400913af40b70c8965497b2e082003be,43.494396,-107.750664,0,Low Risk
+Alan,213178765398315,2019-06-03 19:01:00,"Langosh, Wintheiser and Hyatt",food_dining,16.07,748 Bryan Fields Suite 935,Riverton,WY,82501,d4b27e0f9ab5352a8d6cd3308e65989e,42.639734,-107.248872,0,Low Risk
+Alan,213178765398315,2019-06-03 21:28:05,Pagac LLC,shopping_pos,6.62,748 Bryan Fields Suite 935,Riverton,WY,82501,a13ca3a190453c2c73818835c30d4f23,42.919565000000006,-107.310314,0,Low Risk
+Alan,2657850734909997,2019-06-04 11:32:17,Denesik and Sons,shopping_pos,6.57,04139 Johnson Prairie Suite 401,Detroit,MI,48206,6eef940b2a28c99b16d6f70c3a2d3fdc,42.43593,-82.568002,0,Low Risk
+Alan,213178765398315,2019-06-04 15:09:34,Cruickshank-Mills,entertainment,93.86,748 Bryan Fields Suite 935,Riverton,WY,82501,c8306a54b34e5bf2509b36fab83bb7bc,43.668869,-107.505345,0,Low Risk
+Alan,213178765398315,2019-06-04 16:30:10,"Witting, Beer and Ernser",home,44.06,748 Bryan Fields Suite 935,Riverton,WY,82501,f153a032318a9342e99180ba8ecb3633,42.118808,-107.895561,0,Low Risk
+Alan,213178765398315,2019-06-04 16:48:06,"Romaguera, Wehner and Tromp",kids_pets,92.04,748 Bryan Fields Suite 935,Riverton,WY,82501,bb287f4137966e2f69cf906e71097de5,43.122448,-107.840046,0,Low Risk
+Alan,213178765398315,2019-06-04 18:43:14,O'Hara-Wilderman,food_dining,135.94,748 Bryan Fields Suite 935,Riverton,WY,82501,adbc7b6980fc9c21eebb6954462ecfde,43.437197,-107.482289,0,Low Risk
+Alan,4957924165498,2019-06-04 20:01:18,Quitzon-Goyette,home,18.61,0547 Russell Ford Suite 574,Kirk,CO,80824,7b7f54134036db95c8e816e5ee852dda,39.441262,-103.195156,0,Low Risk
+Alan,2657850734909997,2019-06-04 20:43:58,Kutch-Ferry,home,56.2,04139 Johnson Prairie Suite 401,Detroit,MI,48206,757810762f810ee3ae7fdf0152762ba5,42.180759,-83.49287,0,Low Risk
+Alan,213178765398315,2019-06-04 20:45:03,"Ledner, Hartmann and Feest",health_fitness,25.23,748 Bryan Fields Suite 935,Riverton,WY,82501,18d640de7ca5d80e4f066287745fce9b,42.039365,-108.204207,0,Low Risk
+Alan,4957924165498,2019-06-05 01:01:26,Fisher Inc,shopping_net,1.71,0547 Russell Ford Suite 574,Kirk,CO,80824,761947f5919a7f9357ce8b6560b93d7d,39.968720000000005,-101.54055,0,Low Risk
+Alan,213178765398315,2019-06-05 05:40:46,Parisian and Sons,gas_transport,62.54,748 Bryan Fields Suite 935,Riverton,WY,82501,d27eefeb9dcd6669254787c4086ed61c,42.545677000000005,-108.515354,0,High Risk
+Alan,4957924165498,2019-06-05 09:37:07,Bruen-Yost,misc_pos,4.49,0547 Russell Ford Suite 574,Kirk,CO,80824,816224a908dfe30396e691930e42e74e,38.993395,-101.873265,0,High Risk
+Alan,2657850734909997,2019-06-05 11:48:17,Rutherford-Mertz,grocery_pos,119.27,04139 Johnson Prairie Suite 401,Detroit,MI,48206,287e5fc01faf9c209bdeceecb24431ad,43.214885,-83.361398,0,Low Risk
+Alan,2657850734909997,2019-06-05 17:07:05,Hills-Boyer,personal_care,4.17,04139 Johnson Prairie Suite 401,Detroit,MI,48206,9bb633e055698cf9916b5cfd3fa2d263,42.875676,-83.887204,0,Low Risk
+Alan,4957924165498,2019-06-05 17:57:00,Erdman-Durgan,health_fitness,12.71,0547 Russell Ford Suite 574,Kirk,CO,80824,d1234daca60ee0351ca7c178555bd3cf,39.399002,-102.71785,0,Low Risk
+Alan,4957924165498,2019-06-05 19:45:36,Schumm PLC,health_fitness,18.03,0547 Russell Ford Suite 574,Kirk,CO,80824,6087abbf815bb6aa60dfd90b60f78267,39.107831,-101.942173,0,Low Risk
+Alan,213178765398315,2019-06-05 20:01:04,Shields-Wunsch,health_fitness,41.53,748 Bryan Fields Suite 935,Riverton,WY,82501,c3e95cc9e3e248755b78331a1a956635,42.724002,-108.304269,0,Low Risk
+Alan,4957924165498,2019-06-06 06:10:20,Ledner-Pfannerstill,gas_transport,53.81,0547 Russell Ford Suite 574,Kirk,CO,80824,954080955d62ec7557b9eaccc1e144b0,39.118566,-101.752455,0,High Risk
+Alan,213178765398315,2019-06-06 10:20:55,Luettgen PLC,gas_transport,82.48,748 Bryan Fields Suite 935,Riverton,WY,82501,713b109d1f3e5f6e418bbf3be36e9665,42.725054,-109.026792,0,High Risk
+Alan,213178765398315,2019-06-06 11:52:19,Jaskolski-Vandervort,misc_net,6.79,748 Bryan Fields Suite 935,Riverton,WY,82501,5efb98b0c5a6b5ce6cda95b1eff5a7c5,43.306172,-107.610843,0,Low Risk
+Alan,4957924165498,2019-06-06 14:12:44,Carroll PLC,health_fitness,137.88,0547 Russell Ford Suite 574,Kirk,CO,80824,d259bd1eec38ef9788aae7217367abf3,39.321642,-102.687634,0,Low Risk
+Alan,2657850734909997,2019-06-07 02:04:41,Spencer-Runolfsson,misc_pos,7.51,04139 Johnson Prairie Suite 401,Detroit,MI,48206,9d96b3252f30165da428a8569a6e4071,41.539252000000005,-82.576246,0,High Risk
+Alan,213178765398315,2019-06-07 02:37:07,Heller-Langosh,gas_transport,65.45,748 Bryan Fields Suite 935,Riverton,WY,82501,e5faa464753bdcc1ddaaba2c3627b8f0,42.440848,-108.565347,0,High Risk
+Alan,2657850734909997,2019-06-07 05:09:56,Stracke-Lemke,grocery_pos,61.83,04139 Johnson Prairie Suite 401,Detroit,MI,48206,a348791e19835e89b78d41dc1303d09a,41.4606,-82.151094,0,Low Risk
+Alan,213178765398315,2019-06-07 12:30:52,Sporer-Keebler,personal_care,9.22,748 Bryan Fields Suite 935,Riverton,WY,82501,764d99c9a6bc0ab5c57f654fb637d0af,42.274838,-108.835841,0,Low Risk
+Alan,213178765398315,2019-06-07 13:02:27,Hills-Boyer,personal_care,14.91,748 Bryan Fields Suite 935,Riverton,WY,82501,3f9e0a3665847f646ec0d0ed922bf025,43.560819,-108.799315,0,Low Risk
+Alan,2657850734909997,2019-06-07 14:39:17,Homenick LLC,personal_care,9.01,04139 Johnson Prairie Suite 401,Detroit,MI,48206,88f968ab3b29c56c4278d453fc8fd2ab,42.877144,-83.927022,0,Low Risk
+Alan,4957924165498,2019-06-07 15:47:09,"Hettinger, McCullough and Fay",home,3.81,0547 Russell Ford Suite 574,Kirk,CO,80824,5b4ffa9786840da26eddeb6a6e74ebe9,39.022981,-101.485507,0,Low Risk
+Alan,6523180720198790,2019-06-08 02:51:33,"Schaefer, McGlynn and Bosco",gas_transport,58.76,560 Molina Path,Oakdale,NY,11769,cd3c51e7565b38bd17d855603c0f48cf,40.114853,-73.81062299999999,0,High Risk
+Alan,4957924165498,2019-06-08 03:27:22,Terry-Huel,shopping_net,19.52,0547 Russell Ford Suite 574,Kirk,CO,80824,6fe8042b22d853ff085ce5dca91f8d5d,38.987867,-103.027725,0,Low Risk
+Alan,213178765398315,2019-06-08 04:03:17,"Jones, Sawayn and Romaguera",misc_net,9.55,748 Bryan Fields Suite 935,Riverton,WY,82501,bc476d936773328d621dad2952e24060,42.64851,-107.349731,0,Low Risk
+Alan,2657850734909997,2019-06-08 05:50:32,Bednar Group,misc_net,7.52,04139 Johnson Prairie Suite 401,Detroit,MI,48206,e9817414fe2b44a6367fac1bd1aad122,42.200306,-83.58019,0,Low Risk
+Alan,4957924165498,2019-06-08 06:32:21,Erdman-Kertzmann,gas_transport,37.1,0547 Russell Ford Suite 574,Kirk,CO,80824,b58501d8d9a7cb711ce6c8fb51019c98,38.91093,-103.135652,0,High Risk
+Alan,4957924165498,2019-06-08 06:51:09,Kiehn Inc,grocery_pos,170.9,0547 Russell Ford Suite 574,Kirk,CO,80824,7f84fd062b5c99bb4d24386c6ad277bd,39.572635,-102.672332,0,Low Risk
+Alan,2657850734909997,2019-06-08 10:28:23,Botsford Ltd,shopping_pos,1.47,04139 Johnson Prairie Suite 401,Detroit,MI,48206,14a73eebe96230c3c275b9ec2060d8e8,42.169918,-83.68351,0,Low Risk
+Alan,213178765398315,2019-06-08 14:24:20,Watsica LLC,personal_care,13.34,748 Bryan Fields Suite 935,Riverton,WY,82501,fb7309d0a696c42db7c38088de4a8e69,42.26249,-108.406098,0,Low Risk
+Alan,213178765398315,2019-06-08 14:52:31,Weber and Sons,food_dining,1.59,748 Bryan Fields Suite 935,Riverton,WY,82501,5016c3a4d9bd5e55e00c4582cb0c6227,43.332158,-107.36423899999998,0,Low Risk
+Alan,2657850734909997,2019-06-08 14:54:25,Ernser-Feest,home,203.46,04139 Johnson Prairie Suite 401,Detroit,MI,48206,7c4dc3baad60f3c9581ae1bd714b1c2c,43.214112,-83.017354,0,Low Risk
+Alan,2657850734909997,2019-06-08 17:42:02,Berge-Ullrich,home,25.88,04139 Johnson Prairie Suite 401,Detroit,MI,48206,91c1a5e703ce384bde669da32c9633e3,42.79897,-82.142934,0,Low Risk
+Alan,2657850734909997,2019-06-08 19:03:29,"Schiller, Blanda and Johnson",home,28.64,04139 Johnson Prairie Suite 401,Detroit,MI,48206,b34f6d42d3848c298e9c119cf3765a78,42.02302,-83.97585600000001,0,Low Risk
+Alan,2657850734909997,2019-06-09 00:59:23,"Parker, Nolan and Trantow",entertainment,1.7,04139 Johnson Prairie Suite 401,Detroit,MI,48206,d53832830face1ef2d6013571c5cb190,43.308152,-83.113963,0,Low Risk
+Alan,2657850734909997,2019-06-09 03:22:29,"Baumbach, Hodkiewicz and Walsh",shopping_pos,57.49,04139 Johnson Prairie Suite 401,Detroit,MI,48206,7239948b3657e5e8565d8148802adabe,42.293047,-83.790474,0,Low Risk
+Alan,2657850734909997,2019-06-09 03:37:25,Block Group,misc_pos,4.43,04139 Johnson Prairie Suite 401,Detroit,MI,48206,61ef8a3544baabced3a73ac64ff23dbf,42.723124,-82.359186,0,High Risk
+Alan,213178765398315,2019-06-09 12:32:10,"Rippin, Kub and Mann",misc_net,2.19,748 Bryan Fields Suite 935,Riverton,WY,82501,27cb19f845b295f3f9b9b43003a6996b,43.91862,-108.571123,0,Low Risk
+Alan,4957924165498,2019-06-09 12:34:45,Erdman-Ebert,personal_care,140.4,0547 Russell Ford Suite 574,Kirk,CO,80824,cec2a669d531df72b134eea6bcee2872,38.68093,-103.153394,0,Low Risk
+Alan,2657850734909997,2019-06-09 14:27:20,Bode-Schuster,kids_pets,98.15,04139 Johnson Prairie Suite 401,Detroit,MI,48206,58367bcbd9c88c2085b0db48e4ac6bba,42.418787,-83.661679,0,Low Risk
+Alan,6523180720198790,2019-06-09 14:43:13,Nolan-Williamson,kids_pets,321.7,560 Molina Path,Oakdale,NY,11769,f081d8b23be5074404710de90458433b,41.434164,-73.91487,0,Low Risk
+Alan,213178765398315,2019-06-09 15:40:54,"Hintz, Bauch and Smith",health_fitness,72.72,748 Bryan Fields Suite 935,Riverton,WY,82501,f21faec4d7b943555f99aed95c9a4400,43.113035,-108.217679,0,Low Risk
+Alan,2657850734909997,2019-06-09 17:33:23,Jerde-Hermann,travel,8.05,04139 Johnson Prairie Suite 401,Detroit,MI,48206,7926ede9898bb391102ecff1c8184199,42.042559,-83.762886,0,Low Risk
+Alan,213178765398315,2019-06-09 18:45:48,Terry Ltd,home,76.94,748 Bryan Fields Suite 935,Riverton,WY,82501,edd219c38b91767c48b6d8f2dbf268ea,42.782973,-108.368466,0,Low Risk
+Alan,213178765398315,2019-06-09 19:11:36,"Metz, Russel and Metz",kids_pets,11.99,748 Bryan Fields Suite 935,Riverton,WY,82501,81c7f4867bc3422a90278e83ca955d91,43.680309,-108.112395,0,Low Risk
+Alan,4957924165498,2019-06-09 19:33:08,"Fadel, Mertz and Rippin",entertainment,38.16,0547 Russell Ford Suite 574,Kirk,CO,80824,3b9eeb99af0fb004efcce427baab6190,40.493889,-102.678264,0,Low Risk
+Alan,4957924165498,2019-06-09 20:01:45,Auer LLC,personal_care,14.24,0547 Russell Ford Suite 574,Kirk,CO,80824,88f65d3d68f13957522c37ca64f3fc0f,40.568982,-101.963119,0,Low Risk
+Alan,4957924165498,2019-06-09 20:33:49,"Armstrong, Walter and Gottlieb",food_dining,9.66,0547 Russell Ford Suite 574,Kirk,CO,80824,4397e9579a5b196cda01350041e501f3,40.342497,-102.777016,0,Low Risk
+Alan,213178765398315,2019-06-09 22:19:20,Turcotte-Halvorson,misc_pos,3.55,748 Bryan Fields Suite 935,Riverton,WY,82501,8f48d0350ed21e697e4b4586cf6e7711,43.879201,-108.444344,0,High Risk
+Alan,213178765398315,2019-06-10 05:13:43,Zemlak Group,misc_net,4.75,748 Bryan Fields Suite 935,Riverton,WY,82501,cfd2bee241d24e536ce38cb153f6e31a,43.051675,-108.292181,0,Low Risk
+Alan,2657850734909997,2019-06-10 07:07:33,"Baumbach, Strosin and Nicolas",shopping_pos,3.94,04139 Johnson Prairie Suite 401,Detroit,MI,48206,1a15517dc5222dba02ff5e44718cb625,42.082656,-82.839056,0,Low Risk
+Alan,4957924165498,2019-06-10 07:56:33,Heaney-Marquardt,entertainment,29.92,0547 Russell Ford Suite 574,Kirk,CO,80824,e002b7861de079c6519b029805263edf,38.783923,-102.829114,0,Low Risk
+Alan,2657850734909997,2019-06-10 10:37:53,Zboncak Ltd,food_dining,153.17,04139 Johnson Prairie Suite 401,Detroit,MI,48206,83247ec94e86888e43b65a54b20574d6,43.103583,-83.944997,0,Low Risk
+Alan,213178765398315,2019-06-10 14:59:32,Harris Group,food_dining,18.32,748 Bryan Fields Suite 935,Riverton,WY,82501,4a02790bff6e7eb4539c959986fa67ec,42.909051,-107.829618,0,Low Risk
+Alan,213178765398315,2019-06-10 14:59:38,"O'Reilly, Mohr and Purdy",home,20.05,748 Bryan Fields Suite 935,Riverton,WY,82501,e50b1bd5481c3596d2b73f8639edf19c,43.306047,-108.361341,0,Low Risk
+Alan,213178765398315,2019-06-10 16:53:43,Heathcote LLC,shopping_net,13.21,748 Bryan Fields Suite 935,Riverton,WY,82501,c69a774ab073c4a6bb58ea404116133a,42.555535,-108.591974,0,Low Risk
+Alan,4957924165498,2019-06-10 19:44:54,O'Keefe-Wisoky,food_dining,3.85,0547 Russell Ford Suite 574,Kirk,CO,80824,857b338d0b08c416a9b285333949266c,39.542208,-102.38119,0,Low Risk
+Alan,213178765398315,2019-06-10 20:02:43,Medhurst Inc,home,30.55,748 Bryan Fields Suite 935,Riverton,WY,82501,9ffdde00d84919e58507489d95abddb8,43.365556,-108.258041,0,Low Risk
+Alan,4957924165498,2019-06-10 20:31:50,"Cormier, Stracke and Thiel",entertainment,57.21,0547 Russell Ford Suite 574,Kirk,CO,80824,7503e268a74c84203f785d571363ef34,40.151546,-102.592088,0,Low Risk
+Alan,6523180720198790,2019-06-10 23:02:38,"Ledner, Hartmann and Feest",health_fitness,39.74,560 Molina Path,Oakdale,NY,11769,fb65d12ef20c61b4dd541db5c787184c,41.550264,-72.396445,0,Low Risk
+Alan,213178765398315,2019-06-11 00:49:41,"Raynor, Feest and Miller",gas_transport,76.45,748 Bryan Fields Suite 935,Riverton,WY,82501,fd5c6b57176d46d4a1d499b6ec0e1613,43.913332,-107.57544,0,High Risk
+Alan,213178765398315,2019-06-11 02:26:42,"Rowe, Batz and Goodwin",grocery_pos,55.65,748 Bryan Fields Suite 935,Riverton,WY,82501,7f56b459935f486deb4ab10218717cb7,42.413654,-108.214375,0,Low Risk
+Alan,4957924165498,2019-06-11 08:18:33,"Stroman, Hudson and Erdman",gas_transport,68.73,0547 Russell Ford Suite 574,Kirk,CO,80824,f2254b7fcb98b7b3f9fd0b0b524acc51,39.39367,-101.714417,0,High Risk
+Alan,213178765398315,2019-06-11 12:36:23,"Dare, Casper and Bartoletti",kids_pets,43.8,748 Bryan Fields Suite 935,Riverton,WY,82501,18fbd577ac3f7ca4993393ce6fa3826b,42.601563,-107.452363,0,Low Risk
+Alan,4957924165498,2019-06-11 20:47:51,Feil-Morar,health_fitness,33.41,0547 Russell Ford Suite 574,Kirk,CO,80824,02e0d9809884c2363b06b5670a446042,38.704796,-101.535639,0,Low Risk
+Alan,213178765398315,2019-06-12 01:50:30,Parisian and Sons,gas_transport,67.21,748 Bryan Fields Suite 935,Riverton,WY,82501,2a6f893bc6d6dafa342a55b19a803236,42.587164,-108.370968,0,High Risk
+Alan,4957924165498,2019-06-12 03:19:22,Botsford Ltd,shopping_pos,6.93,0547 Russell Ford Suite 574,Kirk,CO,80824,1c179030ccf45717d676c719f91b7456,39.930786,-102.148238,0,Low Risk
+Alan,2657850734909997,2019-06-12 04:42:21,McDermott-Rice,misc_pos,2.63,04139 Johnson Prairie Suite 401,Detroit,MI,48206,6375af9b262b45705b2534a5b33f760a,42.652896000000005,-83.282095,0,High Risk
+Alan,4957924165498,2019-06-12 06:59:03,"Langworth, Boehm and Gulgowski",shopping_net,770.48,0547 Russell Ford Suite 574,Kirk,CO,80824,85727e07f9bdc5d3e7c9a0d905ebf2ff,40.013651,-102.690083,0,Low Risk
+Alan,6523180720198790,2019-06-12 08:33:39,"Terry, Johns and Bins",misc_pos,201.45,560 Molina Path,Oakdale,NY,11769,ea9d87aee434042e7af0456c121a972b,41.014984000000005,-73.637135,0,High Risk
+Alan,2657850734909997,2019-06-12 09:09:03,Bahringer-Streich,food_dining,63.66,04139 Johnson Prairie Suite 401,Detroit,MI,48206,e7b9238e8895b3a6e3c2366e1e432d6e,43.315716,-83.844312,0,Low Risk
+Alan,2657850734909997,2019-06-12 09:13:38,Durgan-Auer,misc_net,3.12,04139 Johnson Prairie Suite 401,Detroit,MI,48206,43f82a49801f77c84736ca455c089892,41.541757,-83.460306,0,Low Risk
+Alan,4957924165498,2019-06-12 10:03:48,"Kutch, Hermiston and Farrell",gas_transport,34.75,0547 Russell Ford Suite 574,Kirk,CO,80824,0d14a3c9ae98f7389c6245dfccdc9433,39.311604,-101.961747,0,High Risk
+Alan,2657850734909997,2019-06-12 12:33:17,Osinski Inc,personal_care,11.46,04139 Johnson Prairie Suite 401,Detroit,MI,48206,1b553bcb6bd135bff93a3fd1f88f7672,42.102856,-83.768372,0,Low Risk
+Alan,2657850734909997,2019-06-12 19:24:58,Terry Ltd,home,5.63,04139 Johnson Prairie Suite 401,Detroit,MI,48206,2896eda9934d7708118ab3d90c10a3e2,42.393162,-82.62954,0,Low Risk
+Alan,2657850734909997,2019-06-12 20:08:43,Ernser-Feest,home,2.55,04139 Johnson Prairie Suite 401,Detroit,MI,48206,03b2d7c7ecc1420a931f9f8d152b3d9d,41.676052,-82.145712,0,Low Risk
+Alan,4957924165498,2019-06-12 20:10:16,Dare-Gibson,health_fitness,35.9,0547 Russell Ford Suite 574,Kirk,CO,80824,fee19225391924e35137674079812a7f,39.820429,-103.445684,0,Low Risk
+Alan,2657850734909997,2019-06-12 20:51:53,Gottlieb-Hansen,personal_care,83.97,04139 Johnson Prairie Suite 401,Detroit,MI,48206,8bbdaea4d4ab05560333f53b85cb95f5,43.197365000000005,-82.70456899999999,0,Low Risk
+Alan,2657850734909997,2019-06-12 23:32:03,"Metz, Russel and Metz",kids_pets,54.29,04139 Johnson Prairie Suite 401,Detroit,MI,48206,4f5145ad9a0c4828d300eafb25a9f410,41.69991,-82.311462,0,Low Risk
+Alan,6523180720198790,2019-06-13 01:19:07,Heidenreich PLC,grocery_pos,84.84,560 Molina Path,Oakdale,NY,11769,1a99d24ba602486f193167dea5804787,40.926522,-73.698036,0,Low Risk
+Alan,2657850734909997,2019-06-13 14:00:52,Satterfield-Lowe,travel,6.06,04139 Johnson Prairie Suite 401,Detroit,MI,48206,1279087d1270a2973b43d6e6414fade1,43.102021,-83.183858,0,Low Risk
+Alan,4957924165498,2019-06-13 14:40:00,"O'Connell, Botsford and Hand",home,53.78,0547 Russell Ford Suite 574,Kirk,CO,80824,21b41c5af2da81038e3c230837df02ea,40.16385,-102.384057,0,Low Risk
+Alan,213178765398315,2019-06-13 19:30:25,"Wintheiser, Dietrich and Schimmel",misc_pos,1.58,748 Bryan Fields Suite 935,Riverton,WY,82501,38ae295a5b6b411f1b580665134a556e,42.445721,-108.95916499999998,0,High Risk
+Alan,2657850734909997,2019-06-14 04:27:25,Marks Inc,gas_transport,76.05,04139 Johnson Prairie Suite 401,Detroit,MI,48206,ea8e857a107d21bb5cca5baaf2a36532,41.510814,-82.661457,0,High Risk
+Alan,4957924165498,2019-06-14 08:18:01,Flatley-Durgan,misc_net,9.94,0547 Russell Ford Suite 574,Kirk,CO,80824,f9ce6f0bfd64c096f47c7475ee333cb0,40.13112,-102.905769,0,Low Risk
+Alan,2657850734909997,2019-06-14 17:33:04,Ruecker-Mayert,kids_pets,146.16,04139 Johnson Prairie Suite 401,Detroit,MI,48206,a697613c9c2741c7494152553808bd74,43.340976,-82.145622,0,Low Risk
+Alan,213178765398315,2019-06-15 01:18:19,Hills-Olson,grocery_net,48.4,748 Bryan Fields Suite 935,Riverton,WY,82501,d1bb7161d9ea38a52cf20380c4d596c5,43.161261,-108.784325,0,Low Risk
+Alan,4957924165498,2019-06-15 01:22:36,McDermott-Weimann,grocery_pos,133.91,0547 Russell Ford Suite 574,Kirk,CO,80824,cfe7c2353d211b457f6505ea1b59eeca,40.282178,-102.623674,0,Low Risk
+Alan,213178765398315,2019-06-15 01:48:07,Brekke and Sons,gas_transport,53.47,748 Bryan Fields Suite 935,Riverton,WY,82501,b446106c59e75f82bab164792db344fb,43.342126,-109.040209,0,High Risk
+Alan,2657850734909997,2019-06-15 02:51:37,Jaskolski-Vandervort,misc_net,150.76,04139 Johnson Prairie Suite 401,Detroit,MI,48206,1d2d2094fac3d3db7a32c75c612a558f,42.652692,-83.18417600000001,0,Low Risk
+Alan,213178765398315,2019-06-15 03:17:40,"Parisian, Schiller and Altenwerth",misc_net,3.49,748 Bryan Fields Suite 935,Riverton,WY,82501,95145429fc14768ff3188271ca1a5f91,43.877488,-107.730552,0,Low Risk
+Alan,4957924165498,2019-06-15 04:43:43,Denesik and Sons,shopping_pos,1.14,0547 Russell Ford Suite 574,Kirk,CO,80824,adc738a7f1baed5056ac306e8d08af5e,40.555335,-102.628868,0,Low Risk
+Alan,213178765398315,2019-06-15 12:54:24,"Weber, Thiel and Hammes",kids_pets,77.78,748 Bryan Fields Suite 935,Riverton,WY,82501,1498e3327e6c368e8d4a5168748032dc,43.452465,-107.977202,0,Low Risk
+Alan,213178765398315,2019-06-15 14:01:22,Dibbert and Sons,entertainment,31.25,748 Bryan Fields Suite 935,Riverton,WY,82501,ffaef46aad8d12d370a00d7a0cc830d3,42.173041,-108.368771,0,Low Risk
+Alan,213178765398315,2019-06-15 15:17:26,Haley Group,misc_pos,6.95,748 Bryan Fields Suite 935,Riverton,WY,82501,fa817dc4d0ae0d68b23dd0c24ef4418a,42.431235,-108.238171,0,High Risk
+Alan,213178765398315,2019-06-15 15:24:57,"Turner, Ruecker and Parisian",misc_pos,73.08,748 Bryan Fields Suite 935,Riverton,WY,82501,09f7ca2090322ab51c87adbae1ce1917,42.860072,-107.524968,0,High Risk
+Alan,213178765398315,2019-06-15 16:10:19,"Welch, Rath and Koepp",entertainment,10.9,748 Bryan Fields Suite 935,Riverton,WY,82501,7a63790b1ef35357468ade64267bb11a,43.367349,-108.992816,0,Low Risk
+Alan,213178765398315,2019-06-15 21:58:10,Keeling-Crist,misc_pos,302.0,748 Bryan Fields Suite 935,Riverton,WY,82501,2fc3a16e0366fcd79da2be0c56e6c8f7,43.219051,-107.717412,0,High Risk
+Alan,2657850734909997,2019-06-15 23:44:25,Osinski Inc,personal_care,3.48,04139 Johnson Prairie Suite 401,Detroit,MI,48206,0f582e420b3633cc90937d4de4a45c39,43.367423,-82.794221,0,Low Risk
+Alan,4957924165498,2019-06-16 01:08:07,Mayert Group,shopping_pos,1.25,0547 Russell Ford Suite 574,Kirk,CO,80824,b0096279bdf180d6f89cfeabf1526469,39.090437,-101.97212,0,Low Risk
+Alan,213178765398315,2019-06-16 01:21:24,Marks Inc,gas_transport,76.12,748 Bryan Fields Suite 935,Riverton,WY,82501,92dada69880132e79fa9348b25e6788b,43.063075,-107.349039,0,High Risk
+Alan,213178765398315,2019-06-16 01:35:20,Kutch LLC,gas_transport,74.99,748 Bryan Fields Suite 935,Riverton,WY,82501,9a2a590fa25a2d9ad84923e4e15e94d6,43.803808,-109.047637,0,High Risk
+Alan,2657850734909997,2019-06-16 04:07:39,"Schaefer, McGlynn and Bosco",gas_transport,48.4,04139 Johnson Prairie Suite 401,Detroit,MI,48206,2b34354c2fca7ae69332e4fcbdc33fbf,41.509143,-84.094367,0,High Risk
+Alan,213178765398315,2019-06-16 07:34:53,Kling Inc,gas_transport,72.97,748 Bryan Fields Suite 935,Riverton,WY,82501,89a6d3d569725f2e6ab197dc3c432399,42.093169,-107.595154,0,High Risk
+Alan,213178765398315,2019-06-16 08:05:51,Bauch-Raynor,grocery_pos,47.96,748 Bryan Fields Suite 935,Riverton,WY,82501,53bf101a7d87dbad4d2e2f0badc15ec7,43.494176,-107.478143,0,Low Risk
+Alan,6523180720198790,2019-06-16 09:44:17,Beier LLC,entertainment,2.67,560 Molina Path,Oakdale,NY,11769,3f975525c835e8d1f07186fdc48fa831,41.485245,-73.311771,0,Low Risk
+Alan,2657850734909997,2019-06-16 10:01:52,Ledner-Pfannerstill,gas_transport,87.92,04139 Johnson Prairie Suite 401,Detroit,MI,48206,0b4c803818da688e263464f8d44b499f,42.045234,-83.811418,0,High Risk
+Alan,2657850734909997,2019-06-16 11:12:13,Kassulke PLC,shopping_net,2.22,04139 Johnson Prairie Suite 401,Detroit,MI,48206,598a003db3eca3cea06ad80c2c2cca15,42.125661,-83.784132,0,Low Risk
+Alan,213178765398315,2019-06-16 11:48:54,"Mosciski, Gislason and Mertz",grocery_pos,71.86,748 Bryan Fields Suite 935,Riverton,WY,82501,6a99cfda818723f21fe0e4ce2e5dc836,42.640861,-108.521623,0,Low Risk
+Alan,4957924165498,2019-06-16 11:50:05,Prohaska-Murray,gas_transport,35.57,0547 Russell Ford Suite 574,Kirk,CO,80824,3faf4621d8b102ce267b79501a324d32,39.446581,-101.983245,0,High Risk
+Alan,4957924165498,2019-06-16 12:00:37,Hills-Boyer,personal_care,28.66,0547 Russell Ford Suite 574,Kirk,CO,80824,7106e3987e02fd04f96e4919b07defcc,39.768946,-103.326961,0,Low Risk
+Alan,4957924165498,2019-06-16 12:03:06,Hoppe-Parisian,kids_pets,107.56,0547 Russell Ford Suite 574,Kirk,CO,80824,ab37af99b50ab4eb058099b4cb612ff0,38.760425,-103.130357,0,Low Risk
+Alan,213178765398315,2019-06-16 12:14:01,Kassulke Inc,entertainment,20.36,748 Bryan Fields Suite 935,Riverton,WY,82501,9657655f8a05ebd9b90066e6e3804dbd,43.855736,-107.887856,0,Low Risk
+Alan,2657850734909997,2019-06-16 13:23:57,Ruecker-Mayert,kids_pets,249.64,04139 Johnson Prairie Suite 401,Detroit,MI,48206,7fc62e739db9fd5360affc50f1fb5b08,42.590179,-82.914549,0,Low Risk
+Alan,6523180720198790,2019-06-16 14:55:48,"Hagenes, Hermann and Stroman",travel,3.8,560 Molina Path,Oakdale,NY,11769,814547abb0f3da762103814d48481b75,41.086173,-72.783562,0,Low Risk
+Alan,4957924165498,2019-06-16 16:35:44,O'Keefe-Wisoky,food_dining,89.31,0547 Russell Ford Suite 574,Kirk,CO,80824,1dffcc4c1ef9afcb4bd0aa66a6afa9e6,38.748494,-102.149889,0,Low Risk
+Alan,213178765398315,2019-06-16 16:41:57,Dooley Inc,shopping_pos,2.22,748 Bryan Fields Suite 935,Riverton,WY,82501,750757e79bc0fe45382f4c1356a8290b,43.978319,-107.251863,0,Low Risk
+Alan,2657850734909997,2019-06-16 16:46:06,Daugherty-Thompson,food_dining,195.25,04139 Johnson Prairie Suite 401,Detroit,MI,48206,8c47257e3809ec32627ed0c7f13e03d6,42.22656,-83.763927,0,Low Risk
+Alan,2657850734909997,2019-06-16 16:52:02,Monahan-Morar,personal_care,4.03,04139 Johnson Prairie Suite 401,Detroit,MI,48206,28fb6dec0ee2bd5ef030913f42d74e83,42.699035,-83.97108399999999,0,Low Risk
+Alan,213178765398315,2019-06-16 16:55:33,"Baumbach, Feeney and Morar",shopping_net,4.51,748 Bryan Fields Suite 935,Riverton,WY,82501,81baf38a00261e21ce50abd6bed8be4b,42.602252,-107.669969,0,Low Risk
+Alan,213178765398315,2019-06-16 17:42:28,Bernier and Sons,kids_pets,18.88,748 Bryan Fields Suite 935,Riverton,WY,82501,14fa301554217c3fb36bf7766bd95d8f,42.76401,-108.405577,0,Low Risk
+Alan,2657850734909997,2019-06-16 19:55:15,"Crist, Jakubowski and Littel",home,19.18,04139 Johnson Prairie Suite 401,Detroit,MI,48206,f4d2c6300d3dda6a1e9729c3d1dc55d7,42.131983,-82.386318,0,Low Risk
+Alan,213178765398315,2019-06-16 22:42:40,"Swaniawski, Lowe and Robel",shopping_pos,6.89,748 Bryan Fields Suite 935,Riverton,WY,82501,abd4f3c2968f19c7b23645a31270e753,42.97362,-109.03149,0,Low Risk
+Alan,2657850734909997,2019-06-17 03:21:18,Gleason-Macejkovic,shopping_net,31.16,04139 Johnson Prairie Suite 401,Detroit,MI,48206,6f327fc56fdbbf5e721c653c31902646,42.648623,-83.927605,0,Low Risk
+Alan,6523180720198790,2019-06-17 03:50:50,Schmidt and Sons,shopping_net,2.87,560 Molina Path,Oakdale,NY,11769,675d4eb132fda91a564cc1a0cbfc5adb,39.906122,-72.36901999999999,0,Low Risk
+Alan,4957924165498,2019-06-17 05:30:09,Conroy-Cruickshank,gas_transport,71.32,0547 Russell Ford Suite 574,Kirk,CO,80824,3760ea0bb186f9d55bba8e232a724582,39.934768,-103.395904,0,High Risk
+Alan,4957924165498,2019-06-17 06:00:43,"Schoen, Kuphal and Nitzsche",grocery_pos,142.85,0547 Russell Ford Suite 574,Kirk,CO,80824,4ebd929f2711d80e9bc2b48425dbcd4d,38.942586,-102.807659,0,Low Risk
+Alan,213178765398315,2019-06-17 10:43:16,Block-Parisian,misc_net,11.38,748 Bryan Fields Suite 935,Riverton,WY,82501,9837a3d1975e171fcdb289c48c0cf8ef,42.151613,-107.963094,0,Low Risk
+Alan,213178765398315,2019-06-17 12:42:11,Champlin and Sons,home,14.89,748 Bryan Fields Suite 935,Riverton,WY,82501,3e6ce97236d40ae5bd254843345a8d6b,43.500579,-108.866174,0,Low Risk
+Alan,213178765398315,2019-06-17 13:09:30,"Metz, Russel and Metz",kids_pets,51.04,748 Bryan Fields Suite 935,Riverton,WY,82501,dbbe5737bb755bb027b5bfb4714ee189,42.713051,-108.835743,0,Low Risk
+Alan,213178765398315,2019-06-17 18:35:50,Champlin and Sons,home,79.03,748 Bryan Fields Suite 935,Riverton,WY,82501,0e3dc43eee51e15ddafc24fe3df2ff28,42.64768,-108.071438,0,Low Risk
+Alan,6523180720198790,2019-06-17 21:18:33,Botsford and Sons,home,155.62,560 Molina Path,Oakdale,NY,11769,154122579148e5f5fb45a3e841fc1636,40.210352,-72.783387,0,Low Risk
+Alan,2657850734909997,2019-06-17 21:50:00,Wilkinson LLC,personal_care,30.14,04139 Johnson Prairie Suite 401,Detroit,MI,48206,e56c6e0a6710f5d28a4dc14a637be601,42.485598,-82.49803299999999,0,Low Risk
+Alan,6523180720198790,2019-06-18 00:36:19,"Jones, Sawayn and Romaguera",misc_net,3.46,560 Molina Path,Oakdale,NY,11769,b275c9b0f741f4a7ceeb21fde25f20fa,40.159894,-74.034692,0,Low Risk
+Alan,4957924165498,2019-06-18 01:29:57,Kuphal-Predovic,misc_net,5.18,0547 Russell Ford Suite 574,Kirk,CO,80824,4523d18bd918a9445a7c6820f5f0af89,40.235561,-103.386703,0,Low Risk
+Alan,2657850734909997,2019-06-18 03:14:30,"Baumbach, Feeney and Morar",shopping_net,8.54,04139 Johnson Prairie Suite 401,Detroit,MI,48206,1df07cc65387b53aaa193d120550a7f3,41.419849,-83.459536,0,Low Risk
+Alan,213178765398315,2019-06-18 05:56:06,Heller-Langosh,gas_transport,60.33,748 Bryan Fields Suite 935,Riverton,WY,82501,c8dc86320d80f14b589a7a749f689acc,43.866395,-109.185911,0,High Risk
+Alan,213178765398315,2019-06-18 06:54:01,Auer-Mosciski,grocery_pos,25.95,748 Bryan Fields Suite 935,Riverton,WY,82501,a4963270f075e31cfae836bd5d0a6f6d,44.006402,-108.289425,0,Low Risk
+Alan,2657850734909997,2019-06-18 07:03:01,Herman Inc,misc_pos,1.78,04139 Johnson Prairie Suite 401,Detroit,MI,48206,2759f07100b6a78164c832a364f4ba00,42.197682,-82.726641,0,High Risk
+Alan,213178765398315,2019-06-18 07:38:28,Koss and Sons,gas_transport,78.38,748 Bryan Fields Suite 935,Riverton,WY,82501,ea24d0e1159d1dad6ecd28be35667188,42.227409,-109.022228,0,High Risk
+Alan,6523180720198790,2019-06-18 09:07:57,Luettgen PLC,gas_transport,70.65,560 Molina Path,Oakdale,NY,11769,8b195a1c8e91c523a2573bd05971cacc,40.62528,-73.65201400000001,0,High Risk
+Alan,4957924165498,2019-06-19 07:55:40,Bruen-Yost,misc_pos,659.22,0547 Russell Ford Suite 574,Kirk,CO,80824,77a6089ebb8174ea6aa07a6a444f784e,38.920965,-101.605341,0,High Risk
+Alan,213178765398315,2019-06-19 14:43:17,Bins-Howell,personal_care,23.27,748 Bryan Fields Suite 935,Riverton,WY,82501,55d3c0409f21c13c15fe298374979cd5,43.669352,-108.492229,0,Low Risk
+Alan,4957924165498,2019-06-19 20:30:35,Fritsch LLC,travel,1.17,0547 Russell Ford Suite 574,Kirk,CO,80824,d6e4ae0bbbcc942c2ef2f80bcab18109,39.453504,-102.347963,0,Low Risk
+Alan,4957924165498,2019-06-20 01:28:01,Klocko LLC,misc_net,61.68,0547 Russell Ford Suite 574,Kirk,CO,80824,0357a04d801b4c65e96d686554aad3cc,39.39997,-102.457056,0,Low Risk
+Alan,2657850734909997,2019-06-20 01:58:19,Zboncak LLC,food_dining,95.3,04139 Johnson Prairie Suite 401,Detroit,MI,48206,3482afb01ac7be736f1421335cae476d,42.491519,-82.584261,0,Low Risk
+Alan,4957924165498,2019-06-20 12:00:44,Thiel Ltd,travel,1.94,0547 Russell Ford Suite 574,Kirk,CO,80824,4dca08af9f2942c8e6b57fa94b7e33d5,40.006662,-102.935332,0,Low Risk
+Alan,213178765398315,2019-06-20 13:24:01,Berge-Hills,kids_pets,24.75,748 Bryan Fields Suite 935,Riverton,WY,82501,7eee0cebf983898467cd963bde519103,43.143436,-108.417864,0,Low Risk
+Alan,4957924165498,2019-06-20 19:31:44,Sporer-Keebler,personal_care,17.42,0547 Russell Ford Suite 574,Kirk,CO,80824,a41c10acd888133f9423695eca487002,39.843923,-102.79989,0,Low Risk
+Alan,213178765398315,2019-06-20 20:26:54,Lind-Buckridge,entertainment,37.31,748 Bryan Fields Suite 935,Riverton,WY,82501,19278ca6ce8c17ac08cdce5696756b07,43.441519,-108.955405,0,Low Risk
+Alan,4957924165498,2019-06-20 21:19:25,Carroll PLC,health_fitness,13.08,0547 Russell Ford Suite 574,Kirk,CO,80824,90c715282ae862066080397e6118d390,40.122594,-102.004497,0,Low Risk
+Alan,2657850734909997,2019-06-21 01:50:28,Wilkinson Ltd,entertainment,75.03,04139 Johnson Prairie Suite 401,Detroit,MI,48206,345dff91536db0a5ff62dc67a058a47a,41.611957,-83.818526,0,Low Risk
+Alan,4957924165498,2019-06-21 02:18:00,"Bahringer, Schoen and Corkery",shopping_pos,21.17,0547 Russell Ford Suite 574,Kirk,CO,80824,d285c7004051d540a531d7d4a971c951,39.415343,-101.726204,0,Low Risk
+Alan,6523180720198790,2019-06-21 04:25:37,Kassulke PLC,shopping_net,2.73,560 Molina Path,Oakdale,NY,11769,abde3ca9f5d49f5f22a28853a1206986,40.612083,-72.67296,0,Low Risk
+Alan,4957924165498,2019-06-21 08:45:53,"Ferry, Lynch and Kautzer",misc_net,67.69,0547 Russell Ford Suite 574,Kirk,CO,80824,ffa42f7aa3004f55872ca32054565b09,38.769282,-103.392306,0,Low Risk
+Alan,213178765398315,2019-06-21 20:18:51,Wilkinson LLC,personal_care,160.0,748 Bryan Fields Suite 935,Riverton,WY,82501,70c00ed7896a998126fc526b023504b7,42.442696000000005,-107.70489,0,Low Risk
+Alan,2657850734909997,2019-06-22 04:10:37,Simonis-Prohaska,misc_pos,1.42,04139 Johnson Prairie Suite 401,Detroit,MI,48206,ccf125ebdce7666df6ef690c4be4942d,41.406112,-83.79298399999999,0,High Risk
+Alan,4957924165498,2019-06-22 05:20:39,Corwin-Collins,gas_transport,61.91,0547 Russell Ford Suite 574,Kirk,CO,80824,2b36d6a43602e6abda8bf380b5b36c74,38.64236,-102.441699,0,High Risk
+Alan,2657850734909997,2019-06-22 09:13:42,Torp-Labadie,gas_transport,97.07,04139 Johnson Prairie Suite 401,Detroit,MI,48206,f5d67d574cdf0e6806c119d10da7f6b1,43.102713,-83.448623,0,High Risk
+Alan,213178765398315,2019-06-22 10:04:02,Cassin-Harvey,grocery_net,38.98,748 Bryan Fields Suite 935,Riverton,WY,82501,dc88ccf94cf78c44876c44bcb86e4dfd,43.016397,-109.101488,0,Low Risk
+Alan,213178765398315,2019-06-22 12:39:45,Erdman-Durgan,health_fitness,214.83,748 Bryan Fields Suite 935,Riverton,WY,82501,d8756af89f997f5f1259fdb5eb372f37,43.240944,-107.330145,0,Low Risk
+Alan,213178765398315,2019-06-22 13:23:44,Botsford PLC,home,26.51,748 Bryan Fields Suite 935,Riverton,WY,82501,3e98905ca4ab8b34ba093bad6c5edaea,43.981853,-107.554068,0,Low Risk
+Alan,213178765398315,2019-06-22 16:49:06,Price Inc,shopping_net,605.14,748 Bryan Fields Suite 935,Riverton,WY,82501,b3dfac876f4758f21b90005b0a05a087,43.787212,-107.356007,0,Low Risk
+Alan,213178765398315,2019-06-22 17:05:30,Gulgowski LLC,home,77.71,748 Bryan Fields Suite 935,Riverton,WY,82501,89ccdb4cfa9ad5b62fc78b97ab33f6df,43.125853,-109.168071,0,Low Risk
+Alan,213178765398315,2019-06-22 18:51:35,Wuckert-Goldner,home,26.04,748 Bryan Fields Suite 935,Riverton,WY,82501,b88561d3abc9ecd9fce6133f262c1709,43.580478,-108.783325,0,Low Risk
+Alan,4957924165498,2019-06-22 20:16:36,"Wuckert, Wintheiser and Friesen",home,14.1,0547 Russell Ford Suite 574,Kirk,CO,80824,03ef3784c9d585e1e93f11a03c238c9f,40.604659000000005,-101.77182,0,Low Risk
+Alan,213178765398315,2019-06-22 21:41:07,"Reichert, Shanahan and Hayes",shopping_net,1.43,748 Bryan Fields Suite 935,Riverton,WY,82501,b2a53f1970278291473fbbb55cfad14d,43.869917,-107.322193,0,Low Risk
+Alan,6523180720198790,2019-06-23 01:10:47,"Heathcote, Yost and Kertzmann",shopping_net,7.21,560 Molina Path,Oakdale,NY,11769,a8a173008cc6aba6cda8a7b621d82743,40.880697,-72.615036,0,Low Risk
+Alan,6523180720198790,2019-06-23 05:01:20,Metz-Boehm,shopping_pos,39.87,560 Molina Path,Oakdale,NY,11769,e67f34f27869d6d8193422668518d396,41.391982,-73.226112,0,Low Risk
+Alan,213178765398315,2019-06-23 10:20:45,"Kutch, Hermiston and Farrell",gas_transport,63.61,748 Bryan Fields Suite 935,Riverton,WY,82501,b1b740f4ba41b3a2f2679db88c7897f6,42.268349,-109.140531,0,High Risk
+Alan,213178765398315,2019-06-23 12:55:27,Pacocha-Bauch,shopping_pos,4.81,748 Bryan Fields Suite 935,Riverton,WY,82501,99106050780099133d21961572c8ef73,42.943792,-108.380295,0,Low Risk
+Alan,4957924165498,2019-06-23 13:00:48,"Hills, Hegmann and Schaefer",health_fitness,5.48,0547 Russell Ford Suite 574,Kirk,CO,80824,a318fc7f4e9ee2d49101021ca22a56c5,40.471981,-101.614783,0,Low Risk
+Alan,213178765398315,2019-06-23 16:20:46,Roberts-Beahan,misc_pos,8.05,748 Bryan Fields Suite 935,Riverton,WY,82501,fc9850b3b75ca6bbf638e99dbe135317,42.782899,-107.814906,0,High Risk
+Alan,213178765398315,2019-06-23 20:50:48,"Schiller, Blanda and Johnson",home,138.84,748 Bryan Fields Suite 935,Riverton,WY,82501,a81c0a732a68a93d7081aba45f2a6a61,42.502656,-107.208882,0,Low Risk
+Alan,213178765398315,2019-06-23 21:09:58,"Baumbach, Feeney and Morar",shopping_net,20.56,748 Bryan Fields Suite 935,Riverton,WY,82501,e0c5401eda6a9a4955569f29424f1499,43.421064,-108.07542,0,Low Risk
+Alan,213178765398315,2019-06-23 21:22:52,Pacocha-Weissnat,kids_pets,33.79,748 Bryan Fields Suite 935,Riverton,WY,82501,6a6730861a8d93c4c09320432b971e5a,42.86463,-107.425823,0,Low Risk
+Alan,213178765398315,2019-06-23 21:55:06,Waelchi Inc,kids_pets,63.23,748 Bryan Fields Suite 935,Riverton,WY,82501,b51924ef6029d211f6b5f317b734afcb,42.918,-107.756085,0,Low Risk
+Alan,213178765398315,2019-06-23 22:53:16,"Towne, Greenholt and Koepp",shopping_net,1.0,748 Bryan Fields Suite 935,Riverton,WY,82501,ab99f30daa37d8263ffd6711c25acca3,43.524941,-108.053752,0,Low Risk
+Alan,2657850734909997,2019-06-24 01:45:47,Harris Inc,gas_transport,92.14,04139 Johnson Prairie Suite 401,Detroit,MI,48206,bfd77db7799c73d10b971b53d5ee89a7,41.727311,-82.962731,0,High Risk
+Alan,213178765398315,2019-06-24 08:07:11,"Towne, Walker and Borer",grocery_net,114.07,748 Bryan Fields Suite 935,Riverton,WY,82501,2efd6963d3e8c5cc032151ee74b715d5,42.558742,-107.54283,0,Low Risk
+Alan,4957924165498,2019-06-24 09:13:58,Cartwright-Harris,grocery_pos,153.95,0547 Russell Ford Suite 574,Kirk,CO,80824,a0f2bceb9c43b6de9364bdc23d93dd14,40.570957,-102.548234,0,Low Risk
+Alan,6523180720198790,2019-06-24 10:35:59,Bechtelar-Rippin,food_dining,44.31,560 Molina Path,Oakdale,NY,11769,a1c4b9cd5dbfa6b9c8082b36c2d14d69,40.404999,-73.553597,0,Low Risk
+Alan,213178765398315,2019-06-24 13:42:09,Ernser-Feest,home,126.19,748 Bryan Fields Suite 935,Riverton,WY,82501,e7c322de2fad17ae228516e2e63a5857,43.703546,-108.307183,0,Low Risk
+Alan,4957924165498,2019-06-24 21:29:03,Bode-Schuster,kids_pets,42.84,0547 Russell Ford Suite 574,Kirk,CO,80824,e6f283e98abdb44f5df408bf07eaebe6,39.430228,-103.46619,0,Low Risk
+Alan,2657850734909997,2019-06-24 21:43:36,Gaylord-Powlowski,home,164.06,04139 Johnson Prairie Suite 401,Detroit,MI,48206,fc9752985d7f26e3311551af2111d460,43.199034000000005,-83.177351,0,Low Risk
+Alan,4957924165498,2019-06-24 23:16:37,Klein Group,entertainment,65.19,0547 Russell Ford Suite 574,Kirk,CO,80824,de0d7c5de7d75875b57038c238c2cd14,38.951842,-103.160129,0,Low Risk
+Alan,6523180720198790,2019-06-25 09:00:52,"Schumm, Bauch and Ondricka",grocery_pos,72.55,560 Molina Path,Oakdale,NY,11769,1f4e8e953533db8eeaab825cb6a7bcb7,40.957585,-73.422926,0,Low Risk
+Alan,2657850734909997,2019-06-25 11:59:39,"Greenholt, Jacobi and Gleason",gas_transport,82.61,04139 Johnson Prairie Suite 401,Detroit,MI,48206,9aeee155df99c2bf4f27326b88aa568b,42.132559,-83.043873,0,High Risk
+Alan,4957924165498,2019-06-25 14:15:50,Reilly LLC,home,36.97,0547 Russell Ford Suite 574,Kirk,CO,80824,15d8277908ce023785e0f0435e40070f,40.48604,-102.694728,0,Low Risk
+Alan,213178765398315,2019-06-25 15:10:49,"Schuppe, Nolan and Hoeger",shopping_pos,2.33,748 Bryan Fields Suite 935,Riverton,WY,82501,4b6c0ed4f5e063f34467ba80da50feb0,42.267895,-109.188553,0,Low Risk
+Alan,213178765398315,2019-06-25 16:21:59,Adams-Barrows,health_fitness,15.32,748 Bryan Fields Suite 935,Riverton,WY,82501,8d003205e049ea1a52f52ebc4e2c01ac,43.823357,-107.667442,0,Low Risk
+Alan,213178765398315,2019-06-25 18:52:07,"Conroy, Balistreri and Gorczany",health_fitness,67.16,748 Bryan Fields Suite 935,Riverton,WY,82501,38deb39a042a33001f520c96ee14cd50,42.696633,-108.29801,0,Low Risk
+Alan,4957924165498,2019-06-26 01:02:02,Prohaska-Murray,gas_transport,48.01,0547 Russell Ford Suite 574,Kirk,CO,80824,87c585cf1f07a02fff43422c9839e06d,39.356305,-101.639505,0,High Risk
+Alan,213178765398315,2019-06-26 03:16:18,"Rutherford, Homenick and Bergstrom",grocery_net,48.5,748 Bryan Fields Suite 935,Riverton,WY,82501,76b7b644b6cb3adba6f9eb1a098af51e,43.759338,-108.05711,0,Low Risk
+Alan,213178765398315,2019-06-26 06:48:08,Corwin-Collins,gas_transport,90.93,748 Bryan Fields Suite 935,Riverton,WY,82501,580afa1b9f45110649f38442ffba6cd0,42.57009,-108.888557,0,High Risk
+Alan,213178765398315,2019-06-26 07:17:29,Sporer Inc,gas_transport,69.68,748 Bryan Fields Suite 935,Riverton,WY,82501,470f10d988d7805cff8b48142ff5d2ae,42.42178,-107.896656,0,High Risk
+Alan,2657850734909997,2019-06-26 10:04:46,Stracke-Lemke,grocery_pos,115.83,04139 Johnson Prairie Suite 401,Detroit,MI,48206,ab16944e30f177429b8ac610d0749df6,42.453621000000005,-83.89236700000001,0,Low Risk
+Alan,4957924165498,2019-06-26 13:04:28,"Hoppe, Harris and Bednar",entertainment,66.09,0547 Russell Ford Suite 574,Kirk,CO,80824,ace152863879d537f73951bbc51e65e9,39.60819,-103.367449,0,Low Risk
+Alan,2657850734909997,2019-06-26 16:03:06,Conroy-Emard,food_dining,106.76,04139 Johnson Prairie Suite 401,Detroit,MI,48206,76173b88325335bcb9c9827ecdbfc68a,42.167796,-82.378771,0,Low Risk
+Alan,6523180720198790,2019-06-26 18:04:11,Stark-Koss,home,92.17,560 Molina Path,Oakdale,NY,11769,41ed2d14bf7e9653a99c220e9ec832ac,41.259471000000005,-73.19019300000001,0,Low Risk
+Alan,2657850734909997,2019-06-26 22:03:21,Runte-Mohr,food_dining,92.58,04139 Johnson Prairie Suite 401,Detroit,MI,48206,ecc319f730b6b1a056a0c78c32305f03,42.980182,-82.97904,0,Low Risk
+Alan,213178765398315,2019-06-26 23:31:32,"Wuckert, Wintheiser and Friesen",home,26.99,748 Bryan Fields Suite 935,Riverton,WY,82501,c2028a5338fff427e3d14a03b69dbbdc,43.236136,-107.626915,0,Low Risk
+Alan,213178765398315,2019-06-26 23:50:02,"Little, Gutmann and Lynch",shopping_net,2.7,748 Bryan Fields Suite 935,Riverton,WY,82501,1c4b8191e83a718823db593e53041520,43.9061,-108.481136,0,Low Risk
+Alan,213178765398315,2019-06-27 04:27:49,Huels-Nolan,gas_transport,58.81,748 Bryan Fields Suite 935,Riverton,WY,82501,05b81169275eab6f99083a022b408610,43.748368,-107.214508,0,High Risk
+Alan,4957924165498,2019-06-27 09:21:13,"Heller, Gutmann and Zieme",grocery_pos,131.96,0547 Russell Ford Suite 574,Kirk,CO,80824,00f7fe249bedbb79f53df10f397923c1,39.904288,-101.727278,0,Low Risk
+Alan,2657850734909997,2019-06-27 09:37:03,Schmeler Inc,misc_pos,5.88,04139 Johnson Prairie Suite 401,Detroit,MI,48206,6608e0d7d449fc38662657d50bb569f6,42.717629,-82.79623199999999,0,High Risk
+Alan,2657850734909997,2019-06-27 10:29:06,Pfeffer and Sons,shopping_pos,884.67,04139 Johnson Prairie Suite 401,Detroit,MI,48206,7cc27323235531f459e19d59598abc9e,41.973544,-83.118321,0,Low Risk
+Alan,213178765398315,2019-06-27 14:48:18,"Eichmann, Hayes and Treutel",travel,4.86,748 Bryan Fields Suite 935,Riverton,WY,82501,ed14bff9f72d24b7863e18d7bd0c8f16,43.787054,-107.41839,0,Low Risk
+Alan,213178765398315,2019-06-27 15:38:27,"McCullough, Hudson and Schuster",food_dining,23.75,748 Bryan Fields Suite 935,Riverton,WY,82501,c422aabe65a61baa9fd5c47dcb52cad0,43.440982,-108.651271,0,Low Risk
+Alan,2657850734909997,2019-06-27 23:28:46,Parker-Kunde,personal_care,67.71,04139 Johnson Prairie Suite 401,Detroit,MI,48206,3c6469a433a3ca2b5f384286ab0f08a3,43.196749,-82.669353,0,Low Risk
+Alan,2657850734909997,2019-06-28 04:11:58,Bradtke PLC,grocery_pos,88.97,04139 Johnson Prairie Suite 401,Detroit,MI,48206,de89a8a5e8619d5a8fb2cb8b1441b94c,42.230012,-83.33993199999999,0,Low Risk
+Alan,6523180720198790,2019-06-28 05:01:07,Jast Ltd,shopping_net,33.93,560 Molina Path,Oakdale,NY,11769,06b9b5a921ad4e61ef69f02fb5056a55,41.579255,-72.825591,0,Low Risk
+Alan,213178765398315,2019-06-28 12:30:34,"Streich, Rolfson and Wilderman",kids_pets,83.65,748 Bryan Fields Suite 935,Riverton,WY,82501,38c417c6c0655f4cc3ebecbf2266d80f,42.837749,-107.992378,0,Low Risk
+Alan,6523180720198790,2019-06-28 13:16:03,"Medhurst, Cartwright and Ebert",personal_care,11.47,560 Molina Path,Oakdale,NY,11769,2bac7a352e83c7cd6cb3c83e08364dbd,40.626145,-73.661128,0,Low Risk
+Alan,213178765398315,2019-06-28 19:21:16,Lemke-Gutmann,shopping_net,3.19,748 Bryan Fields Suite 935,Riverton,WY,82501,b22dd601f07d8ef0d703a91762034871,42.296476,-108.312865,0,Low Risk
+Alan,4957924165498,2019-06-28 20:45:30,Tillman LLC,travel,7.73,0547 Russell Ford Suite 574,Kirk,CO,80824,c570da9a723d71ceb90000fde75e1c22,39.331364,-101.769374,0,Low Risk

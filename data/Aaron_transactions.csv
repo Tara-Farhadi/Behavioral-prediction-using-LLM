@@ -1,0 +1,745 @@
+first,cc_num,trans_date_trans_time,merchant,category,amt,street,city,state,zip,trans_num,merch_lat,merch_long,fraud_history,merchant_risk_category
+Aaron,376028110684021,2019-04-01 04:21:04,Macejkovic-Lesch,shopping_pos,116.1,624 Hale Springs Apt. 572,Meadville,MO,64659,9c0e3beb9eb5d8cddb58159972af61b5,40.661616,-93.453314,0,Low Risk
+Aaron,376028110684021,2019-04-01 04:21:34,"Nienow, Ankunding and Collier",misc_pos,31.85,624 Hale Springs Apt. 572,Meadville,MO,64659,d4be916bc0277a17a8d7b9b6b44c77a0,39.55362,-93.043429,0,High Risk
+Aaron,4958589671582726883,2019-04-01 04:38:14,"Connelly, Reichert and Fritsch",gas_transport,74.93,793 Hooper Tunnel Suite 154,Burke,VA,22015,4952359676969d1030c3230a62ae5a85,39.663468,-77.563874,0,High Risk
+Aaron,376028110684021,2019-04-01 05:21:23,Christiansen-Gusikowski,misc_pos,40.64,624 Hale Springs Apt. 572,Meadville,MO,64659,a6f490a01067fde3624dd9e64a4fafb3,39.174043,-94.238007,0,High Risk
+Aaron,376028110684021,2019-04-01 07:10:52,Vandervort-Funk,grocery_pos,95.32,624 Hale Springs Apt. 572,Meadville,MO,64659,8c432d9b21e146998116807d06c3d5ed,40.13794,-92.579848,0,Low Risk
+Aaron,376028110684021,2019-04-01 07:12:11,Bailey-Morar,grocery_pos,73.59,624 Hale Springs Apt. 572,Meadville,MO,64659,d5599dc321630fc0a64e8315a9a21541,40.722449,-92.807526,0,Low Risk
+Aaron,4958589671582726883,2019-04-01 11:58:50,"Graham, Hegmann and Hammes",food_dining,61.81,793 Hooper Tunnel Suite 154,Burke,VA,22015,b519c6181cddece0e11b6da10b478869,38.187515000000005,-76.558777,0,Low Risk
+Aaron,376028110684021,2019-04-01 17:17:02,Tillman LLC,travel,425.37,624 Hale Springs Apt. 572,Meadville,MO,64659,c7149e57852a556bf40c9ce2b7355b9a,40.176681,-92.804477,0,Low Risk
+Aaron,376028110684021,2019-04-01 18:00:55,Kutch-Ferry,home,85.36,624 Hale Springs Apt. 572,Meadville,MO,64659,6443c49b9bd86c63536b457621c87d8b,39.364334,-93.261027,0,Low Risk
+Aaron,4958589671582726883,2019-04-01 18:33:25,"Schiller, Blanda and Johnson",home,98.76,793 Hooper Tunnel Suite 154,Burke,VA,22015,0b98e271a46d3949dfa37c9ac09ba02a,39.082569,-77.18844,0,Low Risk
+Aaron,376028110684021,2019-04-01 19:52:52,"Mante, Luettgen and Hackett",health_fitness,72.82,624 Hale Springs Apt. 572,Meadville,MO,64659,a39a79cd653c224877f889581487ed8c,39.645873,-94.091307,0,Low Risk
+Aaron,4228411452607671,2019-04-01 21:17:16,Parker-Kunde,personal_care,6.99,400 Zuniga Pine,Winthrop,ME,4364,3b2394bce36a38bce181d2f413fd6129,43.589243,-70.191875,0,Low Risk
+Aaron,376028110684021,2019-04-01 22:38:14,Upton PLC,entertainment,74.7,624 Hale Springs Apt. 572,Meadville,MO,64659,ed34a9da6ef8793d551f29fca6717b89,40.691418,-92.717053,0,Low Risk
+Aaron,376028110684021,2019-04-01 23:26:42,Breitenberg-Hermiston,kids_pets,53.27,624 Hale Springs Apt. 572,Meadville,MO,64659,c953a095b336ac84e8a1424c82ea488f,38.924534,-92.859644,0,Low Risk
+Aaron,376028110684021,2019-04-02 00:39:37,Gleason-Macejkovic,shopping_net,90.89,624 Hale Springs Apt. 572,Meadville,MO,64659,f233d404ebbc94f139bd1671e1bbcd39,40.364811,-94.018921,0,Low Risk
+Aaron,4958589671582726883,2019-04-02 07:04:55,Smith-Stokes,misc_pos,2.59,793 Hooper Tunnel Suite 154,Burke,VA,22015,3858ca8ef5ede2d6f6ea64ad460a0ac6,38.654315,-76.612401,0,High Risk
+Aaron,4958589671582726883,2019-04-02 08:26:59,Kemmer-Buckridge,misc_pos,48.49,793 Hooper Tunnel Suite 154,Burke,VA,22015,8c79e930fa4597a2c387d65e6699621a,39.66853,-77.071565,0,High Risk
+Aaron,4958589671582726883,2019-04-02 09:59:19,McKenzie-Huels,food_dining,128.22,793 Hooper Tunnel Suite 154,Burke,VA,22015,c4d97aed8dba13661a838d9e3503d64f,39.690676,-76.55904100000001,0,Low Risk
+Aaron,376028110684021,2019-04-02 10:30:05,Stiedemann Inc,misc_pos,39.22,624 Hale Springs Apt. 572,Meadville,MO,64659,ab3a97418c94feb98575d1aa4989fd10,40.475018,-93.132334,0,High Risk
+Aaron,4958589671582726883,2019-04-02 15:16:16,Little Ltd,kids_pets,139.96,793 Hooper Tunnel Suite 154,Burke,VA,22015,66677c92a94e8a994335a8da57179a22,38.742153,-76.576073,0,Low Risk
+Aaron,376028110684021,2019-04-02 15:21:47,"Bernhard, Grant and Langworth",shopping_pos,110.97,624 Hale Springs Apt. 572,Meadville,MO,64659,73691ec505c63ae73f06bf5b7ed693e1,39.550107,-93.039388,0,Low Risk
+Aaron,376028110684021,2019-04-02 16:27:10,Fritsch LLC,travel,528.33,624 Hale Springs Apt. 572,Meadville,MO,64659,48bd250c4cc63ca2e93835aec11b1514,40.740584000000005,-92.786052,0,Low Risk
+Aaron,376028110684021,2019-04-02 21:31:16,Ernser-Lynch,food_dining,51.03,624 Hale Springs Apt. 572,Meadville,MO,64659,416204932b6edcd16b4a2c693052d6a8,39.6099,-93.005763,0,Low Risk
+Aaron,4228411452607671,2019-04-02 21:46:53,"Walter, Hettinger and Kessler",personal_care,7.91,400 Zuniga Pine,Winthrop,ME,4364,c79f58872640593190f0576e171d8e94,44.515526,-69.48060500000001,0,Low Risk
+Aaron,4228411452607671,2019-04-03 06:00:28,O'Keefe-Hudson,grocery_pos,62.98,400 Zuniga Pine,Winthrop,ME,4364,13d5c3a923f98a042d876c9677d4803d,44.025592,-70.158526,0,Low Risk
+Aaron,4958589671582726883,2019-04-03 08:19:11,Strosin-Cruickshank,grocery_pos,92.31,793 Hooper Tunnel Suite 154,Burke,VA,22015,e6889c1db1e21b31755da4be6f54b258,38.464224,-78.082755,0,Low Risk
+Aaron,376028110684021,2019-04-04 00:17:53,Wiza LLC,misc_pos,36.86,624 Hale Springs Apt. 572,Meadville,MO,64659,46b841f5833d34124f467efe468b5183,40.606248,-94.015612,0,High Risk
+Aaron,376028110684021,2019-04-04 03:28:53,Balistreri-Nader,misc_pos,32.66,624 Hale Springs Apt. 572,Meadville,MO,64659,1a16c65ceaf6103e9aa270a98e3624a6,39.205618,-92.312197,0,High Risk
+Aaron,4260059589824237,2019-04-04 03:29:02,Kris-Weimann,misc_net,181.52,969 Huerta Path Apt. 270,Valentine,NE,69201,2d61861a21bd3ca6d60180f3a31e0a94,42.06793,-100.708888,0,Low Risk
+Aaron,4958589671582726883,2019-04-04 06:31:33,Marks Inc,gas_transport,73.65,793 Hooper Tunnel Suite 154,Burke,VA,22015,b68d7b026e228fd4fff3c2baa1638300,39.114197,-77.688009,0,High Risk
+Aaron,376028110684021,2019-04-04 07:22:18,"Daugherty, Pouros and Beahan",shopping_pos,140.35,624 Hale Springs Apt. 572,Meadville,MO,64659,0d7a430a8d8dfd4353b0a86a433248b4,40.17119,-92.489937,0,Low Risk
+Aaron,4228411452607671,2019-04-04 13:02:49,Greenholt Ltd,health_fitness,28.01,400 Zuniga Pine,Winthrop,ME,4364,efa5ce74d61fe12f75b6537741b6c32f,44.469519,-70.30800699999999,0,Low Risk
+Aaron,4958589671582726883,2019-04-04 19:59:08,Friesen Ltd,health_fitness,132.98,793 Hooper Tunnel Suite 154,Burke,VA,22015,5338049c099a8cdbe558c0d493d4a6b6,38.01469,-76.710389,0,Low Risk
+Aaron,376028110684021,2019-04-04 22:07:02,Kilback LLC,food_dining,55.13,624 Hale Springs Apt. 572,Meadville,MO,64659,287c81599fd51f1cd93e32fea39cf72c,39.92837,-92.881894,0,Low Risk
+Aaron,4958589671582726883,2019-04-05 01:53:02,Harris Inc,gas_transport,61.85,793 Hooper Tunnel Suite 154,Burke,VA,22015,dd1eeef7322327a565515cd0842bd9be,39.499558,-77.677273,0,High Risk
+Aaron,376028110684021,2019-04-05 06:58:20,Morissette PLC,shopping_pos,136.69,624 Hale Springs Apt. 572,Meadville,MO,64659,1b55beb265d6f49bb7f9acda110aa641,38.853647,-92.683932,0,Low Risk
+Aaron,376028110684021,2019-04-05 08:06:15,Goodwin-Nitzsche,grocery_pos,103.4,624 Hale Springs Apt. 572,Meadville,MO,64659,bba0cd30ccbb42d28db522a1489395a9,39.149338,-92.688866,0,Low Risk
+Aaron,4958589671582726883,2019-04-05 08:50:19,Cole PLC,grocery_pos,74.86,793 Hooper Tunnel Suite 154,Burke,VA,22015,25b51ad6c3428d16072f2c4548428a10,38.512924,-78.048745,0,Low Risk
+Aaron,4958589671582726883,2019-04-05 10:13:30,Auer-Mosciski,grocery_pos,67.79,793 Hooper Tunnel Suite 154,Burke,VA,22015,6b05768b27e554c26c2100c3d6fa89d7,38.735304,-76.49999100000001,0,Low Risk
+Aaron,376028110684021,2019-04-05 13:19:31,"Langosh, Wintheiser and Hyatt",food_dining,63.85,624 Hale Springs Apt. 572,Meadville,MO,64659,dff8be5d6a0b28785ddefa5ad8433ec2,39.837299,-93.125106,0,Low Risk
+Aaron,4228411452607671,2019-04-05 15:44:03,"Hermiston, Russel and Price",food_dining,1.48,400 Zuniga Pine,Winthrop,ME,4364,afc53c855ac1d55d887dc519a6dcae3f,45.246057,-69.440662,0,Low Risk
+Aaron,4958589671582726883,2019-04-05 19:22:31,Graham and Sons,health_fitness,113.71,793 Hooper Tunnel Suite 154,Burke,VA,22015,ced9f03024486c35e6602c4357f0f47b,39.169556,-77.28003100000001,0,Low Risk
+Aaron,4958589671582726883,2019-04-06 00:30:54,Beier-Hyatt,shopping_pos,4.58,793 Hooper Tunnel Suite 154,Burke,VA,22015,e6fdeb1d56185455193828aea55f56d3,38.111056,-77.484493,0,Low Risk
+Aaron,376028110684021,2019-04-06 00:59:21,Doyle Ltd,grocery_pos,113.96,624 Hale Springs Apt. 572,Meadville,MO,64659,1e787050fc0f726d18a2bb97904e3278,40.525387,-93.674316,0,Low Risk
+Aaron,4260059589824237,2019-04-06 00:59:57,Price Inc,shopping_net,283.63,969 Huerta Path Apt. 270,Valentine,NE,69201,cff5e5907ea7dcd659d4877467e5d919,42.138528,-101.573212,0,Low Risk
+Aaron,4958589671582726883,2019-04-06 01:29:47,Klocko LLC,misc_net,2.38,793 Hooper Tunnel Suite 154,Burke,VA,22015,5f45070fe0b09615ba25cbaa640d5274,39.704379,-77.320453,0,Low Risk
+Aaron,376028110684021,2019-04-06 01:57:56,Kemmer-Reinger,grocery_net,38.95,624 Hale Springs Apt. 572,Meadville,MO,64659,e30141963cf7165d40857c78b093e36e,40.271734,-93.087066,0,Low Risk
+Aaron,4958589671582726883,2019-04-06 04:08:33,"Osinski, Ledner and Leuschke",grocery_pos,50.02,793 Hooper Tunnel Suite 154,Burke,VA,22015,6cd2f70c8dc1f36a06f9ab23649f01da,38.865929,-76.603727,0,Low Risk
+Aaron,376028110684021,2019-04-06 05:52:02,"Little, Gutmann and Lynch",shopping_net,81.75,624 Hale Springs Apt. 572,Meadville,MO,64659,5f9c720811558b0e731977ab9b92dc82,39.143334,-92.697181,0,Low Risk
+Aaron,376028110684021,2019-04-06 06:32:02,Smitham-Schiller,grocery_net,58.88,624 Hale Springs Apt. 572,Meadville,MO,64659,b80861a1f7a121722bf753430d856249,39.756448,-92.934639,0,Low Risk
+Aaron,4958589671582726883,2019-04-06 08:12:59,"Greenholt, Jacobi and Gleason",gas_transport,91.37,793 Hooper Tunnel Suite 154,Burke,VA,22015,292c8383f1e4a1ff0d5eb74da86a0ccc,39.219409000000006,-78.15619000000001,0,High Risk
+Aaron,4958589671582726883,2019-04-06 08:26:27,Dicki Ltd,grocery_net,63.53,793 Hooper Tunnel Suite 154,Burke,VA,22015,a8269d5cadd8576866316425942b3a5c,38.720274,-77.08780300000001,0,Low Risk
+Aaron,4958589671582726883,2019-04-06 09:21:51,Connelly PLC,food_dining,71.77,793 Hooper Tunnel Suite 154,Burke,VA,22015,d0560f26cc815f5b237077cf346b2b97,39.202396,-76.46831999999999,0,Low Risk
+Aaron,4958589671582726883,2019-04-06 10:50:08,Ledner-Pfannerstill,gas_transport,91.42,793 Hooper Tunnel Suite 154,Burke,VA,22015,b7816c499d7909dad9806b9ec16f65e4,37.943265,-77.26948,0,High Risk
+Aaron,376028110684021,2019-04-06 12:43:59,Beier and Sons,home,68.23,624 Hale Springs Apt. 572,Meadville,MO,64659,dc9736add500df1802f1ddbfab0d61da,40.432083,-93.852428,0,Low Risk
+Aaron,376028110684021,2019-04-06 16:55:25,Stark-Koss,home,89.73,624 Hale Springs Apt. 572,Meadville,MO,64659,f7a69c7a8fd52cb89a5ca2a882e8d0e6,40.133665,-93.211117,0,Low Risk
+Aaron,4260059589824237,2019-04-06 19:21:00,Bednar PLC,kids_pets,83.37,969 Huerta Path Apt. 270,Valentine,NE,69201,e9917c7257b1b1594b88be028935eb0b,42.117819,-100.863191,0,Low Risk
+Aaron,4958589671582726883,2019-04-06 20:03:29,Labadie LLC,personal_care,61.95,793 Hooper Tunnel Suite 154,Burke,VA,22015,3ae09d12d1aa8326546a43ecb56c94fc,37.881111,-76.490797,0,Low Risk
+Aaron,4958589671582726883,2019-04-06 21:58:41,Thiel Ltd,travel,6.82,793 Hooper Tunnel Suite 154,Burke,VA,22015,9de2cf1341b41f94c488aa0182c1bf42,38.394844,-76.705862,0,Low Risk
+Aaron,376028110684021,2019-04-07 03:38:28,Fisher-Schowalter,shopping_net,90.56,624 Hale Springs Apt. 572,Meadville,MO,64659,439f2f31597756cc9782de48ca1a6e0d,40.369769,-93.677186,0,Low Risk
+Aaron,376028110684021,2019-04-07 04:46:14,Huels-Nolan,gas_transport,64.76,624 Hale Springs Apt. 572,Meadville,MO,64659,420c5f03e27735e7e87eea102d491e1a,39.745797,-92.352632,0,High Risk
+Aaron,376028110684021,2019-04-07 05:14:09,Kihn Inc,shopping_pos,134.02,624 Hale Springs Apt. 572,Meadville,MO,64659,6d9f11343bad56ecddacd2c6de5e0d3f,39.728277,-92.840334,0,Low Risk
+Aaron,376028110684021,2019-04-07 07:33:57,Hills-Olson,grocery_net,50.78,624 Hale Springs Apt. 572,Meadville,MO,64659,ec0f9d0aaa433385be7d0f2d3011daf6,40.01925,-93.050946,0,Low Risk
+Aaron,376028110684021,2019-04-07 07:38:41,Mante Group,misc_net,83.62,624 Hale Springs Apt. 572,Meadville,MO,64659,dd1c65be93b32a3aadd86105b89286b5,38.916756,-93.721635,0,Low Risk
+Aaron,376028110684021,2019-04-07 08:35:04,Haley Group,misc_pos,37.27,624 Hale Springs Apt. 572,Meadville,MO,64659,391e54c1cf25ddc936d238f9a6b86ff3,40.144732,-92.611938,0,High Risk
+Aaron,4958589671582726883,2019-04-07 13:06:35,Berge-Ullrich,home,47.26,793 Hooper Tunnel Suite 154,Burke,VA,22015,d87e5d31b65fbdf90933a5891f3cef4e,39.126416,-77.26662900000001,0,Low Risk
+Aaron,376028110684021,2019-04-07 13:37:16,"Nitzsche, Kessler and Wolff",shopping_pos,143.27,624 Hale Springs Apt. 572,Meadville,MO,64659,7d8b8ee9e2dff5b59aabc74751b18548,40.241371,-94.095372,0,Low Risk
+Aaron,4228411452607671,2019-04-07 14:16:59,Pouros-Conroy,shopping_pos,8.72,400 Zuniga Pine,Winthrop,ME,4364,c3e2e3d71a02452e6b0b0028cd4e24b9,43.448369,-69.43060600000001,0,Low Risk
+Aaron,376028110684021,2019-04-07 19:14:16,Goyette-Gerhold,kids_pets,49.12,624 Hale Springs Apt. 572,Meadville,MO,64659,aae8e8de6797cdde9b97fe0c2603fddf,40.091058,-93.751722,0,Low Risk
+Aaron,376028110684021,2019-04-07 20:46:46,Rau-Robel,kids_pets,48.86,624 Hale Springs Apt. 572,Meadville,MO,64659,bae025c2cf5662ca57d3b91b491f2caa,39.826281,-93.581314,0,Low Risk
+Aaron,376028110684021,2019-04-07 21:42:28,Mohr Inc,shopping_pos,125.61,624 Hale Springs Apt. 572,Meadville,MO,64659,55dc2a0e88fd6103902dfbeff5d6ff73,39.600731,-92.973162,0,Low Risk
+Aaron,4958589671582726883,2019-04-07 22:15:31,Windler LLC,kids_pets,198.65,793 Hooper Tunnel Suite 154,Burke,VA,22015,c9f8c6e85d1acdfc6b61d400cef476d8,38.183999,-77.215252,0,Low Risk
+Aaron,376028110684021,2019-04-08 01:53:28,"Watsica, Haag and Considine",shopping_pos,134.2,624 Hale Springs Apt. 572,Meadville,MO,64659,98396a7e16fdbd43b58e57111fb84382,38.824921,-93.470117,0,Low Risk
+Aaron,376028110684021,2019-04-08 02:08:50,Schamberger-O'Keefe,grocery_pos,88.54,624 Hale Springs Apt. 572,Meadville,MO,64659,7dd50a24d32526751338178376d1859f,39.235773,-92.427755,0,Low Risk
+Aaron,4958589671582726883,2019-04-08 03:04:08,"Tillman, Fritsch and Schmitt",misc_net,21.11,793 Hooper Tunnel Suite 154,Burke,VA,22015,0fa05a751b793279c04f6e621dd44efc,38.659033,-77.718727,0,Low Risk
+Aaron,4260059589824237,2019-04-08 05:25:50,"Yost, Block and Koepp",misc_pos,4.57,969 Huerta Path Apt. 270,Valentine,NE,69201,7487c1c7169aa8dae6e5cdc1ba04915d,43.04108,-99.939516,0,High Risk
+Aaron,4260059589824237,2019-04-08 09:13:27,Hudson-Ratke,grocery_pos,77.46,969 Huerta Path Apt. 270,Valentine,NE,69201,bbea107be8a9da4b73cfaebd90bd5a3b,42.175693,-100.040703,0,Low Risk
+Aaron,376028110684021,2019-04-08 11:21:36,Goyette Inc,shopping_net,103.52,624 Hale Springs Apt. 572,Meadville,MO,64659,da6c2a77cdd4d54b7f7d8675595a9e5f,40.484938,-93.071565,0,Low Risk
+Aaron,4260059589824237,2019-04-08 12:09:22,Auer LLC,personal_care,32.31,969 Huerta Path Apt. 270,Valentine,NE,69201,5d7ae3c8faff96c48c081eb837361c96,43.474264,-101.598279,0,Low Risk
+Aaron,4958589671582726883,2019-04-08 12:49:44,Bednar Inc,travel,6.72,793 Hooper Tunnel Suite 154,Burke,VA,22015,22f5a9191f7b0edebd884746543ea56b,39.510789,-77.437061,0,Low Risk
+Aaron,376028110684021,2019-04-08 14:25:11,"Streich, Rolfson and Wilderman",kids_pets,58.64,624 Hale Springs Apt. 572,Meadville,MO,64659,cd0e4e8e560fb65e29393c3e8b6c2399,40.141709000000006,-93.271698,0,Low Risk
+Aaron,4958589671582726883,2019-04-08 15:58:38,Bode-Rempel,kids_pets,96.85,793 Hooper Tunnel Suite 154,Burke,VA,22015,d79e69f5668875e4fa7b6a2a08649b17,38.391887,-78.011637,0,Low Risk
+Aaron,4260059589824237,2019-04-08 16:33:29,"Lang, Towne and Schuppe",kids_pets,45.88,969 Huerta Path Apt. 270,Valentine,NE,69201,6dc26d96e595a8c23a9406e2b6db3696,43.733026,-100.608364,0,Low Risk
+Aaron,376028110684021,2019-04-08 16:45:31,"Lesch, D'Amore and Brown",food_dining,60.51,624 Hale Springs Apt. 572,Meadville,MO,64659,e66e89b5bf5151f8721fa8d7b99179aa,39.28765,-93.49017,0,Low Risk
+Aaron,4228411452607671,2019-04-08 18:15:59,O'Connell-Ullrich,home,34.1,400 Zuniga Pine,Winthrop,ME,4364,3bc6cf207e7ee233119f5fa45906a119,43.644871,-69.87225,0,Low Risk
+Aaron,4260059589824237,2019-04-08 19:45:58,Kris-Kertzmann,travel,4.53,969 Huerta Path Apt. 270,Valentine,NE,69201,f247a29d6fbaee9ecb51d86e937aa43a,43.686247,-101.613532,0,Low Risk
+Aaron,376028110684021,2019-04-08 20:02:35,Waters-Cruickshank,health_fitness,75.86,624 Hale Springs Apt. 572,Meadville,MO,64659,a7ef49b0e05d3d4f95137209cc879c93,40.361312,-93.947985,0,Low Risk
+Aaron,376028110684021,2019-04-08 20:15:00,Streich Ltd,home,83.15,624 Hale Springs Apt. 572,Meadville,MO,64659,0428b28c706db78cad018669478dbcab,40.161485,-93.549691,0,Low Risk
+Aaron,376028110684021,2019-04-09 02:28:57,"Rutherford, Homenick and Bergstrom",grocery_net,55.03,624 Hale Springs Apt. 572,Meadville,MO,64659,314ea3f2355068dc746621536c2f6213,40.221026,-92.590565,0,Low Risk
+Aaron,4260059589824237,2019-04-09 06:09:32,Flatley Group,misc_pos,31.49,969 Huerta Path Apt. 270,Valentine,NE,69201,6cd8eb3e4ad832e7c72891c2ec7fa4f6,42.136876,-100.382659,0,High Risk
+Aaron,376028110684021,2019-04-09 07:23:05,Kutch LLC,gas_transport,64.31,624 Hale Springs Apt. 572,Meadville,MO,64659,d9e160844a79b13b922825a955dd6bb5,39.859147,-92.743995,0,High Risk
+Aaron,376028110684021,2019-04-09 08:57:56,McCullough LLC,misc_pos,29.96,624 Hale Springs Apt. 572,Meadville,MO,64659,91018b5789fa0071088b43da0c86d404,39.100319,-92.471788,0,High Risk
+Aaron,376028110684021,2019-04-09 19:20:38,Collier LLC,home,71.99,624 Hale Springs Apt. 572,Meadville,MO,64659,575696a6531bcf566e5ddfd741bf1809,39.515142,-92.54374,0,Low Risk
+Aaron,4228411452607671,2019-04-09 20:39:08,Price Inc,shopping_net,69.05,400 Zuniga Pine,Winthrop,ME,4364,e446fc7fdabfac4760b9665b28cd3ab1,45.25641,-70.254795,0,Low Risk
+Aaron,4228411452607671,2019-04-09 20:54:54,Eichmann-Russel,misc_pos,1.69,400 Zuniga Pine,Winthrop,ME,4364,de8b326cc590ccc5cea42d9ed29af970,43.40936,-69.275887,0,High Risk
+Aaron,376028110684021,2019-04-10 02:16:00,Kunze Inc,grocery_pos,112.45,624 Hale Springs Apt. 572,Meadville,MO,64659,9d233ce7c4f9becee34903531488d6f8,38.857615,-92.855896,0,Low Risk
+Aaron,376028110684021,2019-04-10 04:55:28,"Monahan, Bogisich and Ledner",misc_pos,30.31,624 Hale Springs Apt. 572,Meadville,MO,64659,9993d2692b427655798839ca180367eb,40.625244,-93.370187,0,High Risk
+Aaron,4958589671582726883,2019-04-10 13:15:33,Ruecker-Mayert,kids_pets,76.38,793 Hooper Tunnel Suite 154,Burke,VA,22015,915d411d0db4d86e8d7e6f9076c3b50f,39.166569,-76.76560500000001,0,Low Risk
+Aaron,4228411452607671,2019-04-10 22:17:15,"Cronin, Kshlerin and Weber",health_fitness,12.81,400 Zuniga Pine,Winthrop,ME,4364,882c375cfbd0acddd3ff7a7e046ed676,44.476119,-70.076189,0,Low Risk
+Aaron,4958589671582726883,2019-04-11 01:51:40,"Yost, Block and Koepp",misc_pos,1.36,793 Hooper Tunnel Suite 154,Burke,VA,22015,d946dd433f9bea0d3a16589fc59fa9cc,39.499359000000005,-77.514794,0,High Risk
+Aaron,376028110684021,2019-04-11 02:16:32,Maggio-Fahey,misc_pos,33.48,624 Hale Springs Apt. 572,Meadville,MO,64659,4abee8b093da0b99cf6c298d65a50db8,40.264804,-93.498692,0,High Risk
+Aaron,376028110684021,2019-04-11 02:24:56,Hickle Group,shopping_pos,154.68,624 Hale Springs Apt. 572,Meadville,MO,64659,5097f94dcfe2784b59f1d22926e2d418,40.027722,-93.759353,0,Low Risk
+Aaron,376028110684021,2019-04-11 08:17:28,Schamberger-O'Keefe,grocery_pos,101.49,624 Hale Springs Apt. 572,Meadville,MO,64659,385185298a63563f3b1e805fd4556bca,40.196394,-93.672647,0,Low Risk
+Aaron,376028110684021,2019-04-11 14:07:20,Dare-Gibson,health_fitness,72.59,624 Hale Springs Apt. 572,Meadville,MO,64659,220cbf463dbec253cb4034265faeef8b,40.577054,-92.815209,0,Low Risk
+Aaron,4958589671582726883,2019-04-11 15:25:05,Waelchi-Wolf,kids_pets,40.37,793 Hooper Tunnel Suite 154,Burke,VA,22015,032e013ce9c575f02f68cfe1ac175efa,37.957422,-78.247951,0,Low Risk
+Aaron,4228411452607671,2019-04-11 16:14:20,Harris Group,food_dining,3.68,400 Zuniga Pine,Winthrop,ME,4364,a646e5d11b1e4154186f1ff0cc1049cf,44.375903,-69.27745,0,Low Risk
+Aaron,376028110684021,2019-04-11 18:14:19,Gleason and Sons,kids_pets,46.27,624 Hale Springs Apt. 572,Meadville,MO,64659,93421898e4212bcfe92488b96f4da7b7,39.128504,-93.742659,0,Low Risk
+Aaron,4260059589824237,2019-04-11 19:53:58,Dickinson Ltd,personal_care,9.07,969 Huerta Path Apt. 270,Valentine,NE,69201,e7d7dd1815702906709e24fe4271d97f,41.941296,-99.820971,0,Low Risk
+Aaron,376028110684021,2019-04-11 22:05:11,Brown-Greenholt,entertainment,78.89,624 Hale Springs Apt. 572,Meadville,MO,64659,116507f3a807858df400b181aff14092,39.415801,-92.354693,0,Low Risk
+Aaron,4228411452607671,2019-04-11 23:17:49,Simonis-Prohaska,misc_pos,1.49,400 Zuniga Pine,Winthrop,ME,4364,103130113fbd7b1944591754f20f5bba,43.390269,-69.334655,0,High Risk
+Aaron,4228411452607671,2019-04-11 23:45:39,Boyer-Reichert,shopping_net,1.45,400 Zuniga Pine,Winthrop,ME,4364,f87a4c1572bbcc9aa7c59fd6ef05d40a,43.644791,-69.610022,0,Low Risk
+Aaron,376028110684021,2019-04-12 02:11:05,Mayert Group,shopping_pos,115.01,624 Hale Springs Apt. 572,Meadville,MO,64659,f4d5ba814114d197a88143dc1f0cef72,39.321315000000006,-93.952875,0,Low Risk
+Aaron,4958589671582726883,2019-04-12 03:41:57,Runte-Mohr,food_dining,77.74,793 Hooper Tunnel Suite 154,Burke,VA,22015,01f6f9f3ec646b8cca9635e8c8c5bf86,38.496622,-76.37561,0,Low Risk
+Aaron,376028110684021,2019-04-12 05:44:33,Gutmann-Upton,misc_pos,28.48,624 Hale Springs Apt. 572,Meadville,MO,64659,4766ffc0f82b996ff7dde308c5aedffe,39.126634,-93.444836,0,High Risk
+Aaron,4260059589824237,2019-04-12 10:14:06,Stoltenberg-Beatty,shopping_pos,8.92,969 Huerta Path Apt. 270,Valentine,NE,69201,4f92a43ab6e085678ba10e8a169373e2,43.759098,-100.291724,0,Low Risk
+Aaron,4228411452607671,2019-04-12 13:21:52,Ruecker-Mayert,kids_pets,19.57,400 Zuniga Pine,Winthrop,ME,4364,226005f6866453bc2c3ecbb3fe96df86,44.848128,-70.355115,0,Low Risk
+Aaron,4958589671582726883,2019-04-12 23:20:15,Shields-Wunsch,health_fitness,23.68,793 Hooper Tunnel Suite 154,Burke,VA,22015,04cb84989bcadbf89492bf41d97c8a1a,39.109687,-77.032437,0,Low Risk
+Aaron,376028110684021,2019-04-13 09:31:05,"Raynor, Feest and Miller",gas_transport,72.36,624 Hale Springs Apt. 572,Meadville,MO,64659,106ee6f6a95a5cb0799a68b4668c8093,40.535775,-94.147315,0,High Risk
+Aaron,376028110684021,2019-04-13 09:59:27,Stamm-Rodriguez,misc_pos,38.25,624 Hale Springs Apt. 572,Meadville,MO,64659,7b35939bda0c43e44ade7fc645e5ae77,38.86337,-92.713685,0,High Risk
+Aaron,4958589671582726883,2019-04-13 21:44:42,Crooks and Sons,personal_care,4.24,793 Hooper Tunnel Suite 154,Burke,VA,22015,560addb122c339cabad4ec6d1479d893,38.853403,-77.08624,0,Low Risk
+Aaron,376028110684021,2019-04-13 22:49:48,Prosacco LLC,personal_care,75.05,624 Hale Springs Apt. 572,Meadville,MO,64659,514fcdfb8444908dc07054583f127869,40.60856,-94.176947,0,Low Risk
+Aaron,376028110684021,2019-04-13 23:42:49,Erdman-Schaden,personal_care,66.86,624 Hale Springs Apt. 572,Meadville,MO,64659,1519bb56a4222e909994a336a6335702,39.714281,-92.820469,0,Low Risk
+Aaron,376028110684021,2019-04-13 23:57:56,Goldner-Lemke,entertainment,84.46,624 Hale Springs Apt. 572,Meadville,MO,64659,e107000c4d38442d079eb8b85e889be1,39.473873,-92.866931,0,Low Risk
+Aaron,4958589671582726883,2019-04-14 00:57:00,"Cremin, Hamill and Reichel",misc_pos,125.19,793 Hooper Tunnel Suite 154,Burke,VA,22015,02d661d3d249e620f7b16745eb031ff4,39.073943,-76.56070799999999,0,High Risk
+Aaron,376028110684021,2019-04-14 05:18:53,Kutch and Sons,grocery_pos,99.34,624 Hale Springs Apt. 572,Meadville,MO,64659,4552e76e01ab641f5353057d0480921e,40.644655,-92.476736,0,Low Risk
+Aaron,4260059589824237,2019-04-14 10:54:26,Pacocha-O'Reilly,grocery_pos,94.3,969 Huerta Path Apt. 270,Valentine,NE,69201,ab613f10675412c1e3fbcea59e10811c,42.907758,-100.833726,0,Low Risk
+Aaron,376028110684021,2019-04-14 11:33:26,Halvorson Group,misc_pos,33.78,624 Hale Springs Apt. 572,Meadville,MO,64659,a9567cd78acbac616235565fe204f077,38.980303,-93.56989,0,High Risk
+Aaron,376028110684021,2019-04-14 14:32:55,"Baumbach, Hodkiewicz and Walsh",shopping_pos,130.16,624 Hale Springs Apt. 572,Meadville,MO,64659,738a0f61a7ed2a3600b784743c60e981,39.311024,-93.470852,0,Low Risk
+Aaron,376028110684021,2019-04-14 14:37:57,"Hagenes, Kohler and Hoppe",food_dining,51.9,624 Hale Springs Apt. 572,Meadville,MO,64659,40cb76fa57e43895c256903d32173c30,40.149059,-92.794602,0,Low Risk
+Aaron,376028110684021,2019-04-14 16:44:33,Kutch-Ferry,home,92.07,624 Hale Springs Apt. 572,Meadville,MO,64659,6ffe7e7426162192d2494fc9513f5205,40.338312,-93.526382,0,Low Risk
+Aaron,4958589671582726883,2019-04-15 02:02:41,"Little, Gutmann and Lynch",shopping_net,10.92,793 Hooper Tunnel Suite 154,Burke,VA,22015,16322c4bb340bae9e119803cc379a240,39.523967,-76.617873,0,Low Risk
+Aaron,4260059589824237,2019-04-15 02:38:01,"Zboncak, Rowe and Murazik",shopping_net,10.36,969 Huerta Path Apt. 270,Valentine,NE,69201,25c152125f749dd251086d5b3226f0ac,42.431464,-100.169627,0,Low Risk
+Aaron,4958589671582726883,2019-04-15 04:11:36,Larson-Moen,entertainment,32.56,793 Hooper Tunnel Suite 154,Burke,VA,22015,e6e1f0b7ede11088e35bc251edbeacac,38.662212,-78.207154,0,Low Risk
+Aaron,4958589671582726883,2019-04-15 05:58:29,Kilback and Sons,entertainment,22.89,793 Hooper Tunnel Suite 154,Burke,VA,22015,62383754c066a27d1d4e49932729067c,39.528451,-77.233889,0,Low Risk
+Aaron,376028110684021,2019-04-15 08:33:43,"Schoen, Kuphal and Nitzsche",grocery_pos,95.18,624 Hale Springs Apt. 572,Meadville,MO,64659,3b1f52815af6d7fc1541f306513dee6d,39.495792,-93.993676,0,Low Risk
+Aaron,376028110684021,2019-04-15 09:08:48,"Nitzsche, Kessler and Wolff",shopping_pos,147.55,624 Hale Springs Apt. 572,Meadville,MO,64659,306f40008b4f6275cfc4e6a27ba919e2,40.025512,-93.858409,0,Low Risk
+Aaron,376028110684021,2019-04-15 09:55:41,"Little, Gutmann and Lynch",shopping_net,107.46,624 Hale Springs Apt. 572,Meadville,MO,64659,4807075014a90167833df263671807d9,40.047505,-94.296097,0,Low Risk
+Aaron,4260059589824237,2019-04-15 12:30:21,"Hettinger, McCullough and Fay",home,42.11,969 Huerta Path Apt. 270,Valentine,NE,69201,5203321d0887eb465a5c06089538ee38,42.142175,-101.2578,0,Low Risk
+Aaron,376028110684021,2019-04-15 15:47:26,Pollich LLC,home,56.43,624 Hale Springs Apt. 572,Meadville,MO,64659,69a6bc59e666f2d54917e406579e5904,39.516809,-92.713621,0,Low Risk
+Aaron,376028110684021,2019-04-15 17:25:36,Brown-Greenholt,entertainment,73.14,624 Hale Springs Apt. 572,Meadville,MO,64659,6cec54a1da04a0db575c1cca04ad5359,39.839875,-92.920828,0,Low Risk
+Aaron,4228411452607671,2019-04-15 17:32:14,Berge-Ullrich,home,10.97,400 Zuniga Pine,Winthrop,ME,4364,47391a3c6c35c69ae243e8b2e136e58f,43.534743,-70.669697,0,Low Risk
+Aaron,4228411452607671,2019-04-15 22:33:21,Lind-Buckridge,entertainment,46.65,400 Zuniga Pine,Winthrop,ME,4364,ce363fc8d64984d866fc4242b3b78b32,44.151145,-70.14911500000001,0,Low Risk
+Aaron,4958589671582726883,2019-04-16 08:10:15,Roberts-Beahan,misc_pos,1.17,793 Hooper Tunnel Suite 154,Burke,VA,22015,4d52a8f47a46bff3a06d48c674ee55f4,38.597096,-77.013964,0,High Risk
+Aaron,376028110684021,2019-04-16 15:14:26,"Becker, Harris and Harvey",personal_care,71.36,624 Hale Springs Apt. 572,Meadville,MO,64659,0273530cdeb4efe1cbdbfb4ca757d6ca,39.447014,-93.105995,0,Low Risk
+Aaron,376028110684021,2019-04-16 15:17:44,"Runolfsdottir, Mueller and Hand",entertainment,75.99,624 Hale Springs Apt. 572,Meadville,MO,64659,b6c3e5be0c1f124d1b060b82c5c87168,39.200946,-92.813092,0,Low Risk
+Aaron,4228411452607671,2019-04-16 18:25:02,"Haley, Jewess and Bechtelar",shopping_pos,3.3,400 Zuniga Pine,Winthrop,ME,4364,89ebfa67d304f825a8cab89babc46c15,44.742035,-69.28900300000001,0,Low Risk
+Aaron,376028110684021,2019-04-17 02:28:20,"Huel, Hammes and Witting",grocery_pos,129.34,624 Hale Springs Apt. 572,Meadville,MO,64659,20a40dab2b6028bb9e47db91acd7d684,38.903571,-93.801865,0,Low Risk
+Aaron,4958589671582726883,2019-04-17 05:03:00,Boyer-Reichert,shopping_net,6.03,793 Hooper Tunnel Suite 154,Burke,VA,22015,3b2c6f0e254712da955345b0be99d801,37.909281,-76.44839,0,Low Risk
+Aaron,4958589671582726883,2019-04-17 06:32:44,Pouros-Conroy,shopping_pos,745.08,793 Hooper Tunnel Suite 154,Burke,VA,22015,11efca26645514965dd5423fa0a03143,38.358361,-78.159927,0,Low Risk
+Aaron,4228411452607671,2019-04-17 12:03:37,"Hermiston, Pacocha and Smith",health_fitness,44.78,400 Zuniga Pine,Winthrop,ME,4364,67ff3fcd84bb865bebd8d2768252df07,43.654637,-69.146211,0,Low Risk
+Aaron,4228411452607671,2019-04-17 13:47:21,Waters-Cruickshank,health_fitness,80.42,400 Zuniga Pine,Winthrop,ME,4364,04a609eebabeea603d032048bec96cd4,44.568639000000005,-69.01564,0,Low Risk
+Aaron,4958589671582726883,2019-04-18 00:34:58,Corwin-Gorczany,misc_net,7.64,793 Hooper Tunnel Suite 154,Burke,VA,22015,6020d902d7f9726e257806bd10736eac,38.050499,-77.424389,0,Low Risk
+Aaron,376028110684021,2019-04-18 10:40:55,"Bernier, Volkman and Hoeger",misc_net,94.58,624 Hale Springs Apt. 572,Meadville,MO,64659,a8a46efe50c8fbc1c5775ae124c91792,40.778659000000005,-93.196146,0,Low Risk
+Aaron,376028110684021,2019-04-18 13:39:29,Carroll PLC,health_fitness,76.34,624 Hale Springs Apt. 572,Meadville,MO,64659,8f0925d851ae3aa5f4de59122a7b9157,40.62673,-93.032336,0,Low Risk
+Aaron,4260059589824237,2019-04-18 14:31:04,Champlin and Sons,home,33.83,969 Huerta Path Apt. 270,Valentine,NE,69201,7265f2e9af59429b6d3c6ef85a23af4b,43.607336,-100.362164,0,Low Risk
+Aaron,376028110684021,2019-04-18 15:09:54,Berge-Ullrich,home,86.74,624 Hale Springs Apt. 572,Meadville,MO,64659,79de7bb4db4c79f368727ccabc201148,39.480142,-92.351258,0,Low Risk
+Aaron,376028110684021,2019-04-18 15:55:00,Kutch-Wilderman,home,86.37,624 Hale Springs Apt. 572,Meadville,MO,64659,6062704e7df083fc8de9a1c298c8a9f3,40.173388,-93.657484,0,Low Risk
+Aaron,4958589671582726883,2019-04-19 01:27:46,"Huel, Hammes and Witting",grocery_pos,76.97,793 Hooper Tunnel Suite 154,Burke,VA,22015,2515c17a6aa08c5527d11ba2cd1b54f1,38.139046,-76.381856,0,Low Risk
+Aaron,376028110684021,2019-04-19 06:24:51,"Osinski, Ledner and Leuschke",grocery_pos,100.84,624 Hale Springs Apt. 572,Meadville,MO,64659,c90078037378709ea9f41aea83c15728,40.441743,-92.91051,0,Low Risk
+Aaron,376028110684021,2019-04-19 08:18:40,Kiehn Inc,grocery_pos,96.11,624 Hale Springs Apt. 572,Meadville,MO,64659,c1f8299b1b5cd2948c5abf3663ed1a29,39.917495,-92.390903,0,Low Risk
+Aaron,376028110684021,2019-04-19 09:18:53,Murray-Smitham,grocery_pos,100.25,624 Hale Springs Apt. 572,Meadville,MO,64659,6f0ea0756654c0d787f70fca083a7597,39.615231,-94.148173,0,Low Risk
+Aaron,376028110684021,2019-04-19 10:34:44,DuBuque LLC,grocery_pos,95.9,624 Hale Springs Apt. 572,Meadville,MO,64659,5174bca112607fe57c38f190727336ed,39.266385,-94.138567,0,Low Risk
+Aaron,376028110684021,2019-04-19 14:12:30,Padberg-Rogahn,entertainment,70.3,624 Hale Springs Apt. 572,Meadville,MO,64659,474ba9b2e9c9c5b0d954bf4655c06e42,39.208846,-93.008194,0,Low Risk
+Aaron,376028110684021,2019-04-20 00:34:30,Rempel Inc,shopping_net,89.78,624 Hale Springs Apt. 572,Meadville,MO,64659,c86b08a65930c509b36e996e62b3cb67,39.541345,-93.596797,0,Low Risk
+Aaron,376028110684021,2019-04-20 02:45:18,Dickinson Ltd,misc_pos,39.16,624 Hale Springs Apt. 572,Meadville,MO,64659,d923fbb0860e5c9aacb6d5e2f585e783,39.693082,-93.860619,0,High Risk
+Aaron,4958589671582726883,2019-04-20 03:52:17,"Greenfelder, Bartoletti and Davis",misc_net,11.92,793 Hooper Tunnel Suite 154,Burke,VA,22015,4c85b54b104f37407789c5b0e072976b,37.789455,-77.875615,0,Low Risk
+Aaron,376028110684021,2019-04-20 04:58:25,Herzog Ltd,misc_pos,37.61,624 Hale Springs Apt. 572,Meadville,MO,64659,a175f2ea16859433f5acd6047cd10a61,38.977835,-94.1767,0,High Risk
+Aaron,376028110684021,2019-04-20 16:06:11,O'Connell-Ullrich,home,97.39,624 Hale Springs Apt. 572,Meadville,MO,64659,0013c6dc0cb7d0fddc6de97ad203b174,39.187891,-93.357144,0,Low Risk
+Aaron,4958589671582726883,2019-04-20 18:37:59,Daugherty-Thompson,food_dining,54.11,793 Hooper Tunnel Suite 154,Burke,VA,22015,64b9b510393454ab90f86cbde0775d9f,38.902274,-77.942871,0,Low Risk
+Aaron,4958589671582726883,2019-04-20 19:34:38,Cartwright PLC,kids_pets,42.76,793 Hooper Tunnel Suite 154,Burke,VA,22015,6d3b0e39c5b31a8b0e4e3a7ba42c76f2,38.116865,-77.249013,0,Low Risk
+Aaron,376028110684021,2019-04-20 23:07:34,Beer-Jast,kids_pets,44.92,624 Hale Springs Apt. 572,Meadville,MO,64659,c37ff09d7ad2cc1952111931e8630bca,39.065323,-92.530465,0,Low Risk
+Aaron,4958589671582726883,2019-04-21 03:08:42,Friesen Inc,shopping_pos,7.64,793 Hooper Tunnel Suite 154,Burke,VA,22015,7a546cbbd3b255d34a33b8bc88a14667,37.815545,-78.01174,0,Low Risk
+Aaron,4958589671582726883,2019-04-21 03:58:42,Eichmann-Russel,misc_pos,1.08,793 Hooper Tunnel Suite 154,Burke,VA,22015,e70b0f1c6b72242f12c548552ebefe87,38.730136,-76.992858,0,High Risk
+Aaron,4958589671582726883,2019-04-21 05:17:50,"Raynor, Feest and Miller",gas_transport,59.01,793 Hooper Tunnel Suite 154,Burke,VA,22015,ab0ef794a8379571d5c2013179ace459,38.297687,-78.267219,0,High Risk
+Aaron,376028110684021,2019-04-21 06:36:19,"Quitzon, Green and Bashirian",shopping_pos,128.44,624 Hale Springs Apt. 572,Meadville,MO,64659,9f9f4d3b328496f16613185d80c22fa8,38.916146000000005,-93.522053,0,Low Risk
+Aaron,376028110684021,2019-04-21 12:10:03,Romaguera Ltd,health_fitness,74.68,624 Hale Springs Apt. 572,Meadville,MO,64659,823f3d691c54e328689a00f0945a041c,39.431055,-93.620741,0,Low Risk
+Aaron,4958589671582726883,2019-04-21 15:20:19,"Larson, Quitzon and Spencer",travel,4.87,793 Hooper Tunnel Suite 154,Burke,VA,22015,89ba46d97c138c1fa3596c3b30792672,39.493077,-77.637479,0,Low Risk
+Aaron,376028110684021,2019-04-21 15:52:33,"Mueller, Gerhold and Mueller",health_fitness,76.39,624 Hale Springs Apt. 572,Meadville,MO,64659,9e1a739bb5ba5f18d980848320b4ba58,40.288709,-93.003089,0,Low Risk
+Aaron,4958589671582726883,2019-04-22 04:36:07,Wilkinson Ltd,entertainment,8.59,793 Hooper Tunnel Suite 154,Burke,VA,22015,9d6ac28d3d45c4f801be0e68e2763891,39.028796,-77.94624,0,Low Risk
+Aaron,4958589671582726883,2019-04-22 07:04:28,Kassulke Inc,entertainment,6.61,793 Hooper Tunnel Suite 154,Burke,VA,22015,2a645768c61cabaa6d13219e66583c41,39.105461,-76.656791,0,Low Risk
+Aaron,376028110684021,2019-04-22 09:32:35,"Douglas, Schneider and Turner",shopping_pos,133.34,624 Hale Springs Apt. 572,Meadville,MO,64659,ca9a87aa71aa14e1b35cdd8fed0e7428,39.46032,-92.456501,0,Low Risk
+Aaron,4958589671582726883,2019-04-22 09:33:20,Pacocha-O'Reilly,grocery_pos,83.05,793 Hooper Tunnel Suite 154,Burke,VA,22015,04147baa8da94930e643e7f90febbe86,37.951547,-78.244939,0,Low Risk
+Aaron,376028110684021,2019-04-22 12:21:49,Wilkinson Ltd,entertainment,93.01,624 Hale Springs Apt. 572,Meadville,MO,64659,a274e74e180398092863d5c1aaf00746,40.71558,-93.489089,0,Low Risk
+Aaron,4228411452607671,2019-04-22 12:38:57,Keeling-Crist,misc_pos,33.72,400 Zuniga Pine,Winthrop,ME,4364,bdf20c547c398d49a73a733e53152d86,44.796709,-69.75075799999999,0,High Risk
+Aaron,376028110684021,2019-04-22 15:18:46,Dare-Marvin,entertainment,77.85,624 Hale Springs Apt. 572,Meadville,MO,64659,e5ecca6939d97cdd0379155b876393f9,39.568277,-93.666411,0,Low Risk
+Aaron,376028110684021,2019-04-22 17:14:15,Champlin-Casper,home,84.98,624 Hale Springs Apt. 572,Meadville,MO,64659,23c509216ecce764333ab59b17357e08,40.457079,-94.062359,0,Low Risk
+Aaron,376028110684021,2019-04-23 09:45:46,Terry-Huel,shopping_net,94.97,624 Hale Springs Apt. 572,Meadville,MO,64659,04685edf054559cdc080737f9394e23a,40.039018,-92.553758,0,Low Risk
+Aaron,4958589671582726883,2019-04-23 14:46:18,"Becker, Harris and Harvey",personal_care,81.08,793 Hooper Tunnel Suite 154,Burke,VA,22015,b3263aef46eb6b9d9d9514e4d939284c,39.557964,-78.14516,0,Low Risk
+Aaron,4958589671582726883,2019-04-23 15:52:08,Shanahan-Lehner,personal_care,20.95,793 Hooper Tunnel Suite 154,Burke,VA,22015,f9e64e61e8fdc236c6028fc47b077fa3,38.770545,-77.594145,0,Low Risk
+Aaron,4228411452607671,2019-04-23 16:15:41,"Turcotte, McKenzie and Koss",entertainment,52.24,400 Zuniga Pine,Winthrop,ME,4364,f732f47a9c42f609400a5c8a5f60f74c,43.54197,-69.33967700000001,0,Low Risk
+Aaron,4228411452607671,2019-04-23 22:04:35,Mohr Inc,shopping_pos,3.09,400 Zuniga Pine,Winthrop,ME,4364,2800bc9022cc1207e11c33e3302bb8d5,43.661328000000005,-70.02371099999999,0,Low Risk
+Aaron,376028110684021,2019-04-24 06:49:46,"Romaguera, Cruickshank and Greenholt",shopping_net,78.46,624 Hale Springs Apt. 572,Meadville,MO,64659,bff0107bb341d0ebb938a163469dde0d,39.144204,-93.975798,0,Low Risk
+Aaron,376028110684021,2019-04-24 11:17:11,Kiehn Inc,grocery_pos,96.83,624 Hale Springs Apt. 572,Meadville,MO,64659,3e7768f28f823970c49f2a142981eac2,40.279679,-92.973435,0,Low Risk
+Aaron,4958589671582726883,2019-04-24 12:25:51,"Durgan, Gislason and Spencer",home,123.86,793 Hooper Tunnel Suite 154,Burke,VA,22015,0a98598f9c77541333043e780995de9e,39.146879,-76.656599,0,Low Risk
+Aaron,4958589671582726883,2019-04-24 14:59:22,Lynch-Wisozk,home,61.95,793 Hooper Tunnel Suite 154,Burke,VA,22015,a69443385767f7deb31f6bb1ed9cadbd,38.83804,-78.27481999999999,0,Low Risk
+Aaron,4228411452607671,2019-04-24 17:38:24,Reilly LLC,home,21.12,400 Zuniga Pine,Winthrop,ME,4364,67ca5f91be667ec269673cd85cca2c66,43.359115,-69.17808000000001,0,Low Risk
+Aaron,376028110684021,2019-04-24 23:40:09,Bode-Schuster,kids_pets,52.85,624 Hale Springs Apt. 572,Meadville,MO,64659,fdbf5c8a081cf76b8cbaf79f3b809800,40.195124,-92.834578,0,Low Risk
+Aaron,4958589671582726883,2019-04-25 09:21:52,Friesen-D'Amore,gas_transport,65.94,793 Hooper Tunnel Suite 154,Burke,VA,22015,d2027ce028f4308a8090db07aea7ffd9,38.866996,-78.130705,0,High Risk
+Aaron,4958589671582726883,2019-04-25 11:38:57,"Goldner, Kovacek and Abbott",grocery_pos,95.43,793 Hooper Tunnel Suite 154,Burke,VA,22015,821824b8d85b75584f7279ba10708355,38.127715,-76.744421,0,Low Risk
+Aaron,4958589671582726883,2019-04-25 12:39:16,Lynch-Wisozk,home,166.49,793 Hooper Tunnel Suite 154,Burke,VA,22015,d489e5ab58be0b0117cf88d655ee72fe,39.351401,-78.031825,0,Low Risk
+Aaron,4958589671582726883,2019-04-25 16:25:27,"Cronin, Kshlerin and Weber",health_fitness,19.79,793 Hooper Tunnel Suite 154,Burke,VA,22015,d96defe28d99c9ffb551eb27af79b047,38.201521,-76.402713,0,Low Risk
+Aaron,4228411452607671,2019-04-25 17:31:43,Feil-Morar,health_fitness,5.9,400 Zuniga Pine,Winthrop,ME,4364,ee3738d4ee4d48596ff3318c5bb9e082,43.594077,-69.021582,0,Low Risk
+Aaron,4958589671582726883,2019-04-26 00:12:28,"Schaefer, Maggio and Daugherty",gas_transport,50.83,793 Hooper Tunnel Suite 154,Burke,VA,22015,a534b2da180ecbec643b4ab6035ccd09,38.25371,-77.76730699999999,0,High Risk
+Aaron,376028110684021,2019-04-26 03:29:35,Paucek-Wiza,grocery_net,43.56,624 Hale Springs Apt. 572,Meadville,MO,64659,0ab3cce269a4fa3cfd2a83be312c2907,38.88891,-94.300138,0,Low Risk
+Aaron,376028110684021,2019-04-26 05:42:30,Kuhic LLC,shopping_net,111.51,624 Hale Springs Apt. 572,Meadville,MO,64659,5876037beb0e6eb183707527f984c576,39.908231,-92.56307,0,Low Risk
+Aaron,376028110684021,2019-04-26 10:29:00,"Cremin, Hamill and Reichel",misc_pos,39.17,624 Hale Springs Apt. 572,Meadville,MO,64659,3aa88475821d7be4d0ab09fc02074c15,39.67168,-92.982816,0,High Risk
+Aaron,4958589671582726883,2019-04-26 10:55:22,Klein Group,entertainment,75.26,793 Hooper Tunnel Suite 154,Burke,VA,22015,95ef5957179f9b421194fd55fc79aa7c,39.052315,-78.235587,0,Low Risk
+Aaron,4260059589824237,2019-04-26 14:54:07,Eichmann-Kilback,home,11.35,969 Huerta Path Apt. 270,Valentine,NE,69201,c39f0203faeb048cc8520b2c0edc17a6,43.515217,-100.795227,0,Low Risk
+Aaron,376028110684021,2019-04-26 18:38:51,Douglas-White,entertainment,73.81,624 Hale Springs Apt. 572,Meadville,MO,64659,d4fbcc9463cda661c7b2fee115a8df52,40.138844,-93.574787,0,Low Risk
+Aaron,4228411452607671,2019-04-26 19:56:32,"Quitzon, Green and Bashirian",shopping_pos,6.96,400 Zuniga Pine,Winthrop,ME,4364,1e29c325d6a35beb0cff87a482ba308e,44.417758,-70.281301,0,Low Risk
+Aaron,376028110684021,2019-04-26 23:09:15,"Prosacco, Kreiger and Kovacek",home,82.26,624 Hale Springs Apt. 572,Meadville,MO,64659,5f5bbc0a6b96074a1d59eb004f1d4f9d,40.572154,-92.541811,0,Low Risk
+Aaron,4958589671582726883,2019-04-26 23:45:32,Gleason and Sons,kids_pets,101.66,793 Hooper Tunnel Suite 154,Burke,VA,22015,b000d161cc1f93d6ed3997b6e1795341,38.097028,-76.588015,0,Low Risk
+Aaron,4958589671582726883,2019-04-27 00:15:43,Reynolds-Schinner,misc_pos,3.34,793 Hooper Tunnel Suite 154,Burke,VA,22015,5dae731ace12d86723584c7267cddd1c,39.760396,-76.919726,0,High Risk
+Aaron,4958589671582726883,2019-04-27 08:18:05,"Schaefer, Maggio and Daugherty",gas_transport,60.77,793 Hooper Tunnel Suite 154,Burke,VA,22015,9eb45cf06baf1455e8edcaa1fb79610a,39.623179,-78.262837,0,High Risk
+Aaron,4958589671582726883,2019-04-27 13:10:09,Morissette-Schaefer,personal_care,85.38,793 Hooper Tunnel Suite 154,Burke,VA,22015,b1596398ac0490e6483bd94524a5169f,38.410897,-77.937531,0,Low Risk
+Aaron,4958589671582726883,2019-04-27 13:30:47,"McDermott, Osinski and Morar",home,83.36,793 Hooper Tunnel Suite 154,Burke,VA,22015,012d47c124f52f873a739da34962cebe,39.559047,-77.415576,0,Low Risk
+Aaron,376028110684021,2019-04-27 14:06:56,Botsford PLC,home,87.45,624 Hale Springs Apt. 572,Meadville,MO,64659,162c7424ea33d794697fd19000e8f7a1,39.172399,-93.386004,0,Low Risk
+Aaron,376028110684021,2019-04-27 15:41:20,Gislason Group,travel,458.55,624 Hale Springs Apt. 572,Meadville,MO,64659,0d2759220e39706567ae0de669955df8,38.956286,-93.871965,0,Low Risk
+Aaron,376028110684021,2019-04-27 16:31:18,Boyer-Haley,travel,414.44,624 Hale Springs Apt. 572,Meadville,MO,64659,a7e1eb817c2f562e92f4d7d7bfa6d4cc,39.629016,-92.646237,0,Low Risk
+Aaron,376028110684021,2019-04-28 00:28:16,Hermann-Gaylord,misc_pos,33.48,624 Hale Springs Apt. 572,Meadville,MO,64659,1a9f70a328081b941a1b8aace4e6182d,39.432177,-93.931508,0,High Risk
+Aaron,4958589671582726883,2019-04-28 01:41:14,Will Ltd,food_dining,62.71,793 Hooper Tunnel Suite 154,Burke,VA,22015,9302cd025afe5491f04286dab87400cb,39.504443,-77.180544,0,Low Risk
+Aaron,4958589671582726883,2019-04-28 02:12:22,Hudson-Ratke,grocery_pos,82.19,793 Hooper Tunnel Suite 154,Burke,VA,22015,e8196513ae07a511887570dc2bf6d5e8,38.498597,-77.998614,0,Low Risk
+Aaron,376028110684021,2019-04-28 06:03:18,Kutch Group,grocery_net,50.54,624 Hale Springs Apt. 572,Meadville,MO,64659,f8de7afd03bfb5f04b2f28296dd0f5ea,39.783608,-93.997321,0,Low Risk
+Aaron,376028110684021,2019-04-28 06:20:14,Strosin-Cruickshank,grocery_pos,98.02,624 Hale Springs Apt. 572,Meadville,MO,64659,ad6a100c5728900d7af74e6e9a2f1731,39.448262,-92.555115,0,Low Risk
+Aaron,376028110684021,2019-04-28 07:04:43,Hackett-Lueilwitz,grocery_pos,95.94,624 Hale Springs Apt. 572,Meadville,MO,64659,f44faa943c2ecfad71af9db3002e21be,39.690371,-93.651722,0,Low Risk
+Aaron,4958589671582726883,2019-04-28 07:14:35,Huels-Hahn,gas_transport,105.17,793 Hooper Tunnel Suite 154,Burke,VA,22015,3b75072be8f0e70d1c4b1708e848dd5a,38.050992,-76.50840600000001,0,High Risk
+Aaron,4958589671582726883,2019-04-28 07:26:49,Kiehn Inc,grocery_pos,71.66,793 Hooper Tunnel Suite 154,Burke,VA,22015,657e8be26305c55e58a3b938e2766e8b,38.849426,-76.463922,0,Low Risk
+Aaron,4958589671582726883,2019-04-28 08:27:06,"Nicolas, Hills and McGlynn",entertainment,34.97,793 Hooper Tunnel Suite 154,Burke,VA,22015,cf14219bb589b47b0d9e9b61718f7ffc,37.867093,-77.265499,0,Low Risk
+Aaron,376028110684021,2019-04-28 09:00:50,Smith-Stokes,misc_pos,32.55,624 Hale Springs Apt. 572,Meadville,MO,64659,739ed26de7bd5e9ff55940f94c4b6225,40.279344,-94.225741,0,High Risk
+Aaron,4958589671582726883,2019-04-28 09:02:09,Zboncak Ltd,food_dining,59.36,793 Hooper Tunnel Suite 154,Burke,VA,22015,d1fc746b36c32a23e0ec91bdbb0ad9b7,38.030831,-76.467569,0,Low Risk
+Aaron,4958589671582726883,2019-04-28 10:18:03,Luettgen PLC,gas_transport,68.63,793 Hooper Tunnel Suite 154,Burke,VA,22015,9c9548a6f3dda5752a45eee336395285,38.16887,-77.489808,0,High Risk
+Aaron,376028110684021,2019-04-28 17:01:56,Gottlieb Group,kids_pets,55.42,624 Hale Springs Apt. 572,Meadville,MO,64659,d2a00f4c651b50787d8b16f7f78b5e80,39.842718,-94.170335,0,Low Risk
+Aaron,376028110684021,2019-04-28 23:47:27,"Moore, Williamson and Emmerich",home,67.79,624 Hale Springs Apt. 572,Meadville,MO,64659,54137d6eca02635b8e0688365b5f71fd,39.203575,-92.728159,0,Low Risk
+Aaron,376028110684021,2019-04-29 03:42:54,Roob LLC,grocery_net,46.83,624 Hale Springs Apt. 572,Meadville,MO,64659,155378fbe1933fbdbdb5d23941234fb0,39.306296,-93.82152,0,Low Risk
+Aaron,4958589671582726883,2019-04-29 04:39:23,Bailey-Morar,grocery_pos,82.64,793 Hooper Tunnel Suite 154,Burke,VA,22015,78706eda4bad85b3d66d3b32965a9ad3,38.740867,-76.590777,0,Low Risk
+Aaron,4958589671582726883,2019-04-29 05:07:45,"Olson, Becker and Koch",gas_transport,100.57,793 Hooper Tunnel Suite 154,Burke,VA,22015,869cb3f14d0f243a0b694c38edaa5ec2,39.070027,-77.209721,0,High Risk
+Aaron,4958589671582726883,2019-04-29 06:43:27,Pagac LLC,shopping_pos,4.51,793 Hooper Tunnel Suite 154,Burke,VA,22015,0ddc57dfd1365482223d7908a0454d66,38.467498,-76.784468,0,Low Risk
+Aaron,376028110684021,2019-04-29 07:13:29,Turcotte-Halvorson,misc_pos,25.09,624 Hale Springs Apt. 572,Meadville,MO,64659,1aad9276b48178e99e6634955775fe61,40.66781,-93.517614,0,High Risk
+Aaron,376028110684021,2019-04-29 07:40:59,Towne LLC,misc_pos,39.55,624 Hale Springs Apt. 572,Meadville,MO,64659,26d0594e1fd7b8d6cce58266ff7bdb44,40.266631,-92.453805,0,High Risk
+Aaron,376028110684021,2019-04-29 12:25:31,Terry Ltd,home,79.1,624 Hale Springs Apt. 572,Meadville,MO,64659,73cf14d40dc61076e582675874c50d29,40.611835,-93.145989,0,Low Risk
+Aaron,4958589671582726883,2019-04-29 12:57:49,Jakubowski Inc,home,85.28,793 Hooper Tunnel Suite 154,Burke,VA,22015,de6e0dd4d552ff11b3588a69acf39cb9,39.070549,-77.983716,0,Low Risk
+Aaron,376028110684021,2019-04-29 13:18:16,Reilly LLC,home,80.79,624 Hale Springs Apt. 572,Meadville,MO,64659,77f829c1dcca07118939d8c071345b1f,40.375867,-92.337724,0,Low Risk
+Aaron,4260059589824237,2019-04-29 14:47:53,Rolfson-Kunde,personal_care,42.11,969 Huerta Path Apt. 270,Valentine,NE,69201,b664217251fdf3c1825cf647a4bed7cf,42.563354,-100.010531,0,Low Risk
+Aaron,4260059589824237,2019-04-29 16:20:31,Kihn-Schuster,food_dining,55.66,969 Huerta Path Apt. 270,Valentine,NE,69201,06923cf40c6bf681e01f2710802f0bd7,43.098436,-101.527341,0,Low Risk
+Aaron,376028110684021,2019-04-30 01:11:58,"Kuhic, Bins and Pfeffer",shopping_net,101.51,624 Hale Springs Apt. 572,Meadville,MO,64659,f231ffb885810434586b649b08811f6c,40.145586,-93.039311,0,Low Risk
+Aaron,4958589671582726883,2019-04-30 02:38:41,Cummings LLC,gas_transport,69.11,793 Hooper Tunnel Suite 154,Burke,VA,22015,f0588ed2251ff4e780aadfb2eeb96af0,38.428009,-76.863151,0,High Risk
+Aaron,376028110684021,2019-04-30 03:37:55,Kunze Inc,grocery_pos,92.57,624 Hale Springs Apt. 572,Meadville,MO,64659,85e9a0711cf87754bcc87a938081f3a7,40.445373,-92.634961,0,Low Risk
+Aaron,4958589671582726883,2019-04-30 07:02:47,Cartwright-Harris,grocery_pos,102.71,793 Hooper Tunnel Suite 154,Burke,VA,22015,7323c569a0afc3ca8a7345aedba7db51,38.448134,-78.22690300000001,0,Low Risk
+Aaron,4260059589824237,2019-04-30 07:15:35,"Tillman, Fritsch and Schmitt",misc_net,37.58,969 Huerta Path Apt. 270,Valentine,NE,69201,44b1d94e3e1a537e03160151c48768f2,42.811501,-99.80286,0,Low Risk
+Aaron,4228411452607671,2019-04-30 15:13:53,"Crist, Jakubowski and Littel",home,22.31,400 Zuniga Pine,Winthrop,ME,4364,3ff6bd355cc7c3ae5438484eb61020d0,43.787036,-70.398066,0,Low Risk
+Aaron,4228411452607671,2019-04-30 16:05:08,Corwin-Romaguera,travel,5.51,400 Zuniga Pine,Winthrop,ME,4364,531a7e69aec85e7e08ee7f8bbf158e9b,43.606354,-69.854398,0,Low Risk
+Aaron,376028110684021,2019-04-30 23:47:07,Stark-Batz,entertainment,79.19,624 Hale Springs Apt. 572,Meadville,MO,64659,7bae73c7ea575e3bac3443f626ed6cf3,40.116387,-93.3846,0,Low Risk
+Aaron,376028110684021,2019-05-01 01:16:05,Emmerich-Luettgen,grocery_net,47.69,624 Hale Springs Apt. 572,Meadville,MO,64659,be85c64064e1965e7e6ea96641a2efe4,40.100034,-94.20647,0,Low Risk
+Aaron,4958589671582726883,2019-05-01 02:40:03,"Robel, Cummerata and Prosacco",gas_transport,69.86,793 Hooper Tunnel Suite 154,Burke,VA,22015,1d1be6ef4d6282547af6085f96552424,37.956039,-77.232244,0,High Risk
+Aaron,4958589671582726883,2019-05-01 07:34:20,"Towne, Walker and Borer",grocery_net,86.99,793 Hooper Tunnel Suite 154,Burke,VA,22015,755b3ea959a0972e2847e3ab718dd6d6,39.64562,-77.098682,0,Low Risk
+Aaron,376028110684021,2019-05-01 10:23:46,"Reichert, Huels and Hoppe",shopping_net,77.29,624 Hale Springs Apt. 572,Meadville,MO,64659,42292cdace804b5a7c1d3f02ee0acc91,40.001391,-94.257751,0,Low Risk
+Aaron,376028110684021,2019-05-01 13:09:25,Cruickshank-Mills,entertainment,77.41,624 Hale Springs Apt. 572,Meadville,MO,64659,68a5cbc187ee3896f753c41e99534ea7,40.735687,-92.717846,0,Low Risk
+Aaron,4260059589824237,2019-05-01 18:22:40,Quitzon-Goyette,home,19.86,969 Huerta Path Apt. 270,Valentine,NE,69201,6d887aa5a0128aaabca4544520c18917,43.335525,-100.667153,0,Low Risk
+Aaron,376028110684021,2019-05-01 22:48:40,Prosacco LLC,personal_care,76.18,624 Hale Springs Apt. 572,Meadville,MO,64659,8ce59eeb13ff71cf7d1e97aae0b287f9,39.884646,-93.312511,0,Low Risk
+Aaron,4958589671582726883,2019-05-02 05:05:07,"Greenfelder, Bartoletti and Davis",misc_net,4.33,793 Hooper Tunnel Suite 154,Burke,VA,22015,9abf45b9b6717a17a51b4e3924a9ab72,38.660573,-76.955021,0,Low Risk
+Aaron,4958589671582726883,2019-05-02 18:55:59,Brown Inc,kids_pets,59.32,793 Hooper Tunnel Suite 154,Burke,VA,22015,53a05abb0296cf24e2b69d9daed14416,38.422235,-76.652728,0,Low Risk
+Aaron,376028110684021,2019-05-03 08:58:09,Strosin-Cruickshank,grocery_pos,113.55,624 Hale Springs Apt. 572,Meadville,MO,64659,c457829f9bc58fe3142c8e8679749e5b,39.351276,-92.447622,0,Low Risk
+Aaron,4228411452607671,2019-05-03 19:19:58,Quitzon-Goyette,home,152.75,400 Zuniga Pine,Winthrop,ME,4364,d6f1a77336d86a4cfe59312a71830973,43.947785,-70.7466,0,Low Risk
+Aaron,376028110684021,2019-05-03 21:47:17,Veum-Koelpin,travel,457.18,624 Hale Springs Apt. 572,Meadville,MO,64659,834d60aa16be7e487da93c8520c57f07,39.044975,-93.461316,0,Low Risk
+Aaron,4228411452607671,2019-05-03 22:11:54,"Windler, Goodwin and Kovacek",home,31.83,400 Zuniga Pine,Winthrop,ME,4364,8270d4445f1625bf6972212a440713b7,45.288463,-69.198538,0,Low Risk
+Aaron,4958589671582726883,2019-05-04 00:32:57,Bernhard-Lesch,food_dining,91.02,793 Hooper Tunnel Suite 154,Burke,VA,22015,d28029497799b1c954aa120edb5b4321,39.64854,-76.59451899999999,0,Low Risk
+Aaron,4958589671582726883,2019-05-04 01:49:40,Volkman Ltd,misc_net,5.93,793 Hooper Tunnel Suite 154,Burke,VA,22015,5805f926915baa22601d7273aae1ae80,37.875869,-77.64773199999999,0,Low Risk
+Aaron,376028110684021,2019-05-04 13:56:33,"Hartmann, Rowe and Hermann",travel,582.48,624 Hale Springs Apt. 572,Meadville,MO,64659,7d663a0a74857f04a34dbf924769667b,40.393893,-92.944876,0,Low Risk
+Aaron,4958589671582726883,2019-05-05 03:18:04,Kutch LLC,gas_transport,90.39,793 Hooper Tunnel Suite 154,Burke,VA,22015,193193a9ecd6b5976834a610398f768c,37.920176,-77.700011,0,High Risk
+Aaron,376028110684021,2019-05-05 03:41:39,Kutch-Hegmann,grocery_net,41.28,624 Hale Springs Apt. 572,Meadville,MO,64659,f414de17f826775d20495b65d80b5acd,39.267209,-92.328884,0,Low Risk
+Aaron,4958589671582726883,2019-05-05 04:02:09,Lebsack and Sons,misc_net,604.18,793 Hooper Tunnel Suite 154,Burke,VA,22015,f665fe6f07a8d3e11bc852a6ea069b75,38.910052,-76.476522,0,Low Risk
+Aaron,376028110684021,2019-05-05 10:20:20,"Goldner, Kovacek and Abbott",grocery_pos,94.49,624 Hale Springs Apt. 572,Meadville,MO,64659,36f3f3fc00454d497b515396990c0b2d,39.070653,-93.813239,0,Low Risk
+Aaron,376028110684021,2019-05-05 12:08:21,Botsford PLC,home,75.97,624 Hale Springs Apt. 572,Meadville,MO,64659,dce2ba620e81227983aef111e3d71d75,40.508691,-92.616142,0,Low Risk
+Aaron,4260059589824237,2019-05-05 15:34:55,O'Connell-Ullrich,home,28.09,969 Huerta Path Apt. 270,Valentine,NE,69201,efe521f3431a151b0f5adc336bcfb254,43.78272,-100.286096,0,Low Risk
+Aaron,4958589671582726883,2019-05-05 18:57:48,Botsford PLC,home,143.47,793 Hooper Tunnel Suite 154,Burke,VA,22015,a6f0fc8621f2641ac9f72ae81740d4bc,39.645041,-76.734625,0,Low Risk
+Aaron,4958589671582726883,2019-05-05 19:57:32,"Hyatt, Russel and Gleichner",health_fitness,98.4,793 Hooper Tunnel Suite 154,Burke,VA,22015,7a15612cf97d73ffebcf803e3759b242,37.942352,-77.542805,0,Low Risk
+Aaron,4260059589824237,2019-05-06 00:18:36,Huels-Hahn,gas_transport,56.75,969 Huerta Path Apt. 270,Valentine,NE,69201,3e085eb0cb563d4759f584f8a57f6b31,43.13258,-99.755022,0,High Risk
+Aaron,4958589671582726883,2019-05-06 01:19:00,Connelly PLC,food_dining,181.46,793 Hooper Tunnel Suite 154,Burke,VA,22015,20f5f67e5847232d23f39bd0ccaa1645,38.033699,-77.704548,0,Low Risk
+Aaron,4260059589824237,2019-05-06 02:09:17,"Goyette, Howell and Collier",shopping_pos,5.82,969 Huerta Path Apt. 270,Valentine,NE,69201,6c3c46e703e759f9e50f8e62a4402b9a,42.629567,-101.297066,0,Low Risk
+Aaron,4958589671582726883,2019-05-06 02:17:30,Maggio-Fahey,misc_pos,29.56,793 Hooper Tunnel Suite 154,Burke,VA,22015,0694e48c3c9a21faf4679d0438e55dd8,38.050545,-77.404684,0,High Risk
+Aaron,4958589671582726883,2019-05-06 03:00:13,Wilkinson Ltd,entertainment,8.39,793 Hooper Tunnel Suite 154,Burke,VA,22015,d8a1539ef5b713adfd647d3507dd793a,39.42498,-77.793769,0,Low Risk
+Aaron,376028110684021,2019-05-06 04:41:52,"Goldner, Kovacek and Abbott",grocery_pos,96.18,624 Hale Springs Apt. 572,Meadville,MO,64659,2300c8dafd5597b461cc86304af9798b,40.066029,-93.026723,0,Low Risk
+Aaron,376028110684021,2019-05-06 05:33:33,Lebsack and Sons,misc_net,88.0,624 Hale Springs Apt. 572,Meadville,MO,64659,7080e43086fc386aec0ec12297cf3ea9,39.066485,-94.256221,0,Low Risk
+Aaron,4958589671582726883,2019-05-06 05:56:01,Strosin-Cruickshank,grocery_pos,88.83,793 Hooper Tunnel Suite 154,Burke,VA,22015,08213dc70951aac1f22841faddee4966,39.144665,-77.827996,0,Low Risk
+Aaron,4958589671582726883,2019-05-06 06:41:21,"Casper, Hand and Zulauf",grocery_pos,68.92,793 Hooper Tunnel Suite 154,Burke,VA,22015,3d983fe262dd11b3a09c8ed8468edb5d,38.989831,-76.739968,0,Low Risk
+Aaron,4958589671582726883,2019-05-06 07:31:50,Koelpin and Sons,misc_net,2.01,793 Hooper Tunnel Suite 154,Burke,VA,22015,80e1ff116c8b6e6a439ee292c790ed7a,39.307947,-76.79297700000001,0,Low Risk
+Aaron,376028110684021,2019-05-06 08:17:48,Ortiz Group,grocery_net,40.97,624 Hale Springs Apt. 572,Meadville,MO,64659,e76276be3dba613e4318ac94b5555fdd,40.713082,-93.461049,0,Low Risk
+Aaron,4958589671582726883,2019-05-06 09:17:20,Bednar Group,misc_net,2.88,793 Hooper Tunnel Suite 154,Burke,VA,22015,785bff8471f96ab1a9e3b4ff2ba9970b,38.392668,-77.441786,0,Low Risk
+Aaron,4958589671582726883,2019-05-06 11:30:18,"Reinger, Weissnat and Strosin",food_dining,66.51,793 Hooper Tunnel Suite 154,Burke,VA,22015,ccf8dcfb32585591e1103c87bba1aca3,38.858079,-76.976294,0,Low Risk
+Aaron,4958589671582726883,2019-05-06 11:42:41,Leannon-Ward,food_dining,51.1,793 Hooper Tunnel Suite 154,Burke,VA,22015,7ce3762cd3997168a1ed48b08c08222a,38.984367,-77.993937,0,Low Risk
+Aaron,4260059589824237,2019-05-06 11:58:05,Metz-Boehm,shopping_pos,7.84,969 Huerta Path Apt. 270,Valentine,NE,69201,80e2ca4ad12a3057863c29128464389f,42.82264,-100.934255,0,Low Risk
+Aaron,4958589671582726883,2019-05-06 15:51:03,"Cole, Hills and Jewess",home,105.04,793 Hooper Tunnel Suite 154,Burke,VA,22015,77386836638d5af0be26f45c71201dee,38.118699,-77.954245,0,Low Risk
+Aaron,376028110684021,2019-05-06 15:58:38,Deckow-Dare,food_dining,59.69,624 Hale Springs Apt. 572,Meadville,MO,64659,ed60f75153bf3f897f4f67315182a311,40.220614000000005,-93.257547,0,Low Risk
+Aaron,4958589671582726883,2019-05-06 18:10:54,Rippin-VonRueden,health_fitness,23.13,793 Hooper Tunnel Suite 154,Burke,VA,22015,2e598456dacb424c36880766db9b9eb6,39.547453,-76.356945,0,Low Risk
+Aaron,4228411452607671,2019-05-06 20:54:43,Miller-Harris,misc_net,4.67,400 Zuniga Pine,Winthrop,ME,4364,3254cc2641772e66493566d1a762f3c6,45.010524,-68.964776,0,Low Risk
+Aaron,4958589671582726883,2019-05-06 22:04:25,Deckow-Dare,food_dining,57.29,793 Hooper Tunnel Suite 154,Burke,VA,22015,b8c8ea3102799564c01367504678638b,38.800094,-76.63995600000001,0,Low Risk
+Aaron,376028110684021,2019-05-06 23:15:25,Bode-Rempel,kids_pets,45.34,624 Hale Springs Apt. 572,Meadville,MO,64659,d1b070dc04a86972e874ad4a2ce3fe9a,38.979574,-93.006033,0,Low Risk
+Aaron,4958589671582726883,2019-05-07 01:39:31,Wilkinson Ltd,entertainment,1.81,793 Hooper Tunnel Suite 154,Burke,VA,22015,97e6e59b70e27ff44da45d2df617f1f2,38.536217,-76.709784,0,Low Risk
+Aaron,4958589671582726883,2019-05-07 03:49:09,Kutch LLC,gas_transport,99.25,793 Hooper Tunnel Suite 154,Burke,VA,22015,febdef740484b8485848e45121e915f1,38.278661,-78.033936,0,High Risk
+Aaron,376028110684021,2019-05-07 05:36:23,Block Group,misc_pos,26.77,624 Hale Springs Apt. 572,Meadville,MO,64659,b8eaeaaee4d646ab56632cfdcd6b61ac,38.930074,-93.621612,0,High Risk
+Aaron,4958589671582726883,2019-05-07 06:08:51,"Nitzsche, Kessler and Wolff",shopping_pos,75.12,793 Hooper Tunnel Suite 154,Burke,VA,22015,a4015a4d1f7c0c096a72df709e5f547a,39.269955,-77.878626,0,Low Risk
+Aaron,376028110684021,2019-05-07 07:39:04,"Kerluke, Considine and Macejkovic",misc_net,104.41,624 Hale Springs Apt. 572,Meadville,MO,64659,3a3ce91b68c1684f686d7300f11504fe,40.030394,-93.454999,0,Low Risk
+Aaron,4228411452607671,2019-05-07 14:36:32,"Dare, Casper and Bartoletti",kids_pets,18.87,400 Zuniga Pine,Winthrop,ME,4364,eec7d5cd9e75d0a03f4db561000cf468,45.058175,-70.843526,0,Low Risk
+Aaron,376028110684021,2019-05-07 16:13:11,Cartwright PLC,kids_pets,48.32,624 Hale Springs Apt. 572,Meadville,MO,64659,da7c40fee10a2060d586448e15c755e2,39.405016,-93.776558,0,Low Risk
+Aaron,4958589671582726883,2019-05-08 03:35:46,Torphy-Goyette,shopping_pos,3.79,793 Hooper Tunnel Suite 154,Burke,VA,22015,908289b57a60d7d987d4cb0d447b0a08,37.984326,-78.171881,0,Low Risk
+Aaron,4958589671582726883,2019-05-08 05:26:28,O'Keefe-Hudson,grocery_pos,86.34,793 Hooper Tunnel Suite 154,Burke,VA,22015,a9de8624f36445b72e9f374e8621f020,38.328409,-78.092807,0,Low Risk
+Aaron,376028110684021,2019-05-08 06:53:02,Dickinson Ltd,misc_pos,24.92,624 Hale Springs Apt. 572,Meadville,MO,64659,b83efaf49633964ad37cd2c6da9a72ac,40.134916,-92.907923,0,High Risk
+Aaron,4958589671582726883,2019-05-08 07:37:51,Doyle Ltd,grocery_pos,116.93,793 Hooper Tunnel Suite 154,Burke,VA,22015,75b1a546a3e75dd14e710733795e49e8,38.369337,-76.687599,0,Low Risk
+Aaron,4958589671582726883,2019-05-08 09:33:11,"Willms, Kris and Bergnaum",shopping_pos,6.85,793 Hooper Tunnel Suite 154,Burke,VA,22015,1989be345c5eaea950fe3f88d7afe1d8,38.65941,-77.818913,0,Low Risk
+Aaron,4228411452607671,2019-05-08 18:34:12,Daugherty LLC,kids_pets,10.59,400 Zuniga Pine,Winthrop,ME,4364,9b514cc38d52d1ffd6fff155d0620312,43.957903,-70.537091,0,Low Risk
+Aaron,376028110684021,2019-05-08 19:05:59,Shanahan-Lehner,personal_care,81.21,624 Hale Springs Apt. 572,Meadville,MO,64659,90ec1cf5df325de633c6559870ac8976,39.928366,-94.254232,0,Low Risk
+Aaron,4228411452607671,2019-05-08 20:58:28,"Baumbach, Hodkiewicz and Walsh",shopping_pos,1.4,400 Zuniga Pine,Winthrop,ME,4364,2a741b50d2ab0db4a640daaa09ed3daa,45.144251,-69.704083,0,Low Risk
+Aaron,4958589671582726883,2019-05-08 23:23:44,Eichmann-Kilback,home,22.66,793 Hooper Tunnel Suite 154,Burke,VA,22015,da3543311cfb886dbcd5700ceb168ef3,38.472765,-76.737087,0,Low Risk
+Aaron,4958589671582726883,2019-05-09 02:15:55,Gislason Group,misc_pos,6.97,793 Hooper Tunnel Suite 154,Burke,VA,22015,7f40ba3b35eb3b9525143ef9f50b355f,39.000081,-76.744923,0,High Risk
+Aaron,4958589671582726883,2019-05-09 09:44:21,"Rodriguez, Yost and Jenkins",misc_net,331.55,793 Hooper Tunnel Suite 154,Burke,VA,22015,7ff0945cbc274c7ab054d6fc913d56be,38.064729,-77.769545,0,Low Risk
+Aaron,4228411452607671,2019-05-09 10:10:07,Cartwright-Harris,grocery_pos,80.97,400 Zuniga Pine,Winthrop,ME,4364,84b15b4a6f95dffda4f2fea0033b6e14,44.776196,-69.597945,0,Low Risk
+Aaron,4958589671582726883,2019-05-09 14:29:31,Torphy-Kertzmann,health_fitness,40.89,793 Hooper Tunnel Suite 154,Burke,VA,22015,1aa25dc7bc5b3fe9e3a4bfa7893eb281,39.393738,-77.63964399999999,0,Low Risk
+Aaron,4958589671582726883,2019-05-09 16:13:46,Friesen Ltd,health_fitness,5.77,793 Hooper Tunnel Suite 154,Burke,VA,22015,7c90a6e149b4ad3fe91b6640bebf17c0,39.588505,-76.535404,0,Low Risk
+Aaron,376028110684021,2019-05-09 20:54:04,Bahringer-Streich,food_dining,63.17,624 Hale Springs Apt. 572,Meadville,MO,64659,7f63f03dc46bea580baff0517174e035,40.451206,-92.390781,0,Low Risk
+Aaron,4958589671582726883,2019-05-09 23:06:10,Beier and Sons,home,8.88,793 Hooper Tunnel Suite 154,Burke,VA,22015,8f2a72ff8cbfd448b371fcad0198e6fd,39.27157,-76.376818,0,Low Risk
+Aaron,376028110684021,2019-05-10 06:27:45,"Moen, Reinger and Murphy",grocery_pos,113.49,624 Hale Springs Apt. 572,Meadville,MO,64659,87646448991a1ecd01ac5b632238a29e,39.60185,-93.359766,0,Low Risk
+Aaron,4958589671582726883,2019-05-10 07:29:44,Cormier LLC,shopping_net,6.42,793 Hooper Tunnel Suite 154,Burke,VA,22015,9e33d27dcdda84ff965354da790f2a27,39.316735,-77.834203,0,Low Risk
+Aaron,4228411452607671,2019-05-10 09:52:47,"Jones, Sawayn and Romaguera",misc_net,8.55,400 Zuniga Pine,Winthrop,ME,4364,af991c70cb6baee89f9da0274ab8b305,44.672667,-69.458375,0,Low Risk
+Aaron,376028110684021,2019-05-10 19:00:37,Reilly LLC,home,79.66,624 Hale Springs Apt. 572,Meadville,MO,64659,46e68916da77a11cdf38018b923c3ca0,40.259095,-93.005008,0,Low Risk
+Aaron,4958589671582726883,2019-05-10 19:02:09,Abbott-Steuber,personal_care,1.06,793 Hooper Tunnel Suite 154,Burke,VA,22015,b36d479354c3a95b7de848988775cf6b,38.805272,-78.15333000000001,0,Low Risk
+Aaron,376028110684021,2019-05-10 19:12:26,Kuhn Group,food_dining,47.27,624 Hale Springs Apt. 572,Meadville,MO,64659,035cae6afa93588998f0e65668838f6e,40.118727,-93.233093,0,Low Risk
+Aaron,376028110684021,2019-05-10 19:20:06,Wilkinson Ltd,entertainment,70.39,624 Hale Springs Apt. 572,Meadville,MO,64659,a864bdc2466b21743838d021340ee8a9,39.487766,-93.220433,0,Low Risk
+Aaron,376028110684021,2019-05-10 20:00:41,"Larson, Quitzon and Spencer",travel,490.84,624 Hale Springs Apt. 572,Meadville,MO,64659,35f3ff65f1f9640a799173b163058a48,40.565685,-93.732254,0,Low Risk
+Aaron,376028110684021,2019-05-10 22:03:48,Bode-Rempel,kids_pets,43.33,624 Hale Springs Apt. 572,Meadville,MO,64659,af2b3b9a610aa8286abf425d23404929,39.251412,-92.794248,0,Low Risk
+Aaron,376028110684021,2019-05-10 22:07:19,"Welch, Rath and Koepp",entertainment,81.85,624 Hale Springs Apt. 572,Meadville,MO,64659,069d416b05a505512d4cc056169377b3,39.258218,-93.159834,0,Low Risk
+Aaron,376028110684021,2019-05-10 22:25:29,"Hills, Hegmann and Schaefer",health_fitness,75.7,624 Hale Springs Apt. 572,Meadville,MO,64659,4f8c13189f26b3c418fcc324223b59a8,40.049853000000006,-92.701726,0,Low Risk
+Aaron,4958589671582726883,2019-05-11 01:16:21,Goodwin-Nitzsche,grocery_pos,61.0,793 Hooper Tunnel Suite 154,Burke,VA,22015,7ba9850aa6a94c7bbbf7e06abed56c03,39.220247,-76.58156899999999,0,Low Risk
+Aaron,4958589671582726883,2019-05-11 04:49:32,Frami Group,entertainment,145.2,793 Hooper Tunnel Suite 154,Burke,VA,22015,c34c9c5dd5aaab2ea7cc0362fc2aae23,38.448062,-76.495922,0,Low Risk
+Aaron,4260059589824237,2019-05-11 10:51:33,Mohr Inc,shopping_pos,9.61,969 Huerta Path Apt. 270,Valentine,NE,69201,e4f27a731a2437b96e9054e164121b81,42.224981,-101.32254,0,Low Risk
+Aaron,4228411452607671,2019-05-11 12:20:12,Jewess LLC,shopping_pos,90.27,400 Zuniga Pine,Winthrop,ME,4364,b2905fce67b051e06b61017c78cb75ac,43.421833,-69.68108199999999,0,Low Risk
+Aaron,376028110684021,2019-05-11 21:07:13,Kautzer and Sons,personal_care,73.08,624 Hale Springs Apt. 572,Meadville,MO,64659,780b70eb6b480885c0f4c1d51443da44,39.899061,-94.157899,0,Low Risk
+Aaron,376028110684021,2019-05-11 23:23:31,Hamill-D'Amore,health_fitness,74.97,624 Hale Springs Apt. 572,Meadville,MO,64659,494c5c75557769a9f0e1db71172aceba,40.582945,-93.49773,0,Low Risk
+Aaron,376028110684021,2019-05-12 03:17:20,Zemlak Group,misc_net,88.14,624 Hale Springs Apt. 572,Meadville,MO,64659,54722e393e930fdbeda1664395f93329,38.947891,-92.910983,0,Low Risk
+Aaron,4958589671582726883,2019-05-12 03:32:58,Strosin-Cruickshank,grocery_pos,90.08,793 Hooper Tunnel Suite 154,Burke,VA,22015,04fd6d5b10780674136e1857bf8b8fd8,38.817121,-77.814064,0,Low Risk
+Aaron,4260059589824237,2019-05-12 04:21:32,Barton Inc,grocery_pos,122.94,969 Huerta Path Apt. 270,Valentine,NE,69201,87d053ac466a03fc3d9de171cc3641e5,42.67504,-100.53718,0,Low Risk
+Aaron,4958589671582726883,2019-05-12 05:00:51,Ruecker Group,misc_net,4.44,793 Hooper Tunnel Suite 154,Burke,VA,22015,a59764b7c3111e1ddd76ae308fa181a3,38.01833,-76.881771,0,Low Risk
+Aaron,4958589671582726883,2019-05-12 05:10:38,Beier LLC,entertainment,5.38,793 Hooper Tunnel Suite 154,Burke,VA,22015,23473d9a3952f538a221bc342310670a,38.678696,-77.62499100000001,0,Low Risk
+Aaron,376028110684021,2019-05-12 06:53:32,Parisian and Sons,gas_transport,71.09,624 Hale Springs Apt. 572,Meadville,MO,64659,14c242a8b0eb6451ece23ec1534824a0,39.326179,-92.705474,0,High Risk
+Aaron,4958589671582726883,2019-05-12 10:01:52,Rodriguez Group,gas_transport,51.51,793 Hooper Tunnel Suite 154,Burke,VA,22015,b7034caa862af26d34bb84262ccd29cb,37.938426,-77.22484200000001,0,High Risk
+Aaron,4260059589824237,2019-05-12 10:42:32,Harris Inc,gas_transport,80.63,969 Huerta Path Apt. 270,Valentine,NE,69201,283f311bdf746bb37eb428671fbb66df,42.480794,-100.566404,0,High Risk
+Aaron,4228411452607671,2019-05-12 15:17:46,Kihn-Fritsch,food_dining,51.88,400 Zuniga Pine,Winthrop,ME,4364,490c41759f24b68cbaa2f3ecc7319efa,45.024373,-70.54068000000001,0,Low Risk
+Aaron,376028110684021,2019-05-12 15:53:47,Reilly and Sons,health_fitness,73.56,624 Hale Springs Apt. 572,Meadville,MO,64659,3111d091717ebb29da794a6f8c2daea2,40.096573,-94.267093,0,Low Risk
+Aaron,4260059589824237,2019-05-12 16:25:40,Feil-Morar,health_fitness,2.12,969 Huerta Path Apt. 270,Valentine,NE,69201,716b307de5ffe5770687c678e526fa81,41.973019,-100.248577,0,Low Risk
+Aaron,4958589671582726883,2019-05-13 02:22:06,Kutch and Sons,grocery_pos,77.34,793 Hooper Tunnel Suite 154,Burke,VA,22015,763067c000fb5253ce64538699a88d55,38.480905,-76.83991,0,Low Risk
+Aaron,4958589671582726883,2019-05-13 08:21:06,Keeling-Crist,misc_pos,16.03,793 Hooper Tunnel Suite 154,Burke,VA,22015,7dab501d6546f14574f70bb0677372de,38.801737,-77.393798,0,High Risk
+Aaron,4958589671582726883,2019-05-13 10:33:03,Stamm-Rodriguez,misc_pos,49.46,793 Hooper Tunnel Suite 154,Burke,VA,22015,0c8b741d34200c12cfae9e9c31e65031,38.165613,-76.93874,0,High Risk
+Aaron,4958589671582726883,2019-05-13 12:12:34,Labadie LLC,personal_care,5.11,793 Hooper Tunnel Suite 154,Burke,VA,22015,fee4574a32e6a200b0dfa73bbb16f50a,39.338061,-77.030005,0,Low Risk
+Aaron,4958589671582726883,2019-05-13 17:57:12,Beier and Sons,home,68.8,793 Hooper Tunnel Suite 154,Burke,VA,22015,7572186e7c0b777c4a1babb86e4e17f8,37.834774,-76.46842600000001,0,Low Risk
+Aaron,376028110684021,2019-05-13 23:17:48,Schuppe-Schuppe,food_dining,65.43,624 Hale Springs Apt. 572,Meadville,MO,64659,f5bc3e57cbe560f33cbae4b4d79e11b0,40.517926,-92.443435,0,Low Risk
+Aaron,4958589671582726883,2019-05-14 00:07:54,"Willms, Kris and Bergnaum",shopping_pos,2.55,793 Hooper Tunnel Suite 154,Burke,VA,22015,74a4ba9e5a362f3a64db4274a683bad9,39.784756,-76.759265,0,Low Risk
+Aaron,376028110684021,2019-05-14 06:02:37,Maggio-Fahey,misc_pos,37.45,624 Hale Springs Apt. 572,Meadville,MO,64659,e7d4e79bf3c910bf19a7bd0762780138,39.515338,-93.751076,0,High Risk
+Aaron,376028110684021,2019-05-14 08:46:52,"Goldner, Kovacek and Abbott",grocery_pos,136.21,624 Hale Springs Apt. 572,Meadville,MO,64659,266a034d8da296a546cf28c63e3ef954,39.061015000000005,-93.589769,0,Low Risk
+Aaron,4958589671582726883,2019-05-14 10:27:24,Donnelly LLC,entertainment,57.38,793 Hooper Tunnel Suite 154,Burke,VA,22015,b8cd207d8dc877b3659cfabcdaa7c0fe,38.592931,-77.951631,0,Low Risk
+Aaron,4958589671582726883,2019-05-14 14:33:54,Gerhold LLC,home,62.22,793 Hooper Tunnel Suite 154,Burke,VA,22015,7e950c483fb64cc4c5cecfca44dc2c1b,38.022936,-76.536086,0,Low Risk
+Aaron,376028110684021,2019-05-14 17:01:36,"Klocko, Runolfsdottir and Breitenberg",health_fitness,73.96,624 Hale Springs Apt. 572,Meadville,MO,64659,60732ed9f40f1480643b8dd7e7478430,39.296040000000005,-92.556248,0,Low Risk
+Aaron,4958589671582726883,2019-05-14 18:47:58,Auer LLC,personal_care,46.02,793 Hooper Tunnel Suite 154,Burke,VA,22015,9c89ff1aacebacd10722da9030b91b58,38.981608,-77.97924300000001,0,Low Risk
+Aaron,4228411452607671,2019-05-14 20:24:10,Hudson-Grady,shopping_pos,9.4,400 Zuniga Pine,Winthrop,ME,4364,e63f7ecb3d9d3dd83dc304f4051a0bb1,43.605657,-69.063645,0,Low Risk
+Aaron,376028110684021,2019-05-15 02:10:44,Murray-Smitham,grocery_pos,110.85,624 Hale Springs Apt. 572,Meadville,MO,64659,2b95b66d3fef63e9ad2348257346007a,39.177461,-93.244721,0,Low Risk
+Aaron,376028110684021,2019-05-15 10:06:14,"Raynor, Feest and Miller",gas_transport,66.78,624 Hale Springs Apt. 572,Meadville,MO,64659,224d47854978386e0f5606f3fddf7237,38.834889,-93.067936,0,High Risk
+Aaron,376028110684021,2019-05-15 12:30:25,Homenick LLC,personal_care,69.65,624 Hale Springs Apt. 572,Meadville,MO,64659,7eb4e878ef8615e027476411094244bf,39.733583,-94.195579,0,Low Risk
+Aaron,376028110684021,2019-05-15 12:45:33,"Nicolas, Hills and McGlynn",entertainment,79.38,624 Hale Springs Apt. 572,Meadville,MO,64659,9a1a8d4486315507694c3131a4536b46,38.791991,-93.54689,0,Low Risk
+Aaron,4260059589824237,2019-05-15 14:36:36,Kulas Group,health_fitness,20.31,969 Huerta Path Apt. 270,Valentine,NE,69201,114e0aefbe51d02c91743b8fe3a1fba8,43.341643,-100.467467,0,Low Risk
+Aaron,376028110684021,2019-05-15 16:53:46,"Reinger, Weissnat and Strosin",food_dining,68.49,624 Hale Springs Apt. 572,Meadville,MO,64659,755c85d61932847904572401517abd74,39.300142,-93.102706,0,Low Risk
+Aaron,4958589671582726883,2019-05-15 17:50:31,Crooks and Sons,personal_care,174.95,793 Hooper Tunnel Suite 154,Burke,VA,22015,f798744bbd5cdf942ac5ad0e61fe0869,39.374141,-76.760767,0,Low Risk
+Aaron,4260059589824237,2019-05-16 00:12:38,Beier LLC,entertainment,33.07,969 Huerta Path Apt. 270,Valentine,NE,69201,cadce8020cb6d4810695aefd3cac6556,42.584431,-100.378795,0,Low Risk
+Aaron,4228411452607671,2019-05-16 06:17:59,Bahringer-Larson,grocery_net,34.31,400 Zuniga Pine,Winthrop,ME,4364,a1448115defb27aed1857e387c78af77,44.32258,-69.741084,0,Low Risk
+Aaron,376028110684021,2019-05-16 06:18:27,Hermann-Gaylord,misc_pos,32.03,624 Hale Springs Apt. 572,Meadville,MO,64659,ae1ee68f51a6775ff6f696dfb7452195,39.075943,-92.772697,0,High Risk
+Aaron,4958589671582726883,2019-05-16 08:49:42,Kuphal-Toy,food_dining,154.68,793 Hooper Tunnel Suite 154,Burke,VA,22015,d9f8d86bb018fed1b08fb3d4d0b5c7e8,38.969498,-77.68865699999999,0,Low Risk
+Aaron,376028110684021,2019-05-16 16:40:57,"Schiller, Blanda and Johnson",home,81.23,624 Hale Springs Apt. 572,Meadville,MO,64659,9d91e857761453ce63aa85721ad66b07,40.550962,-92.758557,0,Low Risk
+Aaron,4260059589824237,2019-05-17 00:22:33,Schuppe-Schuppe,food_dining,69.19,969 Huerta Path Apt. 270,Valentine,NE,69201,c70c6caa7dd7e5e91c8d545a78a8bb81,43.300309000000006,-100.132617,0,Low Risk
+Aaron,376028110684021,2019-05-17 01:00:46,"Nitzsche, Kessler and Wolff",shopping_pos,132.92,624 Hale Springs Apt. 572,Meadville,MO,64659,713acf2623b7a330b790c181c73a5991,39.863526,-93.12913,0,Low Risk
+Aaron,4958589671582726883,2019-05-17 03:30:57,Cartwright-Harris,grocery_pos,75.81,793 Hooper Tunnel Suite 154,Burke,VA,22015,bd4f30b0f6e97cda033305fa6cd7a335,38.266042,-77.605938,0,Low Risk
+Aaron,4958589671582726883,2019-05-17 05:28:43,Lind-Buckridge,entertainment,62.38,793 Hooper Tunnel Suite 154,Burke,VA,22015,5063088d2be6de1985454b63cce1551b,39.030494,-77.91507800000001,0,Low Risk
+Aaron,376028110684021,2019-05-17 10:02:00,Lockman Ltd,grocery_pos,101.79,624 Hale Springs Apt. 572,Meadville,MO,64659,50cbf895840f5d45db37b7a932e2fec8,38.966267,-92.927693,0,Low Risk
+Aaron,376028110684021,2019-05-17 10:17:51,McCullough LLC,misc_pos,43.21,624 Hale Springs Apt. 572,Meadville,MO,64659,f3b0e51b92ee4e71d07c2f82014b69e0,40.504761,-92.350117,0,High Risk
+Aaron,376028110684021,2019-05-17 14:51:56,"Lesch, D'Amore and Brown",food_dining,61.77,624 Hale Springs Apt. 572,Meadville,MO,64659,2646ea6df157fae83721e4db0325f2ee,40.171077,-93.356871,0,Low Risk
+Aaron,376028110684021,2019-05-17 14:52:43,Gottlieb Group,kids_pets,52.91,624 Hale Springs Apt. 572,Meadville,MO,64659,bb3f4eea2062c0f3e642746a3ff7c83f,40.268182,-93.731412,0,Low Risk
+Aaron,4228411452607671,2019-05-17 14:57:45,Eichmann-Russel,misc_pos,283.34,400 Zuniga Pine,Winthrop,ME,4364,294d42a9f813549b65bf43f307954dd1,45.313505,-69.13901,0,High Risk
+Aaron,4228411452607671,2019-05-17 21:03:04,"Willms, Kris and Bergnaum",shopping_pos,98.24,400 Zuniga Pine,Winthrop,ME,4364,265cf881a17e49e4f7f90395a635cdd2,44.440324,-69.059933,0,Low Risk
+Aaron,376028110684021,2019-05-17 21:44:44,Goyette-Herzog,travel,464.04,624 Hale Springs Apt. 572,Meadville,MO,64659,a563b380aac57d03f7baa7bce8e203fb,40.581067,-93.011352,0,Low Risk
+Aaron,4958589671582726883,2019-05-18 00:40:39,"Parker, Nolan and Trantow",entertainment,5.47,793 Hooper Tunnel Suite 154,Burke,VA,22015,bdc913a33e42da6eb0581add99a66ed6,38.534836,-76.509798,0,Low Risk
+Aaron,376028110684021,2019-05-18 07:17:39,Heidenreich PLC,grocery_pos,118.59,624 Hale Springs Apt. 572,Meadville,MO,64659,25a0b752fcc57882f1005d6aeae6488e,39.590272,-93.253408,0,Low Risk
+Aaron,376028110684021,2019-05-18 20:13:00,Will Ltd,food_dining,64.09,624 Hale Springs Apt. 572,Meadville,MO,64659,3d5686bcc7b408873a4c207b8ecabd32,39.499005,-92.602429,0,Low Risk
+Aaron,376028110684021,2019-05-18 21:14:44,Monahan-Morar,personal_care,71.12,624 Hale Springs Apt. 572,Meadville,MO,64659,0f6146fbc1f8071839a7737b813f5e8f,40.328769,-92.48172,0,Low Risk
+Aaron,4958589671582726883,2019-05-19 00:41:55,Gleason-Macejkovic,shopping_net,382.4,793 Hooper Tunnel Suite 154,Burke,VA,22015,f4d51fa97d2ad7e94593ad0120bc002c,39.442244,-77.53105699999999,0,Low Risk
+Aaron,4958589671582726883,2019-05-19 01:07:00,Prohaska-Murray,gas_transport,80.4,793 Hooper Tunnel Suite 154,Burke,VA,22015,06fa762e3b77a3482a2c991dfd91ea1c,38.555659000000006,-77.30024399999999,0,High Risk
+Aaron,4958589671582726883,2019-05-19 04:23:45,"Schoen, Kuphal and Nitzsche",grocery_pos,110.75,793 Hooper Tunnel Suite 154,Burke,VA,22015,6a98c0a46a2e515fa0d69a7c07b98d2e,39.01495,-78.108122,0,Low Risk
+Aaron,4958589671582726883,2019-05-19 05:49:49,Padberg-Welch,grocery_pos,94.63,793 Hooper Tunnel Suite 154,Burke,VA,22015,f371b7d459eb17719f680b24831263f2,38.574464,-77.35536,0,Low Risk
+Aaron,376028110684021,2019-05-19 08:05:14,Jacobi and Sons,shopping_pos,136.44,624 Hale Springs Apt. 572,Meadville,MO,64659,8cc4f0e82b5ad374db3397c985721976,39.469003,-92.872621,0,Low Risk
+Aaron,4958589671582726883,2019-05-19 09:20:23,"Monahan, Bogisich and Ledner",misc_pos,14.76,793 Hooper Tunnel Suite 154,Burke,VA,22015,15d5a6fda659e5c485678eee86fb4661,37.943931,-76.76126500000001,0,High Risk
+Aaron,376028110684021,2019-05-19 12:16:07,Kilback and Sons,entertainment,72.01,624 Hale Springs Apt. 572,Meadville,MO,64659,a2192e725dc005d5221502e9785d6574,40.470435,-94.126754,0,Low Risk
+Aaron,376028110684021,2019-05-19 16:42:18,Gleason and Sons,kids_pets,53.92,624 Hale Springs Apt. 572,Meadville,MO,64659,ea0cb196de3feb460ba0d417a540b486,38.930734,-93.792385,0,Low Risk
+Aaron,4228411452607671,2019-05-19 17:54:48,Balistreri-Nader,misc_pos,2.98,400 Zuniga Pine,Winthrop,ME,4364,6f887ca8e4bbd12ec756ee76f10d8d09,43.991121,-70.251862,0,High Risk
+Aaron,4228411452607671,2019-05-19 20:23:34,Leannon-Nikolaus,travel,3.82,400 Zuniga Pine,Winthrop,ME,4364,f5de567da4b39db02ba4b8730f2bbfdc,44.72551,-69.287676,0,Low Risk
+Aaron,4228411452607671,2019-05-19 20:52:03,Feil-Morar,health_fitness,30.79,400 Zuniga Pine,Winthrop,ME,4364,01ca3eee9ba38cd7c939a1a49ff169af,43.365086,-70.78704300000001,0,Low Risk
+Aaron,4228411452607671,2019-05-19 21:50:38,Stoltenberg-Beatty,shopping_pos,6.26,400 Zuniga Pine,Winthrop,ME,4364,964dc2e79a41b9265b5df159a47d261c,45.120478000000006,-69.650091,0,Low Risk
+Aaron,4260059589824237,2019-05-19 22:29:16,Thiel Ltd,travel,4.33,969 Huerta Path Apt. 270,Valentine,NE,69201,13c31034cfda08f258d331dbe855d6d6,43.28285,-100.263868,0,Low Risk
+Aaron,4228411452607671,2019-05-19 23:15:59,"Eichmann, Hayes and Treutel",travel,8.89,400 Zuniga Pine,Winthrop,ME,4364,92a14746760aafe3111c6ea0130e3452,44.053998,-70.121413,0,Low Risk
+Aaron,4958589671582726883,2019-05-20 02:22:05,Barrows PLC,shopping_pos,7.8,793 Hooper Tunnel Suite 154,Burke,VA,22015,fce4baf936b3557c29cc22a1744da086,39.782457,-77.781965,0,Low Risk
+Aaron,4958589671582726883,2019-05-20 10:27:42,Johns Inc,entertainment,4.64,793 Hooper Tunnel Suite 154,Burke,VA,22015,ac0c7c6f7484b31429f8e1ee9be9ebad,38.177417,-77.205239,0,Low Risk
+Aaron,4228411452607671,2019-05-20 13:26:30,Rolfson-Kunde,personal_care,30.08,400 Zuniga Pine,Winthrop,ME,4364,f62cf0a35910e0726538bc7330dad991,44.279211,-69.16425500000001,0,Low Risk
+Aaron,4958589671582726883,2019-05-20 13:27:33,Daugherty LLC,kids_pets,169.8,793 Hooper Tunnel Suite 154,Burke,VA,22015,856feea5e4f672ba18f65e72adc88cf1,38.328765,-77.386625,0,Low Risk
+Aaron,376028110684021,2019-05-20 16:35:09,Pacocha-Weissnat,kids_pets,42.94,624 Hale Springs Apt. 572,Meadville,MO,64659,2e7320a79d08a281e23e4d4f0926c4b0,40.191654,-93.106361,0,Low Risk
+Aaron,376028110684021,2019-05-20 17:14:25,Padberg-Rogahn,entertainment,67.68,624 Hale Springs Apt. 572,Meadville,MO,64659,7a891cf8c3122cfa74b011d58de72e38,38.953535,-92.587338,0,Low Risk
+Aaron,4260059589824237,2019-05-20 17:45:14,Kozey-Kuhlman,personal_care,2.75,969 Huerta Path Apt. 270,Valentine,NE,69201,2e7327d669d6f0dbc127b4c1eb86a99c,43.21666,-100.749421,0,Low Risk
+Aaron,4228411452607671,2019-05-20 18:55:22,Reichel LLC,personal_care,36.97,400 Zuniga Pine,Winthrop,ME,4364,88720906fbf5e9bc1d985e43e0d4e7f2,44.183621,-69.89944399999999,0,Low Risk
+Aaron,4228411452607671,2019-05-20 19:50:08,Effertz LLC,entertainment,79.27,400 Zuniga Pine,Winthrop,ME,4364,0e105f8ec81a127d08a525645091b08c,43.80697,-70.103138,0,Low Risk
+Aaron,4958589671582726883,2019-05-20 20:54:06,Gerhold LLC,home,61.83,793 Hooper Tunnel Suite 154,Burke,VA,22015,f00950c985c5535cf7f05d0fb12c8bfb,38.444475,-78.22074599999999,0,Low Risk
+Aaron,4228411452607671,2019-05-20 21:22:28,"Hermiston, Russel and Price",food_dining,88.57,400 Zuniga Pine,Winthrop,ME,4364,6966d45098be151ed85ac3c99c549778,43.565051,-69.937503,0,Low Risk
+Aaron,4958589671582726883,2019-05-20 23:05:25,Kub PLC,personal_care,19.41,793 Hooper Tunnel Suite 154,Burke,VA,22015,0e2d475ebd71be4f109c60caec73dc64,39.43649,-76.363849,0,Low Risk
+Aaron,4958589671582726883,2019-05-21 00:22:38,Mraz-Herzog,gas_transport,84.42,793 Hooper Tunnel Suite 154,Burke,VA,22015,304f8452e655bc1947ca2585d1fe3aea,38.061322,-77.009867,0,High Risk
+Aaron,4260059589824237,2019-05-21 08:04:32,Kozey-Boehm,shopping_net,843.78,969 Huerta Path Apt. 270,Valentine,NE,69201,c0d80202c0f9385a1c1bc8f500297e2b,42.869461,-99.961382,0,Low Risk
+Aaron,4958589671582726883,2019-05-22 06:38:37,"Weimann, Kuhic and Beahan",shopping_pos,1.36,793 Hooper Tunnel Suite 154,Burke,VA,22015,3e556c4bcf34e013a6d7bda23b6f395f,38.29412,-78.052226,0,Low Risk
+Aaron,4958589671582726883,2019-05-22 08:04:50,"Schuppe, Nolan and Hoeger",shopping_pos,1.79,793 Hooper Tunnel Suite 154,Burke,VA,22015,d3450f5eebd859deb8f988c1aafe7ed5,39.471516,-77.240247,0,Low Risk
+Aaron,4260059589824237,2019-05-22 10:18:54,Pouros-Haag,shopping_pos,9.66,969 Huerta Path Apt. 270,Valentine,NE,69201,2937e158f19e0d5a9f00503da19c80ae,41.897494,-101.326165,0,Low Risk
+Aaron,376028110684021,2019-05-22 10:22:44,Dicki Ltd,grocery_net,46.37,624 Hale Springs Apt. 572,Meadville,MO,64659,6b56d0a2b9c5bed3dae4ced8285056a7,39.315531,-93.299066,0,Low Risk
+Aaron,4958589671582726883,2019-05-22 17:20:30,"O'Connell, Botsford and Hand",home,30.15,793 Hooper Tunnel Suite 154,Burke,VA,22015,d261a21d70e02f1d7b3d3783264a4aa7,39.332629,-77.609348,0,Low Risk
+Aaron,376028110684021,2019-05-23 01:21:22,Kuhic Inc,grocery_pos,97.28,624 Hale Springs Apt. 572,Meadville,MO,64659,a6047e33a216dbd79f3016549303987c,39.032184,-93.807089,0,Low Risk
+Aaron,376028110684021,2019-05-23 01:23:19,Goodwin-Nitzsche,grocery_pos,102.72,624 Hale Springs Apt. 572,Meadville,MO,64659,fc3dcc60c58297d60d38bd81e7d52a57,39.754678000000006,-93.453351,0,Low Risk
+Aaron,4958589671582726883,2019-05-23 07:02:45,Huel Ltd,misc_net,3.96,793 Hooper Tunnel Suite 154,Burke,VA,22015,8496beda4a4b9b63a525fd6b3876b9fb,37.84608,-78.189613,0,Low Risk
+Aaron,4958589671582726883,2019-05-23 08:52:10,Bins-Rice,gas_transport,65.42,793 Hooper Tunnel Suite 154,Burke,VA,22015,6faea90f45b165e2e7ff3fd9dbcc38f3,38.266854,-77.24951300000001,0,High Risk
+Aaron,376028110684021,2019-05-23 09:10:51,"Weimann, Kuhic and Beahan",shopping_pos,107.57,624 Hale Springs Apt. 572,Meadville,MO,64659,dd7c4585c9868ed6b9e34287d568a258,39.711536,-93.97659,0,Low Risk
+Aaron,4260059589824237,2019-05-23 13:30:21,Kessler Group,travel,42.74,969 Huerta Path Apt. 270,Valentine,NE,69201,accec711e907bea4dd1bb83e2c2d5a90,42.268215000000005,-101.30894,0,Low Risk
+Aaron,4228411452607671,2019-05-23 16:43:45,Pagac LLC,shopping_pos,4.73,400 Zuniga Pine,Winthrop,ME,4364,6c5c0aedd55b81f0626e91b20a638b61,44.944856,-70.58991,0,Low Risk
+Aaron,4958589671582726883,2019-05-24 00:02:05,Larson-Moen,entertainment,1.47,793 Hooper Tunnel Suite 154,Burke,VA,22015,6a990f0e85561fbd97dbef5e0542116b,38.02353,-77.03948100000001,0,Low Risk
+Aaron,376028110684021,2019-05-24 01:55:04,Gerlach Inc,shopping_net,85.85,624 Hale Springs Apt. 572,Meadville,MO,64659,1cd16f442f4855f22caa6fe6bd9e1368,39.173704,-93.465389,0,Low Risk
+Aaron,4958589671582726883,2019-05-24 06:52:18,"Jenkins, Hauck and Friesen",gas_transport,55.45,793 Hooper Tunnel Suite 154,Burke,VA,22015,cbb3c4515b8cff7fae440777f8419853,39.24439,-76.578692,0,High Risk
+Aaron,376028110684021,2019-05-24 09:51:17,Metz-Boehm,shopping_pos,108.52,624 Hale Springs Apt. 572,Meadville,MO,64659,269f2fdd12ad6ee7466986a0d567bbe1,39.801619,-94.024204,0,Low Risk
+Aaron,4260059589824237,2019-05-24 11:40:26,"Ferry, Lynch and Kautzer",misc_net,3.95,969 Huerta Path Apt. 270,Valentine,NE,69201,ff44dfc76508c393057d742070479c0e,42.548107,-100.94178,0,Low Risk
+Aaron,4228411452607671,2019-05-24 12:01:18,"Cremin, Hamill and Reichel",misc_pos,11.68,400 Zuniga Pine,Winthrop,ME,4364,e7de95ab8debdf0ecf234c779e7fac63,44.667863,-70.709981,0,High Risk
+Aaron,376028110684021,2019-05-24 15:17:40,"Turcotte, McKenzie and Koss",entertainment,69.42,624 Hale Springs Apt. 572,Meadville,MO,64659,4f7b42b5c3fe8b1e839dcb7b7cb95ccd,40.774144,-93.19199,0,Low Risk
+Aaron,4958589671582726883,2019-05-24 16:18:30,Swift PLC,kids_pets,99.76,793 Hooper Tunnel Suite 154,Burke,VA,22015,5d9ff0bdb89675c08e12f46454c980c0,38.37843,-76.368249,0,Low Risk
+Aaron,376028110684021,2019-05-24 16:28:58,Skiles LLC,home,84.5,624 Hale Springs Apt. 572,Meadville,MO,64659,12fc02d20e1af95d90fb2c5b3590f72b,39.54242,-92.51459,0,Low Risk
+Aaron,4958589671582726883,2019-05-24 17:06:45,Schroeder Group,health_fitness,47.15,793 Hooper Tunnel Suite 154,Burke,VA,22015,e2d1c6199951ccbbb8148236a3b7745d,38.385927,-77.65329200000001,0,Low Risk
+Aaron,376028110684021,2019-05-24 17:08:46,Shanahan-Lehner,personal_care,78.88,624 Hale Springs Apt. 572,Meadville,MO,64659,b88b5a0e948c3f9e97de8e676aa4df00,39.472782,-93.167598,0,Low Risk
+Aaron,4958589671582726883,2019-05-24 18:07:05,Kilback Group,food_dining,13.4,793 Hooper Tunnel Suite 154,Burke,VA,22015,3de9da92270c1b42312d5326dc003f43,38.459747,-78.240904,0,Low Risk
+Aaron,4958589671582726883,2019-05-24 21:05:21,Schoen-Quigley,kids_pets,27.21,793 Hooper Tunnel Suite 154,Burke,VA,22015,3e87970eb1aef1807d7598524875f340,37.943976,-76.753851,0,Low Risk
+Aaron,376028110684021,2019-05-25 00:27:25,"Turner, Ruecker and Parisian",misc_pos,42.45,624 Hale Springs Apt. 572,Meadville,MO,64659,75371794125ba25791d93dfd120a02be,38.80259,-93.973227,0,High Risk
+Aaron,4958589671582726883,2019-05-25 01:08:31,Brekke and Sons,gas_transport,113.03,793 Hooper Tunnel Suite 154,Burke,VA,22015,e9ca6d9f2c1dde7329224d4ef9dc701f,37.872776,-77.811272,0,High Risk
+Aaron,4228411452607671,2019-05-25 03:20:34,"Goldner, Kovacek and Abbott",grocery_pos,46.76,400 Zuniga Pine,Winthrop,ME,4364,cb3066d88bbd0a93d5a56d3bc56eff04,44.302341,-70.008122,0,Low Risk
+Aaron,4958589671582726883,2019-05-25 09:14:45,McDermott-Rice,misc_pos,3.21,793 Hooper Tunnel Suite 154,Burke,VA,22015,e3403b2a26ba35fe63b99fb114ca520f,38.477322,-78.23618,0,High Risk
+Aaron,4260059589824237,2019-05-25 12:17:06,Terry Ltd,home,56.21,969 Huerta Path Apt. 270,Valentine,NE,69201,5a34f9f4f296f4f61a89f44791ab6814,41.945987,-100.673475,0,Low Risk
+Aaron,4260059589824237,2019-05-25 13:15:13,Romaguera and Sons,travel,6.66,969 Huerta Path Apt. 270,Valentine,NE,69201,8ffbd52a1e5b977ef0e0739928bedfd2,43.400828,-100.968789,0,Low Risk
+Aaron,4228411452607671,2019-05-25 14:03:01,Schoen Ltd,kids_pets,164.33,400 Zuniga Pine,Winthrop,ME,4364,a9003d2c3272a4298e6e1aa4dd457794,43.612036,-70.359039,0,Low Risk
+Aaron,4260059589824237,2019-05-25 14:06:25,Bode-Rempel,kids_pets,147.89,969 Huerta Path Apt. 270,Valentine,NE,69201,3eaebaebe0db210468b917f29c416d96,43.408691,-101.073748,0,Low Risk
+Aaron,4958589671582726883,2019-05-25 21:08:48,Auer LLC,personal_care,4.96,793 Hooper Tunnel Suite 154,Burke,VA,22015,398972741f51c6b41ce1883b6fcfab9e,38.537732,-77.790511,0,Low Risk
+Aaron,376028110684021,2019-05-26 05:04:27,Flatley-Durgan,misc_net,119.92,624 Hale Springs Apt. 572,Meadville,MO,64659,66a28fb2c9320ceef8b9b484c55014c3,38.819661,-93.42076,0,Low Risk
+Aaron,376028110684021,2019-05-26 09:02:05,Cole PLC,grocery_pos,92.86,624 Hale Springs Apt. 572,Meadville,MO,64659,ba20d30d733e080af6539bd33d57a7ea,38.902162,-92.512819,0,Low Risk
+Aaron,4260059589824237,2019-05-26 09:56:46,Stiedemann Inc,misc_pos,1.27,969 Huerta Path Apt. 270,Valentine,NE,69201,e45d7a8b0ecc10ac6bc0758303f3d6c5,42.797462,-101.209474,0,High Risk
+Aaron,4958589671582726883,2019-05-26 12:17:58,O'Connell-Ullrich,home,58.74,793 Hooper Tunnel Suite 154,Burke,VA,22015,fce9dc6191145cecebcee102fe55de56,37.984629,-77.84304300000001,0,Low Risk
+Aaron,4260059589824237,2019-05-26 14:55:02,"Moore, Williamson and Emmerich",home,39.3,969 Huerta Path Apt. 270,Valentine,NE,69201,d044fcef7b4e875dd65e6b4773c1d4a0,41.919513,-100.781113,0,Low Risk
+Aaron,376028110684021,2019-05-26 15:10:16,Collier LLC,home,87.83,624 Hale Springs Apt. 572,Meadville,MO,64659,bd0956e5056129f4832d6e213a797d48,39.106857,-92.876723,0,Low Risk
+Aaron,376028110684021,2019-05-26 16:03:01,Ruecker-Mayert,kids_pets,46.07,624 Hale Springs Apt. 572,Meadville,MO,64659,2e26cdd84a99be16cf9d3a108b2f3acf,39.328181,-92.908084,0,Low Risk
+Aaron,376028110684021,2019-05-26 17:15:08,Brown-Greenholt,entertainment,83.65,624 Hale Springs Apt. 572,Meadville,MO,64659,c580c2469afda72e2b710bc77d3f7878,39.572215,-93.482937,0,Low Risk
+Aaron,376028110684021,2019-05-26 19:05:30,"Lesch, D'Amore and Brown",food_dining,67.59,624 Hale Springs Apt. 572,Meadville,MO,64659,e4580c2697ed465da3b6cfa93244cd02,39.986705,-93.257796,0,Low Risk
+Aaron,376028110684021,2019-05-26 20:12:27,"Lesch, D'Amore and Brown",food_dining,66.63,624 Hale Springs Apt. 572,Meadville,MO,64659,050c494071644c52feb81a316ab6cb7a,38.986718,-93.883423,0,Low Risk
+Aaron,4958589671582726883,2019-05-27 00:49:00,Kiehn Inc,grocery_pos,105.0,793 Hooper Tunnel Suite 154,Burke,VA,22015,4bafa0bc9b2cc707d460fcc3a21ca392,38.581625,-77.654562,0,Low Risk
+Aaron,4228411452607671,2019-05-27 05:47:26,Cartwright-Harris,grocery_pos,33.99,400 Zuniga Pine,Winthrop,ME,4364,fdab4370deec8414fe7d36b8d6667d5d,43.770983,-69.094822,0,Low Risk
+Aaron,4958589671582726883,2019-05-27 06:31:15,Johns Inc,entertainment,212.01,793 Hooper Tunnel Suite 154,Burke,VA,22015,466e439ef5fe74908617e04404812be1,39.430144,-77.583878,0,Low Risk
+Aaron,4958589671582726883,2019-05-27 07:02:13,Spencer-Runolfsson,misc_pos,44.94,793 Hooper Tunnel Suite 154,Burke,VA,22015,4d1d40aa2426e81e7f0eaad928086fe9,38.99141,-76.728817,0,High Risk
+Aaron,4260059589824237,2019-05-27 07:27:29,Murray-Smitham,grocery_pos,107.57,969 Huerta Path Apt. 270,Valentine,NE,69201,5ffd8c17e496df99edc49c89e03269bd,42.329933,-100.441643,0,Low Risk
+Aaron,4958589671582726883,2019-05-27 11:15:37,Bins-Tillman,entertainment,21.82,793 Hooper Tunnel Suite 154,Burke,VA,22015,a68f16cfa9e8c4b385f9300147557738,39.352935,-76.375825,0,Low Risk
+Aaron,376028110684021,2019-05-27 12:40:47,Schaefer Ltd,kids_pets,53.03,624 Hale Springs Apt. 572,Meadville,MO,64659,2c5a588e13b80f0a56a2c8513f631ed2,39.222705,-93.249758,0,Low Risk
+Aaron,376028110684021,2019-05-27 14:38:45,"Koss, Hansen and Lueilwitz",home,91.54,624 Hale Springs Apt. 572,Meadville,MO,64659,f3a7be9e8fa64ff5040a13f8f3fe402a,40.767363,-92.788529,0,Low Risk
+Aaron,376028110684021,2019-05-27 15:55:02,Erdman-Ebert,personal_care,79.02,624 Hale Springs Apt. 572,Meadville,MO,64659,25afcf27d8d5787d423637f00036b734,39.931417,-93.882637,0,Low Risk
+Aaron,376028110684021,2019-05-27 18:01:11,Brown-Greenholt,entertainment,75.51,624 Hale Springs Apt. 572,Meadville,MO,64659,49a4a4718b51d31fd01eaf691fcfbe62,40.100123,-93.338507,0,Low Risk
+Aaron,376028110684021,2019-05-27 22:43:52,"Gutmann, McLaughlin and Wiza",home,74.01,624 Hale Springs Apt. 572,Meadville,MO,64659,8852b05c93955fa6626646474694ba6f,40.569555,-92.769921,0,Low Risk
+Aaron,4958589671582726883,2019-05-28 00:19:27,Morissette PLC,shopping_pos,5.19,793 Hooper Tunnel Suite 154,Burke,VA,22015,c6dcb67a1b3b3e3d0700b4b4a39157a4,37.882721,-78.110485,0,Low Risk
+Aaron,376028110684021,2019-05-28 01:00:12,Kiehn-Emmerich,grocery_pos,89.55,624 Hale Springs Apt. 572,Meadville,MO,64659,b4677b10a97146239fecb4c3d493afc9,39.614408000000005,-93.914299,0,Low Risk
+Aaron,4958589671582726883,2019-05-28 01:18:24,"Stanton, Jakubowski and Baumbach",shopping_net,2.79,793 Hooper Tunnel Suite 154,Burke,VA,22015,fc7304f607d666fdb546a39e691d9a51,39.155027,-76.97867600000001,0,Low Risk
+Aaron,376028110684021,2019-05-28 02:36:23,Huel-Langworth,misc_net,86.14,624 Hale Springs Apt. 572,Meadville,MO,64659,3c864e5bb9c0b93f6cd8101f66638867,40.277373,-93.996937,0,Low Risk
+Aaron,4958589671582726883,2019-05-28 07:03:50,Turcotte-Halvorson,misc_pos,1.21,793 Hooper Tunnel Suite 154,Burke,VA,22015,888e4605c44097315acf07416e5e03db,38.86171,-77.398364,0,High Risk
+Aaron,4228411452607671,2019-05-28 09:30:06,Schmitt Ltd,misc_net,168.67,400 Zuniga Pine,Winthrop,ME,4364,91f0604e297794fea8ec8e0663c01a98,44.06764,-69.778566,0,Low Risk
+Aaron,376028110684021,2019-05-28 14:59:30,Abshire PLC,entertainment,79.91,624 Hale Springs Apt. 572,Meadville,MO,64659,02ace013588f441fa20524bfb52c00bb,39.939495,-94.128061,0,Low Risk
+Aaron,376028110684021,2019-05-28 16:03:49,"Graham, Hegmann and Hammes",food_dining,62.55,624 Hale Springs Apt. 572,Meadville,MO,64659,9ae235ae5a8662a9fbbbab67d0576999,39.843924,-93.738293,0,Low Risk
+Aaron,4958589671582726883,2019-05-29 04:51:43,Donnelly LLC,entertainment,14.77,793 Hooper Tunnel Suite 154,Burke,VA,22015,efc18eba3a915cac10d3f4cbc3e22aa1,38.831208,-76.965343,0,Low Risk
+Aaron,4260059589824237,2019-05-29 05:02:16,Cartwright-Harris,grocery_pos,80.16,969 Huerta Path Apt. 270,Valentine,NE,69201,ce1ad29d2bf56c1d88302fd6eb20b173,43.687217,-101.308783,0,Low Risk
+Aaron,376028110684021,2019-05-29 08:26:45,Dickinson-Rempel,misc_pos,30.91,624 Hale Springs Apt. 572,Meadville,MO,64659,3fa560fdf0a37a93c896bed65803f21b,39.174043,-92.373202,0,High Risk
+Aaron,376028110684021,2019-05-29 09:22:26,Stamm-Witting,shopping_net,92.79,624 Hale Springs Apt. 572,Meadville,MO,64659,a0220904d2339451a04783c84b9d9261,39.873683,-93.205483,0,Low Risk
+Aaron,376028110684021,2019-05-29 18:58:45,Pollich LLC,home,91.29,624 Hale Springs Apt. 572,Meadville,MO,64659,78e52c0029f027876e41d99e323299c3,40.122182,-93.73074,0,Low Risk
+Aaron,376028110684021,2019-05-30 01:14:41,Kemmer-Buckridge,misc_pos,37.16,624 Hale Springs Apt. 572,Meadville,MO,64659,d9da4a6b5caa11e90ce73fa18a2e9054,40.683956,-93.54763,0,High Risk
+Aaron,4260059589824237,2019-05-30 02:59:16,"Mosciski, Gislason and Mertz",grocery_pos,69.54,969 Huerta Path Apt. 270,Valentine,NE,69201,794b14f5a0137b3e4da83a6ee7a85289,43.336255,-100.420234,0,Low Risk
+Aaron,4260059589824237,2019-05-30 09:03:57,"Nitzsche, Kessler and Wolff",shopping_pos,1.83,969 Huerta Path Apt. 270,Valentine,NE,69201,5b2ce98fd0ad7fdd4711239fc81bf646,43.648612,-101.150603,0,Low Risk
+Aaron,4228411452607671,2019-05-30 10:48:42,DuBuque LLC,grocery_pos,66.67,400 Zuniga Pine,Winthrop,ME,4364,5819e2fd8df79ddcabd4e16a2da96254,44.79346,-69.426383,0,Low Risk
+Aaron,376028110684021,2019-05-30 22:08:50,Botsford PLC,home,67.48,624 Hale Springs Apt. 572,Meadville,MO,64659,b23bafa03a2c7d586e11f6d908bed726,38.852602000000005,-94.222744,0,Low Risk
+Aaron,376028110684021,2019-05-31 00:22:16,"Tromp, Kerluke and Glover",grocery_net,48.77,624 Hale Springs Apt. 572,Meadville,MO,64659,c943a25cf993b8d819f7f39f3cb47068,40.381579,-93.526329,0,Low Risk
+Aaron,4958589671582726883,2019-05-31 03:15:07,"Ruecker, Beer and Collier",shopping_net,12.75,793 Hooper Tunnel Suite 154,Burke,VA,22015,6c8112bda0114bf9734d1d46314b5b54,39.683923,-77.53733199999999,0,Low Risk
+Aaron,376028110684021,2019-05-31 05:40:24,"Heathcote, Yost and Kertzmann",shopping_net,96.88,624 Hale Springs Apt. 572,Meadville,MO,64659,5350ed07676f1ca3fa47f123390a6f5a,39.520362,-92.895282,0,Low Risk
+Aaron,376028110684021,2019-05-31 06:27:19,"Schmeler, Bashirian and Price",shopping_net,100.58,624 Hale Springs Apt. 572,Meadville,MO,64659,0a807e911d03bfaf886760d5db82fa49,39.455209,-93.867542,0,Low Risk
+Aaron,376028110684021,2019-05-31 17:13:14,Spencer PLC,entertainment,69.94,624 Hale Springs Apt. 572,Meadville,MO,64659,934ad284bb6c29125a08c048d6074d48,39.398483,-93.002548,0,Low Risk
+Aaron,4958589671582726883,2019-06-01 04:28:34,Pagac LLC,shopping_pos,8.1,793 Hooper Tunnel Suite 154,Burke,VA,22015,afad84decd9deb669003b5b22776f840,37.93356,-76.319396,0,Low Risk
+Aaron,4958589671582726883,2019-06-01 04:57:44,Brown-Greenholt,entertainment,2.44,793 Hooper Tunnel Suite 154,Burke,VA,22015,6fa773c348aebc32d92fb5414b0ba003,39.154753,-76.67902600000001,0,Low Risk
+Aaron,4958589671582726883,2019-06-01 05:10:34,Durgan-Auer,misc_net,18.5,793 Hooper Tunnel Suite 154,Burke,VA,22015,f124b9cf1fde7d5cc6b9f6f7fb94571f,39.585827,-76.344864,0,Low Risk
+Aaron,376028110684021,2019-06-01 05:36:19,"Huel, Hammes and Witting",grocery_pos,111.28,624 Hale Springs Apt. 572,Meadville,MO,64659,8d03caa96bfb6556d6675d8abe17a505,39.316509,-93.609712,0,Low Risk
+Aaron,4260059589824237,2019-06-01 06:00:53,Kuhn Group,food_dining,34.04,969 Huerta Path Apt. 270,Valentine,NE,69201,aa6d3ce79b61501337a5ceaee64ed6cb,42.616407,-99.803262,0,Low Risk
+Aaron,4260059589824237,2019-06-01 11:15:56,"Robel, Cummerata and Prosacco",gas_transport,62.26,969 Huerta Path Apt. 270,Valentine,NE,69201,2d2fb26dc4bdf37cb2064a6928f84dc7,43.125613,-101.069771,0,High Risk
+Aaron,4958589671582726883,2019-06-01 14:39:21,"Schiller, Blanda and Johnson",home,66.41,793 Hooper Tunnel Suite 154,Burke,VA,22015,9c6397bc442e6efad6d12f79b741f0d8,39.670006,-76.692265,0,Low Risk
+Aaron,376028110684021,2019-06-01 15:02:32,Erdman-Durgan,health_fitness,78.24,624 Hale Springs Apt. 572,Meadville,MO,64659,45977a99c25f2f65bfd6e6d5555f85a1,38.950666,-93.823763,0,Low Risk
+Aaron,376028110684021,2019-06-01 23:46:27,Bauch-Blanda,entertainment,76.11,624 Hale Springs Apt. 572,Meadville,MO,64659,be1535f41918cbe9e9c0b9a45a7d4d6b,39.44299,-93.232936,0,Low Risk
+Aaron,4260059589824237,2019-06-02 03:13:15,"Kerluke, Considine and Macejkovic",misc_net,2.16,969 Huerta Path Apt. 270,Valentine,NE,69201,8bbbd6b1b1aa3da17f6110a9e4370fb6,42.590216,-100.072834,0,Low Risk
+Aaron,376028110684021,2019-06-02 07:04:12,Metz-Boehm,shopping_pos,120.37,624 Hale Springs Apt. 572,Meadville,MO,64659,dca7e481d0df2257fff267a81f652ba8,40.370033,-93.55264,0,Low Risk
+Aaron,4260059589824237,2019-06-02 07:08:44,"Robel, Cummerata and Prosacco",gas_transport,75.16,969 Huerta Path Apt. 270,Valentine,NE,69201,aba151cb7f9ca0aec00fa5100f016182,43.08915,-101.087162,0,High Risk
+Aaron,4228411452607671,2019-06-02 09:23:04,Durgan-Auer,misc_net,1.26,400 Zuniga Pine,Winthrop,ME,4364,a9ec9f7af0c1402820cd8200fa9d4036,43.949537,-70.921604,0,Low Risk
+Aaron,4958589671582726883,2019-06-02 11:14:05,Block Group,misc_pos,1.6,793 Hooper Tunnel Suite 154,Burke,VA,22015,5b2f84c8c78be9f807081fc1161d88b2,39.306115000000005,-77.59291,0,High Risk
+Aaron,4228411452607671,2019-06-02 15:38:42,"Streich, Rolfson and Wilderman",kids_pets,94.27,400 Zuniga Pine,Winthrop,ME,4364,0616cb2f7d60d2815f35c83e53a78d9b,43.466528,-70.006504,0,Low Risk
+Aaron,4958589671582726883,2019-06-02 16:29:24,"Hauck, Dietrich and Funk",kids_pets,70.27,793 Hooper Tunnel Suite 154,Burke,VA,22015,70c6c4ef7918c479fdf10503b066c7d7,38.838951,-76.630718,0,Low Risk
+Aaron,376028110684021,2019-06-02 17:03:44,Lubowitz-Walter,kids_pets,58.03,624 Hale Springs Apt. 572,Meadville,MO,64659,2b1df0a7ec56951b478b737030ec5b27,39.58638,-93.219684,0,Low Risk
+Aaron,376028110684021,2019-06-02 20:26:04,Crooks and Sons,personal_care,75.01,624 Hale Springs Apt. 572,Meadville,MO,64659,1504bb9e50304daebc7c81d4dd82eb4c,39.198278,-92.805351,0,Low Risk
+Aaron,4260059589824237,2019-06-02 21:14:45,"Yost, Schamberger and Windler",kids_pets,23.26,969 Huerta Path Apt. 270,Valentine,NE,69201,fc0eb5e28e22a93d344e4e56b15087b7,42.873396,-101.330929,0,Low Risk
+Aaron,4958589671582726883,2019-06-03 01:47:27,Jewess LLC,shopping_pos,5.66,793 Hooper Tunnel Suite 154,Burke,VA,22015,84e21932c13236b4e6a74169ffda5fa1,38.172021,-76.70825,0,Low Risk
+Aaron,376028110684021,2019-06-03 02:20:27,Macejkovic-Lesch,shopping_pos,130.5,624 Hale Springs Apt. 572,Meadville,MO,64659,ba4dcd7d6f97fbdc8817e23b349eaeda,39.217838,-92.878844,0,Low Risk
+Aaron,4958589671582726883,2019-06-03 05:14:17,O'Keefe-Wisoky,food_dining,111.88,793 Hooper Tunnel Suite 154,Burke,VA,22015,974237cb707f3d5edf20794a20fb2d66,39.426384000000006,-76.755438,0,Low Risk
+Aaron,4228411452607671,2019-06-03 08:16:46,"Tillman, Dickinson and Labadie",gas_transport,70.94,400 Zuniga Pine,Winthrop,ME,4364,2dff3c71925d528a47639293f81c1522,43.472785,-70.40763100000001,0,High Risk
+Aaron,376028110684021,2019-06-03 11:43:12,Friesen Inc,shopping_pos,141.67,624 Hale Springs Apt. 572,Meadville,MO,64659,9f9566bcb93015256e280cca2c8c73eb,39.317153000000005,-93.517648,0,Low Risk
+Aaron,4228411452607671,2019-06-03 14:08:26,"Bradtke, Torp and Bahringer",personal_care,9.65,400 Zuniga Pine,Winthrop,ME,4364,bd4281d1950c0c98518e0c31fee0f853,44.728321,-69.901779,0,Low Risk
+Aaron,4228411452607671,2019-06-03 15:53:16,Deckow-Dare,food_dining,14.68,400 Zuniga Pine,Winthrop,ME,4364,a99a8450d6f4297edb544060a2b4aadc,44.441041,-70.453067,0,Low Risk
+Aaron,376028110684021,2019-06-03 16:04:18,"Denesik, Powlowski and Pouros",home,66.16,624 Hale Springs Apt. 572,Meadville,MO,64659,a3279a94df0ea3f037db1f13eaf6570e,39.375409000000005,-93.600466,0,Low Risk
+Aaron,4958589671582726883,2019-06-03 18:44:23,Gislason Group,travel,9.63,793 Hooper Tunnel Suite 154,Burke,VA,22015,5860c6ea9a607631740718ae040a2517,38.468243,-77.952271,0,Low Risk
+Aaron,4228411452607671,2019-06-03 18:51:15,"Denesik, Powlowski and Pouros",home,20.24,400 Zuniga Pine,Winthrop,ME,4364,5fd2b81f28a6c2ccee62d4652153ac68,43.668662,-70.16004000000001,0,Low Risk
+Aaron,376028110684021,2019-06-03 19:03:25,Pollich LLC,home,73.7,624 Hale Springs Apt. 572,Meadville,MO,64659,2338e9c409438aa6288bee4f0586fba5,39.434718,-94.270753,0,Low Risk
+Aaron,376028110684021,2019-06-03 19:41:12,"Kilback, Nitzsche and Leffler",travel,449.44,624 Hale Springs Apt. 572,Meadville,MO,64659,a4da6bb0cdf7cbfae30414ef636a7153,38.998824,-94.142914,0,Low Risk
+Aaron,376028110684021,2019-06-03 20:40:18,Schimmel-Olson,kids_pets,46.05,624 Hale Springs Apt. 572,Meadville,MO,64659,178d5b291ebc015c0388368232427db4,39.962751,-92.911241,0,Low Risk
+Aaron,376028110684021,2019-06-03 21:38:21,Champlin and Sons,home,77.12,624 Hale Springs Apt. 572,Meadville,MO,64659,70ee8caf5526034a583d4adaa8c6b749,39.409984,-93.107639,0,Low Risk
+Aaron,4958589671582726883,2019-06-03 22:58:49,"Swaniawski, Nitzsche and Welch",health_fitness,6.07,793 Hooper Tunnel Suite 154,Burke,VA,22015,fa2af2aff6b7b13f366ba91198ea24fe,37.817040000000006,-77.555642,0,Low Risk
+Aaron,376028110684021,2019-06-04 01:12:10,"Schultz, Simonis and Little",grocery_pos,80.52,624 Hale Springs Apt. 572,Meadville,MO,64659,473fa72fe005c850fdecc0e65ff5e8c4,39.0896,-93.865809,0,Low Risk
+Aaron,4228411452607671,2019-06-04 01:58:56,Klocko LLC,misc_net,8.47,400 Zuniga Pine,Winthrop,ME,4364,b7ccd558a9bbe6f4df51e8947b6070dc,44.428956,-70.490434,0,Low Risk
+Aaron,4958589671582726883,2019-06-04 14:27:00,Osinski Inc,personal_care,4.3,793 Hooper Tunnel Suite 154,Burke,VA,22015,6c9345c4d144c9619bc99c77fab18d82,39.28916,-77.878504,0,Low Risk
+Aaron,376028110684021,2019-06-04 17:14:13,Gerhold LLC,home,67.31,624 Hale Springs Apt. 572,Meadville,MO,64659,ae6f30bc54b75a7edba408a62473808d,39.084643,-92.740049,0,Low Risk
+Aaron,376028110684021,2019-06-05 00:37:45,Roberts-Beahan,misc_pos,28.82,624 Hale Springs Apt. 572,Meadville,MO,64659,5a7293b8309a427ed57959037f417a09,39.951036,-92.444343,0,High Risk
+Aaron,376028110684021,2019-06-05 11:42:56,Thiel PLC,misc_pos,27.55,624 Hale Springs Apt. 572,Meadville,MO,64659,c1d0b42a2d4fadbdf93ad33333d9cb53,39.957107,-93.835112,0,High Risk
+Aaron,4958589671582726883,2019-06-05 15:47:40,Bednar PLC,kids_pets,98.94,793 Hooper Tunnel Suite 154,Burke,VA,22015,c8d468a74abb7a816dfb0e16930f4da2,38.704885,-76.37371800000001,0,Low Risk
+Aaron,376028110684021,2019-06-05 18:59:12,Nienow PLC,entertainment,79.28,624 Hale Springs Apt. 572,Meadville,MO,64659,deef21f569df9d7de0f7fd4cfa9c97d1,39.067434000000006,-93.088828,0,Low Risk
+Aaron,376028110684021,2019-06-05 19:00:52,Upton PLC,entertainment,68.12,624 Hale Springs Apt. 572,Meadville,MO,64659,326d6009f4360e6729798bc69a490ecb,39.91477,-92.790037,0,Low Risk
+Aaron,4228411452607671,2019-06-05 19:41:21,McGlynn-Jaskolski,misc_pos,2.67,400 Zuniga Pine,Winthrop,ME,4364,75b79c1f5deb13bac912abea8c5f40f2,44.582086,-69.136393,0,High Risk
+Aaron,376028110684021,2019-06-05 19:43:15,"Feil, Hilpert and Koss",food_dining,56.02,624 Hale Springs Apt. 572,Meadville,MO,64659,e05a4bdd9318b1b42e3a47278ed41c2d,40.046448,-92.82401,0,Low Risk
+Aaron,4228411452607671,2019-06-05 20:28:26,"Reinger, Weissnat and Strosin",food_dining,86.71,400 Zuniga Pine,Winthrop,ME,4364,6c8744157ef59b1496c35a6aa0943335,44.418323,-69.159452,0,Low Risk
+Aaron,376028110684021,2019-06-05 23:40:28,"Conroy, Balistreri and Gorczany",health_fitness,75.26,624 Hale Springs Apt. 572,Meadville,MO,64659,08da6faa64d71f45311d5791b4e93334,39.443832,-92.777186,0,Low Risk
+Aaron,376028110684021,2019-06-06 00:40:34,Kilback LLC,grocery_pos,108.45,624 Hale Springs Apt. 572,Meadville,MO,64659,862412496778edb1ba8345fd98424a7e,40.109592,-92.34938,0,Low Risk
+Aaron,376028110684021,2019-06-06 05:37:56,Herzog Ltd,misc_pos,31.2,624 Hale Springs Apt. 572,Meadville,MO,64659,b8513d01c1ec468f1d3a9c692fd4786f,39.300855,-94.093282,0,High Risk
+Aaron,376028110684021,2019-06-06 05:39:38,Howe Ltd,misc_pos,31.58,624 Hale Springs Apt. 572,Meadville,MO,64659,b64872b01d7c69c1c2e92ce953a2c00b,39.852426,-93.838844,0,High Risk
+Aaron,4228411452607671,2019-06-06 06:58:22,Harris Inc,gas_transport,37.79,400 Zuniga Pine,Winthrop,ME,4364,666e195c0a1c5d219f3b5efb23c600cd,44.082639,-70.385598,0,High Risk
+Aaron,376028110684021,2019-06-06 07:20:17,Auer-West,shopping_net,92.39,624 Hale Springs Apt. 572,Meadville,MO,64659,2b825cc8b7668f83709033d38722e91c,40.1243,-93.481796,0,Low Risk
+Aaron,4228411452607671,2019-06-06 08:23:22,"Stroman, Hudson and Erdman",gas_transport,42.39,400 Zuniga Pine,Winthrop,ME,4364,f2ad7eadeab128db41ed24b233c3cd33,43.538681,-70.32067099999999,0,High Risk
+Aaron,4260059589824237,2019-06-06 09:10:00,Schmitt Inc,gas_transport,85.64,969 Huerta Path Apt. 270,Valentine,NE,69201,10b0486f88381b7a5574dd3416a6e772,42.525496,-100.603559,0,High Risk
+Aaron,376028110684021,2019-06-06 12:17:02,Gottlieb Group,kids_pets,58.4,624 Hale Springs Apt. 572,Meadville,MO,64659,a935d65469889cdb9d145931e08e1155,39.733271,-93.568197,0,Low Risk
+Aaron,376028110684021,2019-06-06 12:45:01,Botsford PLC,home,77.4,624 Hale Springs Apt. 572,Meadville,MO,64659,e2937ae0e87431552cbee61ad31c4924,38.862552,-92.334619,0,Low Risk
+Aaron,376028110684021,2019-06-06 20:07:28,"Moore, Williamson and Emmerich",home,80.48,624 Hale Springs Apt. 572,Meadville,MO,64659,ffbe7d4106d2d547c32af5d864ec6d04,40.332114,-94.035726,0,Low Risk
+Aaron,4260059589824237,2019-06-06 23:47:08,"Bahringer, Bergnaum and Quitzon",home,50.55,969 Huerta Path Apt. 270,Valentine,NE,69201,fb1c733e7e5fdd1efb24bcfe41a6e9ae,42.296656,-100.932808,0,Low Risk
+Aaron,376028110684021,2019-06-07 13:44:22,"Hettinger, McCullough and Fay",home,70.65,624 Hale Springs Apt. 572,Meadville,MO,64659,66917e2184ac79d6e550fbb6b372305d,39.014408,-92.493228,0,Low Risk
+Aaron,376028110684021,2019-06-07 13:50:06,Bogisich-Weimann,kids_pets,45.83,624 Hale Springs Apt. 572,Meadville,MO,64659,c5982ef88eb8d6444197cb5d381fa474,39.290137,-92.810858,0,Low Risk
+Aaron,376028110684021,2019-06-07 16:29:53,Conroy-Emard,food_dining,60.23,624 Hale Springs Apt. 572,Meadville,MO,64659,e5141ed2f8e99b1f88ce534fff766bc8,40.454111,-94.127062,0,Low Risk
+Aaron,4228411452607671,2019-06-07 20:04:46,Collier LLC,home,17.81,400 Zuniga Pine,Winthrop,ME,4364,33ab23661abcd9266a4081a2b4a5d367,45.029767,-70.551328,0,Low Risk
+Aaron,376028110684021,2019-06-07 20:12:46,Connelly-Carter,home,60.79,624 Hale Springs Apt. 572,Meadville,MO,64659,eed7b3f24eeb48c32288516fafe43d08,40.205788,-93.7649,0,Low Risk
+Aaron,4228411452607671,2019-06-07 20:25:31,Bednar PLC,kids_pets,19.22,400 Zuniga Pine,Winthrop,ME,4364,9099a63851180d3aa18fe266730898f2,44.474859,-68.979788,0,Low Risk
+Aaron,4958589671582726883,2019-06-07 22:58:22,Hills-Boyer,personal_care,29.1,793 Hooper Tunnel Suite 154,Burke,VA,22015,31f2d4bc1d6d90e8f99930d162d638e7,39.23174,-76.566886,0,Low Risk
+Aaron,4958589671582726883,2019-06-07 23:22:34,Carroll PLC,health_fitness,8.43,793 Hooper Tunnel Suite 154,Burke,VA,22015,704b2f9c24fbb0ea2f1b6b6440f9c20f,38.613221,-77.589843,0,Low Risk
+Aaron,376028110684021,2019-06-08 02:23:31,"Raynor, Reinger and Hagenes",gas_transport,68.72,624 Hale Springs Apt. 572,Meadville,MO,64659,02b3e79569d854cdd3d2992a41c5892d,39.983933,-93.614092,0,High Risk
+Aaron,376028110684021,2019-06-08 03:05:19,"Quitzon, Green and Bashirian",shopping_pos,125.14,624 Hale Springs Apt. 572,Meadville,MO,64659,f975a0f7b1e698e6949a8a8220381a94,40.060505,-92.646187,0,Low Risk
+Aaron,376028110684021,2019-06-08 04:03:55,Dickinson Ltd,misc_pos,30.05,624 Hale Springs Apt. 572,Meadville,MO,64659,1ca56d3cf4b07ae4c913bcde1a11b6cd,39.458964,-92.645993,0,High Risk
+Aaron,376028110684021,2019-06-08 05:01:17,"Altenwerth, Cartwright and Koss",shopping_net,85.58,624 Hale Springs Apt. 572,Meadville,MO,64659,0a51fb47ffa059ffb611a42b890c7ea2,40.140638,-93.984915,0,Low Risk
+Aaron,376028110684021,2019-06-08 06:34:10,"Heller, Gutmann and Zieme",grocery_pos,105.58,624 Hale Springs Apt. 572,Meadville,MO,64659,8fa171439f9eb74cfd76b1e7b1e1fed8,39.664659,-92.883634,0,Low Risk
+Aaron,376028110684021,2019-06-08 21:09:53,Gibson-Deckow,entertainment,69.1,624 Hale Springs Apt. 572,Meadville,MO,64659,934efb6d4c9d57b7d4925b762dd16a37,39.238254,-94.272887,0,Low Risk
+Aaron,376028110684021,2019-06-09 00:40:49,Gerlach Inc,shopping_net,96.06,624 Hale Springs Apt. 572,Meadville,MO,64659,90fb2f28897e79eccd758cf536454a3c,39.22608,-94.05238,0,Low Risk
+Aaron,376028110684021,2019-06-09 02:45:11,Mayert Group,shopping_pos,146.92,624 Hale Springs Apt. 572,Meadville,MO,64659,c444cc8ad580ccebd6e4e8d3646706b5,40.173341,-93.998791,0,Low Risk
+Aaron,4958589671582726883,2019-06-09 02:51:51,"Turcotte, McKenzie and Koss",entertainment,8.78,793 Hooper Tunnel Suite 154,Burke,VA,22015,722821f7bb59551b86b5067e96a68ecf,38.954537,-76.653028,0,Low Risk
+Aaron,376028110684021,2019-06-09 04:45:43,"Jones, Sawayn and Romaguera",misc_net,94.42,624 Hale Springs Apt. 572,Meadville,MO,64659,0cb9ba5e5f7cab8a7f0d973c86ecac62,39.045075,-93.988478,0,Low Risk
+Aaron,4958589671582726883,2019-06-09 06:50:31,Luettgen PLC,gas_transport,63.09,793 Hooper Tunnel Suite 154,Burke,VA,22015,7a029a7a5aae4dff2896ee0f69e3b08e,38.736801,-76.799633,0,High Risk
+Aaron,376028110684021,2019-06-09 11:13:54,"Streich, Dietrich and Barton",shopping_net,92.88,624 Hale Springs Apt. 572,Meadville,MO,64659,b95e2bd70bf5e7d17b7d101ec270ef6b,40.471362,-94.13924,0,Low Risk
+Aaron,4260059589824237,2019-06-09 11:29:12,Doyle Ltd,grocery_pos,111.89,969 Huerta Path Apt. 270,Valentine,NE,69201,c0a5fff4a198b6f65625fb2903e15b61,43.441209,-100.625056,0,Low Risk
+Aaron,4228411452607671,2019-06-09 13:30:05,Feil-Morar,health_fitness,110.75,400 Zuniga Pine,Winthrop,ME,4364,d63b0de9ef61c10dc2380236b9832270,45.000747,-69.367272,0,Low Risk
+Aaron,4958589671582726883,2019-06-09 15:15:25,Dare-Gibson,health_fitness,51.96,793 Hooper Tunnel Suite 154,Burke,VA,22015,7ee8055b629c0b165c0c2b6ef20f877f,38.164378,-77.737454,0,Low Risk
+Aaron,4958589671582726883,2019-06-09 15:57:35,Bednar Inc,travel,4.94,793 Hooper Tunnel Suite 154,Burke,VA,22015,6d90ca05202a55a9a30c6c9f49fc385f,38.257684000000005,-77.149849,0,Low Risk
+Aaron,4228411452607671,2019-06-09 19:56:18,"Windler, Goodwin and Kovacek",home,158.35,400 Zuniga Pine,Winthrop,ME,4364,88348c2fb924f5b01e582dd1bb3a84b5,44.884533000000005,-68.9849,0,Low Risk
+Aaron,376028110684021,2019-06-09 20:30:37,Renner Ltd,home,67.47,624 Hale Springs Apt. 572,Meadville,MO,64659,d8e7789bae1d859b8d3df54028fcd308,39.235758,-92.556969,0,Low Risk
+Aaron,376028110684021,2019-06-09 20:59:47,"Kutch, Steuber and Gerhold",food_dining,52.07,624 Hale Springs Apt. 572,Meadville,MO,64659,985e08e76e7e177e5d215d0c9e9ed963,39.758995,-92.393678,0,Low Risk
+Aaron,376028110684021,2019-06-09 22:47:09,Hammes-Beatty,kids_pets,47.78,624 Hale Springs Apt. 572,Meadville,MO,64659,63574b8e2bc06cb3dd864995d6af0af9,39.881351,-93.918193,0,Low Risk
+Aaron,4958589671582726883,2019-06-10 00:33:08,"Roob, Conn and Tremblay",shopping_pos,5.97,793 Hooper Tunnel Suite 154,Burke,VA,22015,80040d64bd46199fc6aee581fdd87456,38.597198,-76.90724,0,Low Risk
+Aaron,376028110684021,2019-06-10 02:01:47,"Reichert, Shanahan and Hayes",shopping_net,92.71,624 Hale Springs Apt. 572,Meadville,MO,64659,7b0f1a62c72a620c12ba2b3de7e2fdf2,40.390775,-93.041249,0,Low Risk
+Aaron,4260059589824237,2019-06-10 03:04:53,"Streich, Hansen and Veum",gas_transport,83.87,969 Huerta Path Apt. 270,Valentine,NE,69201,1bdd953b01212285b949e19a77e8075a,43.472468,-100.988625,0,High Risk
+Aaron,376028110684021,2019-06-10 04:14:24,McCullough LLC,misc_pos,41.78,624 Hale Springs Apt. 572,Meadville,MO,64659,1e08576ab04861ca7c9706013aacee1f,39.59002,-94.028491,0,High Risk
+Aaron,376028110684021,2019-06-10 04:16:15,Emard Inc,gas_transport,70.4,624 Hale Springs Apt. 572,Meadville,MO,64659,6f6ba05b6c975e60785b789c9d1a7ccc,40.368054,-92.740108,0,High Risk
+Aaron,4260059589824237,2019-06-10 09:08:22,Stamm-Rodriguez,misc_pos,4.62,969 Huerta Path Apt. 270,Valentine,NE,69201,24c7188fd54c2652cc9d157f7c17d339,43.132421,-101.069882,0,High Risk
+Aaron,376028110684021,2019-06-10 09:22:39,Kutch Group,grocery_net,53.15,624 Hale Springs Apt. 572,Meadville,MO,64659,489b1c8b25113c0ddec03472a8aba162,40.70413,-94.133198,0,Low Risk
+Aaron,376028110684021,2019-06-10 11:17:13,Bradtke PLC,grocery_pos,97.43,624 Hale Springs Apt. 572,Meadville,MO,64659,ea6fe244775bc18281d211a56ffe6fcb,39.514906,-93.67631,0,Low Risk
+Aaron,4260059589824237,2019-06-10 13:23:31,Larkin Ltd,kids_pets,29.49,969 Huerta Path Apt. 270,Valentine,NE,69201,192243e136d7e680276469820daaa251,42.274283,-101.248228,0,Low Risk
+Aaron,376028110684021,2019-06-10 13:53:46,Kuphal-Toy,food_dining,60.27,624 Hale Springs Apt. 572,Meadville,MO,64659,fcbd1928264e0bf41745c4d4119478eb,39.888462,-92.304318,0,Low Risk
+Aaron,376028110684021,2019-06-10 18:31:14,Block-Hauck,travel,465.66,624 Hale Springs Apt. 572,Meadville,MO,64659,0e4e0dbaaa0ebc9eb47eb3802cf5325b,40.00582,-92.38517,0,Low Risk
+Aaron,376028110684021,2019-06-10 19:00:51,"Cole, Hills and Jewess",home,75.85,624 Hale Springs Apt. 572,Meadville,MO,64659,17fa436a558b9b45ab43cb617322adb5,39.992502,-93.510133,0,Low Risk
+Aaron,4228411452607671,2019-06-11 05:25:47,"Olson, Becker and Koch",gas_transport,39.85,400 Zuniga Pine,Winthrop,ME,4364,8142e3c26c2bcb87d79b875093edd2ce,44.58338,-69.68056899999999,0,High Risk
+Aaron,376028110684021,2019-06-11 06:58:30,"Zboncak, Rowe and Murazik",shopping_net,98.6,624 Hale Springs Apt. 572,Meadville,MO,64659,760c4d5ad607c66696e614ae6bfb415e,39.286371,-93.41487,0,Low Risk
+Aaron,376028110684021,2019-06-11 11:22:06,Beier-Hyatt,shopping_pos,136.04,624 Hale Springs Apt. 572,Meadville,MO,64659,8bd1106a71b8b72d57a0f8f8f3055992,39.096427,-93.308982,0,Low Risk
+Aaron,4260059589824237,2019-06-11 12:27:09,Botsford PLC,home,58.63,969 Huerta Path Apt. 270,Valentine,NE,69201,700b13d718ed6b6803fa177d3150dc88,42.861233,-100.922864,0,Low Risk
+Aaron,4958589671582726883,2019-06-11 12:48:02,Windler LLC,kids_pets,52.47,793 Hooper Tunnel Suite 154,Burke,VA,22015,b394e50f9608ca48fce210fed9380148,39.198773,-76.850752,0,Low Risk
+Aaron,4260059589824237,2019-06-11 15:06:18,"Hahn, Bahringer and McLaughlin",personal_care,58.93,969 Huerta Path Apt. 270,Valentine,NE,69201,3e6de9ba68650b0e0724c9cf45452636,43.423869,-101.404191,0,Low Risk
+Aaron,4260059589824237,2019-06-11 20:14:43,"Feil, Hilpert and Koss",food_dining,59.07,969 Huerta Path Apt. 270,Valentine,NE,69201,a89f2bbc45af2fd0ca3682457af30084,42.734784000000005,-100.772534,0,Low Risk
+Aaron,4958589671582726883,2019-06-11 21:34:40,"Pouros, Walker and Spencer",kids_pets,124.06,793 Hooper Tunnel Suite 154,Burke,VA,22015,a16ace379feec46162770d3df51faffc,38.64306,-77.152748,0,Low Risk
+Aaron,376028110684021,2019-06-11 22:17:56,"Lang, Towne and Schuppe",kids_pets,52.39,624 Hale Springs Apt. 572,Meadville,MO,64659,802445be95781ad61901718e972f448d,38.91139,-93.304992,0,Low Risk
+Aaron,4958589671582726883,2019-06-11 22:38:41,"Becker, Harris and Harvey",personal_care,92.25,793 Hooper Tunnel Suite 154,Burke,VA,22015,8d0f3a083b33de8c8be4973bd9f04add,38.429751,-77.166319,0,Low Risk
+Aaron,4958589671582726883,2019-06-12 05:30:35,Pacocha-O'Reilly,grocery_pos,110.96,793 Hooper Tunnel Suite 154,Burke,VA,22015,ae5a1c7f8ffe040c81e036c36fcc9dd0,39.782171000000005,-77.190241,0,Low Risk
+Aaron,376028110684021,2019-06-12 12:47:24,Romaguera Ltd,health_fitness,76.0,624 Hale Springs Apt. 572,Meadville,MO,64659,1a073954d89c4313f1c689d4816d2e97,39.148476,-92.998945,0,Low Risk
+Aaron,376028110684021,2019-06-12 14:43:51,"Mante, Luettgen and Hackett",health_fitness,75.01,624 Hale Springs Apt. 572,Meadville,MO,64659,0ef449a010e4dd65779d74c1b5655d86,39.93692,-93.394744,0,Low Risk
+Aaron,376028110684021,2019-06-12 14:50:44,Labadie LLC,personal_care,80.78,624 Hale Springs Apt. 572,Meadville,MO,64659,d19d2a82762514aa7ff3b967287ecd29,39.577549,-92.450255,0,Low Risk
+Aaron,4228411452607671,2019-06-12 17:22:14,"Monahan, Bogisich and Ledner",misc_pos,47.33,400 Zuniga Pine,Winthrop,ME,4364,3af220421aff7a56357a3ec26e8c3060,44.353443,-69.670477,0,High Risk
+Aaron,376028110684021,2019-06-12 22:03:18,Beier LLC,entertainment,87.55,624 Hale Springs Apt. 572,Meadville,MO,64659,e2039ccbb765c92830a7dacf9be6bf71,39.913011,-94.186169,0,Low Risk
+Aaron,4260059589824237,2019-06-13 02:25:47,Koepp-Parker,grocery_pos,80.2,969 Huerta Path Apt. 270,Valentine,NE,69201,8ecd20492bd9b21bd0af7a99101c4da0,43.154896,-99.993058,0,Low Risk
+Aaron,376028110684021,2019-06-13 03:31:22,"Willms, Kris and Bergnaum",shopping_pos,122.8,624 Hale Springs Apt. 572,Meadville,MO,64659,76ac80b72cc38a138cf81ffbe0cf1a2a,39.823061,-93.579839,0,Low Risk
+Aaron,4260059589824237,2019-06-13 08:26:13,"Roob, Conn and Tremblay",shopping_pos,6.38,969 Huerta Path Apt. 270,Valentine,NE,69201,7250e51b12981d778287bd53316ba643,42.869816,-100.676746,0,Low Risk
+Aaron,4958589671582726883,2019-06-13 11:59:52,Pacocha-O'Reilly,grocery_pos,92.37,793 Hooper Tunnel Suite 154,Burke,VA,22015,98406ede4827ac556033d0a3f18828fe,39.239664000000005,-77.851251,0,Low Risk
+Aaron,4958589671582726883,2019-06-13 15:52:26,Kertzmann LLC,health_fitness,16.7,793 Hooper Tunnel Suite 154,Burke,VA,22015,ab243f2cea4ded5703033d51e93c93fa,39.127601,-76.374713,0,Low Risk
+Aaron,376028110684021,2019-06-13 22:44:21,Padberg-Sauer,home,86.38,624 Hale Springs Apt. 572,Meadville,MO,64659,696527da022f262b96d0cd00928ebf8a,40.484869,-94.281455,0,Low Risk
+Aaron,376028110684021,2019-06-13 23:32:55,Bauch-Blanda,entertainment,73.22,624 Hale Springs Apt. 572,Meadville,MO,64659,d8f1b5d98e6f1615fcea604874e9f040,38.997487,-94.091448,0,Low Risk
+Aaron,4260059589824237,2019-06-14 07:20:48,Dooley Inc,shopping_pos,7.15,969 Huerta Path Apt. 270,Valentine,NE,69201,297cc926cd6231529fd54a3acdfc1de6,41.884017,-100.688971,0,Low Risk
+Aaron,4958589671582726883,2019-06-14 10:08:07,"Eichmann, Bogan and Rodriguez",gas_transport,73.62,793 Hooper Tunnel Suite 154,Burke,VA,22015,693c688b923000c41b6370167890965e,39.027967,-77.860702,0,High Risk
+Aaron,376028110684021,2019-06-14 14:26:13,Spencer PLC,entertainment,76.99,624 Hale Springs Apt. 572,Meadville,MO,64659,21cc22816d8f4899c93688131b7b6824,39.723779,-92.653979,0,Low Risk
+Aaron,376028110684021,2019-06-14 21:57:12,"Prosacco, Kreiger and Kovacek",home,80.79,624 Hale Springs Apt. 572,Meadville,MO,64659,d24fa8986ab503ca2da32bc41066640d,40.233996000000005,-93.164444,0,Low Risk
+Aaron,4228411452607671,2019-06-14 23:27:00,Hammes-Beatty,kids_pets,50.29,400 Zuniga Pine,Winthrop,ME,4364,b3bad20d975add3319c20b9c1bb2bffa,44.817231,-70.667751,0,Low Risk
+Aaron,376028110684021,2019-06-14 23:45:52,Conroy-Emard,food_dining,47.05,624 Hale Springs Apt. 572,Meadville,MO,64659,c024a1bee2c35e07b878846be1419daa,39.916189,-92.96942,0,Low Risk
+Aaron,4958589671582726883,2019-06-15 04:15:46,Lockman Ltd,grocery_pos,91.54,793 Hooper Tunnel Suite 154,Burke,VA,22015,5b79f003a6137435d63b6656cef84414,38.377172,-77.872716,0,Low Risk
+Aaron,4260059589824237,2019-06-15 06:48:12,"Lind, Huel and McClure",gas_transport,82.99,969 Huerta Path Apt. 270,Valentine,NE,69201,1eb0730707e589591638deb41a1c5c75,42.235999,-101.476172,0,High Risk
+Aaron,376028110684021,2019-06-15 12:25:23,"Koss, Hansen and Lueilwitz",home,71.26,624 Hale Springs Apt. 572,Meadville,MO,64659,0cfd2e4f46db0f7de94b0cfe3803504e,40.100308,-93.304081,0,Low Risk
+Aaron,376028110684021,2019-06-15 15:22:43,"Pouros, Walker and Spencer",kids_pets,50.67,624 Hale Springs Apt. 572,Meadville,MO,64659,448c2b6aed7c41c9976677afa751c6a9,40.339597,-94.283229,0,Low Risk
+Aaron,4958589671582726883,2019-06-15 17:49:47,Connelly-Carter,home,31.13,793 Hooper Tunnel Suite 154,Burke,VA,22015,a9909a6a16aecf7da8f982f0ea1a1bc7,39.226489,-77.928942,0,Low Risk
+Aaron,376028110684021,2019-06-15 19:59:54,Stiedemann Ltd,food_dining,60.26,624 Hale Springs Apt. 572,Meadville,MO,64659,e75920be09a53f3bcd40b7e2baebf982,39.237509,-92.986987,0,Low Risk
+Aaron,4958589671582726883,2019-06-15 20:14:11,"Walter, Hettinger and Kessler",personal_care,96.86,793 Hooper Tunnel Suite 154,Burke,VA,22015,912153afbd15ac20a2e4bb5ece3498f3,37.900936,-77.158632,0,Low Risk
+Aaron,4958589671582726883,2019-06-15 20:25:02,Gottlieb-Hansen,personal_care,32.71,793 Hooper Tunnel Suite 154,Burke,VA,22015,5ceb03aff55df8001e9f3f694c56a5f1,39.707936,-77.380038,0,Low Risk
+Aaron,376028110684021,2019-06-15 21:28:32,Gleason and Sons,kids_pets,50.64,624 Hale Springs Apt. 572,Meadville,MO,64659,0f8a4d449bb3d953604e81196335d866,40.443087,-94.021878,0,Low Risk
+Aaron,4260059589824237,2019-06-15 23:17:26,"Klocko, Runolfsdottir and Breitenberg",health_fitness,47.87,969 Huerta Path Apt. 270,Valentine,NE,69201,640db19a403b50ad392eb4ef4ba7ea9b,42.007421,-101.011746,0,Low Risk
+Aaron,376028110684021,2019-06-15 23:51:35,Waelchi-Wolf,kids_pets,51.44,624 Hale Springs Apt. 572,Meadville,MO,64659,c6623de53205b2ff0fc87ab8661c88c5,39.501409,-93.330674,0,Low Risk
+Aaron,4260059589824237,2019-06-16 00:41:38,"Rowe, Batz and Goodwin",grocery_pos,95.13,969 Huerta Path Apt. 270,Valentine,NE,69201,5ce2a0b863bb5834bf1dd93ee02d45ab,41.890869,-99.871745,0,Low Risk
+Aaron,4958589671582726883,2019-06-16 01:04:34,Williamson LLC,misc_pos,76.96,793 Hooper Tunnel Suite 154,Burke,VA,22015,a0b34f9d5b0b5d6a2e0b0945f165cee9,39.608898,-77.70887900000001,0,High Risk
+Aaron,4958589671582726883,2019-06-16 03:03:25,"Terry, Johns and Bins",misc_pos,23.15,793 Hooper Tunnel Suite 154,Burke,VA,22015,795e9f8ac4b1fc1bf81eab7d09400f84,39.715834,-78.10834,0,High Risk
+Aaron,376028110684021,2019-06-16 03:10:58,Jaskolski-Vandervort,misc_net,89.05,624 Hale Springs Apt. 572,Meadville,MO,64659,9ed2056e0e7d8b691f7bf9202a80eed1,40.570704,-94.189124,0,Low Risk
+Aaron,376028110684021,2019-06-16 08:14:39,Cassin-Harvey,grocery_net,47.12,624 Hale Springs Apt. 572,Meadville,MO,64659,43f5b0ed81c413ccb02f3640873a0ee1,40.389267,-93.969158,0,Low Risk
+Aaron,4958589671582726883,2019-06-16 09:25:04,Cummerata-Hilpert,entertainment,80.72,793 Hooper Tunnel Suite 154,Burke,VA,22015,826f8b16efee85da25c74dc29104e159,37.841443,-78.18776,0,Low Risk
+Aaron,376028110684021,2019-06-16 10:38:14,Kiehn Inc,grocery_pos,105.56,624 Hale Springs Apt. 572,Meadville,MO,64659,36efdbc8421868bd6056e8e20bc2fba5,38.875705,-94.159811,0,Low Risk
+Aaron,4958589671582726883,2019-06-16 14:35:29,Hammes-Beatty,kids_pets,205.42,793 Hooper Tunnel Suite 154,Burke,VA,22015,c98acdb11a27c06a2a0b9766522908a9,38.361879,-78.122541,0,Low Risk
+Aaron,4260059589824237,2019-06-16 16:48:51,Schoen-Quigley,kids_pets,43.67,969 Huerta Path Apt. 270,Valentine,NE,69201,7e62cbff2b83ca28b687c1c9b24f83f1,42.195945,-100.060342,0,Low Risk
+Aaron,4958589671582726883,2019-06-16 17:19:33,Kautzer and Sons,personal_care,67.29,793 Hooper Tunnel Suite 154,Burke,VA,22015,9a4f6a83c78cde52c7d064074d716a81,38.38158,-76.29879100000001,0,Low Risk
+Aaron,376028110684021,2019-06-16 20:43:05,"McDermott, Osinski and Morar",home,85.24,624 Hale Springs Apt. 572,Meadville,MO,64659,84ae637d6af204fa8afd3e0233ecbe57,39.987213,-93.976395,0,Low Risk
+Aaron,376028110684021,2019-06-16 20:47:27,Grimes LLC,entertainment,66.57,624 Hale Springs Apt. 572,Meadville,MO,64659,40656f6ab8b654aece18c1cf8c0be9b4,40.346127,-92.868376,0,Low Risk
+Aaron,376028110684021,2019-06-16 20:55:29,Tromp Group,travel,485.14,624 Hale Springs Apt. 572,Meadville,MO,64659,56810e76000be22de16a20f1ad11c273,40.516049,-93.966285,0,Low Risk
+Aaron,376028110684021,2019-06-16 22:01:35,Larkin Ltd,kids_pets,48.41,624 Hale Springs Apt. 572,Meadville,MO,64659,67f7312137b8df4b9e51b9a6a025107a,39.270969,-93.871896,0,Low Risk
+Aaron,376028110684021,2019-06-16 23:52:01,Dare-Gibson,health_fitness,73.02,624 Hale Springs Apt. 572,Meadville,MO,64659,30325f8ce04cb9415802cace61469ee5,39.954299,-93.347052,0,Low Risk
+Aaron,4958589671582726883,2019-06-17 03:35:32,Torp-Labadie,gas_transport,59.89,793 Hooper Tunnel Suite 154,Burke,VA,22015,61b3b2bf7d62498c5a9c444852b400bb,38.1219,-78.091763,0,High Risk
+Aaron,4260059589824237,2019-06-17 03:45:31,"Schaefer, McGlynn and Bosco",gas_transport,58.83,969 Huerta Path Apt. 270,Valentine,NE,69201,0ce210eb7e9aeee46947d4d59ed07408,42.565867,-101.359035,0,High Risk
+Aaron,4260059589824237,2019-06-17 07:32:06,"Schumm, Bauch and Ondricka",grocery_pos,107.89,969 Huerta Path Apt. 270,Valentine,NE,69201,732fb9bb1b88112e46e97554bd443070,43.452137,-100.282881,0,Low Risk
+Aaron,376028110684021,2019-06-17 07:37:17,O'Keefe-Hudson,grocery_pos,85.42,624 Hale Springs Apt. 572,Meadville,MO,64659,2644a13fffe65799c3b8101469fee716,39.140548,-92.938913,0,Low Risk
+Aaron,4958589671582726883,2019-06-17 08:08:52,"Kerluke, Kertzmann and Wiza",misc_net,20.01,793 Hooper Tunnel Suite 154,Burke,VA,22015,361547aa9dfd31143144d15a20d74a46,38.686381,-77.481866,0,Low Risk
+Aaron,376028110684021,2019-06-17 12:36:51,"Dare, Casper and Bartoletti",kids_pets,50.95,624 Hale Springs Apt. 572,Meadville,MO,64659,862a69cd5f4fb633b2c2c24e49f77b94,39.244362,-93.034594,0,Low Risk
+Aaron,376028110684021,2019-06-17 14:54:27,Windler LLC,kids_pets,45.83,624 Hale Springs Apt. 572,Meadville,MO,64659,c037de8f15b1598679abe4be878d64da,39.112868,-92.812746,0,Low Risk
+Aaron,376028110684021,2019-06-17 19:49:07,Hamill-D'Amore,health_fitness,76.73,624 Hale Springs Apt. 572,Meadville,MO,64659,de103434035b7c8dbb63398514545e85,40.022363,-92.910662,0,Low Risk
+Aaron,4228411452607671,2019-06-17 20:04:30,"Feil, Hilpert and Koss",food_dining,118.59,400 Zuniga Pine,Winthrop,ME,4364,b14c9713478b4a5332e5ff621072a8c2,43.512091,-70.050117,0,Low Risk
+Aaron,376028110684021,2019-06-18 01:42:37,Cummings Group,grocery_net,52.26,624 Hale Springs Apt. 572,Meadville,MO,64659,e34e81867d59a6d2e6bac48b1359deda,39.786331,-93.495812,0,Low Risk
+Aaron,4228411452607671,2019-06-18 13:07:50,"Metz, Russel and Metz",kids_pets,105.91,400 Zuniga Pine,Winthrop,ME,4364,796fe94fbc0441868941e7944bafb9f1,44.306783,-70.681362,0,Low Risk
+Aaron,4260059589824237,2019-06-18 18:40:14,Conroy-Emard,food_dining,293.57,969 Huerta Path Apt. 270,Valentine,NE,69201,bc9e4e9bf1b5967802dd0cba861206bd,42.56071,-101.599805,0,Low Risk
+Aaron,4958589671582726883,2019-06-18 22:17:00,Bode-Rempel,kids_pets,25.96,793 Hooper Tunnel Suite 154,Burke,VA,22015,85fde7f76eb134209987b80f4749fe02,38.03982,-78.259928,0,Low Risk
+Aaron,376028110684021,2019-06-18 22:46:28,"Schroeder, Wolff and Hermiston",travel,478.19,624 Hale Springs Apt. 572,Meadville,MO,64659,394899422128f1d91506c20f9fa58ba7,40.113731,-93.841142,0,Low Risk
+Aaron,376028110684021,2019-06-19 03:26:01,Kiehn Inc,grocery_pos,101.24,624 Hale Springs Apt. 572,Meadville,MO,64659,f346fac99ca67223634c2f71bcc318a0,40.736167,-93.145278,0,Low Risk
+Aaron,4958589671582726883,2019-06-19 13:39:17,"Lubowitz, Terry and Stracke",personal_care,2.46,793 Hooper Tunnel Suite 154,Burke,VA,22015,a132a350eb9f53282ab07013f3689291,38.488955,-76.587812,0,Low Risk
+Aaron,376028110684021,2019-06-19 19:37:10,Heaney-Marquardt,entertainment,66.4,624 Hale Springs Apt. 572,Meadville,MO,64659,508784499b6d47c8b2d082dff252d925,40.188006,-93.777186,0,Low Risk
+Aaron,376028110684021,2019-06-19 21:06:59,Lubowitz-Walter,kids_pets,42.72,624 Hale Springs Apt. 572,Meadville,MO,64659,852bc554061b5522a6a35d70b5246196,39.069089,-93.629406,0,Low Risk
+Aaron,4958589671582726883,2019-06-20 09:38:08,"Bahringer, Schoen and Corkery",shopping_pos,8.61,793 Hooper Tunnel Suite 154,Burke,VA,22015,e67ae1de6d4bbbb099e6f0f418357b1d,39.645364,-76.3982,0,Low Risk
+Aaron,376028110684021,2019-06-20 12:30:28,"Moore, Williamson and Emmerich",home,86.56,624 Hale Springs Apt. 572,Meadville,MO,64659,36c255fa9c386ca86ac2bf4b9dfd6425,39.353695,-93.49797,0,Low Risk
+Aaron,4958589671582726883,2019-06-20 21:13:42,Prosacco LLC,personal_care,62.13,793 Hooper Tunnel Suite 154,Burke,VA,22015,1afaed77af7fe130e9e1d4d445afe5fb,38.514874,-76.539575,0,Low Risk
+Aaron,376028110684021,2019-06-20 21:45:09,"Dare, Fritsch and Zboncak",health_fitness,76.79,624 Hale Springs Apt. 572,Meadville,MO,64659,1a44372f1d4652e78bf6c73353ab1ce5,40.754986,-94.279985,0,Low Risk
+Aaron,376028110684021,2019-06-20 22:58:54,"Moore, Williamson and Emmerich",home,74.68,624 Hale Springs Apt. 572,Meadville,MO,64659,de99e45a53442b711f4d4804ff446ebb,40.356081,-92.87665,0,Low Risk
+Aaron,4228411452607671,2019-06-20 23:33:09,Ernser-Lynch,food_dining,8.77,400 Zuniga Pine,Winthrop,ME,4364,691ab7d1ac82659c8ae62ce9fe3ed5b9,44.850749,-68.976566,0,Low Risk
+Aaron,376028110684021,2019-06-21 00:22:49,"Greenholt, Jacobi and Gleason",gas_transport,62.7,624 Hale Springs Apt. 572,Meadville,MO,64659,a7e1849451cfd1229141fe05dc372d89,40.043542,-92.809829,0,High Risk
+Aaron,376028110684021,2019-06-21 00:48:24,Reynolds-Schinner,misc_pos,33.38,624 Hale Springs Apt. 572,Meadville,MO,64659,d32993b7f73c47e3f51e73cda31498fe,39.815277,-94.163602,0,High Risk
+Aaron,4958589671582726883,2019-06-21 05:46:34,Klein Group,entertainment,2.27,793 Hooper Tunnel Suite 154,Burke,VA,22015,0edec8934fb490da6946ecf920942d7c,37.969729,-77.115047,0,Low Risk
+Aaron,376028110684021,2019-06-21 06:59:00,Smitham-Boehm,grocery_net,52.01,624 Hale Springs Apt. 572,Meadville,MO,64659,5e84a64cf6ad9ae699e35a0f6e26968e,39.170051,-93.173905,0,Low Risk
+Aaron,4958589671582726883,2019-06-21 09:09:14,Jaskolski-Vandervort,misc_net,4.98,793 Hooper Tunnel Suite 154,Burke,VA,22015,5bfe7f9667cded45eb007ccaf0b8e382,39.460894,-76.282189,0,Low Risk
+Aaron,4958589671582726883,2019-06-21 10:14:44,Schmeler Inc,misc_pos,3.99,793 Hooper Tunnel Suite 154,Burke,VA,22015,4df67523d200da14d76081a185ab9acb,38.651227,-77.820109,0,High Risk
+Aaron,376028110684021,2019-06-21 10:42:33,Kris-Padberg,shopping_pos,119.29,624 Hale Springs Apt. 572,Meadville,MO,64659,be884e5bcd36f81ada0582f6301ecb1a,38.957369,-93.200362,0,Low Risk
+Aaron,4228411452607671,2019-06-21 12:29:40,Torp-Lemke,misc_pos,256.14,400 Zuniga Pine,Winthrop,ME,4364,9e12ef2b1507fc88f3e569a6a0a08637,43.713332,-70.845177,0,High Risk
+Aaron,376028110684021,2019-06-21 20:00:37,Dare-Marvin,entertainment,69.66,624 Hale Springs Apt. 572,Meadville,MO,64659,7f40a41a46d3d40bb102b7cdbd045b1a,40.025328,-93.704522,0,Low Risk
+Aaron,376028110684021,2019-06-21 20:21:51,"Fadel, Mertz and Rippin",entertainment,63.06,624 Hale Springs Apt. 572,Meadville,MO,64659,e2a3ab96b295afb1130b500d30d8e529,39.784609,-92.906507,0,Low Risk
+Aaron,4228411452607671,2019-06-21 22:58:52,Daugherty-Thompson,food_dining,24.83,400 Zuniga Pine,Winthrop,ME,4364,d501ad726f0c6808bc361c6cbeb4360c,45.155925,-69.26694,0,Low Risk
+Aaron,376028110684021,2019-06-22 02:10:36,Wisozk and Sons,misc_pos,39.18,624 Hale Springs Apt. 572,Meadville,MO,64659,e71a6c76e0d8b4d36787bed681294cfc,40.375003,-93.45923,0,High Risk
+Aaron,376028110684021,2019-06-22 04:42:10,Reynolds-Schinner,misc_pos,44.33,624 Hale Springs Apt. 572,Meadville,MO,64659,fc669d2194770454e3c64ce9e3208b9c,40.220076,-92.887092,0,High Risk
+Aaron,4228411452607671,2019-06-22 05:43:38,Harris Inc,gas_transport,59.37,400 Zuniga Pine,Winthrop,ME,4364,a8eb8339ab0ce35e8d613e3411327118,44.355101,-70.61242,0,High Risk
+Aaron,4260059589824237,2019-06-22 06:19:07,Luettgen PLC,gas_transport,62.35,969 Huerta Path Apt. 270,Valentine,NE,69201,d6af5d7fb89b8ae2f38d4140db2d45bf,43.664401,-101.517713,0,High Risk
+Aaron,4958589671582726883,2019-06-22 07:47:52,"Bahringer, Schoen and Corkery",shopping_pos,5.61,793 Hooper Tunnel Suite 154,Burke,VA,22015,4afab70f7ead3d491cb1af25829020ea,38.309912,-78.274244,0,Low Risk
+Aaron,4228411452607671,2019-06-22 09:31:19,Jaskolski-Vandervort,misc_net,5.02,400 Zuniga Pine,Winthrop,ME,4364,97d3fa71561c33f6b16769f3827192ae,44.81592,-69.891827,0,Low Risk
+Aaron,376028110684021,2019-06-22 09:32:03,Wuckert-Walter,grocery_net,43.18,624 Hale Springs Apt. 572,Meadville,MO,64659,bfa8350208307e9aeff0d476ac39ab74,39.454028,-93.252238,0,Low Risk
+Aaron,4958589671582726883,2019-06-22 13:44:34,Graham and Sons,health_fitness,29.94,793 Hooper Tunnel Suite 154,Burke,VA,22015,b6fef1ebc121888d538b75589da0013e,37.994654,-78.03590600000001,0,Low Risk
+Aaron,376028110684021,2019-06-22 14:04:40,Kling-Ernser,entertainment,69.3,624 Hale Springs Apt. 572,Meadville,MO,64659,8b438013127539472c6e46d1970369f0,40.298769,-93.191492,0,Low Risk
+Aaron,4958589671582726883,2019-06-22 16:43:02,"Prosacco, Kreiger and Kovacek",home,61.65,793 Hooper Tunnel Suite 154,Burke,VA,22015,4cf8e60e21c68d653b53558777e66349,38.716661,-77.421375,0,Low Risk
+Aaron,4260059589824237,2019-06-22 17:15:16,Shields-Wunsch,health_fitness,1.97,969 Huerta Path Apt. 270,Valentine,NE,69201,914ff55c4158c29804ad8e3b4c64d6aa,42.653497,-101.513483,0,Low Risk
+Aaron,4958589671582726883,2019-06-22 17:18:23,Altenwerth-Kilback,home,13.18,793 Hooper Tunnel Suite 154,Burke,VA,22015,6b87970572b974879718a34a577f6eda,38.077673,-77.190556,0,Low Risk
+Aaron,376028110684021,2019-06-22 21:28:44,"Eichmann, Hayes and Treutel",travel,476.66,624 Hale Springs Apt. 572,Meadville,MO,64659,7873e1ab7d002d3130c74674462d416b,39.812884,-92.966838,0,Low Risk
+Aaron,4228411452607671,2019-06-22 22:29:50,"Welch, Rath and Koepp",entertainment,364.71,400 Zuniga Pine,Winthrop,ME,4364,635ef3b6b09d7a09ecf9bd08c6a6942e,44.160192,-69.635051,0,Low Risk
+Aaron,376028110684021,2019-06-22 23:38:33,Kuhn Group,food_dining,47.39,624 Hale Springs Apt. 572,Meadville,MO,64659,2f0c2c858a5b79901c25cf782f1772dc,38.819148,-93.31372,0,Low Risk
+Aaron,4228411452607671,2019-06-23 04:03:54,Mraz-Herzog,gas_transport,59.75,400 Zuniga Pine,Winthrop,ME,4364,77636e75e1e2ea62ce5459d8c2f1cc9c,43.354606,-69.867207,0,High Risk
+Aaron,4260059589824237,2019-06-23 05:33:01,Mayert Group,shopping_pos,2.94,969 Huerta Path Apt. 270,Valentine,NE,69201,4a8d24f86e045a2b90ced086b7c88333,43.749486,-100.349658,0,Low Risk
+Aaron,376028110684021,2019-06-23 07:06:52,Herzog Ltd,misc_pos,35.11,624 Hale Springs Apt. 572,Meadville,MO,64659,39eab8068f1b242cca54b8e1d167dc29,39.534617,-93.294863,0,High Risk
+Aaron,4958589671582726883,2019-06-23 10:09:13,Smith-Stokes,misc_pos,731.32,793 Hooper Tunnel Suite 154,Burke,VA,22015,574b5e84418532ca8eed50c242152938,39.492921,-76.83402,0,High Risk
+Aaron,4260059589824237,2019-06-23 13:33:56,Emmerich-Rau,personal_care,14.92,969 Huerta Path Apt. 270,Valentine,NE,69201,c9cf14337e4dc2533d3d72d65ac44497,42.272046,-100.930727,0,Low Risk
+Aaron,4958589671582726883,2019-06-23 16:28:42,Erdman-Ebert,personal_care,30.28,793 Hooper Tunnel Suite 154,Burke,VA,22015,06ef17f4621695f160dff79c94527d4c,38.892898,-76.874131,0,Low Risk
+Aaron,376028110684021,2019-06-23 16:39:23,Breitenberg LLC,travel,556.42,624 Hale Springs Apt. 572,Meadville,MO,64659,5a5e8d761765a8c62149d1ad32107b14,38.966409000000006,-93.278078,0,Low Risk
+Aaron,4260059589824237,2019-06-23 20:03:52,Bartoletti and Sons,personal_care,44.79,969 Huerta Path Apt. 270,Valentine,NE,69201,cab05bc799cebaee008fc679770425c8,41.930992,-100.791273,0,Low Risk
+Aaron,4958589671582726883,2019-06-24 03:06:40,Lockman Ltd,grocery_pos,79.42,793 Hooper Tunnel Suite 154,Burke,VA,22015,18aaea526065ff92363061fb3cb04a68,38.638595,-77.252628,0,Low Risk
+Aaron,4260059589824237,2019-06-24 05:30:07,Volkman PLC,food_dining,18.15,969 Huerta Path Apt. 270,Valentine,NE,69201,d905dbae98c0d0e1197d2bfacd36336a,41.976164,-100.493084,0,Low Risk
+Aaron,4958589671582726883,2019-06-24 08:30:02,Turner and Sons,shopping_pos,58.2,793 Hooper Tunnel Suite 154,Burke,VA,22015,f9c711960b0d8b19017ce8d45631a806,37.941603,-77.899815,0,Low Risk
+Aaron,4260059589824237,2019-06-24 12:30:26,Connelly-Carter,home,42.42,969 Huerta Path Apt. 270,Valentine,NE,69201,9e15292e7775b85ae6864710b6473394,42.20686,-100.174243,0,Low Risk
+Aaron,376028110684021,2019-06-24 12:37:13,Auer LLC,personal_care,75.1,624 Hale Springs Apt. 572,Meadville,MO,64659,e97fd0e487e013b38dc63a942be59e8d,39.381116,-92.421109,0,Low Risk
+Aaron,376028110684021,2019-06-24 13:14:20,"Hartmann, Rowe and Hermann",travel,492.18,624 Hale Springs Apt. 572,Meadville,MO,64659,ffae391372a33bbf2a6f3689a04df7ae,40.551349,-93.127636,0,Low Risk
+Aaron,4260059589824237,2019-06-24 14:30:36,"Metz, Russel and Metz",kids_pets,151.74,969 Huerta Path Apt. 270,Valentine,NE,69201,d98798f4c190befe55fed54d433eec2b,43.118006,-100.471465,0,Low Risk
+Aaron,376028110684021,2019-06-24 14:35:15,Padberg-Sauer,home,78.17,624 Hale Springs Apt. 572,Meadville,MO,64659,3c934da7bff46f3697229e9a7984cebe,39.251529,-92.456299,0,Low Risk
+Aaron,376028110684021,2019-06-24 16:03:15,Hirthe-Beier,health_fitness,75.89,624 Hale Springs Apt. 572,Meadville,MO,64659,980b586f6c17c42d0e3cee3a706228d7,40.237384000000006,-93.170807,0,Low Risk
+Aaron,4958589671582726883,2019-06-24 16:17:19,Mosciski Group,travel,5.02,793 Hooper Tunnel Suite 154,Burke,VA,22015,9d10541f6e27d05dc03a4230b085a96d,38.099212,-76.37639200000001,0,Low Risk
+Aaron,376028110684021,2019-06-24 17:00:43,Crooks and Sons,personal_care,75.12,624 Hale Springs Apt. 572,Meadville,MO,64659,ec8a4eb2b60ab79f86a1c21fcea5b48c,38.933038,-92.474404,0,Low Risk
+Aaron,4958589671582726883,2019-06-24 18:40:36,Larkin Ltd,kids_pets,84.11,793 Hooper Tunnel Suite 154,Burke,VA,22015,db0f4b943bb6008bf4620e128e63199e,37.967566,-78.117455,0,Low Risk
+Aaron,4228411452607671,2019-06-24 20:20:31,Johnston-Casper,travel,5.09,400 Zuniga Pine,Winthrop,ME,4364,0da5f95bcacf83d030d47e1fa426cd06,43.660315,-69.708187,0,Low Risk
+Aaron,376028110684021,2019-06-24 21:34:26,"Cormier, Stracke and Thiel",entertainment,72.23,624 Hale Springs Apt. 572,Meadville,MO,64659,1c9148a148f2ac829f7afef925314d0d,38.861731,-92.954347,0,Low Risk
+Aaron,4228411452607671,2019-06-24 22:00:38,Gutmann-Upton,misc_pos,1.02,400 Zuniga Pine,Winthrop,ME,4364,63d225d7a4217c3e52f74ae9a6a1bdf8,43.774914,-70.386119,0,High Risk
+Aaron,4228411452607671,2019-06-24 22:44:43,Buckridge PLC,misc_pos,49.01,400 Zuniga Pine,Winthrop,ME,4364,0140a6970a3e1160ce139703d90e4c46,44.835481,-69.157448,0,High Risk
+Aaron,376028110684021,2019-06-24 23:08:31,Tillman LLC,travel,533.61,624 Hale Springs Apt. 572,Meadville,MO,64659,7b1de02b90b8c349585a71cc83ca3732,40.311625,-94.20146,0,Low Risk
+Aaron,376028110684021,2019-06-25 21:29:02,Schumm PLC,health_fitness,74.63,624 Hale Springs Apt. 572,Meadville,MO,64659,8c9bcd98afa94f15774e61659273375c,40.775613,-92.309222,0,Low Risk
+Aaron,376028110684021,2019-06-25 23:10:06,"Zemlak, Tillman and Cremin",personal_care,78.92,624 Hale Springs Apt. 572,Meadville,MO,64659,12e32581bf10d0980ff113c2ad1b4803,39.048006,-94.197384,0,Low Risk
+Aaron,4958589671582726883,2019-06-26 04:07:13,"Kihn, Abernathy and Douglas",shopping_net,8.53,793 Hooper Tunnel Suite 154,Burke,VA,22015,605276c9e85e2cd63920210a5c118120,39.744018,-76.528447,0,Low Risk
+Aaron,4958589671582726883,2019-06-26 06:01:40,Jacobi and Sons,shopping_pos,6.34,793 Hooper Tunnel Suite 154,Burke,VA,22015,c2dfa74c9a06a44c7490e3efbdc5f553,38.023459,-77.350828,0,Low Risk
+Aaron,376028110684021,2019-06-26 14:53:20,Dickinson Ltd,personal_care,62.99,624 Hale Springs Apt. 572,Meadville,MO,64659,ba0460b7ea25bf297659b04ef20bb872,38.7969,-92.402059,0,Low Risk
+Aaron,376028110684021,2019-06-26 17:14:00,Gleason and Sons,kids_pets,54.08,624 Hale Springs Apt. 572,Meadville,MO,64659,82bb494eb06266d2e62e26002d5c0c0c,39.785237,-92.862343,0,Low Risk
+Aaron,376028110684021,2019-06-26 18:43:27,Turner LLC,travel,485.12,624 Hale Springs Apt. 572,Meadville,MO,64659,1d996659dd287dc02a8fbc471eb0e492,39.002302,-92.715496,0,Low Risk
+Aaron,376028110684021,2019-06-26 20:56:52,O'Connell-Ullrich,home,78.26,624 Hale Springs Apt. 572,Meadville,MO,64659,a67f2d4f2d76d3fe5f5819e8cf94342d,40.168461,-93.594311,0,Low Risk
+Aaron,376028110684021,2019-06-26 23:25:48,Renner Ltd,home,85.71,624 Hale Springs Apt. 572,Meadville,MO,64659,ad0c185879ea707211d423a77d0d9bc9,40.511418,-93.121993,0,Low Risk
+Aaron,4228411452607671,2019-06-27 04:47:13,Lockman Ltd,grocery_pos,62.54,400 Zuniga Pine,Winthrop,ME,4364,6832ba50ba52f3e4989001d5c8dafb2c,43.512077000000005,-69.518683,0,Low Risk
+Aaron,376028110684021,2019-06-27 11:28:38,"Kovacek, Dibbert and Ondricka",grocery_pos,90.36,624 Hale Springs Apt. 572,Meadville,MO,64659,a425ac5b8769c48daa107693e5e56174,39.418827,-93.380372,0,Low Risk
+Aaron,4958589671582726883,2019-06-27 11:37:20,Kuphal-Bartoletti,misc_net,1.22,793 Hooper Tunnel Suite 154,Burke,VA,22015,df9ccf5204918d06ba6d328cf4a970f5,39.765052,-76.718521,0,Low Risk
+Aaron,376028110684021,2019-06-27 13:21:21,"Feil, Hilpert and Koss",food_dining,58.24,624 Hale Springs Apt. 572,Meadville,MO,64659,771201937cd0b61281730fe9a70d0caa,39.919243,-93.181963,0,Low Risk
+Aaron,376028110684021,2019-06-27 17:19:49,Connelly-Carter,home,73.23,624 Hale Springs Apt. 572,Meadville,MO,64659,11a965323d5a1d040be88d485ff20cb7,39.38502,-93.004291,0,Low Risk
+Aaron,4260059589824237,2019-06-27 19:28:23,Nolan-Williamson,kids_pets,194.27,969 Huerta Path Apt. 270,Valentine,NE,69201,b343b287279e99b22794d3ab02842922,42.474988,-100.375275,0,Low Risk
+Aaron,376028110684021,2019-06-27 19:33:09,Thompson-Gleason,health_fitness,71.02,624 Hale Springs Apt. 572,Meadville,MO,64659,8ce4613b990ba520306064438578a1b4,39.312811,-93.920181,0,Low Risk
+Aaron,376028110684021,2019-06-27 22:33:29,"Monahan, Hermann and Johns",travel,488.17,624 Hale Springs Apt. 572,Meadville,MO,64659,b7ebeb5a42f6baf37d20261e0637d11c,39.65932,-93.690199,0,Low Risk
+Aaron,4228411452607671,2019-06-28 01:09:47,Bauch-Raynor,grocery_pos,29.49,400 Zuniga Pine,Winthrop,ME,4364,bac62807b5ac07284263c5ba5ba03f5d,44.958256,-69.459362,0,Low Risk
+Aaron,4228411452607671,2019-06-28 13:03:02,"Roob, Conn and Tremblay",shopping_pos,115.17,400 Zuniga Pine,Winthrop,ME,4364,12895c74f5c6d92756c2a724727ffa57,45.3098,-69.544901,0,Low Risk
+Aaron,376028110684021,2019-06-28 13:50:26,Shields-Wunsch,health_fitness,75.57,624 Hale Springs Apt. 572,Meadville,MO,64659,100e9b4f3c8b0ed2fd6efc5fe9c1efe8,40.343436,-93.030323,0,Low Risk
+Aaron,4260059589824237,2019-06-28 15:32:48,Rippin-VonRueden,health_fitness,5.51,969 Huerta Path Apt. 270,Valentine,NE,69201,9d70e17bbea667a91a5f8f6555e7bb26,42.911916,-100.637683,0,Low Risk

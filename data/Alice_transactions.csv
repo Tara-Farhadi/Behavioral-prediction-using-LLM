@@ -1,0 +1,166 @@
+first,cc_num,trans_date_trans_time,merchant,category,amt,street,city,state,zip,trans_num,merch_lat,merch_long,fraud_history,merchant_risk_category
+Alice,6506982560413523,2019-04-01 04:09:36,McDermott-Weimann,grocery_pos,211.1,057 Martinez Radial,Texarkana,AR,71854,85d450441a48ecb883dc3fe4e5b74eb9,34.398508,-93.726655,0,Low Risk
+Alice,6506982560413523,2019-04-01 04:48:51,Rempel PLC,grocery_net,49.33,057 Martinez Radial,Texarkana,AR,71854,1e576732d1c51cbf6b8b1e6c4b5c25a4,32.705765,-92.880333,0,Low Risk
+Alice,6506982560413523,2019-04-01 05:27:52,Donnelly PLC,misc_net,18.38,057 Martinez Radial,Texarkana,AR,71854,4c02db3868fb3e826649aaaf9c5444a8,33.726534,-93.800737,0,Low Risk
+Alice,6506982560413523,2019-04-01 05:37:17,Spinka Inc,grocery_net,61.67,057 Martinez Radial,Texarkana,AR,71854,38664cc5a3f0c5590cc0a1172b067280,32.507333,-92.97722,0,Low Risk
+Alice,6506982560413523,2019-04-01 12:06:09,"Hahn, Bahringer and McLaughlin",personal_care,195.33,057 Martinez Radial,Texarkana,AR,71854,8739d0a6b61dd67bea4cc834c7695867,34.352392,-93.382807,0,Low Risk
+Alice,6506982560413523,2019-04-03 12:18:20,White and Sons,home,41.04,057 Martinez Radial,Texarkana,AR,71854,59f4c97aa057a372dd180a644dc517a5,34.091247,-94.649356,0,Low Risk
+Alice,6506982560413523,2019-04-03 13:16:25,"Moore, Williamson and Emmerich",home,17.71,057 Martinez Radial,Texarkana,AR,71854,7c5ab9b242b3c1cf8f5a16be03cea4d4,34.405877000000004,-94.038708,0,Low Risk
+Alice,6506982560413523,2019-04-04 18:41:15,Ruecker-Mayert,kids_pets,28.99,057 Martinez Radial,Texarkana,AR,71854,5c03c1829d8e5d38077454d2146f0080,33.572252,-93.623639,0,Low Risk
+Alice,6506982560413523,2019-04-04 20:11:35,Gibson-Deckow,entertainment,231.61,057 Martinez Radial,Texarkana,AR,71854,28a57a3fc0058590421e6392ba84f300,33.124003,-93.347298,0,Low Risk
+Alice,6506982560413523,2019-04-06 19:23:45,Morissette-Schaefer,personal_care,60.85,057 Martinez Radial,Texarkana,AR,71854,84b138671e7c70881997f173e151df8a,34.179907,-93.522012,0,Low Risk
+Alice,6506982560413523,2019-04-06 21:51:04,"Kling, Howe and Schneider",home,208.92,057 Martinez Radial,Texarkana,AR,71854,ce3c5a197cceb2b85739f0287868719d,32.662733,-93.584878,0,Low Risk
+Alice,6506982560413523,2019-04-07 07:25:23,Brown PLC,misc_net,113.81,057 Martinez Radial,Texarkana,AR,71854,51c57d6738c0da54b894a098b0a6fa45,33.951245,-93.88221,0,Low Risk
+Alice,6506982560413523,2019-04-07 17:02:53,Conroy-Emard,food_dining,43.32,057 Martinez Radial,Texarkana,AR,71854,c5ba0efe54101e114cc89c47f821dc63,33.758722,-94.603823,0,Low Risk
+Alice,6506982560413523,2019-04-09 16:58:28,"Lakin, Ferry and Beatty",food_dining,108.48,057 Martinez Radial,Texarkana,AR,71854,5b255beb01002cc93e439ca09abc2a46,33.223984,-94.851122,0,Low Risk
+Alice,6506982560413523,2019-04-09 21:42:27,"Becker, Harris and Harvey",personal_care,35.32,057 Martinez Radial,Texarkana,AR,71854,da9de774df28be926a7be0e0d8b3d609,33.070322,-93.634198,0,Low Risk
+Alice,6506982560413523,2019-04-09 22:21:41,Kessler Inc,travel,5.66,057 Martinez Radial,Texarkana,AR,71854,cfa54024aa7e2441f93615e552f66db6,34.267189,-94.15885,0,Low Risk
+Alice,6506982560413523,2019-04-12 11:58:31,Hackett-Lueilwitz,grocery_pos,174.1,057 Martinez Radial,Texarkana,AR,71854,5bf04038cc28a4cd23b65305aea9980b,34.063823,-93.210359,0,Low Risk
+Alice,6506982560413523,2019-04-13 10:11:08,Cummings LLC,gas_transport,78.1,057 Martinez Radial,Texarkana,AR,71854,6cf0ccb22584c8157d92e785cdd6c694,33.411501,-93.035039,0,High Risk
+Alice,6506982560413523,2019-04-13 11:33:56,"Turner, Ruecker and Parisian",misc_pos,68.28,057 Martinez Radial,Texarkana,AR,71854,7fbb06946f958841433823c3c44a6203,33.326846999999994,-94.263127,0,High Risk
+Alice,6506982560413523,2019-04-13 21:59:34,Johns-Hoeger,entertainment,93.59,057 Martinez Radial,Texarkana,AR,71854,b8a21ea17e8f187827e3c71ca3eaee04,33.963682,-93.093189,0,Low Risk
+Alice,6506982560413523,2019-04-14 10:54:23,Koepp-Parker,grocery_pos,216.47,057 Martinez Radial,Texarkana,AR,71854,e995aafa25974db60f61124593fe033f,32.83397,-94.141699,0,Low Risk
+Alice,6506982560413523,2019-04-14 14:45:23,Beier LLC,entertainment,66.01,057 Martinez Radial,Texarkana,AR,71854,c0cee3bdfa40fa2381919d7a1a5be1a0,33.572009,-93.622101,0,Low Risk
+Alice,6506982560413523,2019-04-15 01:06:35,Miller-Harris,misc_net,50.74,057 Martinez Radial,Texarkana,AR,71854,ad0eaf2a5525b72b546f75bfe2101acd,33.721405,-93.216594,0,Low Risk
+Alice,6506982560413523,2019-04-15 19:17:20,Conroy Ltd,shopping_pos,9.05,057 Martinez Radial,Texarkana,AR,71854,ae718d12890aa34f59c3eb0759f9d972,33.351508,-93.723445,0,Low Risk
+Alice,6506982560413523,2019-04-16 20:23:43,Kozey-Boehm,shopping_net,23.37,057 Martinez Radial,Texarkana,AR,71854,eee5be545093e54c3eaf53f6488c5a9d,32.883765000000004,-94.654628,0,Low Risk
+Alice,6506982560413523,2019-04-17 22:03:03,Bins-Tillman,entertainment,47.3,057 Martinez Radial,Texarkana,AR,71854,29f486fc2de424cd689f8921e0d5a8d4,33.918823,-93.763091,0,Low Risk
+Alice,6506982560413523,2019-04-18 08:14:53,Simonis-Prohaska,misc_pos,91.55,057 Martinez Radial,Texarkana,AR,71854,1d315de862affee6c3e40cf54aa35513,32.597817,-94.008799,0,High Risk
+Alice,6506982560413523,2019-04-18 12:58:58,Bednar PLC,kids_pets,120.18,057 Martinez Radial,Texarkana,AR,71854,c80061496d66ac3e37603748d44260c6,33.381064,-93.738662,0,Low Risk
+Alice,6506982560413523,2019-04-19 03:28:35,Deckow-O'Conner,grocery_pos,199.08,057 Martinez Radial,Texarkana,AR,71854,a2b78fcec69a93a30c87abdf79a8f5f2,33.270135,-93.669863,0,Low Risk
+Alice,6506982560413523,2019-04-19 13:29:07,"Hintz, Bauch and Smith",health_fitness,66.93,057 Martinez Radial,Texarkana,AR,71854,f7fd6fecd2822d602831baf3ba38c694,33.60003,-94.261235,0,Low Risk
+Alice,6506982560413523,2019-04-20 00:57:35,McGlynn-Jaskolski,misc_pos,121.17,057 Martinez Radial,Texarkana,AR,71854,95919885305461666feb93081a9ff574,32.477422999999995,-94.002009,0,High Risk
+Alice,6506982560413523,2019-04-20 22:50:14,Wilkinson LLC,personal_care,33.97,057 Martinez Radial,Texarkana,AR,71854,5abd713e8562a22f06cd9bfb5b84fbd1,34.118704,-94.792542,0,Low Risk
+Alice,6506982560413523,2019-04-21 12:00:37,"Brown, Homenick and Lesch",health_fitness,55.75,057 Martinez Radial,Texarkana,AR,71854,80d9b839c389de1abc34a7c8e90c5ec2,34.160739,-93.918231,0,Low Risk
+Alice,6506982560413523,2019-04-21 16:56:53,Eichmann-Kilback,home,18.31,057 Martinez Radial,Texarkana,AR,71854,db06109d7550be9d68d1a1a3833526ab,33.838437,-93.129584,0,Low Risk
+Alice,6506982560413523,2019-04-22 09:26:56,Dickinson-Rempel,misc_pos,5.37,057 Martinez Radial,Texarkana,AR,71854,ad2d90bb5cad6b3b11a2d80e766d8657,32.819618,-93.186875,0,High Risk
+Alice,6506982560413523,2019-04-22 12:08:27,"Streich, Dietrich and Barton",shopping_net,7.18,057 Martinez Radial,Texarkana,AR,71854,1141eff1fb24900406bc3bf24b82a7f6,33.624192,-93.063896,0,Low Risk
+Alice,6506982560413523,2019-04-22 14:56:37,"Ledner, Hartmann and Feest",health_fitness,14.22,057 Martinez Radial,Texarkana,AR,71854,4ceb4ab18295be0d4aeaecffbe2aba88,33.98483,-94.343103,0,Low Risk
+Alice,6506982560413523,2019-04-22 16:09:05,"Lubowitz, Terry and Stracke",personal_care,33.71,057 Martinez Radial,Texarkana,AR,71854,490f4275f8d91e7087c6ab705feec738,32.622023,-93.175765,0,Low Risk
+Alice,6506982560413523,2019-04-22 19:52:49,Quitzon-Goyette,home,18.3,057 Martinez Radial,Texarkana,AR,71854,70a0dbeb591211120e60a0b6f4c097e7,32.966072,-93.86323,0,Low Risk
+Alice,6506982560413523,2019-04-23 17:15:16,"Okuneva, Schneider and Rau",shopping_pos,2.26,057 Martinez Radial,Texarkana,AR,71854,4f947d075c6e41b213eee65ddb55c96c,33.139474,-94.367143,0,Low Risk
+Alice,6506982560413523,2019-04-24 18:04:39,Boyer PLC,shopping_net,18.21,057 Martinez Radial,Texarkana,AR,71854,ec5ca1a5e24669a5f6e489f79bb1e852,34.385490999999995,-94.116391,0,Low Risk
+Alice,6506982560413523,2019-04-25 20:42:48,Bogisich-Weimann,kids_pets,29.79,057 Martinez Radial,Texarkana,AR,71854,7471d62f8f8400fe5d4836bd0a5ffbc4,33.948628,-93.40719,0,Low Risk
+Alice,6506982560413523,2019-04-26 13:29:40,Nolan-Williamson,kids_pets,82.42,057 Martinez Radial,Texarkana,AR,71854,b326ddcf2288b089a54db234a8e0eb51,33.204415000000004,-93.169316,0,Low Risk
+Alice,6506982560413523,2019-04-27 13:51:11,Predovic Inc,shopping_net,5.08,057 Martinez Radial,Texarkana,AR,71854,b4ee105f1d8981e59e59831f4591b6d1,33.974465,-93.084088,0,Low Risk
+Alice,6506982560413523,2019-04-27 17:09:09,Kautzer and Sons,personal_care,42.64,057 Martinez Radial,Texarkana,AR,71854,684c95a0feb8cac1a3afcde1d9d692aa,32.459661,-93.568273,0,Low Risk
+Alice,6506982560413523,2019-04-27 17:12:35,"Kutch, Steuber and Gerhold",food_dining,9.87,057 Martinez Radial,Texarkana,AR,71854,58467bbbdceff27f93cf5f698bf02e55,32.942146,-94.42318,0,Low Risk
+Alice,6506982560413523,2019-04-28 04:39:47,Williamson LLC,misc_pos,76.64,057 Martinez Radial,Texarkana,AR,71854,3c3250d60128d4641a74b6c515d62488,32.748221,-93.496847,0,High Risk
+Alice,6506982560413523,2019-04-28 08:26:12,"Tillman, Dickinson and Labadie",gas_transport,83.78,057 Martinez Radial,Texarkana,AR,71854,48f326e44957b88febecc121d8690061,34.352716,-93.839373,0,High Risk
+Alice,6506982560413523,2019-04-28 19:28:51,Runte-Mohr,food_dining,9.88,057 Martinez Radial,Texarkana,AR,71854,59d8f46c46590d4a4bb1264eb1455bc5,32.813878,-94.591711,0,Low Risk
+Alice,6506982560413523,2019-04-29 18:36:42,Cruickshank-Mills,entertainment,112.05,057 Martinez Radial,Texarkana,AR,71854,36f4f4313117c2fe9fdba3f829b7a9ef,32.662727000000004,-93.056252,0,Low Risk
+Alice,6506982560413523,2019-04-29 22:35:33,Hudson-Grady,shopping_pos,2.31,057 Martinez Radial,Texarkana,AR,71854,4093cbefae31625f5a4c9fc6adc0c94e,34.285817,-92.90374,0,Low Risk
+Alice,6506982560413523,2019-04-29 22:42:27,Leannon-Ward,food_dining,35.86,057 Martinez Radial,Texarkana,AR,71854,14cf41610ec66b54d30dc0faf8edce30,34.396373,-93.837265,0,Low Risk
+Alice,6506982560413523,2019-04-30 15:23:02,Gleason-Macejkovic,shopping_net,20.17,057 Martinez Radial,Texarkana,AR,71854,a00cd3aa8cfc0b8794c888506a6b0151,33.994978,-93.51184,0,Low Risk
+Alice,6506982560413523,2019-05-02 12:13:28,Cartwright PLC,kids_pets,63.43,057 Martinez Radial,Texarkana,AR,71854,fa8cba9845f00402d7880835bd88007d,34.278458,-93.753692,0,Low Risk
+Alice,6506982560413523,2019-05-02 17:24:59,"Witting, Beer and Ernser",home,6.33,057 Martinez Radial,Texarkana,AR,71854,9d2b0e23c2ad399705fb1a041beecac3,33.327462,-94.044059,0,Low Risk
+Alice,6506982560413523,2019-05-03 06:24:33,Dickinson Ltd,misc_pos,74.63,057 Martinez Radial,Texarkana,AR,71854,85cd489b592ecc793a7f49702e359b5f,32.991242,-93.554345,0,High Risk
+Alice,6506982560413523,2019-05-03 12:09:13,Streich Ltd,home,3.91,057 Martinez Radial,Texarkana,AR,71854,8ec53e24d754dc1cc8e62b68b21ce618,33.31695,-93.382604,0,Low Risk
+Alice,6506982560413523,2019-05-03 17:01:45,Torphy-Goyette,shopping_pos,14.7,057 Martinez Radial,Texarkana,AR,71854,ec36f93648fbb4721c4063c6e8cf76b4,32.752435,-93.133105,0,Low Risk
+Alice,6506982560413523,2019-05-04 04:53:20,Funk Group,grocery_net,45.38,057 Martinez Radial,Texarkana,AR,71854,0eaf877436c6c15729b1fde12afff2a4,32.931765000000006,-93.38947,0,Low Risk
+Alice,6506982560413523,2019-05-04 22:01:07,Auer-West,shopping_net,147.95,057 Martinez Radial,Texarkana,AR,71854,05b410ba9df442f6548d6a4b9c619f86,34.288844,-94.298431,0,Low Risk
+Alice,6506982560413523,2019-05-05 10:12:37,Spinka-Welch,grocery_net,51.26,057 Martinez Radial,Texarkana,AR,71854,b90eb900e75ca370daff750c1e598b24,32.471265,-94.388272,0,Low Risk
+Alice,6506982560413523,2019-05-05 14:21:44,Schmidt and Sons,shopping_net,33.34,057 Martinez Radial,Texarkana,AR,71854,260b1fea45689018fa1d12884be5cd79,34.090241,-92.950099,0,Low Risk
+Alice,6506982560413523,2019-05-05 16:54:42,Bins-Tillman,entertainment,170.48,057 Martinez Radial,Texarkana,AR,71854,4bffccdef36f2e220b45c9240ee98948,34.065098,-93.826409,0,Low Risk
+Alice,6506982560413523,2019-05-05 17:37:56,"Kunze, Larkin and Mayert",travel,4.36,057 Martinez Radial,Texarkana,AR,71854,b53bdf8b1f68adcf9ae88712c10a84ec,33.263049,-93.29942,0,Low Risk
+Alice,6506982560413523,2019-05-06 17:22:50,Hickle Group,shopping_pos,1.04,057 Martinez Radial,Texarkana,AR,71854,1626a8cada8c397b2422cbb4a73b66c1,33.318604,-94.648916,0,Low Risk
+Alice,6506982560413523,2019-05-09 15:02:55,"Prosacco, Kreiger and Kovacek",home,9.44,057 Martinez Radial,Texarkana,AR,71854,ca384430657cb2d2034f513cc1013a90,33.713418,-94.2279,0,Low Risk
+Alice,6506982560413523,2019-05-12 04:32:48,Bernhard Inc,gas_transport,75.59,057 Martinez Radial,Texarkana,AR,71854,d12b931306d980e7f63acae6646c40ff,33.231217,-93.583399,0,High Risk
+Alice,6506982560413523,2019-05-12 07:21:24,Kris-Weimann,misc_net,240.44,057 Martinez Radial,Texarkana,AR,71854,f3444b602e824d8112cf18a6629ed8ee,32.756374,-93.768412,0,Low Risk
+Alice,6506982560413523,2019-05-12 13:12:55,Kris-Padberg,shopping_pos,140.61,057 Martinez Radial,Texarkana,AR,71854,6804bee6ab06e48771be1e923bc5480c,34.115257,-94.855183,0,Low Risk
+Alice,6506982560413523,2019-05-12 14:09:31,Osinski Inc,personal_care,8.5,057 Martinez Radial,Texarkana,AR,71854,3e22b06beccb99727363760064aa10b2,34.093462,-93.629116,0,Low Risk
+Alice,6506982560413523,2019-05-13 15:40:21,"Turcotte, Batz and Buckridge",health_fitness,21.22,057 Martinez Radial,Texarkana,AR,71854,295c5e819264ba1f0f2be259aee28ac2,33.48665,-92.961912,0,Low Risk
+Alice,6506982560413523,2019-05-13 16:02:39,Schroeder Group,health_fitness,33.04,057 Martinez Radial,Texarkana,AR,71854,109618b9e9fa1c69ef99b5b49579401d,33.527442,-94.043862,0,Low Risk
+Alice,6506982560413523,2019-05-14 03:09:13,Koelpin and Sons,misc_net,81.67,057 Martinez Radial,Texarkana,AR,71854,3f5ded391c7d4b05ef145ad8c6ae2d43,32.785119,-93.455979,0,Low Risk
+Alice,6506982560413523,2019-05-14 07:23:58,Brekke and Sons,gas_transport,62.4,057 Martinez Radial,Texarkana,AR,71854,33705797812c1ed6f28dbbec9d7e506e,33.853362,-94.767039,0,High Risk
+Alice,6506982560413523,2019-05-15 13:34:09,Auer-West,shopping_net,364.93,057 Martinez Radial,Texarkana,AR,71854,8966fef644dbaefddcd42b77d5e6e2e0,34.405788,-93.065804,0,Low Risk
+Alice,6506982560413523,2019-05-15 17:50:56,Mohr Inc,shopping_pos,6.0,057 Martinez Radial,Texarkana,AR,71854,39d887e898fb55a1f27bf72a021c404e,34.304708000000005,-94.613823,0,Low Risk
+Alice,6506982560413523,2019-05-16 03:01:26,"Rohan, White and Aufderhar",misc_net,3.93,057 Martinez Radial,Texarkana,AR,71854,4ed2407efbad50e411373af87d1514c5,33.818090999999995,-93.76258,0,Low Risk
+Alice,6506982560413523,2019-05-16 16:51:55,Sawayn PLC,shopping_pos,1.05,057 Martinez Radial,Texarkana,AR,71854,7ec5ad6f8138431576eb7579e442fbd0,33.391746000000005,-93.052112,0,Low Risk
+Alice,6506982560413523,2019-05-16 22:41:10,"Cronin, Kshlerin and Weber",health_fitness,33.31,057 Martinez Radial,Texarkana,AR,71854,d0836f5dbefd40989c8c2459b2706f50,32.735416,-93.372419,0,Low Risk
+Alice,6506982560413523,2019-05-17 05:58:27,"Johnson, Runolfsdottir and Mayer",misc_net,74.0,057 Martinez Radial,Texarkana,AR,71854,72e54c8eee0ad21f50742055c0a61e05,32.501181,-93.830049,0,Low Risk
+Alice,6506982560413523,2019-05-17 10:56:51,"Greenholt, Jacobi and Gleason",gas_transport,52.37,057 Martinez Radial,Texarkana,AR,71854,cc302d09f9569356ee215bfcd22790f3,33.213739000000004,-93.632809,0,High Risk
+Alice,6506982560413523,2019-05-18 12:56:54,Thiel Ltd,travel,3.68,057 Martinez Radial,Texarkana,AR,71854,036ef0d971dcf4999ca3f7224fe5a5fd,33.448868,-94.565369,0,Low Risk
+Alice,6506982560413523,2019-05-18 13:11:58,Auer LLC,personal_care,46.32,057 Martinez Radial,Texarkana,AR,71854,efa275805a572d51f46bd4873b87cc27,33.310391,-92.887798,0,Low Risk
+Alice,6506982560413523,2019-05-18 17:05:54,"Reichert, Huels and Hoppe",shopping_net,190.57,057 Martinez Radial,Texarkana,AR,71854,1bc6208527a709f166c02825749d6d01,32.686661,-93.728059,0,Low Risk
+Alice,6506982560413523,2019-05-21 13:31:13,Deckow-Dare,food_dining,42.82,057 Martinez Radial,Texarkana,AR,71854,ea19e35ffab4c85558b5844994b4b597,32.466482,-94.690756,0,Low Risk
+Alice,6506982560413523,2019-05-21 14:27:54,"Haley, Batz and Auer",health_fitness,25.67,057 Martinez Radial,Texarkana,AR,71854,423d67d5dbf75c65a9d1e17fe2678ee8,34.339236,-94.416204,0,Low Risk
+Alice,6506982560413523,2019-05-22 21:00:38,Boyer-Reichert,shopping_net,9.58,057 Martinez Radial,Texarkana,AR,71854,119b10e53c45235ea8e6614d9064ccad,32.567146,-94.399796,0,Low Risk
+Alice,6506982560413523,2019-05-23 22:59:14,Brown Inc,kids_pets,36.4,057 Martinez Radial,Texarkana,AR,71854,4296c79bb65bedd6a9a0b2e341103919,33.013414000000004,-93.399792,0,Low Risk
+Alice,6506982560413523,2019-05-23 23:37:32,Will Ltd,food_dining,53.72,057 Martinez Radial,Texarkana,AR,71854,67f839226fc386eb59d519c35707e008,33.42655,-94.600959,0,Low Risk
+Alice,6506982560413523,2019-05-24 04:12:01,Ruecker Group,misc_net,1.69,057 Martinez Radial,Texarkana,AR,71854,bd12e35a5910410e686e13928cc6c4fb,32.810590999999995,-93.313834,0,Low Risk
+Alice,6506982560413523,2019-05-25 02:26:45,Kutch-Hegmann,grocery_net,70.35,057 Martinez Radial,Texarkana,AR,71854,90e47eb19f35280bedb06be11117eaee,33.408462,-94.603664,0,Low Risk
+Alice,6506982560413523,2019-05-26 10:40:51,"Schoen, Kuphal and Nitzsche",grocery_pos,177.28,057 Martinez Radial,Texarkana,AR,71854,c3892d05f11b5d8d4dbfe7c39437902e,32.626913,-93.501217,0,Low Risk
+Alice,6506982560413523,2019-05-26 21:38:18,Homenick LLC,personal_care,109.59,057 Martinez Radial,Texarkana,AR,71854,ec5f8f5164e06ded4506a3df51fa6e20,33.542787,-94.320693,0,Low Risk
+Alice,6506982560413523,2019-05-27 03:15:58,Smith-Stokes,misc_pos,7.0,057 Martinez Radial,Texarkana,AR,71854,14d55f76aa59f8254faece7a5aa57dc3,33.151037,-93.64095,0,High Risk
+Alice,6506982560413523,2019-05-27 09:37:57,Rempel PLC,grocery_net,36.78,057 Martinez Radial,Texarkana,AR,71854,4115403e1b524efbbe4c958bb71817aa,33.371182,-94.700407,0,Low Risk
+Alice,6506982560413523,2019-05-27 12:37:35,Morissette PLC,shopping_pos,1.01,057 Martinez Radial,Texarkana,AR,71854,fba642c225b51a3507922acde130ca16,32.900641,-92.985304,0,Low Risk
+Alice,6506982560413523,2019-05-27 13:26:50,"Streich, Dietrich and Barton",shopping_net,5.03,057 Martinez Radial,Texarkana,AR,71854,66051132ed57c5d6dd9a230b3a3fa4db,32.552512,-93.906551,0,Low Risk
+Alice,6506982560413523,2019-05-27 16:17:30,Connelly-Carter,home,132.67,057 Martinez Radial,Texarkana,AR,71854,eaf309fc4f67b7a246ea43959ef1bfba,33.463914,-93.459713,0,Low Risk
+Alice,6506982560413523,2019-05-27 18:06:53,Kihn-Fritsch,food_dining,48.12,057 Martinez Radial,Texarkana,AR,71854,060e2601a244f4072031ed4026c3e7bf,33.447794,-93.510539,0,Low Risk
+Alice,6506982560413523,2019-05-27 21:15:35,Baumbach Ltd,personal_care,20.44,057 Martinez Radial,Texarkana,AR,71854,3e4d2f9d6281e5eff9ff59adbf637263,33.779989,-94.266017,0,Low Risk
+Alice,6506982560413523,2019-05-28 03:31:18,Miller-Hauck,grocery_pos,203.35,057 Martinez Radial,Texarkana,AR,71854,5a828c56cd9a553f9602b00d7378c4fb,32.555618,-93.490271,0,Low Risk
+Alice,6506982560413523,2019-05-30 08:11:39,"Goldner, Kovacek and Abbott",grocery_pos,182.5,057 Martinez Radial,Texarkana,AR,71854,b66cbfdf74bfde30f5fc9a18d0965a29,32.655214,-94.085363,0,Low Risk
+Alice,6506982560413523,2019-05-30 16:42:32,Berge-Ullrich,home,197.13,057 Martinez Radial,Texarkana,AR,71854,a7898fe3468fbc4e61cc221ec710da1d,33.989754,-94.535419,0,Low Risk
+Alice,6506982560413523,2019-06-01 13:32:50,Schmidt-Larkin,home,39.81,057 Martinez Radial,Texarkana,AR,71854,f94695fad35b76db8f00164ffc23c1a4,33.347038,-94.349074,0,Low Risk
+Alice,6506982560413523,2019-06-01 18:36:46,Hilpert-Conroy,kids_pets,74.05,057 Martinez Radial,Texarkana,AR,71854,4f99827ed891c30cdea890c06e8b178a,33.395569,-93.962011,0,Low Risk
+Alice,6506982560413523,2019-06-03 01:00:38,"Johnson, Runolfsdottir and Mayer",misc_net,196.5,057 Martinez Radial,Texarkana,AR,71854,33d3a0bc4495593d877d9d3156760551,34.319283,-93.250791,0,Low Risk
+Alice,6506982560413523,2019-06-03 12:51:11,Barton LLC,kids_pets,101.75,057 Martinez Radial,Texarkana,AR,71854,ea36c7754211ca270bd716caa04bef7f,33.797395,-93.212833,0,Low Risk
+Alice,6506982560413523,2019-06-03 19:16:55,Beier and Sons,home,68.57,057 Martinez Radial,Texarkana,AR,71854,9d6768013ec99b3e8e8be9682248ee77,33.677812,-94.628364,0,Low Risk
+Alice,6506982560413523,2019-06-03 22:19:52,"Dare, Casper and Bartoletti",kids_pets,21.67,057 Martinez Radial,Texarkana,AR,71854,3f758ac19133294adef5aec725741004,33.552984,-94.406293,0,Low Risk
+Alice,6506982560413523,2019-06-03 22:50:21,"Towne, Greenholt and Koepp",shopping_net,124.61,057 Martinez Radial,Texarkana,AR,71854,3600979ab4a6726bac97396d2145dcfc,33.793339,-93.277711,0,Low Risk
+Alice,6506982560413523,2019-06-03 23:12:20,Botsford Ltd,shopping_pos,67.65,057 Martinez Radial,Texarkana,AR,71854,03d5721e4454585e3a7f1376c3495e71,34.008264000000004,-93.273871,0,Low Risk
+Alice,6506982560413523,2019-06-04 15:09:09,Baumbach Ltd,personal_care,70.4,057 Martinez Radial,Texarkana,AR,71854,934025413ca5e8c51896909168f47ccd,33.861327,-93.246428,0,Low Risk
+Alice,6506982560413523,2019-06-04 16:21:56,White and Sons,home,152.57,057 Martinez Radial,Texarkana,AR,71854,c4de6fe5955f8a6075c78a19fdc94912,34.157915,-94.355919,0,Low Risk
+Alice,6506982560413523,2019-06-04 20:29:53,Bartoletti and Sons,personal_care,19.7,057 Martinez Radial,Texarkana,AR,71854,10604ced62f635b0e92d837e582bcbe0,32.508333,-93.62535,0,Low Risk
+Alice,6506982560413523,2019-06-05 16:01:23,"Little, Gutmann and Lynch",shopping_net,123.45,057 Martinez Radial,Texarkana,AR,71854,7c158c5933da350fc684040f7b4a7282,32.520917,-93.171272,0,Low Risk
+Alice,6506982560413523,2019-06-05 18:42:50,"Streich, Dietrich and Barton",shopping_net,7.3,057 Martinez Radial,Texarkana,AR,71854,931fe43987c2f77191ee611beeab2fb4,32.658958,-93.505921,0,Low Risk
+Alice,6506982560413523,2019-06-08 20:18:25,Hermann and Sons,shopping_pos,20.8,057 Martinez Radial,Texarkana,AR,71854,77092ba866b0311989fc47dcba86fa75,34.429835,-93.884212,0,Low Risk
+Alice,6506982560413523,2019-06-09 05:08:27,Kerluke Inc,misc_net,79.54,057 Martinez Radial,Texarkana,AR,71854,33a4a4f798e26542d967c8e9655c6542,34.231296,-93.434847,0,Low Risk
+Alice,6506982560413523,2019-06-09 14:48:27,Pacocha-Bauch,shopping_pos,4.83,057 Martinez Radial,Texarkana,AR,71854,aa1f05ac77098dc6cbb7c98d20613b3a,32.730819,-94.510103,0,Low Risk
+Alice,6506982560413523,2019-06-09 19:41:25,Beier and Sons,home,98.91,057 Martinez Radial,Texarkana,AR,71854,1d932a044e0a285cadc5e837d47b6ddd,34.191283,-93.757806,0,Low Risk
+Alice,6506982560413523,2019-06-09 20:43:43,Padberg-Sauer,home,53.5,057 Martinez Radial,Texarkana,AR,71854,c961dcfe213ffdf4b22f4c9879eed055,34.310481,-94.332161,0,Low Risk
+Alice,6506982560413523,2019-06-10 09:12:37,"Morissette, Weber and Wiegand",grocery_net,62.35,057 Martinez Radial,Texarkana,AR,71854,b4dcab7827506236d9ed17e6092bc68a,33.038879,-93.670103,0,Low Risk
+Alice,6506982560413523,2019-06-10 18:20:28,"Hills, Hegmann and Schaefer",health_fitness,58.9,057 Martinez Radial,Texarkana,AR,71854,8a8c5ab21da287b2323d54f1fe51feb7,33.617413,-94.781799,0,Low Risk
+Alice,6506982560413523,2019-06-10 22:10:34,Brown-Greenholt,entertainment,26.33,057 Martinez Radial,Texarkana,AR,71854,beac3ecd3952db3805e9412169ba952f,33.563932,-94.030724,0,Low Risk
+Alice,6506982560413523,2019-06-10 23:38:04,Schoen Ltd,kids_pets,94.86,057 Martinez Radial,Texarkana,AR,71854,aff92f291c15bf9d58c383c9bf832586,32.524073,-94.523859,0,Low Risk
+Alice,6506982560413523,2019-06-11 15:40:26,Ernser-Lynch,food_dining,27.47,057 Martinez Radial,Texarkana,AR,71854,8c569b422b75595330e02714f797766e,33.55764,-93.257878,0,Low Risk
+Alice,6506982560413523,2019-06-11 17:32:15,"Hyatt, Russel and Gleichner",health_fitness,17.99,057 Martinez Radial,Texarkana,AR,71854,2af430bc18e48f053c6597f05b5c3298,33.230725,-94.627175,0,Low Risk
+Alice,6506982560413523,2019-06-12 13:52:36,"Haley, Batz and Auer",health_fitness,10.63,057 Martinez Radial,Texarkana,AR,71854,e230ea5f8abacebcc16389ba71ddf7cb,33.389031,-94.602856,0,Low Risk
+Alice,6506982560413523,2019-06-13 04:31:46,"Towne, Walker and Borer",grocery_net,46.08,057 Martinez Radial,Texarkana,AR,71854,61fd5c56c14624308e6d116b38a0021c,34.387299,-93.645836,0,Low Risk
+Alice,6506982560413523,2019-06-13 08:24:49,"Adams, Kovacek and Kuhlman",grocery_net,87.56,057 Martinez Radial,Texarkana,AR,71854,26b07d271f00c2c57fb65f34c6dafff2,33.256929,-94.357985,0,Low Risk
+Alice,6506982560413523,2019-06-13 19:24:32,Mohr-Bayer,shopping_net,2.77,057 Martinez Radial,Texarkana,AR,71854,b4f38a278f0017380cc0a79821cc8d59,33.367323,-94.815337,0,Low Risk
+Alice,6506982560413523,2019-06-14 13:03:32,Gleason and Sons,kids_pets,82.74,057 Martinez Radial,Texarkana,AR,71854,5deb5d2aafe992d9dbd1f9859559a877,33.282622,-94.302236,0,Low Risk
+Alice,6506982560413523,2019-06-14 22:46:22,Hamill-D'Amore,health_fitness,48.49,057 Martinez Radial,Texarkana,AR,71854,6905697d2187995a579ab0cc52072fec,32.535174,-94.608926,0,Low Risk
+Alice,6506982560413523,2019-06-15 08:18:51,"Kerluke, Kertzmann and Wiza",misc_net,52.89,057 Martinez Radial,Texarkana,AR,71854,e7b1d56719dfd972b972760336b56958,33.230907,-93.919065,0,Low Risk
+Alice,6506982560413523,2019-06-15 14:22:15,"Douglas, Schneider and Turner",shopping_pos,424.4,057 Martinez Radial,Texarkana,AR,71854,085af7176c9b3feb1418e35da6d9c01f,33.461842,-93.779524,0,Low Risk
+Alice,6506982560413523,2019-06-15 15:59:44,Gleason-Macejkovic,shopping_net,8.65,057 Martinez Radial,Texarkana,AR,71854,699ab3cb38d16f9c676160162df0b123,34.24599,-93.079379,0,Low Risk
+Alice,6506982560413523,2019-06-15 19:00:41,Kirlin and Sons,personal_care,16.49,057 Martinez Radial,Texarkana,AR,71854,44aa79321ac62f1794ae82169f71f3b1,34.290422,-94.28001,0,Low Risk
+Alice,6506982560413523,2019-06-15 23:59:09,"Runolfsdottir, Mueller and Hand",entertainment,15.4,057 Martinez Radial,Texarkana,AR,71854,b95554c4e0224754ca2e180b7791fadd,33.435538,-93.401018,0,Low Risk
+Alice,6506982560413523,2019-06-16 01:33:59,Dach-Nader,misc_net,1.46,057 Martinez Radial,Texarkana,AR,71854,d30ce9877856c885cc9966a1545d7b30,32.868995,-93.788184,0,Low Risk
+Alice,6506982560413523,2019-06-16 06:40:53,Buckridge PLC,misc_pos,164.49,057 Martinez Radial,Texarkana,AR,71854,6ea528b7c0b2d45217b2a12a3a7cb01c,32.91469,-94.22923,0,High Risk
+Alice,6506982560413523,2019-06-16 16:05:48,Bode-Schuster,kids_pets,240.58,057 Martinez Radial,Texarkana,AR,71854,b182d44a8c68f06c1c6eb2adee814ec8,33.690793,-93.944541,0,Low Risk
+Alice,6506982560413523,2019-06-17 00:17:23,Bernhard Inc,gas_transport,64.27,057 Martinez Radial,Texarkana,AR,71854,24ad5c16a32dcacd5531e6cc3412294c,33.939291,-94.815708,0,High Risk
+Alice,6506982560413523,2019-06-17 15:03:27,Bashirian Group,shopping_net,769.42,057 Martinez Radial,Texarkana,AR,71854,c13fb54c6a0609e9e6565f1f3a0f1ad1,33.88924,-94.707412,0,Low Risk
+Alice,6506982560413523,2019-06-17 18:48:55,Bode-Rempel,kids_pets,52.74,057 Martinez Radial,Texarkana,AR,71854,686215727b7a3f2efe69aad0ee64d7f0,33.008355,-93.741744,0,Low Risk
+Alice,6506982560413523,2019-06-19 11:37:32,Kuhic Inc,grocery_pos,167.33,057 Martinez Radial,Texarkana,AR,71854,7b5b4e40add6abd42412a34a4ae5cdaf,33.004596,-93.305372,0,Low Risk
+Alice,6506982560413523,2019-06-19 23:43:40,Jewess LLC,shopping_pos,27.93,057 Martinez Radial,Texarkana,AR,71854,46d534aa4c568a63d666d51ee2c56bf4,32.434032,-94.518839,0,Low Risk
+Alice,6506982560413523,2019-06-20 14:06:30,Lubowitz-Walter,kids_pets,16.67,057 Martinez Radial,Texarkana,AR,71854,4abdc2a9029e763b92b6a49a5a5d2ea3,32.57271,-93.994216,0,Low Risk
+Alice,6506982560413523,2019-06-21 14:28:04,"Streich, Rolfson and Wilderman",kids_pets,56.73,057 Martinez Radial,Texarkana,AR,71854,c7f7d50d070acc4b853af83c62e37846,33.970197,-94.013259,0,Low Risk
+Alice,6506982560413523,2019-06-22 01:38:30,Ruecker Group,misc_net,119.38,057 Martinez Radial,Texarkana,AR,71854,dab8ea6b00b4fcfe283cfa486379f1de,33.224789,-94.821414,0,Low Risk
+Alice,6506982560413523,2019-06-22 03:39:10,Cartwright-Harris,grocery_pos,187.83,057 Martinez Radial,Texarkana,AR,71854,338085f4ec4523b58ebc20a9b260102d,33.426637,-94.783099,0,Low Risk
+Alice,6506982560413523,2019-06-22 15:55:26,"Kutch, Steuber and Gerhold",food_dining,78.79,057 Martinez Radial,Texarkana,AR,71854,302914a061d7667e214ebdd1c4af8b42,32.811492,-94.330352,0,Low Risk
+Alice,6506982560413523,2019-06-22 21:47:30,McKenzie-Huels,food_dining,21.49,057 Martinez Radial,Texarkana,AR,71854,a5876885e612b2580b78be0b1501b9e2,33.413204,-93.897503,0,Low Risk
+Alice,6506982560413523,2019-06-23 15:01:33,Kautzer and Sons,personal_care,66.29,057 Martinez Radial,Texarkana,AR,71854,369ad73d7bae4e53a57b5e547a41230f,33.617284000000005,-94.371132,0,Low Risk
+Alice,6506982560413523,2019-06-23 17:44:46,Fisher-Schowalter,shopping_net,16.88,057 Martinez Radial,Texarkana,AR,71854,13ec0a2bb8fcf59e7cfd715a2ef1a7eb,32.881796,-93.3448,0,Low Risk
+Alice,6506982560413523,2019-06-24 09:15:35,Murray-Smitham,grocery_pos,200.76,057 Martinez Radial,Texarkana,AR,71854,e476a1d19a461a0f70588aed9ec3728e,32.560818,-94.114002,0,Low Risk
+Alice,6506982560413523,2019-06-24 17:38:40,"Douglas, Schneider and Turner",shopping_pos,2.18,057 Martinez Radial,Texarkana,AR,71854,cdf5c00d42ca354a5cf04d8cc6a95656,33.772225,-93.198775,0,Low Risk
+Alice,6506982560413523,2019-06-24 20:52:59,"Koss, McLaughlin and Mayer",food_dining,36.89,057 Martinez Radial,Texarkana,AR,71854,3cb926f6563894221453f26b03d6b56f,33.363215999999994,-93.269816,0,Low Risk
+Alice,6506982560413523,2019-06-24 21:29:48,Gottlieb Group,kids_pets,44.13,057 Martinez Radial,Texarkana,AR,71854,ef81770c936b81f2db6e51d2dab32d0b,32.755297,-93.957289,0,Low Risk
+Alice,6506982560413523,2019-06-24 23:55:01,"Armstrong, Walter and Gottlieb",food_dining,47.73,057 Martinez Radial,Texarkana,AR,71854,1414862c43a364ddfcb6b291c39d011c,32.80248,-94.377822,0,Low Risk
+Alice,6506982560413523,2019-06-26 14:22:52,Stark-Koss,home,30.53,057 Martinez Radial,Texarkana,AR,71854,d9f60ba260571fa50366f1d45f158b14,33.384546,-93.004314,0,Low Risk
+Alice,6506982560413523,2019-06-26 20:47:58,Beier and Sons,home,37.58,057 Martinez Radial,Texarkana,AR,71854,4525e0843e804612e14963a4d91cbd81,33.614537,-92.916017,0,Low Risk
+Alice,6506982560413523,2019-06-28 03:38:46,Skiles-Ankunding,grocery_net,74.61,057 Martinez Radial,Texarkana,AR,71854,786893d1070c64631a238d8b7c096f1d,32.720617,-92.898605,0,Low Risk
+Alice,6506982560413523,2019-06-28 14:05:16,"McCullough, Hudson and Schuster",food_dining,40.28,057 Martinez Radial,Texarkana,AR,71854,bbe7ace3e45a69ce2033ee3ec49506ef,33.475743,-94.568599,0,Low Risk
+Alice,6506982560413523,2019-06-28 17:55:16,Erdman-Schaden,personal_care,80.59,057 Martinez Radial,Texarkana,AR,71854,5c7af0d44bc8a18fcf003a0f398cce8e,32.667808,-93.034552,0,Low Risk
+Alice,6506982560413523,2019-06-28 19:00:37,Dietrich-Fadel,health_fitness,35.59,057 Martinez Radial,Texarkana,AR,71854,960c732f2fefeb95ab3629e004a73a45,33.725301,-94.197043,0,Low Risk

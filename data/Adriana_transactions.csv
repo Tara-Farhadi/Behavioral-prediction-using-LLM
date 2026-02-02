@@ -1,0 +1,164 @@
+first,cc_num,trans_date_trans_time,merchant,category,amt,street,city,state,zip,trans_num,merch_lat,merch_long,fraud_history,merchant_risk_category
+Adriana,3565196229855512,2019-04-01 12:48:03,Botsford and Sons,home,71.59,715 Joy Prairie,Unionville,MO,63565,756643f67ce6574706de42dcb8ad82a5,39.580741,-93.307771,0,Low Risk
+Adriana,3565196229855512,2019-04-02 00:45:54,Bailey-Morar,grocery_pos,88.22,715 Joy Prairie,Unionville,MO,63565,e6c71be52191bdbaece9efc850a26a7c,41.303917,-92.754542,0,Low Risk
+Adriana,3565196229855512,2019-04-02 04:57:42,"Greenfelder, Bartoletti and Davis",misc_net,6.33,715 Joy Prairie,Unionville,MO,63565,d63868bf20324416d1bd5af020c23037,40.514565000000005,-93.7536,0,Low Risk
+Adriana,3565196229855512,2019-04-03 05:55:15,Beier LLC,entertainment,35.26,715 Joy Prairie,Unionville,MO,63565,20cad91b2ce36af6991a89073921df20,40.188925,-92.524041,0,Low Risk
+Adriana,3565196229855512,2019-04-03 08:54:40,Koss and Sons,gas_transport,74.24,715 Joy Prairie,Unionville,MO,63565,cf52adb2e8f92f361a10441722fdacd5,39.841504,-93.486716,0,High Risk
+Adriana,3565196229855512,2019-04-03 10:19:04,Bins-Rice,gas_transport,81.42,715 Joy Prairie,Unionville,MO,63565,f9886484511841e0333d7f92aa41ff46,40.324003000000005,-93.302554,0,High Risk
+Adriana,3565196229855512,2019-04-04 09:22:33,Lynch Ltd,shopping_pos,8.05,715 Joy Prairie,Unionville,MO,63565,8012b6253416ae0f28377fa1b0215dfc,40.093089,-92.667229,0,Low Risk
+Adriana,3565196229855512,2019-04-04 15:14:18,Waelchi-Wolf,kids_pets,15.94,715 Joy Prairie,Unionville,MO,63565,8ac8e599ec70fe56737aba379a86eac5,40.328164,-93.617888,0,Low Risk
+Adriana,3565196229855512,2019-04-05 02:16:58,"Schmeler, Bashirian and Price",shopping_net,91.55,715 Joy Prairie,Unionville,MO,63565,e847e92f0882daaee3b2de8417a296a2,41.15429,-93.24663,0,Low Risk
+Adriana,3565196229855512,2019-04-05 20:57:58,Runte-Mohr,food_dining,87.88,715 Joy Prairie,Unionville,MO,63565,daff6a72c9efa89f46278ca69a38003b,40.924059,-92.08757,0,Low Risk
+Adriana,3565196229855512,2019-04-06 01:48:45,"Huel, Hammes and Witting",grocery_pos,75.17,715 Joy Prairie,Unionville,MO,63565,73df0161b931ddbd245f8ec3ad046d78,40.619165,-93.8922,0,Low Risk
+Adriana,3565196229855512,2019-04-06 03:37:59,Kling Inc,gas_transport,90.3,715 Joy Prairie,Unionville,MO,63565,941a6c941f92b0547ce9747354076a31,39.543225,-92.780815,0,High Risk
+Adriana,3565196229855512,2019-04-06 04:36:44,Smith-Stokes,misc_pos,34.31,715 Joy Prairie,Unionville,MO,63565,12c4e6ea90fbcca9d566776eec30d9aa,40.553832,-93.443169,0,High Risk
+Adriana,3565196229855512,2019-04-06 05:45:25,Kutch LLC,gas_transport,76.16,715 Joy Prairie,Unionville,MO,63565,03fdf4194140e502169a933ae987b6ad,39.501314,-93.606943,0,High Risk
+Adriana,3565196229855512,2019-04-06 15:04:54,"Runte, Green and Emard",health_fitness,3.56,715 Joy Prairie,Unionville,MO,63565,a4c0e8c30a59a209eb9ca17f52336df7,40.847436,-93.734035,0,Low Risk
+Adriana,3565196229855512,2019-04-07 04:26:35,Pacocha-O'Reilly,grocery_pos,89.44,715 Joy Prairie,Unionville,MO,63565,705f6ec1f39c2caf5120e07271e7a261,40.226582,-93.338052,0,Low Risk
+Adriana,3565196229855512,2019-04-07 09:34:18,Kassulke Inc,entertainment,155.19,715 Joy Prairie,Unionville,MO,63565,97ee8ce7caae5387ef05544711a33d21,41.432970000000005,-92.514639,0,Low Risk
+Adriana,3565196229855512,2019-04-07 17:35:37,Jacobi Inc,health_fitness,50.61,715 Joy Prairie,Unionville,MO,63565,1583b22cff2068796e18e3336d6ccb24,40.14773,-93.748444,0,Low Risk
+Adriana,3565196229855512,2019-04-08 04:52:11,"Turcotte, McKenzie and Koss",entertainment,6.18,715 Joy Prairie,Unionville,MO,63565,e2b773a8e528552de234c91fd017a773,41.163864,-93.973959,0,Low Risk
+Adriana,3565196229855512,2019-04-08 09:29:09,"Graham, Hegmann and Hammes",food_dining,15.51,715 Joy Prairie,Unionville,MO,63565,1db2525f3662b0c81173f0181dcd7ebe,41.117718,-93.37162,0,Low Risk
+Adriana,3565196229855512,2019-04-08 10:17:49,Bartoletti-Wunsch,gas_transport,71.8,715 Joy Prairie,Unionville,MO,63565,4b5b8c002b723d37e5a3e243fba35a25,39.5893,-92.585897,0,High Risk
+Adriana,3565196229855512,2019-04-09 08:14:13,"Casper, Hand and Zulauf",grocery_pos,100.56,715 Joy Prairie,Unionville,MO,63565,281eeb0107ce69f73acd50acfd2cc831,40.494585,-92.631336,0,Low Risk
+Adriana,3565196229855512,2019-04-10 22:29:32,Hirthe-Beier,health_fitness,118.36,715 Joy Prairie,Unionville,MO,63565,245e9d4740eaa0de27a2712c945e4772,39.545767,-93.432165,0,Low Risk
+Adriana,3565196229855512,2019-04-11 01:49:37,Torp-Labadie,gas_transport,70.51,715 Joy Prairie,Unionville,MO,63565,d8bc8e03d5b5fd87add4922e5a4fadf6,39.997158,-92.590121,0,High Risk
+Adriana,3565196229855512,2019-04-11 07:57:16,Goldner-Lemke,entertainment,72.03,715 Joy Prairie,Unionville,MO,63565,eca5376f2f6326ba279f8de6421ee788,40.50822,-93.145169,0,Low Risk
+Adriana,3565196229855512,2019-04-11 15:25:39,"Koss, McLaughlin and Mayer",food_dining,152.82,715 Joy Prairie,Unionville,MO,63565,7aae5856c17340696c28a7fa0fcde4d1,40.54438,-92.402595,0,Low Risk
+Adriana,3565196229855512,2019-04-11 19:22:51,"Zemlak, Tillman and Cremin",personal_care,31.06,715 Joy Prairie,Unionville,MO,63565,d87c82648243a1a632df4c67e6ad7f48,40.92508,-92.822008,0,Low Risk
+Adriana,3565196229855512,2019-04-11 23:50:51,"Hagenes, Hermann and Stroman",travel,4.76,715 Joy Prairie,Unionville,MO,63565,63b7255ccbe517a30c0fed2d735b0692,40.716315,-92.870629,0,Low Risk
+Adriana,3565196229855512,2019-04-13 00:24:46,Cartwright-Harris,grocery_pos,51.31,715 Joy Prairie,Unionville,MO,63565,1c4c3b17e370ea0d46da079a7cdad8dd,39.587922,-92.589023,0,Low Risk
+Adriana,3565196229855512,2019-04-13 00:33:55,Jast Ltd,shopping_net,2.9,715 Joy Prairie,Unionville,MO,63565,ed89b905b6be568abef5ff1260b7ebe1,40.426015,-93.79578,0,Low Risk
+Adriana,3565196229855512,2019-04-13 06:50:03,"Goldner, Kovacek and Abbott",grocery_pos,89.16,715 Joy Prairie,Unionville,MO,63565,268fd65e200097cb3d3ad008b5d05def,41.245525,-93.446333,0,Low Risk
+Adriana,3565196229855512,2019-04-13 10:16:05,Heller-Langosh,gas_transport,73.6,715 Joy Prairie,Unionville,MO,63565,c5ae909ac7c671bc68d45cfca3c531ce,39.826177,-92.638851,0,High Risk
+Adriana,3565196229855512,2019-04-15 22:02:56,"Witting, Beer and Ernser",home,67.42,715 Joy Prairie,Unionville,MO,63565,f2ef9b10f6e5a1aa3419cca988b0070f,40.731093,-92.451594,0,Low Risk
+Adriana,3565196229855512,2019-04-16 05:35:38,"Bins, Balistreri and Beatty",shopping_pos,6.04,715 Joy Prairie,Unionville,MO,63565,004f0bf07000d71303841d6e513ca4b1,40.36541,-93.881558,0,Low Risk
+Adriana,3565196229855512,2019-04-16 16:09:15,Rau-Robel,kids_pets,45.83,715 Joy Prairie,Unionville,MO,63565,e6c8914fc8cd0eab1c75af36a45b51ef,40.343851,-93.803382,0,Low Risk
+Adriana,3565196229855512,2019-04-18 07:51:04,McGlynn-Jaskolski,misc_pos,3.7,715 Joy Prairie,Unionville,MO,63565,c5e57d631f5939b0f7f9eceb6eb42170,40.884342,-93.692599,0,High Risk
+Adriana,3565196229855512,2019-04-18 14:15:01,Schaefer Ltd,kids_pets,57.0,715 Joy Prairie,Unionville,MO,63565,186493d0c260e8e152ed816028082b7f,39.57206,-92.211861,0,Low Risk
+Adriana,3565196229855512,2019-04-19 04:22:57,Brekke and Sons,gas_transport,79.9,715 Joy Prairie,Unionville,MO,63565,3b56033ce3a1dae40cb651fb748367ec,39.995972,-92.39054,0,High Risk
+Adriana,3565196229855512,2019-04-20 07:41:27,Heidenreich PLC,grocery_pos,82.42,715 Joy Prairie,Unionville,MO,63565,a8b8d412719d57799d3c715adf56146f,41.430495,-92.550048,0,Low Risk
+Adriana,3565196229855512,2019-04-20 23:15:03,Skiles LLC,home,143.33,715 Joy Prairie,Unionville,MO,63565,7d4ccbd7f46fae0d84bbdc7db13dcf0d,40.000195,-93.487955,0,Low Risk
+Adriana,3565196229855512,2019-04-21 02:09:57,"Turcotte, McKenzie and Koss",entertainment,46.77,715 Joy Prairie,Unionville,MO,63565,b3889ac92cd0bafd0baa20378749dcea,40.583406,-93.312989,0,Low Risk
+Adriana,3565196229855512,2019-04-21 11:43:53,"Greenholt, Jacobi and Gleason",gas_transport,59.15,715 Joy Prairie,Unionville,MO,63565,d664e199cc0ba3543aa3baf41d6142e6,40.032342,-92.245061,0,High Risk
+Adriana,3565196229855512,2019-04-21 17:40:02,Windler LLC,kids_pets,67.17,715 Joy Prairie,Unionville,MO,63565,3aebf018764eed834e8d7ca6d1528324,40.682706,-92.785036,0,Low Risk
+Adriana,3565196229855512,2019-04-22 00:06:23,Fisher-Schowalter,shopping_net,87.69,715 Joy Prairie,Unionville,MO,63565,d4fa7df5c973280223d8b2b858324359,39.951044,-92.10243,0,Low Risk
+Adriana,3565196229855512,2019-04-22 01:31:14,Emmerich-Luettgen,grocery_net,95.53,715 Joy Prairie,Unionville,MO,63565,fa0caafaaa0e114a4bb908c11d9f0048,40.659256,-92.781766,0,Low Risk
+Adriana,3565196229855512,2019-04-22 04:42:45,Dibbert-Green,entertainment,1.25,715 Joy Prairie,Unionville,MO,63565,f900738f9a444d5f1d99de8ea71f8fe6,40.390149,-92.755067,0,Low Risk
+Adriana,3565196229855512,2019-04-22 09:50:23,Towne LLC,misc_pos,6.7,715 Joy Prairie,Unionville,MO,63565,4effd11fb8b84573100f2e0fa7a3ddf1,41.445771,-93.412169,0,High Risk
+Adriana,3565196229855512,2019-04-22 19:31:46,"Yost, Schamberger and Windler",kids_pets,49.92,715 Joy Prairie,Unionville,MO,63565,102ed0507a76b2caad017786710058a1,39.953922,-93.745271,0,Low Risk
+Adriana,3565196229855512,2019-04-23 16:11:27,"Lowe, Dietrich and Erdman",kids_pets,34.31,715 Joy Prairie,Unionville,MO,63565,3399e219e51617e3c3fc38a319836a08,40.834601,-92.873455,0,Low Risk
+Adriana,3565196229855512,2019-04-25 09:29:30,Lynch Ltd,shopping_pos,9.09,715 Joy Prairie,Unionville,MO,63565,bfcc97a3832c769088e09a64ab90e182,41.351079,-93.038152,0,Low Risk
+Adriana,3565196229855512,2019-04-25 16:08:12,Champlin-Casper,home,36.42,715 Joy Prairie,Unionville,MO,63565,08299f9aacf17b157709001a9925cc9d,40.638999,-92.090632,0,Low Risk
+Adriana,3565196229855512,2019-04-25 17:47:37,Friesen Ltd,health_fitness,52.44,715 Joy Prairie,Unionville,MO,63565,0606bdf656d9fbca5308dfd2b2c1582c,41.37453,-93.97282,0,Low Risk
+Adriana,3565196229855512,2019-04-25 20:23:16,Hackett Group,travel,6.33,715 Joy Prairie,Unionville,MO,63565,747cdaac524386c0ee1a7f603f78b094,39.747803000000005,-92.441918,0,Low Risk
+Adriana,3565196229855512,2019-04-26 23:37:24,"Medhurst, Labadie and Gottlieb",travel,1400.53,715 Joy Prairie,Unionville,MO,63565,1b9f6469a2f48dc28cf6cf6122527893,39.520104,-93.891418,0,Low Risk
+Adriana,3565196229855512,2019-04-27 10:12:23,Botsford Ltd,shopping_pos,8.29,715 Joy Prairie,Unionville,MO,63565,85a1e0ca5c1dcb3836ce0a7066191913,39.804419,-93.530999,0,Low Risk
+Adriana,3565196229855512,2019-04-28 02:07:12,Kihn Inc,shopping_pos,1.38,715 Joy Prairie,Unionville,MO,63565,1b672f303b826ba58b9806f46de3b9aa,40.794322,-93.622031,0,Low Risk
+Adriana,3565196229855512,2019-04-28 10:52:30,Reynolds-Schinner,misc_pos,83.85,715 Joy Prairie,Unionville,MO,63565,50bc7d5495c83b392553b44b980f134e,41.362474,-93.314904,0,High Risk
+Adriana,3565196229855512,2019-04-28 11:59:40,Marks Inc,gas_transport,82.09,715 Joy Prairie,Unionville,MO,63565,4345c3c7c9215469ec3b3099fab71f5f,40.258024,-93.193671,0,High Risk
+Adriana,3565196229855512,2019-04-29 01:25:03,Kunde-Sanford,misc_net,66.46,715 Joy Prairie,Unionville,MO,63565,7dfe75642cf068137770e4b289c4b03b,41.089613,-93.079969,0,Low Risk
+Adriana,3565196229855512,2019-04-29 02:54:41,"Ruecker, Beer and Collier",shopping_net,385.3,715 Joy Prairie,Unionville,MO,63565,d46b928568a41e8eee36f934fcde8caa,41.454189,-93.470353,0,Low Risk
+Adriana,3565196229855512,2019-04-29 04:57:42,Hackett-Lueilwitz,grocery_pos,119.26,715 Joy Prairie,Unionville,MO,63565,fb3e17985c35de8c9c37bbd222105794,41.197842,-92.68861,0,Low Risk
+Adriana,3565196229855512,2019-04-29 08:11:57,Gislason Group,misc_pos,2.38,715 Joy Prairie,Unionville,MO,63565,d3a3ba8a18db405a45868bed24f6fb9e,39.637854,-92.956511,0,High Risk
+Adriana,3565196229855512,2019-04-29 11:07:06,Jacobi and Sons,shopping_pos,5.36,715 Joy Prairie,Unionville,MO,63565,e7b91754f6f04bc3143c7fe463d18335,40.6777,-93.121624,0,Low Risk
+Adriana,3565196229855512,2019-04-29 13:46:36,Little-Gleichner,travel,8.63,715 Joy Prairie,Unionville,MO,63565,4f570adbb24ab10e5b3c160a931fa9a6,40.137119,-92.686336,0,Low Risk
+Adriana,3565196229855512,2019-04-29 13:57:10,Gaylord-Powlowski,home,147.57,715 Joy Prairie,Unionville,MO,63565,e0c818b587a7cce741007a9eb05d42aa,40.959926,-92.81955,0,Low Risk
+Adriana,3565196229855512,2019-04-29 22:12:19,Hammes-Beatty,kids_pets,20.78,715 Joy Prairie,Unionville,MO,63565,d81e58330f58dc4d5a93a01e38ad05e6,39.686902,-93.711999,0,Low Risk
+Adriana,3565196229855512,2019-04-29 22:25:46,Schiller Ltd,personal_care,35.74,715 Joy Prairie,Unionville,MO,63565,9174d6015c0ead0f29ef6b63ba07b165,40.818015,-92.449823,0,Low Risk
+Adriana,3565196229855512,2019-05-01 04:39:32,"Towne, Greenholt and Koepp",shopping_net,2.71,715 Joy Prairie,Unionville,MO,63565,de1a38d7d167fc3b20fc8f86abef7fe9,40.794796000000005,-93.824839,0,Low Risk
+Adriana,3565196229855512,2019-05-04 13:20:14,Quitzon-Goyette,home,86.94,715 Joy Prairie,Unionville,MO,63565,4eefbfe568b3e66c3554a9a088d638f9,40.724843,-92.702822,0,Low Risk
+Adriana,3565196229855512,2019-05-06 06:24:10,Thiel PLC,misc_pos,3.32,715 Joy Prairie,Unionville,MO,63565,e88340d04bb8c7c7bfc24125bbf7a0dd,40.797214,-93.669377,0,High Risk
+Adriana,3565196229855512,2019-05-06 09:01:16,"Rippin, Kub and Mann",misc_net,3.19,715 Joy Prairie,Unionville,MO,63565,8de334566c7b400714926a5135e5a1ab,40.150501,-93.406583,0,Low Risk
+Adriana,3565196229855512,2019-05-06 15:16:27,Reilly LLC,home,50.53,715 Joy Prairie,Unionville,MO,63565,b461950e994df9ce6df86833fc9a95eb,40.716397,-92.867833,0,Low Risk
+Adriana,3565196229855512,2019-05-06 16:43:00,Shields-Wunsch,health_fitness,2.27,715 Joy Prairie,Unionville,MO,63565,ace449568d90d67dffa3a81e0c848454,41.210533,-92.419311,0,Low Risk
+Adriana,3565196229855512,2019-05-06 21:28:56,"Zemlak, Tillman and Cremin",personal_care,68.84,715 Joy Prairie,Unionville,MO,63565,6081ca00084197fffdb92638fcb05eb8,40.01081,-93.987934,0,Low Risk
+Adriana,3565196229855512,2019-05-07 01:03:00,"Streich, Hansen and Veum",gas_transport,92.9,715 Joy Prairie,Unionville,MO,63565,03180c7a0c4c2511b0d11a01d5743b3c,39.775751,-93.597104,0,High Risk
+Adriana,3565196229855512,2019-05-08 11:02:50,Vandervort-Funk,grocery_pos,105.61,715 Joy Prairie,Unionville,MO,63565,3af7b57004b8062fdc7fd3588036cda2,40.080769,-93.060729,0,Low Risk
+Adriana,3565196229855512,2019-05-08 22:52:21,Morissette-Schaefer,personal_care,63.49,715 Joy Prairie,Unionville,MO,63565,4e2f446eff604d398825ed113d3b178c,39.886543,-92.527624,0,Low Risk
+Adriana,3565196229855512,2019-05-09 17:30:13,"Moore, Williamson and Emmerich",home,9.63,715 Joy Prairie,Unionville,MO,63565,9d42ae528954aa59df108ec8542b827b,39.577426,-92.417518,0,Low Risk
+Adriana,3565196229855512,2019-05-10 10:50:56,Schuppe-Schuppe,food_dining,58.87,715 Joy Prairie,Unionville,MO,63565,dd2a269ef8e3ffe6556636a5f14ed694,39.569602,-93.977619,0,Low Risk
+Adriana,3565196229855512,2019-05-11 02:05:36,Welch Inc,misc_net,5.78,715 Joy Prairie,Unionville,MO,63565,8ec328b89b96cef98d93b136d446ebd3,40.393394,-92.898118,0,Low Risk
+Adriana,3565196229855512,2019-05-11 04:58:51,Powlowski-Weimann,food_dining,88.03,715 Joy Prairie,Unionville,MO,63565,4c9f31ca6cc96162f9f50870e9a4ccd1,41.148362,-93.409491,0,Low Risk
+Adriana,3565196229855512,2019-05-11 23:20:24,Schumm PLC,health_fitness,73.18,715 Joy Prairie,Unionville,MO,63565,0616f8a6899af82f4b4fe9c11bcd8802,39.553762,-92.230967,0,Low Risk
+Adriana,3565196229855512,2019-05-12 07:56:45,Deckow-O'Conner,grocery_pos,79.57,715 Joy Prairie,Unionville,MO,63565,a2a9266f11ddc9f49e93f4d7591da3cb,39.828576,-92.603237,0,Low Risk
+Adriana,3565196229855512,2019-05-12 17:25:28,Kris-Kertzmann,travel,1.53,715 Joy Prairie,Unionville,MO,63565,1e6b3559d2fae1794d7749ae5eed29fb,39.621742,-93.861084,0,Low Risk
+Adriana,3565196229855512,2019-05-13 06:48:20,"Johnson, Runolfsdottir and Mayer",misc_net,3.12,715 Joy Prairie,Unionville,MO,63565,11aa15336632caa12d339be4688f9e84,39.601359,-93.278614,0,Low Risk
+Adriana,3565196229855512,2019-05-13 15:21:10,"Schiller, Blanda and Johnson",home,36.32,715 Joy Prairie,Unionville,MO,63565,cc8d83e9210ce6ae0437c6e826db1089,41.159587,-92.510505,0,Low Risk
+Adriana,3565196229855512,2019-05-13 20:07:58,"Haley, Batz and Auer",health_fitness,1.59,715 Joy Prairie,Unionville,MO,63565,e102ac20e9e1ac965d54631da98afd9b,39.53988,-93.104475,0,Low Risk
+Adriana,3565196229855512,2019-05-14 05:34:46,Cole PLC,grocery_pos,103.22,715 Joy Prairie,Unionville,MO,63565,f67e2c1a4eff4ce21dab7d5a0d76f0d3,40.289314000000005,-93.297626,0,Low Risk
+Adriana,3565196229855512,2019-05-15 23:28:34,Hirthe-Beier,health_fitness,2.3,715 Joy Prairie,Unionville,MO,63565,5e136925c6673d969b75aa451ddf4cd5,39.956212,-93.219211,0,Low Risk
+Adriana,3565196229855512,2019-05-16 01:06:53,Price Inc,shopping_net,325.04,715 Joy Prairie,Unionville,MO,63565,d4ebc87d2825299dc335514d44b79e83,39.863240000000005,-92.064308,0,Low Risk
+Adriana,3565196229855512,2019-05-19 11:08:41,"Willms, Kris and Bergnaum",shopping_pos,8.8,715 Joy Prairie,Unionville,MO,63565,3e3a77a5309de009687373c467693ea0,40.584228,-93.029869,0,Low Risk
+Adriana,3565196229855512,2019-05-19 12:00:42,"Schoen, Nienow and Bauch",personal_care,98.17,715 Joy Prairie,Unionville,MO,63565,6ab3d96e46ebdca848f373e8fdd7493c,40.353576,-92.198118,0,Low Risk
+Adriana,3565196229855512,2019-05-19 23:47:30,Skiles LLC,home,34.39,715 Joy Prairie,Unionville,MO,63565,d767a861440d463c448ed6f927f47099,41.05207,-92.716848,0,Low Risk
+Adriana,3565196229855512,2019-05-20 06:58:29,McGlynn-Jaskolski,misc_pos,7.43,715 Joy Prairie,Unionville,MO,63565,becbcb04fe0afd0a218ef6a504fa8121,39.582595,-93.046495,0,High Risk
+Adriana,3565196229855512,2019-05-20 20:56:58,Ziemann-Waters,health_fitness,18.66,715 Joy Prairie,Unionville,MO,63565,e75af139e61c2f98e4c019271462d623,40.281827,-93.973011,0,Low Risk
+Adriana,3565196229855512,2019-05-22 12:17:28,"Lowe, Dietrich and Erdman",kids_pets,22.54,715 Joy Prairie,Unionville,MO,63565,8e38e5893f81baf622e8f697c7375122,40.969154,-92.767634,0,Low Risk
+Adriana,3565196229855512,2019-05-23 08:36:36,"Larkin, Stracke and Greenfelder",entertainment,11.25,715 Joy Prairie,Unionville,MO,63565,44f347e557e535c6bc1e40ffc7fd302f,39.642753000000006,-93.477105,0,Low Risk
+Adriana,3565196229855512,2019-05-24 03:19:10,Kihn-Fritsch,food_dining,142.56,715 Joy Prairie,Unionville,MO,63565,1d7fa8a33e5675dd695759b084d2176d,39.669903000000005,-93.83523,0,Low Risk
+Adriana,3565196229855512,2019-05-24 11:41:50,"Johnson, Runolfsdottir and Mayer",misc_net,5.6,715 Joy Prairie,Unionville,MO,63565,2ba046b69fff9d59e9a35af984c52f76,40.128942,-92.145918,0,Low Risk
+Adriana,3565196229855512,2019-05-24 14:35:27,"Larson, Quitzon and Spencer",travel,3.26,715 Joy Prairie,Unionville,MO,63565,ccea81eca7895b896df6c393d29a851b,39.819754,-93.408613,0,Low Risk
+Adriana,3565196229855512,2019-05-25 06:22:46,"Ruecker, Beer and Collier",shopping_net,224.22,715 Joy Prairie,Unionville,MO,63565,c82211235c5248512bc1cb93755d8ae5,40.620749,-93.374971,0,Low Risk
+Adriana,3565196229855512,2019-05-25 19:04:34,Schaefer Ltd,kids_pets,160.17,715 Joy Prairie,Unionville,MO,63565,2e7884f27b987b2e440893f374e78fa7,41.47812,-92.743714,0,Low Risk
+Adriana,3565196229855512,2019-05-26 10:11:00,Kuhic Inc,grocery_pos,113.04,715 Joy Prairie,Unionville,MO,63565,619edd935e55e21dc43b68314d4276c2,39.539178,-92.446306,0,Low Risk
+Adriana,3565196229855512,2019-05-26 19:33:45,Daugherty LLC,kids_pets,12.35,715 Joy Prairie,Unionville,MO,63565,1c7b53cbd6bc6ab80329c369c52a86d1,40.815206,-93.901036,0,Low Risk
+Adriana,3565196229855512,2019-05-26 21:45:24,Waelchi Inc,kids_pets,83.32,715 Joy Prairie,Unionville,MO,63565,386dcb95715420ff25dd547c58b4189f,40.417971,-93.843824,0,Low Risk
+Adriana,3565196229855512,2019-05-27 00:01:10,Kilback and Sons,entertainment,55.29,715 Joy Prairie,Unionville,MO,63565,11cc5f9176b30ca4d0e01ca392876e4b,40.106839,-92.309486,0,Low Risk
+Adriana,3565196229855512,2019-05-27 01:55:43,"Eichmann, Bogan and Rodriguez",gas_transport,58.46,715 Joy Prairie,Unionville,MO,63565,1334280f66562fcbfbc8e4f660f14fda,39.835607,-93.19592,0,High Risk
+Adriana,3565196229855512,2019-05-27 05:14:43,Effertz LLC,entertainment,162.76,715 Joy Prairie,Unionville,MO,63565,9910032dce2304940f43bdd7dd19e577,41.103159000000005,-92.336619,0,Low Risk
+Adriana,3565196229855512,2019-05-27 06:52:40,Pagac LLC,shopping_pos,103.64,715 Joy Prairie,Unionville,MO,63565,c5ca378064e6afa69a34ed9d09968cba,41.04162,-92.81623,0,Low Risk
+Adriana,3565196229855512,2019-05-27 18:48:45,"Brown, Homenick and Lesch",health_fitness,29.1,715 Joy Prairie,Unionville,MO,63565,c4c75ff2676f39777354146f30f5c069,40.024831,-92.653647,0,Low Risk
+Adriana,3565196229855512,2019-05-28 03:04:55,Dach-Borer,grocery_net,89.67,715 Joy Prairie,Unionville,MO,63565,d0c7bbeceb0ee085557f6a6c715b72d9,39.642159,-93.036367,0,Low Risk
+Adriana,3565196229855512,2019-05-29 00:05:42,Koss and Sons,gas_transport,98.1,715 Joy Prairie,Unionville,MO,63565,d96b69741a9e41ea2be616761606389e,41.447211,-93.989771,0,High Risk
+Adriana,3565196229855512,2019-05-29 04:32:30,"Bernier, Volkman and Hoeger",misc_net,2.23,715 Joy Prairie,Unionville,MO,63565,bd3a0ef9b2e25ea52b97803d2a04124d,40.79717,-92.727215,0,Low Risk
+Adriana,3565196229855512,2019-05-29 08:55:39,Eichmann-Russel,misc_pos,9.76,715 Joy Prairie,Unionville,MO,63565,b1fdeab26414918f370e778893d60e3f,40.499961,-93.547926,0,High Risk
+Adriana,3565196229855512,2019-05-30 00:12:14,Lynch Ltd,shopping_pos,5.89,715 Joy Prairie,Unionville,MO,63565,88f9d234f87bf53d03306fc2dff3dc37,40.230189,-92.592142,0,Low Risk
+Adriana,3565196229855512,2019-05-31 08:17:38,"Turner, Ruecker and Parisian",misc_pos,2.07,715 Joy Prairie,Unionville,MO,63565,825075b89fa78bf69d063c020b162d1b,40.398913,-92.631577,0,High Risk
+Adriana,3565196229855512,2019-06-01 14:03:44,Crona and Sons,kids_pets,81.68,715 Joy Prairie,Unionville,MO,63565,34d00ee05528002b8a90a8d59c480745,41.217789,-93.790563,0,Low Risk
+Adriana,3565196229855512,2019-06-02 05:13:58,"Lockman, West and Runte",grocery_pos,89.05,715 Joy Prairie,Unionville,MO,63565,edb50f2d02c06c2d7d5577adc6532f99,40.729321,-93.415433,0,Low Risk
+Adriana,3565196229855512,2019-06-02 08:52:48,Kuhic LLC,shopping_net,9.49,715 Joy Prairie,Unionville,MO,63565,7b62201ff87e580aa7efd9bc3a108a5a,40.218340000000005,-92.083166,0,Low Risk
+Adriana,3565196229855512,2019-06-02 22:01:38,Marvin-Lind,personal_care,21.65,715 Joy Prairie,Unionville,MO,63565,4ff7f5dc2368bb68be9c532302d72f84,41.202329,-93.899566,0,Low Risk
+Adriana,3565196229855512,2019-06-02 22:34:46,Little-Gleichner,travel,6585.99,715 Joy Prairie,Unionville,MO,63565,734f47cfc1d9e99f2678214cc90ac62c,40.231575,-93.780081,0,Low Risk
+Adriana,3565196229855512,2019-06-03 01:03:42,"Casper, Hand and Zulauf",grocery_pos,70.91,715 Joy Prairie,Unionville,MO,63565,d0d978c29982d0c77ea6395e2a1abdb6,41.35276,-93.584497,0,Low Risk
+Adriana,3565196229855512,2019-06-03 04:51:34,"Nicolas, Hills and McGlynn",entertainment,5.49,715 Joy Prairie,Unionville,MO,63565,8acff6e74c95b6c7ad6e3ff660d2a1a5,40.416235,-93.62293,0,Low Risk
+Adriana,3565196229855512,2019-06-03 04:56:09,Denesik and Sons,shopping_pos,7.82,715 Joy Prairie,Unionville,MO,63565,dfa7b56c22f2aa8938ba2df183be55d9,40.29568,-92.500055,0,Low Risk
+Adriana,3565196229855512,2019-06-03 16:03:53,Hilpert-Conroy,kids_pets,113.81,715 Joy Prairie,Unionville,MO,63565,84fe1d9675b75011cb15bfec5a824ca4,40.107143,-92.940446,0,Low Risk
+Adriana,3565196229855512,2019-06-03 18:09:17,"Denesik, Powlowski and Pouros",home,5.96,715 Joy Prairie,Unionville,MO,63565,9074130884f14b4ed35b34ab186fbaa4,39.603213,-92.533573,0,Low Risk
+Adriana,3565196229855512,2019-06-03 19:16:32,Kozey-McDermott,travel,1.13,715 Joy Prairie,Unionville,MO,63565,b0f6ccc2adbb49c81eeb1ac987d1d5a5,40.611688,-92.817163,0,Low Risk
+Adriana,3565196229855512,2019-06-04 13:49:49,Kulas Group,health_fitness,7.22,715 Joy Prairie,Unionville,MO,63565,5f782ffa49e7f5d0e20221833407e3cc,40.761797,-92.532175,0,Low Risk
+Adriana,3565196229855512,2019-06-05 14:30:42,"Denesik, Powlowski and Pouros",home,7.45,715 Joy Prairie,Unionville,MO,63565,f70e7eb2cd0eaa2eb33481cb7bb99151,40.816008,-93.065521,0,Low Risk
+Adriana,3565196229855512,2019-06-05 18:14:15,Auer LLC,personal_care,53.45,715 Joy Prairie,Unionville,MO,63565,68dc5e0c6c44c876c6a1a8e996c7f094,40.852894,-93.392436,0,Low Risk
+Adriana,3565196229855512,2019-06-06 04:35:54,"Bahringer, Schoen and Corkery",shopping_pos,7.56,715 Joy Prairie,Unionville,MO,63565,2184d9c27b29b8046dc64fa5505fed88,40.223002,-93.876162,0,Low Risk
+Adriana,3565196229855512,2019-06-06 13:40:08,Bednar PLC,kids_pets,127.16,715 Joy Prairie,Unionville,MO,63565,a9072c753c6d903f56e5abad88979df1,41.252054,-92.253568,0,Low Risk
+Adriana,3565196229855512,2019-06-08 05:33:39,"Hermiston, Russel and Price",food_dining,153.17,715 Joy Prairie,Unionville,MO,63565,a7a80bb57386345cabcf6bc6194ea60d,40.841529,-93.100687,0,Low Risk
+Adriana,3565196229855512,2019-06-08 17:55:24,"Pouros, Walker and Spencer",kids_pets,60.9,715 Joy Prairie,Unionville,MO,63565,bbe53bdc6d1cc13649bc7d1c19c9b823,41.358671,-92.778366,0,Low Risk
+Adriana,3565196229855512,2019-06-09 09:04:26,"Rippin, Kub and Mann",misc_net,1.05,715 Joy Prairie,Unionville,MO,63565,6a480a98523ab70f83ec2daa4fa8eac0,41.432922,-93.659106,0,Low Risk
+Adriana,3565196229855512,2019-06-09 10:50:11,Deckow-Dare,food_dining,16.31,715 Joy Prairie,Unionville,MO,63565,6b69b50ad991ea5b2c7a3af3dc715a5f,41.103085,-93.021029,0,Low Risk
+Adriana,3565196229855512,2019-06-10 00:33:51,Eichmann-Russel,misc_pos,1.46,715 Joy Prairie,Unionville,MO,63565,f1094459d3006199dda42f213608c59c,40.347736,-93.520761,0,High Risk
+Adriana,3565196229855512,2019-06-10 05:16:03,Schmitt Inc,gas_transport,67.42,715 Joy Prairie,Unionville,MO,63565,2723a0b32a3081a91398d989493da04d,40.254412,-93.347782,0,High Risk
+Adriana,3565196229855512,2019-06-10 06:05:38,Schmitt Ltd,misc_net,4.81,715 Joy Prairie,Unionville,MO,63565,01a4e3108e3407113afd329532159b8c,39.834586,-92.782831,0,Low Risk
+Adriana,3565196229855512,2019-06-10 19:43:09,"Denesik, Powlowski and Pouros",home,45.67,715 Joy Prairie,Unionville,MO,63565,cd28aecbcf1357575bb935a537e28c7e,40.600967,-93.555369,0,Low Risk
+Adriana,3565196229855512,2019-06-12 19:21:15,Kutch-Wilderman,home,22.8,715 Joy Prairie,Unionville,MO,63565,d3554179e8034fedf612b12043baef50,39.704048,-92.349685,0,Low Risk
+Adriana,3565196229855512,2019-06-12 19:46:03,Hirthe-Beier,health_fitness,3.1,715 Joy Prairie,Unionville,MO,63565,e6cc09c408c6baa804251ec48a451d0d,40.644057,-93.160125,0,Low Risk
+Adriana,3565196229855512,2019-06-13 09:09:38,Doyle Ltd,grocery_pos,105.16,715 Joy Prairie,Unionville,MO,63565,3d97172a6049f9877767b81b7941b757,40.982879,-92.45329,0,Low Risk
+Adriana,3565196229855512,2019-06-14 14:02:25,"Klocko, Runolfsdottir and Breitenberg",health_fitness,5.88,715 Joy Prairie,Unionville,MO,63565,60a7e32790076ee5b825a6bd07fabc5c,40.774309,-92.450195,0,Low Risk
+Adriana,3565196229855512,2019-06-15 11:36:55,"Okuneva, Schneider and Rau",shopping_pos,2.95,715 Joy Prairie,Unionville,MO,63565,66b69f4633f120807e8b6d7e07719d61,40.959419,-93.080364,0,Low Risk
+Adriana,3565196229855512,2019-06-16 03:16:21,Huels-Nolan,gas_transport,52.84,715 Joy Prairie,Unionville,MO,63565,fa81664271421097beb5dfc4e68df68f,40.698321,-93.24114,0,High Risk
+Adriana,3565196229855512,2019-06-16 05:10:29,Stoltenberg-Beatty,shopping_pos,1.64,715 Joy Prairie,Unionville,MO,63565,6f25328c95c9979ac07d9ffe2776d290,39.687821,-92.57506,0,Low Risk
+Adriana,3565196229855512,2019-06-16 20:22:30,Morissette-Schaefer,personal_care,1.71,715 Joy Prairie,Unionville,MO,63565,c39121ef36300adc6cafb5eba7391b15,41.229695,-93.882863,0,Low Risk
+Adriana,3565196229855512,2019-06-16 22:27:09,Powlowski-Weimann,food_dining,149.34,715 Joy Prairie,Unionville,MO,63565,090ca1718bb78bd6cbcfaa1795043966,41.298937,-93.587995,0,Low Risk
+Adriana,3565196229855512,2019-06-17 18:25:24,"Durgan, Gislason and Spencer",home,75.36,715 Joy Prairie,Unionville,MO,63565,7f9c17e971947cf1fe59f58cf92ba0f0,40.793356,-92.620403,0,Low Risk
+Adriana,3565196229855512,2019-06-17 23:40:23,"Hodkiewicz, Prohaska and Paucek",travel,1.42,715 Joy Prairie,Unionville,MO,63565,648c40cf4345ccdc0bddd230d6a40650,39.566015,-92.28043,0,Low Risk
+Adriana,3565196229855512,2019-06-18 04:08:19,"Daugherty, Pouros and Beahan",shopping_pos,8.25,715 Joy Prairie,Unionville,MO,63565,275862bcfd4e839d9375c0f999185f4e,40.992438,-93.986716,0,Low Risk
+Adriana,3565196229855512,2019-06-21 16:55:30,Tromp Group,travel,1.66,715 Joy Prairie,Unionville,MO,63565,a544430d76fd7cf18c0565a61dc8d222,40.619607,-93.100529,0,Low Risk
+Adriana,3565196229855512,2019-06-22 05:47:11,"Romaguera, Cruickshank and Greenholt",shopping_net,9.56,715 Joy Prairie,Unionville,MO,63565,c4e513a871ecccb8ab3df24f59fa0603,39.711643,-92.981808,0,Low Risk
+Adriana,3565196229855512,2019-06-23 01:47:50,Hermann-Gaylord,misc_pos,3.04,715 Joy Prairie,Unionville,MO,63565,0c416cc46209a5330b17db0b0202b70e,41.044841,-93.444511,0,High Risk
+Adriana,3565196229855512,2019-06-23 02:27:13,"Feil, Hilpert and Koss",food_dining,52.5,715 Joy Prairie,Unionville,MO,63565,f15c30922947ba45bcb4fc7b2c292356,39.93598,-93.836997,0,Low Risk
+Adriana,3565196229855512,2019-06-23 08:43:25,McDermott-Rice,misc_pos,9.5,715 Joy Prairie,Unionville,MO,63565,b65d68cdb9775fd2693aebff5622b7f7,41.185837,-92.747097,0,High Risk
+Adriana,3565196229855512,2019-06-23 12:01:55,Ruecker-Mayert,kids_pets,119.88,715 Joy Prairie,Unionville,MO,63565,b2da77fd825e92e290bbb26d17553217,39.765909,-92.587536,0,Low Risk
+Adriana,3565196229855512,2019-06-24 14:01:07,Lubowitz-Walter,kids_pets,62.88,715 Joy Prairie,Unionville,MO,63565,bf580468184f7b9c0f7a9acfe3bafdd0,39.635426,-93.040366,0,Low Risk
+Adriana,3565196229855512,2019-06-24 21:47:56,Skiles LLC,home,22.57,715 Joy Prairie,Unionville,MO,63565,d68846f572a3f8f1e6083425ef667fc5,40.793245,-92.556413,0,Low Risk
+Adriana,3565196229855512,2019-06-25 10:06:51,Cummings LLC,gas_transport,52.64,715 Joy Prairie,Unionville,MO,63565,4ca05c1d6eb9973fde27c3ecfd92fa1e,40.139973,-92.003657,0,High Risk
+Adriana,3565196229855512,2019-06-27 19:25:22,Ernser-Feest,home,174.73,715 Joy Prairie,Unionville,MO,63565,330282dbc17aa0b0adb019fd044ae304,40.914571,-92.364078,0,Low Risk
+Adriana,3565196229855512,2019-06-28 21:24:06,"Kihn, Brakus and Goyette",personal_care,7.6,715 Joy Prairie,Unionville,MO,63565,5c548f9416ccb026fbf6bc24e0cdc3df,40.28045,-93.72964,0,Low Risk
